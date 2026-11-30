@@ -7,6 +7,7 @@
     - [Non-profits and NGOs](getting-started/nonprofits.md)
     - [Research and academic work](getting-started/research.md)
     - [Your own work and career](getting-started/your-own-work.md)
+  - [Switch from Jira](getting-started/switch-from-jira.md)
 
 - **Installation & Updates**
   - [System Requirements](installation/system-requirements.md)
