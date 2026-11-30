@@ -7,7 +7,7 @@ Moving from Jira? This page shows how Leantime organizes work, what each Jira id
 - **Time:** about 30 minutes for a project, plus tidying up afterwards
 - **Level:** Beginner
 - **You need:** an Administrator or Owner account in Leantime, and access to the Jira project you want to move
-- **At the end:** your Jira issues as to-dos in Leantime, with their titles, descriptions, types, statuses, priorities, assignees, due dates and labels
+- **At the end:** your Jira issues as to-dos in Leantime, with their titles, descriptions, types, statuses, priorities, assignees, due dates, labels, effort and estimates
 
 ## How does Leantime organize work?
 
@@ -27,11 +27,11 @@ Moving from Jira? This page shows how Leantime organizes work, what each Jira id
 | Issue types (Story, Bug, Task) | **Type**: Task, Story or Bug | Under **Organization** on the to-do. Filter and group the board by type. |
 | Epic | Usually a **milestone** | A milestone has a start date, an end date, an owner and a progress bar, and shows on the timeline. A small epic can also be a to-do with subtasks. |
 | Sub-task | **Subtask** | A to-do of its own, with its own assignee and status, under its parent (see [How do I break a to-do into subtasks?](using-leantime/task-management.md#how-do-i-break-a-to-do-into-subtasks)). |
-| Story points | **Effort** | T-shirt sizes: < 2min, XS, S, M, L, XL and XXL. |
-| Original estimate | **Planned Hours** | Under **Schedule** on the to-do, with **Hours Left**. |
+| Story points | **Effort** | T-shirt sizes: < 2min, XS, S, M, L, XL and XXL. The import turns story points into sizes: 1 is XS, 2 is S, 3 is M, 5 is L, 8 is XL and 13 is XXL. |
+| Original and remaining estimate | **Planned Hours** and **Hours Left** | Under **Schedule** on the to-do. The import brings both over, in hours. |
 | Priority (Highest to Lowest) | **Priority**: Critical, High, Medium, Low, Lowest | Jira's Highest is Leantime's Critical. |
 | Labels | **Tags** | Your own labels, to find related to-dos. |
-| Components | **Tags**, or a milestone | Leantime has no components. A tag per component works for filtering. |
+| Components | **Tags**, or a milestone | Leantime has no components. The import adds each component as a tag. |
 | Watchers | **Collaborators** | Collaborators hear about every change to the to-do (see [Can a to-do have more than one person?](using-leantime/task-management.md#can-a-to-do-have-more-than-one-person)). |
 | Reporter | The person who created the to-do | Shown as **Created by** at the top of the to-do. |
 | Issue links (blocks, is blocked by) | **Blocked** status, or milestone **Depends On** | To-dos don't link to each other except as subtasks. Milestones can depend on each other (see [Can one to-do depend on another?](using-leantime/task-management.md#can-one-to-do-depend-on-another)). |
@@ -76,21 +76,29 @@ Moving from Jira? This page shows how Leantime organizes work, what each Jira id
 Before you import, set up the project the way your team will work in it. It takes a few minutes and makes the import land in the right places.
 
 1. **Create the project** with the same name as in Jira. The import matches Jira's project name to it.
-2. **Add the team.** Invite everyone who has issues assigned in Jira, so the import can find them by name or email (see [User Management](using-leantime/user-management.md)).
+2. **Add the team.** Invite everyone who has issues assigned in Jira, and add them to the project's **Team**. The import finds people by name or email, and only assigns to-dos to people on the project's team (see [How do I add someone to a project?](using-leantime/user-management.md#how-do-i-add-someone-to-a-project)).
 3. **Make each epic or release a milestone,** with its start and end dates.
 4. **Check the statuses.** Every project starts with New, Blocked, In Progress, Waiting for Approval and Done. Rename or add statuses if your team needs them, but keep the list short.
 5. **Decide on sprints.** If your team runs sprints, create the current one. If not, you can skip them.
 
 ## How do I bring my Jira issues over?
 
-1. **Export from Jira.** Open the issues you want, for example with a filter on your project, and choose **Export → CSV (all fields)** or **CSV (current fields)**. You don't need to change the file.
+1. **Export from Jira.** Open the issues you want, for example with a filter on your project, and choose **Export → Export CSV (all fields)** (**Export Excel CSV (all fields)** in Jira Data Center). You don't need to change the file. Use all fields: Leantime recognises a Jira export by its columns, and an export of the current fields may not have enough of them.
 2. **Open Integrations in Leantime** from the company menu. Under **CSV & Excel Import**, click **Create New Integration** and upload the file.
 3. **Choose To-Dos** under **What is each row of this file?** Leantime recognises the file: "This looks like a Jira export. Its rows are usually to-dos." Click **Next: match columns**.
-4. **Click Match the columns for me** on the **Match** step. Leantime matches Summary, Description, Issue Type, Status, Project name, Priority, Assignee, Due date and both Labels columns, and says **10 columns are matched**. Check them, and change any that are wrong. Columns Leantime can't import, like Issue key, Sprint or Comment, say **Leantime can't import this yet**.
+4. **Click Match the columns for me** on the **Match** step. Leantime matches the Jira columns it knows and says how many it matched. Which ones depends on your export:
+   - Summary, Description, Issue Type, Status, Priority, Assignee, Due date and Project name
+   - every Labels and Components column, combined into **Tags**
+   - story points (**Effort**), Original Estimate and Remaining Estimate (**Planned Hours** and **Hours Left**), and Start date (**Work Start**)
+
+   Check the matches, and change any that are wrong. Columns Leantime can't import, like Issue key, Sprint or Comment, say **Leantime can't import this yet**.
+
+   No "This looks like a Jira export" on the File step? **Match the columns for me** still matches the usual columns, like Summary and Assignee, but Jira's statuses and priorities aren't translated. Export again with all fields.
 5. **Check the rows.** Under **Change several rows at once**, Leantime lists what it translated for you, each with **Undo**:
-   - **Statuses** become New, In Progress or Done in your project. To Do becomes New.
+   - **Statuses** become New, In Progress or Done in your project: To Do, Open and Backlog become New, In Progress and In Review become In Progress, and Done, Closed and Resolved become Done.
    - **Priorities:** Highest becomes Critical. The others stay as they are.
    - **Types:** Epic and Sub-task become Task. Story, Bug and Task stay as they are.
+   - **Estimates** are read as hours: Jira exports them in seconds.
    - **Dates** like `01/Dec/26 9:00 AM` are read in your timezone.
    - **People** are found by their full name or email.
 6. **Finish what Leantime asks you:** a status it doesn't know, like "Waiting for customer" (choose New, In Progress or Done), a Jira project with no Leantime project (choose one for all its rows), or a person who isn't in Leantime (choose someone, or leave those to-dos unassigned).
@@ -102,11 +110,11 @@ The full steps, and imports from other tools, are in [Import from Jira, Trello, 
 
 | Not imported | What to do |
 | --- | --- |
-| **Epic links and sub-task links** | Epics and sub-tasks come over as Tasks, on their own. Put each to-do in its milestone, and set **Related To** on subtasks to link them to their parent. Grouping the board by type helps find them. |
+| **Epic links and sub-task links** | Epics and sub-tasks come over as Tasks, on their own, so Leantime can't tell them apart from other tasks. Your Jira export still has each issue's type, parent and epic: use it to put each to-do in its milestone, and to set **Related To** on subtasks. |
 | **Sprints** | Create the current sprint and put its to-dos in it. Finished sprints stay in Jira. |
 | **Comments and attachments** | Keep the Jira export, or copy the comments that still matter into the to-do's discussion. Upload files that are still needed to the to-do's **Files**. |
 | **The reporter and the created date** | Each to-do's creation date is the day you import it. |
-| **Story points, estimates and work logs** | Set **Effort** on the open to-dos. Log new time in Leantime. |
+| **Work logs** | Time logged in Jira stays there. Log new time in Leantime. |
 | **Custom fields** | Set up the fields you still use with the [Custom Fields](using-leantime/custom-fields.md) plugin, and fill them in on the open to-dos. |
 
 ## Tips for switching
