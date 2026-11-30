@@ -160,8 +160,9 @@ Open the project's to-dos and look at **Waiting for Approval** and **Blocked**, 
 ## Good to know
 
 - **Name the project.** The assistant's to-do tools can't filter by tag yet, so the agent reads the project's open to-dos and keeps the ones with its tag. Across all your projects, a search returns 20 to-dos unless the agent asks for more.
-- **The agent works as you.** It sees and changes what your account can, and the to-dos' history shows your name. To give an agent its own account and name, see [Running an AI agent as a team member](installation/leantime-mcp.md#running-an-ai-agent-as-a-team-member).
-- **One tag, one agent.** Two agents with the same tag can pick up the same to-do.
+- **The agent works as you.** It sees and changes what your account can, and the to-dos' history shows your name. To give an agent its own name, connect it with its own Leantime user (see [Running an AI agent as a team member](installation/leantime-mcp.md#running-an-ai-agent-as-a-team-member)). That user counts like any other: toward your Leantime Cloud plan and your plugin licenses.
+- **Running several agents at once?** Give each one its own name: its own user, or the agent's name at the start of each comment, as in the rules above. And have each agent clean up only what it created, never "everything since" a point in time: another agent may have added things in between.
+- **One tag, one agent.** Setting a to-do to In Progress tells other agents it's taken, but it doesn't lock it: two agents with the same tag can both start on the same to-do, and the last change wins. Keep each agent's tag its own.
 - **Statuses differ per project.** If your project calls it "Review" instead of "Waiting for Approval", change the rules to match.
 - **Start small.** Two or three tagged to-dos are easier to review than twenty.
 
