@@ -20,8 +20,14 @@ export const collections = {
 				 * `both` (Cloud and self-hosted), `self-hosted` or `cloud`.
 				 */
 				edition: z.enum(['both', 'self-hosted', 'cloud']).optional(),
-				/** The plugin the page is about. Shows "Plugin: name" (linked to `url`) instead of "Core feature". */
-				plugin: z.object({ name: z.string(), url: z.string().url().optional() }).optional(),
+				/**
+				 * The plugin the page is about. Shows "Plugin: name" (linked to `url`) instead of "Core feature".
+				 * `url` is a full address or a path on this site (e.g. /plugins/advanced-authentication/), for pages
+				 * the mobile app leads to, which must not link to the marketplace.
+				 */
+				plugin: z
+					.object({ name: z.string(), url: z.union([z.string().url(), z.string().regex(/^\/(?!\/)/)]).optional() })
+					.optional(),
 				/** The Leantime version the page was last checked against, e.g. "3.14". */
 				checked: z.string().optional(),
 				/**

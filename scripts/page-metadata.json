@@ -549,7 +549,7 @@
       "level": "Some experience",
       "needs": [
         "An administrator account on a self-hosted Leantime, 3.9.5 or later (3.16.0 or later for phone notifications)",
-        "A license for the [Advanced Authentication](https://marketplace.leantime.io/product/advanced-auth/) plugin",
+        "A license for the [Advanced Authentication](/plugins/advanced-authentication/) plugin",
         "HTTPS with a certificate from a public authority"
       ],
       "where": [
@@ -561,7 +561,7 @@
     },
     "plugin": {
       "name": "Advanced Authentication",
-      "url": "https://marketplace.leantime.io/product/advanced-auth/"
+      "url": "/plugins/advanced-authentication/"
     }
   },
   "installation/keycloak-sso.md": {
