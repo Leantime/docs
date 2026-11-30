@@ -1008,5 +1008,22 @@
       ],
       "result": "An invoice for the billable time, and the time marked **Invoiced** in Leantime"
     }
+  },
+  "getting-started/switch-from-jira.md": {
+    "searchTitle": "Switch from Jira to Leantime: concepts, mapping and import",
+    "description": "Moving from Jira? What each Jira idea is called in Leantime, from epics and sprints to workflows and JQL, and how to import your Jira issues as to-dos.",
+    "glance": {
+      "minutes": 30,
+      "level": "Beginner",
+      "needs": [
+        "An Administrator or Owner account in Leantime",
+        "Access to the Jira project you want to move, to export its issues"
+      ],
+      "where": [
+        "Jira, to export the issues as a CSV file",
+        "Leantime, under **Integrations**, to import them"
+      ],
+      "result": "Your Jira issues as to-dos in Leantime, with their titles, descriptions, types, statuses, priorities, assignees, due dates and labels."
+    }
   }
 }

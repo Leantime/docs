@@ -52,6 +52,7 @@ const START_HERE = [
 	'getting-started/features',
 	'getting-started/organize-your-work',
 	WORK_TYPES_LABEL,
+	'getting-started/switch-from-jira|Switch from Jira',
 	'installation/frequently-asked-questions|FAQ',
 ];
 const menuEntries = (entries) =>
