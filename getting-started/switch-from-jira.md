@@ -1,6 +1,6 @@
 # Switch from Jira to Leantime
 
-Moving from Jira? Most of what your team does in Jira has a place in Leantime, often under another name, and sometimes simpler. This page shows how to think about your Jira work in Leantime, what each Jira idea is called here, and how to bring your issues over.
+Moving from Jira? This page shows how Leantime organizes work, what each Jira idea is called in Leantime, how to set up a Jira project here, and how to bring your issues over.
 
 **At a glance**
 
@@ -9,13 +9,13 @@ Moving from Jira? Most of what your team does in Jira has a place in Leantime, o
 - **You need:** an Administrator or Owner account in Leantime, and access to the Jira project you want to move
 - **At the end:** your Jira issues as to-dos in Leantime, with their titles, descriptions, types, statuses, priorities, assignees, due dates and labels
 
-## How is Leantime different from Jira?
+## How does Leantime organize work?
 
-- **A project is built around its result, not only its issues.** In Jira, the work is a list of issues moving through a workflow. In Leantime, a project has [milestones](using-leantime/roadmap-planning.md) (the steps, with dates and an owner), [to-dos](using-leantime/task-management.md) (the work) and, if you want them, [goals](using-leantime/goals.md) (the result you're after). Most Jira epics and versions become milestones.
-- **Fewer kinds of things.** A to-do has a type (Task, Subtask, Story or Bug), one owner and any number of collaborators. There are no issue type schemes, screens or field configurations to maintain. If you need extra fields, the [Custom Fields](using-leantime/custom-fields.md) plugin adds them.
-- **Statuses without a workflow engine.** Each project has its own list of statuses, and a to-do can move from any status to any other. There are no transitions, conditions or validators: the team agrees how work moves, and the board shows it.
-- **Sprints are optional.** Teams that run Scrum use [sprints](using-leantime/sprints.md) and the backlog. Many teams don't: they work from the Kanban board and plan with milestones.
-- **Your own day comes first.** [My Work](using-leantime/my-work-dashboard.md) shows each person their to-dos from every project, so nobody needs a saved filter to find their work.
+- **Projects, milestones and to-dos.** A project holds [milestones](using-leantime/roadmap-planning.md), each with a start date, an end date and an owner, and [to-dos](using-leantime/task-management.md), the work itself. [Goals](using-leantime/goals.md) are optional: a number the project wants to reach. Jira epics and versions usually become milestones.
+- **To-dos.** A to-do has a type (Task, Subtask, Story or Bug), one assignee and any number of collaborators. To add your own fields, use the [Custom Fields](using-leantime/custom-fields.md) plugin.
+- **Statuses.** Each project has its own list of statuses, and a to-do can move from any status to any other.
+- **Sprints.** [Sprints](using-leantime/sprints.md) and the backlog are optional. You can also work from the Kanban board and plan with milestones.
+- **My Work.** [My Work](using-leantime/my-work-dashboard.md) shows each person their to-dos from every project.
 
 ## What is each Jira idea called in Leantime?
 
@@ -38,7 +38,7 @@ Moving from Jira? Most of what your team does in Jira has a place in Leantime, o
 | Comments and @mentions | **Discussion** | On every to-do, with @mentions and reactions. |
 | Attachments | **Files** | A tab on every to-do, and a library per project. |
 | Work log | **Time tracking** | Log time on a to-do, or run a timer (see [Time tracking](using-leantime/timesheets.md)). |
-| Custom fields | The [Custom Fields](using-leantime/custom-fields.md) plugin | For every project or only some. |
+| Custom fields | The [Custom Fields](using-leantime/custom-fields.md) plugin | Text, number, dropdown, checkboxes, radio buttons and on/off fields, on to-dos in every project or only some. Several common Jira custom fields have their own place in Leantime: story points (**Effort**), start date (**Work Start**), sprint (**Sprint**) and epic link (**Milestone**). |
 
 ### Planning
 
@@ -79,7 +79,7 @@ Before you import, set up the project the way your team will work in it. It take
 2. **Add the team.** Invite everyone who has issues assigned in Jira, so the import can find them by name or email (see [User Management](using-leantime/user-management.md)).
 3. **Make each epic or release a milestone,** with its start and end dates.
 4. **Check the statuses.** Every project starts with New, Blocked, In Progress, Waiting for Approval and Done. Rename or add statuses if your team needs them, but keep the list short.
-5. **Decide on sprints.** If your team runs sprints, create the current one. If not, skip them: the board and milestones are enough.
+5. **Decide on sprints.** If your team runs sprints, create the current one. If not, you can skip them.
 
 ## How do I bring my Jira issues over?
 
@@ -107,13 +107,14 @@ The full steps, and imports from other tools, are in [Import from Jira, Trello, 
 | **Comments and attachments** | Keep the Jira export, or copy the comments that still matter into the to-do's discussion. Upload files that are still needed to the to-do's **Files**. |
 | **The reporter and the created date** | Each to-do's creation date is the day you import it. |
 | **Story points, estimates and work logs** | Set **Effort** on the open to-dos. Log new time in Leantime. |
+| **Custom fields** | Set up the fields you still use with the [Custom Fields](using-leantime/custom-fields.md) plugin, and fill them in on the open to-dos. |
 
 ## Tips for switching
 
 - **Move one project first.** Run it in Leantime for a week or two, then move the rest.
 - **Only bring what's open.** Filter the Jira export to unresolved issues. Done work can stay in Jira, or in the export file, for reference.
-- **Keep the statuses few.** Five or six statuses that everyone understands work better than a copy of a long Jira workflow.
-- **Let people find their own work.** Show the team **My Work**: their to-dos from every project, without a filter.
+- **Start with the default statuses.** Add more once the team knows which ones it needs.
+- **Show the team My Work:** their to-dos from every project, in one place.
 
 ## Related
 
