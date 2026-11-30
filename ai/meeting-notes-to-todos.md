@@ -1,16 +1,49 @@
-# Turn meeting notes into to-dos
+# Turn your notes into to-dos
 
-After a meeting, paste your notes into your AI assistant. It creates one to-do per action item, with the person, due date and priority from the notes, tags them all with the meeting's name, and posts what was decided as a project update. Everyone sees their to-dos in Leantime, and the decisions are on the project's overview.
+Paste your notes into Claude or ChatGPT: a list of everything on your mind, the notes from a meeting, or the points from an email. Your assistant reaches Leantime through its MCP server and turns each item into a to-do in your project, with the person, the due date and a priority. It shows you the list first, and creates the to-dos once you say yes.
 
 **At a glance**
 
-- **Time:** a minute per meeting, once your assistant is connected
-- **You need:** an AI assistant connected to Leantime (see [Connect your assistant](ai/recipes.md#connect-your-assistant)), and the people in the notes on the project's team
-- **At the end:** assigned to-dos with due dates and priorities, tagged with the meeting's name, and a project update with the decisions
+- **Time:** a minute, once your assistant is connected
+- **You need:** Claude or ChatGPT connected to Leantime (see [Connect your assistant](#connect-your-assistant)). For meeting notes, the people in the notes on the project's team
+- **At the end:** to-dos in your project, assigned, with due dates, priorities and a tag, so you can find them together later
 
-## What to ask
+## Connect your assistant
 
-Paste the notes as they are, bullet points and shorthand included, and say which project they're for:
+You connect by signing in to Leantime from your assistant. There's no token to copy.
+
+- **Claude on the web, Claude Desktop and the Claude phone apps:** add Leantime as a custom connector (see [Claude](installation/leantime-mcp.md#claude-claudeai-claude-desktop-and-the-phone-apps)). One connector works in all three.
+- **ChatGPT:** add Leantime as a custom MCP server, with OAuth (see [ChatGPT](installation/leantime-mcp.md#chatgpt)).
+- **Claude Code:** add the server with one command, and sign in (see [Claude Code](installation/leantime-mcp.md#claude-code)).
+
+On Leantime Cloud, the MCP server is already on. If you host Leantime yourself, install the MCP Server plugin first, and check that your version supports signing in from your assistant (see [Before you start](installation/leantime-mcp.md#before-you-start)).
+
+## Turn what's on your mind into to-dos
+
+Write it down the way it comes, and say which project it's for:
+
+```
+Here's everything on my mind for the Website Redesign project. Turn it
+into to-dos assigned to me. Only add a due date when I mention one, and
+set a priority from how urgent it sounds. Tag them all inbox.
+Show me the list before you create anything.
+
+- get quotes from 2 hosting companies before Friday
+- the footer still has last year's address!!
+- ask Chloe if the new logo files are final
+- write alt text for the team photos
+- maybe look at a cookie-free analytics tool, no rush
+```
+
+The assistant rewrites each line as a clear to-do, and lists them with their priorities and dates. Change anything in plain words ("make the analytics one Lowest"), and say yes. It creates them all in one go, assigned to you and tagged `inbox`:
+
+![Five Leantime to-dos created by an AI assistant from a list of notes: each assigned to Ada, tagged inbox, with a High, Medium or Low priority, and one with a due date](../_images/ai/leantime-ai-notes-todos-brain-dump.webp)
+
+Only the hosting quotes got a due date, because only that line mentioned one. The others show **Anytime**: plan them when you're ready, for example from [My Work](using-leantime/my-work-dashboard.md).
+
+## Turn meeting notes into to-dos
+
+After a meeting, paste the notes as they are, bullet points and shorthand included. Ask for one to-do per action item, assigned to the person named, and for a project update with what was decided:
 
 ```
 Here are the notes from today's launch check-in for the Website Redesign
@@ -30,9 +63,7 @@ Launch check-in, 23 Nov. Ada, Ben, Chloe.
 
 The assistant lists the to-dos it would create, with who, when and how urgent. Check the people and the dates, correct anything in plain words ("make the cookie banner one Medium"), and say yes.
 
-## What you get
-
-Four to-dos in the project, each assigned, with a due date, a priority from how urgent the notes made it sound, and the `launch-checkin` tag:
+You get four to-dos in the project, each assigned, with a due date, a priority from how urgent the notes made it sound, and the `launch-checkin` tag:
 
 ![Leantime to-dos created by an AI assistant from meeting notes: four to-dos, each with an assignee and a priority](../_images/ai/leantime-ai-meeting-notes-todos.webp)
 
@@ -42,27 +73,29 @@ And a project update on the project's overview, under **Project Updates**, with 
 
 The people you assigned are told about their to-dos the same way as when you assign them yourself (see [Notifications](using-leantime/notifications.md)).
 
-## Find the meeting's to-dos later
+## Find the to-dos later
 
-Because every to-do carries the meeting's tag, you can bring them back together:
+Because the to-dos carry a tag, you can bring them back together:
 
 - **In Leantime:** on the project's To-Dos, click **Filter** and type the tag, like `launch-checkin`, as the **Search Term** (see [How do I filter or find to-dos?](using-leantime/task-management.md#how-do-i-filter-or-find-to-dos)).
-- **From your assistant:** "Which launch-checkin to-dos are still open, and who has them?" Before the next check-in, that's your follow-up list.
+- **From your assistant:** "Which launch-checkin to-dos are still open, and who has them?" Before the next check-in, that's your follow-up list. For your own list: "What's still open in my inbox to-dos?"
 
 Use one tag per kind of meeting, like `launch-checkin` or `client-weekly`, rather than one per date. Then the follow-up question covers every check-in, and the to-dos' dates tell them apart.
 
 ## Tips
 
+- **Check what your workplace allows.** Some workplaces don't allow pasting work notes into AI tools. If yours doesn't, add the to-dos in Leantime yourself (see [How do I add a to-do in Leantime?](using-leantime/task-management.md#how-do-i-add-a-to-do-in-leantime)).
 - **Name the project.** The assistant doesn't have to guess, and it checks that the people are on that project's team.
 - **Use first names.** If two people share a name, or someone isn't on the team, the assistant asks. Add people to the team first, or they may not be able to open their to-dos. The assistant can do that too: see [Add or remove people from a project's team](ai/project-for-someone-else.md#add-or-remove-people-from-a-projects-team).
 - **Relative dates are fine.** "Fri" or "by next week" become dates; the assistant shows them in the list so you can check.
 - **Ask for paragraphs and a list in the update.** Line breaks in plain text can run together into one paragraph in Leantime. Asking for "paragraphs and a bulleted list" gives a readable update.
 - **Set the status of the update.** Add "status green" (On Track), "yellow" (At Risk) or "red" (Off Track). The project's overview and its [report](using-leantime/reports.md) show the status of the latest update.
-- **Check the tags and priorities.** Leantime can't set them while it creates a to-do yet, so the assistant has to set them in a second step. If they're missing in the list, ask: "set the priority and the launch-checkin tag on the to-dos you just created".
+- **Check the tags and priorities.** Leantime can't set them while it creates a to-do yet, so the assistant sets them in a second step. If they're missing in the list, ask: "set the priority and the inbox tag on the to-dos you just created".
 
 ## Related
 
 - [Things your AI assistant can do in Leantime](ai/recipes.md): more recipes
+- [Use Leantime from your AI assistant](ai/use-leantime-from-your-ai-assistant.md)
 - [Get a standup report every morning](ai/standup-report.md)
 - [To-dos](using-leantime/task-management.md)
 - [Projects: what's on the project overview](using-leantime/managing-projects.md#whats-on-the-project-overview)

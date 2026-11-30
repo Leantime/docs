@@ -41,7 +41,7 @@
 - [Overview](ai/README.md)
 - [Use Leantime from your AI assistant](ai/use-leantime-from-your-ai-assistant.md)
 - [Things your AI assistant can do](ai/recipes.md)
-    - [Turn meeting notes into to-dos](ai/meeting-notes-to-todos.md)
+    - [Turn your notes into to-dos](ai/meeting-notes-to-todos.md)
     - [Get a standup report every morning](ai/standup-report.md)
     - [Hand to-dos to a coding agent](ai/coding-agent.md)
     - [Turn emails into tasks](ai/emails-to-tasks.md)
