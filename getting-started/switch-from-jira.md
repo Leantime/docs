@@ -91,7 +91,11 @@ Before you import, set up the project the way your team will work in it. It take
    - every Labels and Components column, combined into **Tags**
    - story points (**Effort**), Original Estimate and Remaining Estimate (**Planned Hours** and **Hours Left**), and Start date (**Work Start**)
 
-   Check the matches, and change any that are wrong. Columns Leantime can't import, like Issue key, Sprint or Comment, say **Leantime can't import this yet**.
+   Check the matches, and change any that are wrong. A few more things on this step:
+   - **Empty columns are hidden.** Jira's all-fields export has a column for every custom field, most of them empty. Leantime leaves those out and says how many, like **14 empty columns are hidden**.
+   - **Issue key** says **Leantime remembers this, so importing the file again can update the to-dos** (see [Can I import the same issues again?](#can-i-import-the-same-issues-again)).
+   - **Other custom fields,** like Team: choose **Keep in the description** to add their values to each to-do's description.
+   - Columns Leantime can't import, like Sprint or Comment, say **Leantime can't import this yet**.
 
    No "This looks like a Jira export" on the File step? **Match the columns for me** still matches the usual columns, like Summary and Assignee, but Jira's statuses and priorities aren't translated. Export again with all fields.
 5. **Check the rows.** Under **Change several rows at once**, Leantime lists what it translated for you, each with **Undo**:
@@ -106,6 +110,15 @@ Before you import, set up the project the way your team will work in it. It take
 
 The full steps, and imports from other tools, are in [Import from Jira, Trello, Asana or a spreadsheet](using-leantime/import-csv.md).
 
+### Can I import the same issues again?
+
+Yes. Each to-do imported from a Jira export remembers its issue key. When you import a newer export, the **Check** step shows **Imported before**, with the rows that came in earlier, and asks what to do with them:
+
+- **Update those to-dos:** the rows change the to-dos they made last time. They show **Updates #** and the to-do's number.
+- **Import them as new:** they become new to-dos.
+
+Nothing is chosen for you, and **Import** appears once you've chosen. A to-do you deleted since is imported as new. This helps when you move a project over a few days and keep working in Jira meanwhile.
+
 ## What doesn't come over from Jira?
 
 | Not imported | What to do |
@@ -115,7 +128,7 @@ The full steps, and imports from other tools, are in [Import from Jira, Trello, 
 | **Comments and attachments** | Keep the Jira export, or copy the comments that still matter into the to-do's discussion. Upload files that are still needed to the to-do's **Files**. |
 | **The reporter and the created date** | Each to-do's creation date is the day you import it. |
 | **Work logs** | Time logged in Jira stays there. Log new time in Leantime. |
-| **Custom fields** | Set up the fields you still use with the [Custom Fields](using-leantime/custom-fields.md) plugin, and fill them in on the open to-dos. |
+| **Custom fields** | Story points, estimates, start date and components come over into Leantime's own fields. For others, like Team, choose **Keep in the description** when you match the columns. To keep them as fields, set them up with the [Custom Fields](using-leantime/custom-fields.md) plugin and fill them in on the open to-dos. |
 
 ## Tips for switching
 
