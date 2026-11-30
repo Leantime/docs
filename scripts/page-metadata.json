@@ -892,17 +892,17 @@
       "name": "MCP Server",
       "url": "https://marketplace.leantime.io/product/mcp-server/"
     },
-    "searchTitle": "Turn meeting notes into Leantime to-dos with AI",
-    "description": "Paste meeting notes into Claude or ChatGPT and get assigned Leantime to-dos with due dates, priorities and a meeting tag, plus a project update.",
+    "searchTitle": "Turn notes into Leantime to-dos with Claude or ChatGPT",
+    "description": "Paste a brain dump or meeting notes into Claude or ChatGPT, connected to Leantime over MCP, and get assigned to-dos with due dates, priorities and a tag.",
     "checked": "3.17",
     "glance": {
       "minutes": 1,
       "level": "Beginner",
       "needs": [
-        "An AI assistant connected to Leantime",
-        "The people in the notes on the project's team"
+        "Claude or ChatGPT connected to Leantime",
+        "For meeting notes, the people in the notes on the project's team"
       ],
-      "result": "Assigned to-dos with due dates and priorities, tagged with the meeting's name, and a project update with the decisions"
+      "result": "Assigned to-dos with due dates, priorities and a tag, and for a meeting, a project update with the decisions"
     }
   },
   "ai/standup-report.md": {
