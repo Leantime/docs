@@ -4,6 +4,18 @@ The [Leantime mobile app](using-leantime/mobile-app.md) works with a self-hosted
 
 On Leantime Cloud there's nothing to set up: the app and its notifications work out of the box.
 
+## Mobile sign-in isn't set up?
+
+When the app says **Mobile sign-in isn't set up on** your server, it reached your server, but the server isn't ready for phones yet. If you're the administrator:
+
+1. **Check your Leantime version.** Click the **?** (help) icon at the top right of Leantime; the version is at the bottom, under **System**. The app needs 3.9.5 or later. If yours is older, [update Leantime](installation/upgrade-guide.md) first.
+2. **Install and enable the [Advanced Authentication](plugins/advanced-authentication.md) plugin** with its license key (see [Installing plugins](installation/plugin-installation.md)). If it's already installed, check that it's enabled and its license is current.
+3. **Try the app again.** Tap **Use a different server**, enter the same address, and sign in.
+
+Still not working? Find the app's message in [What does the app's error message mean?](using-leantime/mobile-app.md#what-does-the-apps-error-message-mean) The rest of this page has the details, such as company logins and phone notifications.
+
+Rather not run plugins on your own server? On Leantime Cloud the app works without any setup, and your data can be [moved there](installation/move-server.md#can-i-move-to-leantime-cloud-instead).
+
 ## What does the server need?
 
 | You need | For | Why |
