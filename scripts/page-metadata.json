@@ -1025,5 +1025,27 @@
       ],
       "result": "Your Jira issues as to-dos in Leantime, with their titles, descriptions, types, statuses, priorities, assignees, due dates, labels, effort and estimates."
     }
+  },
+  "ai/agent-todo-lists.md": {
+    "plugin": {
+      "name": "MCP Server",
+      "url": "https://marketplace.leantime.io/product/mcp-server/"
+    },
+    "searchTitle": "Give each AI agent its own to-do list in Leantime",
+    "description": "Tag Leantime to-dos for each AI agent, and Claude, ChatGPT, Codex, Cursor or Copilot works through them in your order and hands the work back for review.",
+    "checked": "3.17",
+    "glance": {
+      "minutes": 15,
+      "level": "Beginner",
+      "needs": [
+        "An AI assistant or agent connected to Leantime",
+        "A project with to-dos you can tag"
+      ],
+      "where": [
+        "Leantime, in each to-do's **Tags** field",
+        "Your agent's standing instructions, for its rules"
+      ],
+      "result": "Tagged to-dos worked through in order, each with the agent's plan and result in its comments, waiting for your review"
+    }
   }
 }
