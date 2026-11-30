@@ -1,15 +1,15 @@
 ---
 title: "Set up the mobile app on a self-hosted server"
-description: "Get a self-hosted Leantime ready for the mobile app: Advanced Authentication, sign-in with SSO, and phone notifications through Leantime's relay."
+description: "Mobile sign-in isn't set up? Get your self-hosted Leantime ready for the mobile app: Advanced Authentication, company logins and phone notifications."
 plugin:
   name: "Advanced Authentication"
-  url: "https://marketplace.leantime.io/product/advanced-auth/"
+  url: "/plugins/advanced-authentication/"
 glance:
   minutes: 15
   level: "Some experience"
   needs:
-    - "An administrator account on a self-hosted Leantime, 3.9.5 or later (3.15.4 or later for phone notifications)"
-    - "A license for the [Advanced Authentication](https://marketplace.leantime.io/product/advanced-auth/) plugin"
+    - "An administrator account on a self-hosted Leantime, 3.9.5 or later (3.16.0 or later for phone notifications)"
+    - "A license for the [Advanced Authentication](/plugins/advanced-authentication/) plugin"
     - "HTTPS with a certificate from a public authority"
   where:
     - "Leantime, under **Company → Leantime Apps**, to install the plugin"
