@@ -106,6 +106,7 @@ const AI_RECIPES = [
 	'ai/agent-todo-lists|A to-do list for each agent',
 	'ai/emails-to-tasks|Emails to tasks',
 	'ai/project-for-someone-else|A project for a teammate',
+	'ai/goals-check-in|Goals and a weekly check-in',
 	'ai/invoice-from-timesheets|An invoice from timesheets',
 ];
 const AI_PAGES = [

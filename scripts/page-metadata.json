@@ -1061,5 +1061,24 @@
     "searchTitle": "Leantime accessibility: readable fonts, contrast, keyboard",
     "description": "Make Leantime easier to read and use: the Atkinson Hyperlegible font, dark mode, grayscale, reduced motion, the keyboard, screen readers and right-to-left text.",
     "checked": "3.17"
+  },
+  "ai/goals-check-in.md": {
+    "plugin": {
+      "name": "MCP Server",
+      "url": "https://marketplace.leantime.io/product/mcp-server/"
+    },
+    "searchTitle": "Set and track project goals in Leantime with AI",
+    "description": "Have an AI assistant set up goals in Leantime with milestones and to-dos, then update the numbers every week and post a check-in for your team.",
+    "checked": "3.17",
+    "glance": {
+      "minutes": 5,
+      "level": "Beginner",
+      "needs": [
+        "An AI assistant connected to Leantime",
+        "Goals switched on in the project",
+        "The Editor role or higher, and a place on the project's team"
+      ],
+      "result": "Goals with milestones and to-dos, updated numbers every week, and a check-in under Project Updates"
+    }
   }
 }
