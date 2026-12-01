@@ -24,7 +24,7 @@ Leantime follows these settings from your computer or phone, so you don't set th
 | Your device setting | What Leantime does |
 | --- | --- |
 | **Reduce motion** | Turns animations and transitions down to almost nothing |
-| **Increase contrast** | Underlines links and makes focus outlines and button borders thicker |
+| **Increase contrast** | Underlines a link when you point at it or move to it with the keyboard |
 | **Contrast themes** on Windows (forced colors) | Draws focus outlines in your theme's colors, so you can still see where you are |
 
 Leantime doesn't follow your device's light or dark mode: choose **Color Mode** under **Theme**.
@@ -47,12 +47,13 @@ Partly:
 - **Menus** say which choice you're on.
 - **Messages on a page**, like warnings, are read out.
 - **Swimlanes** on the Kanban board say whether they're open or collapsed.
-- **Help text** under a field is read with the field.
+- **Help text** under most fields is read with the field.
 
 Some parts don't work well yet:
 
 - **Dialogs**, like an open to-do, aren't announced, and focus stays on the page behind them. Press **Esc** to close one.
 - **Pop-up messages**, like "Saved", aren't read out.
+- **The help under Kanban quick add**, about Enter and Shift+Enter, isn't read with the field.
 - There's **no link to skip** past the menus, and the main content isn't marked as such.
 
 These are tracked in [GitHub issue #4155](https://github.com/Leantime/leantime/issues/4155).
