@@ -90,7 +90,7 @@ Open the **Theme** tab, choose and click **Save**:
 
 To change what's behind your pages, open the **Background** tab. Choose the **Color gradient** of your color scheme, or upload a picture (JPG, PNG, GIF or WebP).
 
-Each person picks their own look; it doesn't change what anyone else sees.
+Each person picks their own look; it doesn't change what anyone else sees. For the choices that make Leantime easier to read, see [Accessibility](using-leantime/accessibility.md).
 
 ## What if something goes wrong?
 
@@ -103,6 +103,8 @@ Each person picks their own look; it doesn't change what anyone else sees.
 ## Related
 
 - [Notifications](using-leantime/notifications.md)
+- [Accessibility](using-leantime/accessibility.md)
+- [Keyboard shortcuts](using-leantime/keyboard-shortcuts.md)
 - [Use the Leantime API](api/usage.md)
 - [User Management](using-leantime/user-management.md)
 - [Leantime on your phone](using-leantime/mobile-app.md)

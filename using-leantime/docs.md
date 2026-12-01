@@ -10,7 +10,7 @@ Docs are the written pages of a project: checklists, meeting notes, how-tos, dec
    ![A document in Leantime Docs, the wiki: the contents list with a nested page, the checklist, and Details on the right](../_images/using-leantime/leantime-docs-wiki-page.webp)
 
 3. **Give it a title** at the top. The button left of the title picks an icon for it.
-4. **Write.** Leantime saves as you type: **Saving…** and then **Saved** appear under the title.
+4. **Write.** Leantime saves as you type: **Saving…** and then **Saved** appear under the title. **⌘E** / **Ctrl+E** starts and stops editing (see [Keyboard shortcuts](using-leantime/keyboard-shortcuts.md#what-are-the-shortcuts-in-docs)).
 
 New documents start as **Drafts**. When it's ready for the team, set **Status** to **Published** under **Details**.
 
