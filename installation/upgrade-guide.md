@@ -217,7 +217,7 @@ The notes below are the changes that affect an upgrade. Changes for plugin devel
 
 **The Update Database page shows "There was a problem updating your database".** Run `php bin/leantime db:migrate` in the Leantime folder (in Docker: `docker compose exec leantime php bin/leantime db:migrate`). It shows the step that failed. In Docker, see also [The update gets stuck on "Update Database"](installation/docker-troubleshooting.md#the-update-gets-stuck-on-update-database).
 
-**The database update stops at the email queue (`zp_queue`).** From 3.10.1, Leantime rebuilds this table with the InnoDB engine if it uses another engine, such as MyISAM. If the rebuild fails, the update stops and your database stays on the old version. Check that your MySQL or MariaDB server supports InnoDB, then run `php bin/leantime db:migrate` again.
+**The database update stops at the email queue (`zp_queue`).** From 3.10.1, Leantime rebuilds this table as InnoDB with `ROW_FORMAT=DYNAMIC` when it uses another engine (such as MyISAM) or an older InnoDB row format (`COMPACT` or `REDUNDANT`). If the rebuild fails, the update stops and your database stays on the old version. The log shows the error, starting with `Migration 30527`. Make sure your MySQL or MariaDB server can create InnoDB tables with `ROW_FORMAT=DYNAMIC`, then run `php bin/leantime db:migrate` again.
 
 **A plugin shows Not compatible.** Update it in **My Apps**. Leantime skipped it, so it doesn't stop the rest of Leantime.
 
