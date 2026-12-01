@@ -304,7 +304,7 @@
     },
     "searchTitle": "Upgrade Leantime: new version and database update",
     "edition": "self-hosted",
-    "checked": "3.15"
+    "checked": "3.17"
   },
   "installation/using-plugins.md": {
     "title": "Plugins",
