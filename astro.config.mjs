@@ -416,6 +416,7 @@ export default defineConfig({
 						...menuEntries(['installation/security-checklist|Secure your server']),
 						{ label: 'Backup & Restore', slug: 'installation/backup-restore' },
 						{ label: 'Move to a new server', slug: 'installation/move-server' },
+						{ label: "What's new", slug: 'whats-new' },
 						{ label: 'Upgrade Leantime', slug: 'installation/upgrade-guide' },
 						{ label: 'Common Issues', slug: 'installation/common-issues' },
 					],

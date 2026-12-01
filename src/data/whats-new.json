@@ -1,0 +1,676 @@
+{
+  "latest": "3.17",
+  "oldest": "3.6",
+  "versions": [
+    "3.5",
+    "3.6",
+    "3.7",
+    "3.8",
+    "3.9",
+    "3.10",
+    "3.11",
+    "3.12",
+    "3.13",
+    "3.14",
+    "3.15",
+    "3.16",
+    "3.17"
+  ],
+  "themes": [
+    {
+      "id": "tasks",
+      "title": "Task management"
+    },
+    {
+      "id": "time",
+      "title": "Time tracking"
+    },
+    {
+      "id": "notify",
+      "title": "Notifications and reminders"
+    },
+    {
+      "id": "calendar",
+      "title": "Calendars"
+    },
+    {
+      "id": "planning",
+      "title": "Docs and goals"
+    },
+    {
+      "id": "projects",
+      "title": "Projects and permissions"
+    },
+    {
+      "id": "mobile",
+      "title": "Mobile app"
+    },
+    {
+      "id": "ai",
+      "title": "AI assistants"
+    },
+    {
+      "id": "security",
+      "title": "Security and privacy"
+    },
+    {
+      "id": "app",
+      "title": "Search, look and languages"
+    },
+    {
+      "id": "admin",
+      "title": "For administrators"
+    },
+    {
+      "id": "fixes",
+      "title": "Fixed"
+    }
+  ],
+  "items": [
+    {
+      "since": "3.17.0",
+      "theme": "notify",
+      "text": "What's due and what's coming up, once a day at your time, only when there's something: in Leantime, by email or on your phone.",
+      "title": "Morning summary",
+      "highlight": true
+    },
+    {
+      "since": "3.17.0",
+      "theme": "notify",
+      "text": "Choose how often a to-do with a due date shows up in your morning summary, and see what's coming up in one panel.",
+      "title": "Reminders on to-dos"
+    },
+    {
+      "since": "3.10.3",
+      "theme": "calendar",
+      "text": "Hide finished to-dos in the calendar on My Work.",
+      "link": "/using-leantime/my-work-dashboard/",
+      "title": "A tidier calendar"
+    },
+    {
+      "since": "3.11.0",
+      "theme": "tasks",
+      "text": "My Tasks and Calendar are easier to read at a glance.",
+      "link": "/using-leantime/my-work-dashboard/",
+      "title": "Clearer My Work widgets"
+    },
+    {
+      "since": "3.6.0",
+      "theme": "tasks",
+      "text": "Add the people who help or need to follow along, next to the one person it's assigned to.",
+      "link": "/using-leantime/task-management/#can-a-to-do-have-more-than-one-person",
+      "requested": {
+        "since": "2024",
+        "votes": 6,
+        "issues": [
+          2736
+        ]
+      },
+      "title": "Collaborators"
+    },
+    {
+      "since": "3.6.0",
+      "theme": "tasks",
+      "text": "Collapse swimlanes, group by due date, and add to-dos right on the board with the keyboard.",
+      "link": "/using-leantime/task-management/#how-do-i-use-swimlanes",
+      "title": "Faster Kanban boards"
+    },
+    {
+      "since": "3.7.0",
+      "theme": "tasks",
+      "text": "Group to-dos by their parent on the board, table or list, so subtasks sit together.",
+      "link": "/using-leantime/task-management/#how-do-i-use-swimlanes",
+      "title": "Group by parent to-do"
+    },
+    {
+      "since": "3.10.4",
+      "theme": "tasks",
+      "text": "Choose which fields Kanban cards show, and sort the cards in each column.",
+      "link": "/using-leantime/task-management/#which-views-can-i-use",
+      "requested": {
+        "since": "2023",
+        "votes": 10,
+        "issues": [
+          1859,
+          1536
+        ]
+      },
+      "title": "Cards your way",
+      "highlight": true
+    },
+    {
+      "since": "3.10.4",
+      "theme": "tasks",
+      "text": "See who changed a to-do's status, assignee, dates, priority or title, and when.",
+      "link": "/using-leantime/task-management/#whats-on-a-to-do",
+      "requested": {
+        "since": "2020",
+        "votes": 6,
+        "issues": [
+          349
+        ]
+      },
+      "title": "To-do history",
+      "highlight": true
+    },
+    {
+      "since": "3.10.4",
+      "theme": "tasks",
+      "text": "Closing a dialog takes you straight back where you were.",
+      "title": "No more page reloads"
+    },
+    {
+      "since": "3.10.3",
+      "theme": "time",
+      "text": "A to-do's time includes its subtasks, and timesheets also show hours as 1h 30m.",
+      "link": "/using-leantime/timesheets/",
+      "requested": {
+        "since": "2023",
+        "votes": 3,
+        "issues": [
+          1798,
+          2004
+        ]
+      },
+      "title": "Hours that add up"
+    },
+    {
+      "since": "3.10.1",
+      "theme": "tasks",
+      "text": "To-dos export as plain text with readable dates, ready for a spreadsheet.",
+      "requested": {
+        "since": "2023",
+        "votes": 1,
+        "issues": [
+          2042
+        ]
+      },
+      "title": "Clean CSV exports"
+    },
+    {
+      "since": "3.12.0",
+      "theme": "tasks",
+      "text": "Faster dropdowns, and new tags typed straight into the Tags field.",
+      "title": "Quicker fields"
+    },
+    {
+      "since": "3.7.0",
+      "theme": "notify",
+      "text": "For each project, choose everything, only your work, or mute, and pick which kinds of updates notify you.",
+      "link": "/using-leantime/notifications/",
+      "title": "Quieter notifications"
+    },
+    {
+      "since": "3.10.0",
+      "theme": "notify",
+      "text": "Post a project's updates to a Telegram chat.",
+      "link": "/using-leantime/integrations/",
+      "title": "Telegram for projects"
+    },
+    {
+      "since": "3.13.0",
+      "theme": "notify",
+      "text": "Get an Assigned to you notification when a to-do is given to you.",
+      "link": "/using-leantime/notifications/",
+      "title": "Know what's yours"
+    },
+    {
+      "since": "3.13.2",
+      "theme": "notify",
+      "text": "Make email quieter for yourself than the company's setting. Digests with nothing new aren't sent.",
+      "link": "/using-leantime/notifications/",
+      "title": "Less email"
+    },
+    {
+      "since": "3.16.0",
+      "theme": "notify",
+      "text": "To-do notifications say the new status or due date, and you're told when someone adds you to a project.",
+      "link": "/using-leantime/notifications/",
+      "title": "Notifications that explain",
+      "highlight": true
+    },
+    {
+      "since": "3.16.0",
+      "theme": "notify",
+      "text": "Changes grouped by to-do, in your time zone.",
+      "link": "/using-leantime/notifications/",
+      "title": "A readable email digest"
+    },
+    {
+      "since": "3.9.5",
+      "theme": "mobile",
+      "text": "Your to-dos, calendar and a focus timer on iPhone and Android, connected to your own server.",
+      "plugin": "Advanced Authentication",
+      "link": "/installation/mobile-app-setup/",
+      "title": "The Leantime mobile app",
+      "highlight": true
+    },
+    {
+      "since": "3.10.2",
+      "theme": "mobile",
+      "text": "Sign in to the app with your company's single sign-on.",
+      "plugin": "Advanced Authentication",
+      "link": "/using-leantime/mobile-app/#can-i-sign-in-with-my-company-login-sso",
+      "title": "Company login in the app"
+    },
+    {
+      "since": "3.13.0",
+      "theme": "mobile",
+      "text": "Two-factor codes work in the app after a company login.",
+      "link": "/installation/mobile-app-setup/#how-does-my-team-sign-in",
+      "title": "Two-factor in the app",
+      "plugin": "Advanced Authentication"
+    },
+    {
+      "since": "3.16.0",
+      "theme": "mobile",
+      "text": "Only the people involved get notified, and admins choose what shows on the lock screen.",
+      "plugin": "Advanced Authentication",
+      "link": "/installation/mobile-app-setup/#how-do-i-turn-on-phone-notifications",
+      "title": "Phone notifications"
+    },
+    {
+      "since": "3.16.0",
+      "theme": "ai",
+      "text": "Connect your AI assistant by signing in to Leantime. No token to copy.",
+      "plugin": "MCP Server",
+      "link": "/installation/leantime-mcp/#step-3-connect-your-ai-assistant",
+      "title": "Claude and ChatGPT",
+      "highlight": true
+    },
+    {
+      "since": "3.17.0",
+      "theme": "ai",
+      "text": "Your AI assistant can see what's coming up, set to-do reminders and change your morning summary.",
+      "plugin": "MCP Server 2.1.0",
+      "link": "/installation/leantime-mcp/#reminders",
+      "title": "Reminders from your assistant"
+    },
+    {
+      "since": "3.9.8",
+      "theme": "ai",
+      "text": "Connect AI tools to Leantime's MCP server with a Leantime API key.",
+      "plugin": "MCP Server",
+      "link": "/installation/leantime-mcp/#api-key-for-shared-automations",
+      "title": "API keys for AI tools"
+    },
+    {
+      "since": "3.14.0",
+      "theme": "calendar",
+      "text": "Two-way sync with Nextcloud and other calendar servers, and Leantime in Apple Calendar or Thunderbird.",
+      "plugin": "CalDAV",
+      "title": "Calendar sync",
+      "highlight": true
+    },
+    {
+      "since": "3.15.1",
+      "theme": "calendar",
+      "text": "The calendar feed works again, and now includes your to-dos.",
+      "link": "/using-leantime/calendars/",
+      "title": "Your to-dos in your calendar"
+    },
+    {
+      "since": "3.17.0",
+      "theme": "calendar",
+      "text": "Days you plan to work on a to-do show as all-day Planned items. You can hide them.",
+      "link": "/using-leantime/calendars/",
+      "title": "Planned days, clearly"
+    },
+    {
+      "since": "3.7.0",
+      "theme": "planning",
+      "text": "Type / for commands, @mention people, and add tables, columns and code.",
+      "link": "/using-leantime/docs/#what-can-i-put-in-a-doc",
+      "title": "A better editor"
+    },
+    {
+      "since": "3.7.0",
+      "theme": "planning",
+      "text": "Page list, page and details side by side, with recent activity and the page's milestone.",
+      "link": "/using-leantime/docs/",
+      "title": "Docs, reorganized"
+    },
+    {
+      "since": "3.10.0",
+      "theme": "planning",
+      "text": "Link a goal to several milestones and see each one's progress next to the goal.",
+      "link": "/using-leantime/goals/",
+      "requested": {
+        "since": "2025",
+        "votes": 5,
+        "issues": [
+          2939
+        ]
+      },
+      "title": "Goals linked to milestones",
+      "highlight": true
+    },
+    {
+      "since": "3.10.0",
+      "theme": "planning",
+      "text": "See what a project finished, what changed and what's next, for any quarter or dates.",
+      "link": "/using-leantime/reports/",
+      "title": "Status reports"
+    },
+    {
+      "since": "3.15.1",
+      "theme": "planning",
+      "text": "A draft doc stays yours until you publish it.",
+      "link": "/using-leantime/docs/",
+      "title": "Private drafts"
+    },
+    {
+      "since": "3.13.0",
+      "theme": "projects",
+      "text": "Switch features on or off for each project, including time tracking.",
+      "link": "/using-leantime/managing-projects/#how-do-i-switch-features-on-or-off-for-a-project",
+      "title": "Simpler projects"
+    },
+    {
+      "since": "3.14.0",
+      "theme": "projects",
+      "text": "Leantime checks specific permissions, and screens only show the actions your role allows.",
+      "link": "/using-leantime/user-management/#roles",
+      "title": "Finer permissions"
+    },
+    {
+      "since": "3.6.0",
+      "theme": "time",
+      "text": "Filter time by to-do, and by whether it's been invoiced.",
+      "link": "/using-leantime/timesheets/",
+      "title": "Timesheet filters"
+    },
+    {
+      "since": "3.15.1",
+      "theme": "projects",
+      "text": "See which projects go with a client before you delete it.",
+      "title": "Safer client deletes"
+    },
+    {
+      "since": "3.11.0",
+      "theme": "app",
+      "text": "Find to-dos, projects, docs, ideas, goals, comments, files and people in one place.",
+      "title": "One search for everything",
+      "highlight": true
+    },
+    {
+      "since": "3.9.0",
+      "theme": "app",
+      "text": "Leantime fits small screens in the browser.",
+      "requested": {
+        "since": "2025",
+        "votes": 4,
+        "issues": [
+          3185
+        ]
+      },
+      "title": "Phones and tablets"
+    },
+    {
+      "since": "3.12.0",
+      "theme": "app",
+      "text": "Cards, dialogs, forms, menus and tabs share one consistent look.",
+      "title": "A cleaner look"
+    },
+    {
+      "since": "3.13.0",
+      "theme": "app",
+      "text": "Make Leantime yours with colour schemes and backgrounds.",
+      "link": "/using-leantime/account-settings/",
+      "title": "Colours and backgrounds"
+    },
+    {
+      "since": "3.6.0",
+      "theme": "app",
+      "text": "Better contrast and visible focus outlines, working toward WCAG 2.1 AA.",
+      "title": "Easier to see"
+    },
+    {
+      "since": "3.13.0",
+      "theme": "app",
+      "text": "Every language updated, and ten more to choose from.",
+      "title": "More languages"
+    },
+    {
+      "since": "3.7.0",
+      "theme": "admin",
+      "text": "Run Leantime on PostgreSQL (experimental).",
+      "requested": {
+        "since": "2020",
+        "votes": 26,
+        "issues": [
+          146,
+          2309
+        ]
+      },
+      "title": "PostgreSQL"
+    },
+    {
+      "since": "3.10.4",
+      "theme": "admin",
+      "text": "Set the sender name of Leantime's emails with `LEAN_EMAIL_FROM_NAME`.",
+      "link": "/installation/configuration/",
+      "requested": {
+        "since": "2024",
+        "votes": 4,
+        "issues": [
+          2545
+        ]
+      },
+      "title": "Your sender name"
+    },
+    {
+      "since": "3.10.3",
+      "theme": "admin",
+      "text": "A `/health` address for load balancers and uptime checks.",
+      "title": "Health check"
+    },
+    {
+      "since": "3.12.0",
+      "theme": "admin",
+      "text": "Update plugins in one click with rollback, or let minor updates install automatically. A failing plugin is switched off.",
+      "link": "/installation/plugin-licenses/#how-do-plugin-updates-work",
+      "title": "Easy plugin updates"
+    },
+    {
+      "since": "3.15.1",
+      "theme": "security",
+      "text": "Deactivating someone ends their sessions and stops their API keys and tokens.",
+      "title": "Instant deactivation"
+    },
+    {
+      "since": "3.15.1",
+      "theme": "admin",
+      "text": "LDAP works with Active Directory attributes.",
+      "title": "Active Directory"
+    },
+    {
+      "since": "3.8.0",
+      "theme": "fixes",
+      "text": "The Commenter role works as intended.",
+      "requested": {
+        "since": "2024",
+        "votes": 2,
+        "issues": [
+          2508
+        ]
+      },
+      "title": "Commenters can comment"
+    },
+    {
+      "since": "3.7.1",
+      "theme": "fixes",
+      "text": "Images pasted in older versions show again instead of a broken link.",
+      "title": "Pasted images"
+    },
+    {
+      "since": "3.10.1",
+      "theme": "fixes",
+      "text": "Two files uploaded at the same moment no longer overwrite each other, and non-Latin file names work.",
+      "title": "Safe uploads"
+    },
+    {
+      "since": "3.15.1",
+      "theme": "fixes",
+      "text": "Copying a project leaves the original alone, and goal dates stay put.",
+      "title": "Reliable copies and dates"
+    },
+    {
+      "since": "3.15.3",
+      "theme": "fixes",
+      "text": "New people who left the welcome steps early can sign in and finish them.",
+      "title": "Smoother first sign-in"
+    },
+    {
+      "since": "3.10.2",
+      "theme": "security",
+      "title": "Security release",
+      "text": "Hardens sign-in, single sign-on, API roles, proxies and forms. Every self-hosted server should upgrade."
+    },
+    {
+      "since": "3.9.0",
+      "theme": "security",
+      "title": "Stricter access checks",
+      "text": "A new permission system checks access across the app and closes many ways into other projects' data."
+    },
+    {
+      "since": "3.15.2",
+      "theme": "security",
+      "title": "Privacy fixes",
+      "text": "Your calendar shows only your own personal events, and comment feeds for apps and AI tools respect project access."
+    },
+    {
+      "since": "3.17.0",
+      "theme": "security",
+      "title": "Safer assignments",
+      "text": "To-dos can only be assigned to people who can see the project."
+    },
+    {
+      "since": "3.10.1",
+      "theme": "notify",
+      "title": "Personal webhooks",
+      "text": "Send your own notifications to a webhook.",
+      "link": "/using-leantime/notifications/"
+    },
+    {
+      "since": "3.10.0",
+      "theme": "security",
+      "title": "Account takeover fixed",
+      "text": "Closes a way for any signed-in user to take over another account through the API."
+    }
+  ],
+  "steps": [
+    {
+      "since": "3.6.2",
+      "text": "Skip 3.6.0 and 3.6.1: upgrade straight to 3.6.2 or later."
+    },
+    {
+      "since": "3.7.0",
+      "text": "The text editor changed. Your content stays, but custom extensions for the old editor (TinyMCE) stop working."
+    },
+    {
+      "since": "3.10.2",
+      "kind": "security",
+      "text": "Everyone is signed out once. Set `LEAN_APP_URL` to your public address, or reset and invite emails wait until an admin signs in. Proxies on public addresses need `LEAN_TRUSTED_PROXIES`."
+    },
+    {
+      "since": "3.10.1",
+      "text": "The server runs in UTC. `LEAN_DEFAULT_TIMEZONE` is only the default for people who haven't chosen one, and older times saved in another time zone can show shifted."
+    },
+    {
+      "since": "3.12.0",
+      "kind": "database",
+      "text": "Git installs run `composer install`. One-click plugin updates need PHP on the command line."
+    },
+    {
+      "since": "3.13.0",
+      "kind": "database",
+      "text": "Leantime runs on Laravel 12 (PHP 8.2 is still the minimum; Docker images use PHP 8.4). Update Leantime first, then your plugins.",
+      "plugins": "MCP Server 2.0 or later (1.x doesn't run). Custom Fields, Notes, Programs, Strategy and Whiteboards: their releases for 3.13."
+    },
+    {
+      "since": "3.14.0",
+      "text": "Update Custom Fields to 1.6.0 or later first: older versions don't load."
+    },
+    {
+      "since": "3.15.1",
+      "text": "Deactivated users, and their API keys and tokens, stop working right away. Deleting a client with projects needs permission to delete projects."
+    },
+    {
+      "since": "3.16.0",
+      "kind": "database",
+      "text": "Run the database update: open the update page, or run `php bin/leantime db:migrate`. The command line updater doesn't run it.",
+      "plugins": "Advanced Authentication 1.5.0, for phone notifications."
+    },
+    {
+      "since": "3.17.0",
+      "kind": "database",
+      "text": "Morning summaries are on for everyone and need Leantime's scheduled jobs (cron). To-dos can only be assigned to people who can see the project.",
+      "plugins": "MCP Server 2.1.0 for the reminder tools. CalDAV 1.1.0."
+    }
+  ],
+  "plugins": [
+    {
+      "name": "Advanced Authentication",
+      "version": "1.5.0",
+      "needs": "3.15",
+      "text": "The mobile app can tell whether your server sends phone notifications; sign-in provider fixes.",
+      "link": "/plugins/advanced-authentication/"
+    },
+    {
+      "name": "CalDAV Calendar Sync",
+      "version": "1.1.0",
+      "needs": "3.13.3",
+      "text": "Calendar apps can add, change and delete events, and app passwords for people with two-factor or company logins."
+    },
+    {
+      "name": "Custom Fields",
+      "version": "1.6.0",
+      "needs": "3.13",
+      "text": "Works with the field editor in 3.14 and later. Update before upgrading Leantime past 3.13.2.",
+      "link": "/plugins/custom-fields/"
+    },
+    {
+      "name": "MCP Server",
+      "version": "2.1.0",
+      "needs": "3.13",
+      "text": "Your assistant can add people to a project, set reminders and read your morning summary.",
+      "link": "/installation/leantime-mcp/"
+    },
+    {
+      "name": "Notes",
+      "version": "1.5.2",
+      "needs": "3.13",
+      "text": "Dialogs look like the rest of Leantime.",
+      "link": "/plugins/notes/"
+    },
+    {
+      "name": "Programs",
+      "version": "1.6.2",
+      "needs": "3.13",
+      "text": "Dialogs look like the rest of Leantime.",
+      "link": "/plugins/programs/"
+    },
+    {
+      "name": "Recurring Tasks",
+      "version": "1.4.0",
+      "needs": null,
+      "text": "A repeated to-do keeps each person's Remind me choice (reminders need Leantime 3.17).",
+      "link": "/plugins/recurring-todos/"
+    },
+    {
+      "name": "Strategy",
+      "version": "1.6.2",
+      "needs": "3.13",
+      "text": "Logic Model fixes, and dialogs look like the rest of Leantime.",
+      "link": "/plugins/strategy-pro/"
+    },
+    {
+      "name": "Whiteboards",
+      "version": "1.5.2",
+      "needs": "3.13",
+      "text": "Dialogs look like the rest of Leantime.",
+      "link": "/plugins/whiteboards/"
+    }
+  ]
+}
