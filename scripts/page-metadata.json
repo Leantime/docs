@@ -1051,5 +1051,15 @@
   "knowledge-base/timeboxing.md": {
     "searchTitle": "What is time boxing? How to time-box your work",
     "description": "Time boxing in plain language: why a fixed block of time helps you finish, how to time-box your day, how it differs from a due date, and the Pomodoro technique."
+  },
+  "using-leantime/keyboard-shortcuts.md": {
+    "searchTitle": "Leantime keyboard shortcuts: search, Kanban, Docs, editor",
+    "description": "Every keyboard shortcut in Leantime: search with ⌘K or Ctrl+K, menus and dialogs, quick add on the Kanban board, editing Docs, and what to type in the editor.",
+    "checked": "3.17"
+  },
+  "using-leantime/accessibility.md": {
+    "searchTitle": "Leantime accessibility: readable fonts, contrast, keyboard",
+    "description": "Make Leantime easier to read and use: the Atkinson Hyperlegible font, dark mode, grayscale, reduced motion, the keyboard, screen readers and right-to-left text.",
+    "checked": "3.17"
   }
 }
