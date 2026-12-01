@@ -1047,5 +1047,9 @@
       ],
       "result": "Tagged to-dos worked through in order, each with the agent's plan and result in its comments, waiting for your review"
     }
+  },
+  "knowledge-base/timeboxing.md": {
+    "searchTitle": "What is time boxing? How to time-box your work",
+    "description": "Time boxing in plain language: why a fixed block of time helps you finish, how to time-box your day, how it differs from a due date, and the Pomodoro technique."
   }
 }

@@ -144,6 +144,7 @@ const CONCEPT_PAGES = [
 	'knowledge-base/phasesofproject',
 	'knowledge-base/idea-development',
 	'knowledge-base/logic-model|Logic models',
+	'knowledge-base/timeboxing|Time boxing',
 ];
 
 /**
@@ -291,10 +292,10 @@ export default defineConfig({
 		'/ai/keycloak-sso': '/installation/keycloak-sso/',
 		// Pages retired in docs#136. Old walkthroughs with Leantime 2.x screenshots: creating projects is on Projects,
 		// the research board is the Blueprints templates (Lean Canvas, Project Value Canvas, Insights), and
-		// time-management was only a heading ("Agile in Leantime").
+		// time-management was only a heading ("Agile in Leantime"); it goes to Time boxing once that page is merged.
 		'/getting-started/new-project': '/using-leantime/managing-projects/',
 		'/using-leantime/research-boards': '/using-leantime/blueprints/',
-		'/knowledge-base/time-management': '/knowledge-base/agile/',
+		'/knowledge-base/time-management': pageExists('knowledge-base/timeboxing') ? '/knowledge-base/timeboxing/' : '/knowledge-base/agile/',
 		// Old concept pages retired in docs#99; their topics live on these pages now.
 		'/knowledge-base/system-roles': '/using-leantime/user-management/',
 		'/knowledge-base/wheretostart': '/getting-started/get-started/',
