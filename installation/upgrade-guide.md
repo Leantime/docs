@@ -231,6 +231,8 @@ On package installs, also check that the server runs PHP 8.2 or later.
 
 **Forms are refused or you can't sign in after 3.10.2.** Set `LEAN_APP_URL` to the address people use to open Leantime, including `https://`.
 
+**Still stuck?** Ask the [Leantime community on Discord](https://discord.gg/4zMzJtAq9z). The Leantime team also offers [paid services](https://marketplace.leantime.io/product-category/services/), such as installation and managed hosting.
+
 > **Warning:** Only use `db:migrate` for database updates. The `migrate:` commands that Leantime's command line also lists come from Laravel, and `migrate:fresh` deletes every table.
 
 ## How do I go back to the old version?
