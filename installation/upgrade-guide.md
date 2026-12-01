@@ -14,7 +14,7 @@ An upgrade has two parts. First you replace Leantime's files with the new versio
 ## What should I do before I upgrade?
 
 1. **Back up your database and files.** Follow [Backup and restore](installation/backup-restore.md). Some database changes can't be undone, so a backup is the only way back.
-2. **Find the version you run now.** In Leantime, open the help menu (the question mark icon at the top right). The version is under **System**, for example **Leantime V3.12.0**.
+2. **Find the version you run now.** In Leantime, open the help menu (the question mark icon at the top right). The version is under **System**, for example **Leantime V3.17.0**.
 3. **Read the notes for every version between yours and the new one.** Start with [What changed between versions?](#what-changed-between-versions) below, then the [release notes](https://github.com/Leantime/leantime/releases).
 4. **Check your plugins.** Leantime skips a plugin that says it doesn't support the new version. The plugin shows **Not compatible** in **My Apps** until you update it. Update Leantime first, then update the plugins. Two kinds of plugin aren't checked, so check them yourself before you upgrade:
    - plugins you turn on with `LEAN_PLUGINS` in your configuration
@@ -39,7 +39,7 @@ These steps are for the [Docker Compose setup](installation/docker.md). Your dat
 
 1. Go to the folder with your `docker-compose.yml` and `.env` files.
 2. Choose the version. The image is `leantime/leantime:${LEAN_VERSION:-latest}`:
-   - To get a specific version, set it in `.env`, for example `LEAN_VERSION=3.15.3`.
+   - To get a specific version, set it in `.env`, for example `LEAN_VERSION=3.17.0`.
    - Without `LEAN_VERSION`, Docker uses `latest`.
 3. Download the new image and replace the container:
 
@@ -100,7 +100,7 @@ Use these steps if you can't use Docker or the updater, for example on shared ho
 2. Unzip it into a new, empty folder. The zip has no folder of its own, so name one:
 
    ```bash
-   unzip Leantime-v3.15.3.zip -d /var/www/leantime-new
+   unzip Leantime-v3.17.0.zip -d /var/www/leantime-new
    ```
 
 3. Stop changes to your data while you copy it. Stop the web server, and pause the [cron job](installation/configuration.md#cron-jobs) that runs Leantime's scheduled jobs. Otherwise a file someone uploads now stays behind in the old folder. On shared hosting, where you can't stop the web server, upgrade when nobody is using Leantime.
@@ -135,6 +135,18 @@ Installed from git? After you pull the new version, run `composer install`, beca
 
 The notes below are the changes that affect an upgrade. Changes for plugin developers are in the [release notes](https://github.com/Leantime/leantime/releases).
 
+### 3.17
+
+- **Database update.**
+- Morning summaries are on for everyone. They need Leantime's [scheduled jobs](installation/configuration.md#cron-jobs) (the cron job) to run.
+- To-dos can only be assigned to people who can see the project.
+- Plugin releases for this version: **MCP Server** 2.1.0 (adds the reminder tools) and **CalDAV Calendar Sync** 1.1.0. Update Leantime first, then the plugins.
+
+### 3.16
+
+- **Database update.** The command line updater doesn't run it: open Leantime and select **Update Now!**, or run `php bin/leantime db:migrate`.
+- Phone notifications in the mobile app need **Advanced Authentication** 1.5.0.
+
 ### 3.15
 
 - **3.15.1:** Users and API keys that aren't active can't sign in or use the API any more, even with an open session or an existing token. Deleting a client that has projects now also needs permission to delete projects.
@@ -148,7 +160,8 @@ The notes below are the changes that affect an upgrade. Changes for plugin devel
 
 ### 3.13
 
-- **Database update.** Adds the per-project feature switches and custom roles.
+- **Database update.** Adds the per-project feature switches.
+- **3.13.2:** Database update.
 - Leantime runs on Laravel 12. PHP 8.2 is still the minimum. The Docker images use PHP 8.4.
 - **MCP Server plugin:** update to version 2.0. Version 1.x doesn't run on 3.13.
 - The 3.13 releases of Custom Fields, Notes, Programs (PgmPro), Strategy (StrategyPro) and Whiteboards need Leantime 3.13. Update Leantime first, then the plugins.
@@ -159,14 +172,24 @@ The notes below are the changes that affect an upgrade. Changes for plugin devel
 - Leantime checks which versions each plugin supports, and skips plugins that don't support yours. It doesn't check plugins set in `LEAN_PLUGINS`, and it assumes plugins that don't say which versions they support work with every 3.x version.
 - A plugin that causes 5 errors in 10 minutes is turned off, and admins get a notification. Its license stays active.
 
+### 3.11
+
+- **Database update.** On MySQL and MariaDB it builds the indexes for search. On a large database this takes about 30 seconds per million rows. Don't stop it.
+
 ### 3.10
 
-- **3.10.1:** The server always runs in UTC. `LEAN_DEFAULT_TIMEZONE` is now only the default for users who haven't chosen a timezone. Times saved before this release in another timezone aren't converted and can show shifted.
+- **3.10.0:** Database update.
+
+- **3.10.1:** Database update. The server always runs in UTC. `LEAN_DEFAULT_TIMEZONE` is now only the default for users who haven't chosen a timezone. Times saved before this release in another timezone aren't converted and can show shifted.
 - **3.10.2 (security release):** Everyone is signed out once, and password reset links sent before the upgrade stop working.
   - Set `LEAN_APP_URL` to your public address. If a reverse proxy changes the host name, forms are refused without it.
   - Leantime now only trusts proxies on private networks. If your proxy or CDN connects from a public address, add it to `LEAN_TRUSTED_PROXIES`.
   - OpenID Connect sign-ins need a verified email address. For providers that don't verify email, set `LEAN_OIDC_REQUIRE_VERIFIED_EMAIL=false`.
 - **3.10.3:** Password reset and invite emails only use a trusted address. If `LEAN_APP_URL` isn't set, Leantime doesn't send them until an owner or admin signs in. Plugin scheduled jobs (like Recurring Tasks and calendar sync) now run, so the first run after the upgrade can catch up on missed work.
+
+### 3.9
+
+- **Database update** (3.9.0 and 3.9.6).
 
 ### 3.7
 
@@ -193,6 +216,8 @@ The notes below are the changes that affect an upgrade. Changes for plugin devel
 **First, look at the log.** It's in `storage/logs/` in the Leantime folder. In Docker, the `logs` volume holds it, or run `docker compose logs leantime`.
 
 **The Update Database page shows "There was a problem updating your database".** Run `php bin/leantime db:migrate` in the Leantime folder (in Docker: `docker compose exec leantime php bin/leantime db:migrate`). It shows the step that failed. In Docker, see also [The update gets stuck on "Update Database"](installation/docker-troubleshooting.md#the-update-gets-stuck-on-update-database).
+
+**The database update stops at the email queue (`zp_queue`).** From 3.10.1, Leantime rebuilds this table with the InnoDB engine if it uses another engine, such as MyISAM. If the rebuild fails, the update stops and your database stays on the old version. Check that your MySQL or MariaDB server supports InnoDB, then run `php bin/leantime db:migrate` again.
 
 **A plugin shows Not compatible.** Update it in **My Apps**. Leantime skipped it, so it doesn't stop the rest of Leantime.
 
