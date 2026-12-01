@@ -14,7 +14,7 @@ An upgrade has two parts. First you replace Leantime's files with the new versio
 ## What should I do before I upgrade?
 
 1. **Back up your database and files.** Follow [Backup and restore](installation/backup-restore.md). Some database changes can't be undone, so a backup is the only way back.
-2. **Find the version you run now.** In Leantime, open the help menu (the question mark icon at the top right). The version is under **System**, for example **Leantime V3.17.0**.
+2. **Find the version you run now.** In Leantime, open the help menu (the question mark icon at the top right). The version is under **System**, for example **Leantime V3.12.0**.
 3. **Read the notes for every version between yours and the new one.** Start with [What changed between versions?](#what-changed-between-versions) below, then the [release notes](https://github.com/Leantime/leantime/releases).
 4. **Check your plugins.** Leantime skips a plugin that says it doesn't support the new version. The plugin shows **Not compatible** in **My Apps** until you update it. Update Leantime first, then update the plugins. Two kinds of plugin aren't checked, so check them yourself before you upgrade:
    - plugins you turn on with `LEAN_PLUGINS` in your configuration
@@ -137,15 +137,19 @@ The notes below are the changes that affect an upgrade. Changes for plugin devel
 
 ### 3.17
 
-- **Database update.**
-- Morning summaries are on for everyone. They need Leantime's [scheduled jobs](installation/configuration.md#cron-jobs) (the cron job) to run.
-- To-dos can only be assigned to people who can see the project.
-- Plugin releases for this version: **MCP Server** 2.1.0 (adds the reminder tools) and **CalDAV Calendar Sync** 1.1.0. Update Leantime first, then the plugins.
+- **The database changes.** Open Leantime and click **Update Now!**, or run `php bin/leantime db:migrate`.
+- **Morning summaries start for everyone.** Each person gets one message a day, at 08:00 in their time zone, when something they own is coming up: due to-dos, milestones ending and, for project managers, projects ending. People change the time or turn it off under **My Profile → Notifications**, and administrators can turn it off for everyone in **Company Settings**. It's sent by Leantime's [scheduled jobs](installation/scheduled-jobs-and-redis.md), so it needs the cron job on your own server.
+- **Calendar servers on your own network.** Leantime only connects to public addresses. To let it reach a calendar server, iCal feed or webhook on your network, list it in `LEAN_OUTBOUND_ALLOWED_HOSTS`, for example `'nextcloud.lan,192.168.1.0/24'`.
+- **CalDAV Calendar Sync:** update the plugin to 1.1.0. People who use two-factor authentication or single sign-on connect calendar apps with an app password.
+- **MCP Server:** the reminder tools need plugin 2.1.0 or later.
+- **Access:** to-dos can only be assigned to people who can see the project, and a changed role takes effect on the person's next click instead of their next sign-in.
 
 ### 3.16
 
-- **Database update.** The command line updater doesn't run it: open Leantime and select **Update Now!**, or run `php bin/leantime db:migrate`.
-- Phone notifications in the mobile app need **Advanced Authentication** 1.5.0.
+- **The database changes.** Open Leantime and click **Update Now!**, or run `php bin/leantime db:migrate`. The command line updater doesn't run this update.
+- **AI assistants can sign in.** Claude, ChatGPT and other apps connect to Leantime's MCP server by signing in, with no API key. It's on by default; set `LEAN_OAUTH_ENABLED=false` to switch it off (see [MCP server](installation/leantime-mcp.md)).
+- **Update Advanced Authentication to 1.5.0** if you use it. Then signing in with a provider also works when an AI assistant connects, and the mobile app can tell whether your server sends phone notifications.
+- **Phone notifications** have a new setting in **Company Settings**: what they show on lock screens. It starts at **Everything** (see [Notifications](using-leantime/notifications.md#how-do-administrators-set-the-defaults)).
 
 ### 3.15
 
@@ -179,7 +183,6 @@ The notes below are the changes that affect an upgrade. Changes for plugin devel
 ### 3.10
 
 - **3.10.0:** Database update.
-
 - **3.10.1:** Database update. The server always runs in UTC. `LEAN_DEFAULT_TIMEZONE` is now only the default for users who haven't chosen a timezone. Times saved before this release in another timezone aren't converted and can show shifted.
 - **3.10.2 (security release):** Everyone is signed out once, and password reset links sent before the upgrade stop working.
   - Set `LEAN_APP_URL` to your public address. If a reverse proxy changes the host name, forms are refused without it.
