@@ -40,7 +40,6 @@ const slug = (s: string) => s.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(
 const themes = data.themes
 	.map((t) => ({ ...t, slug: slug(t.title), list: items.filter((i) => i.theme === t.id) }))
 	.filter((t) => t.list.length);
-const databases = steps.filter((s) => s.kind === 'database').length;
 // Text from whats-new.json is plain; `backticks` mark setting names and commands.
 const esc = (s: string) => s.replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]!);
 const fmt = (s: string) => esc(s).replace(/`([^`]+)`/g, '<code>$1</code>');
@@ -230,7 +229,8 @@ const fmt = (s: string) => esc(s).replace(/`([^`]+)`/g, '<code>$1</code>');
 			});
 			// Say what it takes (database updates, a security release), not how many steps there are.
 			const needs: string[] = [];
-			if (databases) needs.push(plural(databases, 'database update', 'database updates'));
+			// One Update Now! runs every database change in between, so say whether there is one, not how many.
+			if (databases) needs.push('a database update');
 			if (security) needs.push('a security release');
 			$('[data-steps-summary]').textContent = needs.length ? `Before you start: ${needs.join(' and ')}` : 'Before you start';
 			stepsBox.hidden = stepCount === 0;

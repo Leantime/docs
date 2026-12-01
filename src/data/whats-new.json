@@ -562,11 +562,18 @@
   "steps": [
     {
       "since": "3.6.2",
-      "text": "Skip 3.6.0 and 3.6.1: upgrade straight to 3.6.2 or later."
+      "text": "Skip 3.6.0 and 3.6.1: upgrade straight to 3.6.2 or later.",
+      "kind": "database"
     },
     {
       "since": "3.7.0",
-      "text": "The text editor changed. Your content stays, but custom extensions for the old editor (TinyMCE) stop working."
+      "text": "The text editor changed. Your content stays, but custom extensions for the old editor (TinyMCE) stop working.",
+      "kind": "database"
+    },
+    {
+      "since": "3.10.1",
+      "text": "The server runs in UTC. `LEAN_DEFAULT_TIMEZONE` is only the default for people who haven't chosen one, and older times saved in another time zone can show shifted.",
+      "kind": "database"
     },
     {
       "since": "3.10.2",
@@ -574,8 +581,9 @@
       "text": "Everyone is signed out once. Set `LEAN_APP_URL` to your public address, or reset and invite emails wait until an admin signs in. Proxies on public addresses need `LEAN_TRUSTED_PROXIES`."
     },
     {
-      "since": "3.10.1",
-      "text": "The server runs in UTC. `LEAN_DEFAULT_TIMEZONE` is only the default for people who haven't chosen one, and older times saved in another time zone can show shifted."
+      "since": "3.11.0",
+      "kind": "database",
+      "text": "The database update builds search indexes on MySQL and MariaDB. On a large database this takes about 30 seconds per million rows, so let it finish."
     },
     {
       "since": "3.12.0",
