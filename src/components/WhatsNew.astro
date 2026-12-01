@@ -62,7 +62,7 @@ const fmt = (s: string) => esc(s).replace(/`([^`]+)`/g, '<code>$1</code>');
 
 	<section class="lt-wn-upgrade" aria-labelledby="lt-wn-upgrade-title" data-upgrade>
 		<h2 class="lt-wn-section-title" id="lt-wn-upgrade-title" data-upgrade-title>Getting to Leantime {data.latest}</h2>
-		<p>One upgrade takes you straight there. You don't need the versions in between.</p>
+		<p>One upgrade takes you straight there. You don't need the versions in between.<span data-old-version hidden> On Leantime 2.x? Read <a href="/installation/upgrade-guide/#from-2x-to-3x">From 2.x to 3.x</a> first.</span></p>
 		<ol class="lt-wn-easy">
 			<li><strong>Back up</strong> your database and files (see <a href="/installation/backup-restore/">Backup and restore</a>).</li>
 			<li><strong>Update.</strong> With Docker: <code>docker compose pull</code>, then <code>docker compose up -d</code>. Other installs: see <a href="/installation/upgrade-guide/">Upgrade Leantime</a>.</li>
@@ -87,7 +87,7 @@ const fmt = (s: string) => esc(s).replace(/`([^`]+)`/g, '<code>$1</code>');
 			</div>
 		</details>
 		<p class="lt-wn-upgrade-links"><a href="https://github.com/Leantime/leantime/releases/latest">Download Leantime {data.latest}</a> <span aria-hidden="true">·</span> <a href="/installation/upgrade-guide/">Full upgrade guide</a></p>
-		<p class="lt-wn-meta-text">On Leantime Cloud you're always on the latest version.</p>
+		<p class="lt-wn-meta-text">Need a hand? Ask the <a href="https://discord.gg/4zMzJtAq9z">Leantime community on Discord</a>, or see the <a href="https://marketplace.leantime.io/product-category/services/">Leantime team's paid services</a>. On Leantime Cloud you're always on the latest version.</p>
 	</section>
 
 	<section class="lt-wn-sec" aria-labelledby="lt-wn-missing-title">
@@ -235,6 +235,8 @@ const fmt = (s: string) => esc(s).replace(/`([^`]+)`/g, '<code>$1</code>');
 			$('[data-steps-summary]').textContent = needs.length ? `Before you start: ${needs.join(' and ')}` : 'Before you start';
 			stepsBox.hidden = stepCount === 0;
 			upgradeBox.hidden = upToDate;
+			const firstChoice = select.options[1]?.value ?? '';
+			$('[data-old-version]').hidden = !(from && firstChoice && cmp(from, firstChoice) <= 0);
 			$('[data-upgrade-title]').textContent = from ? `Getting from ${from} to ${latest}` : `Getting to Leantime ${latest}`;
 
 			$$('.lt-wn-plugins li').forEach((li) => {
