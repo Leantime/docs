@@ -113,6 +113,7 @@
 - [Phases of a project](knowledge-base/phasesofproject.md)
 - [Design thinking](knowledge-base/idea-development.md)
 - [Logic models](knowledge-base/logic-model.md)
+- [Time boxing](knowledge-base/timeboxing.md)
 
 **Everything Else**
 

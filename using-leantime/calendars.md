@@ -64,7 +64,7 @@ Events from connected calendars can't be moved here; change them in their own ca
 
 ## How do I plan time for a to-do?
 
-Give it a **Work Start** and **Work End** on the to-do, or drag it from **My ToDos** onto the Calendar widget on [My Work](using-leantime/my-work-dashboard.md). Either way it shows on your calendar as a **Planned Edit** block, and you can drag the block to another time.
+Give it a **Work Start** and **Work End** on the to-do, or drag it from **My ToDos** onto the Calendar widget on [My Work](using-leantime/my-work-dashboard.md). Either way it shows on your calendar as a **Planned Edit** block, and you can drag the block to another time. Working in fixed blocks like this is called [time boxing](knowledge-base/timeboxing.md).
 
 ![The calendar in week view: a planned work block on Monday, a team check-in on Tuesday and an all-day event on Thursday](../_images/using-leantime/leantime-calendar-week-view.webp)
 
