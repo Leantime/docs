@@ -97,8 +97,8 @@ Connect the platform to Leantime first (see [Step 3: Connect your AI assistant](
 
 Before you put an agent on a schedule:
 
-- **A scheduled run happens in the platform's cloud, not on your computer.** It uses the Leantime connection set up there: a connector on claude.ai, the MCP settings at cursor.com/agents, the repository's Copilot MCP settings, or **Customize → MCPs** in Devin. A connection you added only on your computer, like with `claude mcp add`, isn't there.
-- **Leantime has to be reachable from the internet** over HTTPS, and for Claude on the standard port 443.
+- **Most scheduled runs happen in the platform's cloud, not on your computer.** They use the Leantime connection set up there: a connector on claude.ai, the MCP settings at cursor.com/agents, the repository's Copilot MCP settings, or **Customize → MCPs** in Devin. A connection you added only on your computer, like with `claude mcp add`, isn't there. For these, Leantime has to be reachable from the internet over HTTPS, and for Claude on the standard port 443.
+- **A job on your own computer**, like `codex exec` from cron, uses your computer's MCP settings. Leantime only has to be reachable from that computer.
 - **Copilot automations can't sign in to Leantime:** give them a token in the MCP settings (see [Step 2: Create a token](installation/leantime-mcp.md#step-2-create-a-token)).
 - **Use the "Let it run" request** below as the scheduled task's instructions. Nobody is there to answer "Plan, then wait".
 
@@ -129,7 +129,7 @@ Reply with "go ahead", or with changes like "skip #2178, do the rest".
 
 ### Let it run
 
-The agent works through the list on its own, and stops when something needs you. Use this for an agent on a schedule, or once you trust how it handles the work:
+The agent works through the list on its own. When a to-do needs you, it asks in a comment, sets it to Blocked and goes on to the next one. Use this for an agent on a schedule, or once you trust how it handles the work:
 
 ```
 Work through your Leantime to-dos, one at a time, following your
