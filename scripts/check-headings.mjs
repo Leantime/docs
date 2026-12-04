@@ -35,10 +35,13 @@ for (const path of pages(ROOT)) {
 		const line = raw.replace(CONTAINER, '');
 		// CommonMark fences: up to 3 spaces of indent; a closing fence uses the same character, is at
 		// least as long as the opening one and has nothing after it.
+		// A fence opened inside a block quote ends with the quote, closed or not.
+		const quoted = /^ {0,3}>/.test(raw);
+		if (fence && fence.quoted && !quoted) fence = null;
 		const marker = line.match(/^ {0,3}(`{3,}|~{3,})(.*)$/);
 		if (marker) {
 			const [, run, rest] = marker;
-			if (!fence) fence = { char: run[0], length: run.length };
+			if (!fence) fence = { char: run[0], length: run.length, quoted };
 			else if (run[0] === fence.char && run.length >= fence.length && rest.trim() === '') fence = null;
 			paragraphLine = false;
 			return;
