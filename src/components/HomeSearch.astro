@@ -114,12 +114,17 @@
 			const query = input.value.trim();
 			const run = ++latest;
 			stale = true;
+			// The suggestions on screen are for the old words: they can't be clicked until the new
+			// ones arrive, and "See all" already goes to a search for the new words.
+			list.dataset.stale = '';
 			setActive(-1);
 			delete root.dataset.results;
 			if (query.length < 2) {
 				open(false);
 				return;
 			}
+			all.href = `/search/?q=${encodeURIComponent(query)}`;
+			all.textContent = `Search for “${query}”`;
 			const search = await (await load()).debouncedSearch(query, {}, 150);
 			if (!search || run !== latest) return; // a newer keystroke took over
 			// Reference pages only when no guide matches, so "No matches" never sits next to "See all".
@@ -155,6 +160,7 @@
 			all.textContent = total ? `See all ${total} ${total === 1 ? 'result' : 'results'} for “${query}”` : `Search for “${query}”`;
 			status.textContent = total ? `${Math.min(pages.length, SHOWN)} suggestions, ${total} results in all.` : 'No matches.';
 			stale = false;
+			delete list.dataset.stale;
 			open(true);
 			setActive(-1);
 		};
@@ -283,6 +289,10 @@
 		background: transparent;
 		color: var(--sl-color-white);
 		font-weight: 600;
+	}
+	.lt-hs-list[data-stale] :global(a) {
+		pointer-events: none;
+		opacity: 0.6;
 	}
 	.lt-hs-empty {
 		margin: 0;

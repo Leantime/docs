@@ -68,6 +68,8 @@
 		if (!box) return;
 		const state = stateOf(box);
 		clearTimeout(state.timer);
+		// An emptied field starts over: the same words searched again later count again.
+		if (!clean((input as HTMLInputElement).value)) state.lastSent = '';
 		state.timer = setTimeout(() => record(box, input as HTMLInputElement), WAIT_MS);
 	});
 
