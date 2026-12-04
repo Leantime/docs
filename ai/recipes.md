@@ -16,6 +16,7 @@ For shorter examples of what to ask, see [Use Leantime from your AI assistant](a
 | Customer emails to become tasks with an owner, a priority and a due date | [Turn emails into tasks](ai/emails-to-tasks.md) | Claude with the Gmail connector |
 | A project ready for a teammate: the project, its team and their first tasks | [Set up a project for someone else](ai/project-for-someone-else.md) | Any connected assistant |
 | An invoice from the billable time your team logged, and the time marked as invoiced | [Turn timesheets into an invoice](ai/invoice-from-timesheets.md) | Any connected assistant; one that makes files for a PDF or spreadsheet |
+| Goals with a number to move, the milestones behind them, and a check-in every week | [Set goals and check in on them every week](ai/goals-check-in.md) | Any connected assistant; Claude for the weekly schedule |
 
 ## Connect your assistant
 

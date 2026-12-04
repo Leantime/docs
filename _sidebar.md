@@ -50,6 +50,7 @@
     - [Turn emails into tasks](ai/emails-to-tasks.md)
     - [Set up a project for someone else](ai/project-for-someone-else.md)
     - [Turn timesheets into an invoice](ai/invoice-from-timesheets.md)
+    - [Set goals and check in every week](ai/goals-check-in.md)
 - [AI in Leantime Cloud (L.E.O.)](ai/leantime-cloud-ai.md)
 - [MCP server: connect your own assistant](installation/leantime-mcp.md)
 - [Working with AI assistants](ai/working-with-ai.md)
