@@ -366,6 +366,8 @@ export default defineConfig({
 				{ tag: 'meta', attrs: { property: 'og:image:height', content: '630' } },
 				{ tag: 'meta', attrs: { property: 'og:image:alt', content: 'Leantime Documentation' } },
 				{ tag: 'link', attrs: { rel: 'alternate', type: 'text/plain', title: 'llms.txt', href: '/llms.txt' } },
+				// Feed readers and browsers find the What's new feed from any page.
+				{ tag: 'link', attrs: { rel: 'alternate', type: 'application/rss+xml', title: "What's new in Leantime", href: '/whats-new/rss.xml' } },
 				{ tag: 'script', attrs: { async: true, src: 'https://www.googletagmanager.com/gtag/js?id=G-FKZP7LPS4X' } },
 				{ tag: 'script', content: gtag },
 				{ tag: 'script', content: crisp },
