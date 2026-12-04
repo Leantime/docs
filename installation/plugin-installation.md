@@ -198,7 +198,7 @@ For plugins you installed from a folder:
 1. Disable the plugin in **My Apps**.
 2. Back up the existing plugin folder.
 3. Replace it with the new version's files.
-4. Clear the cache: `php ./bin/leantime cache:clearAll`
+4. Clear the cache: `sudo -u www-data php ./bin/leantime cache:clearAll` (as the web server user, so new cache files don't belong to root)
 5. Enable the plugin again.
 
 ---
@@ -262,9 +262,9 @@ sudo chown -R www-data:www-data app/Plugins/
 sudo chmod -R 755 app/Plugins/
 ```
 
-**Clear cache:**
+**Clear cache** (as the web server user, so new cache files don't belong to root):
 ```bash
-php ./bin/leantime cache:clearAll
+sudo -u www-data php ./bin/leantime cache:clearAll
 ```
 
 ### Plugin Doesn't Load on Network Storage (Azure Files, SMB)
@@ -273,10 +273,10 @@ Marketplace plugins are a single `.phar` file, and PHP runs the plugin from insi
 
 1. **Clear PHP's cache.** Restart PHP-FPM or your web server. On Azure App Service, restart the app. This clears OPcache, which can hold on to a copy of the plugin that didn't load.
 2. **Keep the plugin on the server's own disk.** Unzip the plugin download into `app/Plugins/<PluginName>/` on local storage rather than the network share, so the folder holds `<PluginName>.phar` and `<PluginName>.phar.pubkey`. See [Manual Plugin Installation](installation/plugin-installation.md#manual-plugin-installation).
-3. **Clear Leantime's cache:**
+3. **Clear Leantime's cache** as the web server user:
 
 ```bash
-php ./bin/leantime cache:clearAll
+sudo -u www-data php ./bin/leantime cache:clearAll
 ```
 
 **If the plugin has to stay on the share,** unpack the `.phar` so PHP can read the plugin's files as plain files. This has worked on Azure App Service with an Azure Files share.
@@ -344,14 +344,14 @@ Leantime switches a plugin off when it keeps failing or when your active users g
 
 ### Plugin Causes Errors After Enabling
 
-1. Disable the plugin in **Company → Leantime Apps → My Apps**, or from the server with `php ./bin/leantime plugin:disable "<plugin name>"` (see [Using the Leantime CLI](development/commandline.md))
+1. Disable the plugin in **Company → Leantime Apps → My Apps**, or from the server with `sudo -u www-data php ./bin/leantime plugin:disable "<plugin name>"` (see [Using the Leantime CLI](development/commandline.md))
 2. If you can't access Settings, disable via database:
 
 ```sql
 UPDATE zp_plugins SET enabled = 0 WHERE foldername = 'PluginName';
 ```
 
-3. Clear cache: `php ./bin/leantime cache:clearAll`
+3. Clear cache: `sudo -u www-data php ./bin/leantime cache:clearAll`
 4. Check `storage/logs/leantime-*.log` for error details
 5. Verify PHP version compatibility (Leantime and its plugins need PHP 8.2 or later)
 
@@ -360,7 +360,7 @@ UPDATE zp_plugins SET enabled = 0 WHERE foldername = 'PluginName';
 If plugins fail after you upgraded Leantime, the database update probably didn't finish. Back up your database, then:
 
 1. Open Leantime in your browser. If it shows **Update Database**, click **Update Now!**
-2. Or run the update from the server: `php ./bin/leantime db:migrate` (in Docker: `docker compose exec leantime php bin/leantime db:migrate`)
+2. Or run the update from the server, as the web server user so new files don't belong to root: `sudo -u www-data php ./bin/leantime db:migrate` (in Docker: `docker compose exec leantime php bin/leantime db:migrate`)
 
 Don't add columns to the database by hand. The update adds them, and changes made by hand can make it fail.
 

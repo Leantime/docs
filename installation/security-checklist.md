@@ -139,6 +139,7 @@ Without the same `LEAN_SESSION_PASSWORD`, a restored server builds different cal
 
 Nothing that's needed to run it. This is what Leantime itself sends out. Plugins can add their own connections, for example to sync calendars.
 
+- **Email:** invitations, password resets and notification emails go to the mail server you set up (see [Email configuration](installation/email-configuration.md)), or to the server's own mail system. Each email carries the recipient's address, a subject and the message, which can include project and to-do names and the text of comments.
 - **The daily usage summary** goes to `telemetry.leantime.io`: counts and version information, no names or content. See [Telemetry](installation/configuration.md#telemetry) for what's in it.
 - **Leantime news:** Leantime loads its news from `leantime.io` to show it in the app.
 - **Marketplace plugins** talk to `marketplace.leantime.io`:

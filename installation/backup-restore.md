@@ -63,7 +63,10 @@ tar -czvf leantime_files_$(date +%Y%m%d).tar.gz \
     userfiles/ \
     public/userfiles/ \
     app/Plugins/
+chmod 600 leantime_files_*.tar.gz
 ```
+
+The archive holds `config/.env` with your passwords, and the database dump holds all your data. `chmod 600` makes the archive readable only by you; do the same for the `.sql` file.
 
 ### Docker
 
@@ -74,7 +77,10 @@ docker compose cp leantime:/var/www/html/userfiles ./userfiles_backup
 docker compose cp leantime:/var/www/html/public/userfiles ./public_userfiles_backup
 docker compose cp leantime:/var/www/html/app/Plugins ./plugins_backup
 cp .env ./env_backup
+chmod 600 ./env_backup
 ```
+
+`chmod 600` makes the copy of your settings readable only by you. Do the same for the database dump (`.sql` file).
 
 ### Shared Hosting (cPanel)
 
@@ -93,6 +99,8 @@ This script backs up a package installation with MySQL or MariaDB. Save it as `b
 
 ```bash
 #!/bin/bash
+# New files are readable only by the user who runs the script: they hold passwords and all your data
+umask 077
 LEANTIME_DIR="/var/www/leantime"
 BACKUP_DIR="/backups/leantime"
 DATE=$(date +%Y%m%d)
@@ -153,6 +161,10 @@ tar -xzvf files.tar.gz -C /var/www/leantime/
 chown -R www-data:www-data /var/www/leantime/userfiles
 chown -R www-data:www-data /var/www/leantime/public/userfiles
 chown -R www-data:www-data /var/www/leantime/app/Plugins
+
+# Settings: only the web server user can read them
+chown www-data:www-data /var/www/leantime/config/.env
+chmod 640 /var/www/leantime/config/.env
 ```
 
 ### Restore a Docker installation
@@ -211,12 +223,14 @@ This restores the Docker backup above: the database dump, the three copied folde
 
 ### Post-Restore
 
+Run Leantime's commands as the web server user, so the files they create belong to it and not to root:
+
 ```bash
 # Clear cache
-php ./bin/leantime cache:clearAll
+sudo -u www-data php ./bin/leantime cache:clearAll
 
 # Check migrations
-php ./bin/leantime db:migrate
+sudo -u www-data php ./bin/leantime db:migrate
 
 # Start web server
 sudo systemctl start apache2
@@ -267,6 +281,7 @@ GRANT SELECT, LOCK TABLES, SHOW VIEW, TRIGGER ON leantime.* TO 'leantime'@'local
 chown -R www-data:www-data /var/www/leantime
 chmod -R 755 /var/www/leantime
 chmod -R 775 /var/www/leantime/userfiles
+chmod 640 /var/www/leantime/config/.env   # your passwords: not readable by other users
 ```
 
 ### Database import fails with "too large"

@@ -134,9 +134,9 @@ Use the built-in test command to verify your email configuration:
 # For Docker installations
 docker exec -it leantime php ./bin/leantime email:testemail --address="test@example.com"
 
-# For package installations
+# For package installations, as the web server user
 cd /var/www/html  # or your Leantime directory
-php ./bin/leantime email:testemail --address="test@example.com"
+sudo -u www-data php ./bin/leantime email:testemail --address="test@example.com"
 ```
 
 ### Method 2: Invite a Test User
@@ -216,8 +216,8 @@ docker-compose up -d
 **For package installations:**
 
 ```bash
-# Clear any cached configuration
-php ./bin/leantime cache:clearAll
+# Clear any cached configuration (as the web server user, so new cache files don't belong to root)
+sudo -u www-data php ./bin/leantime cache:clearAll
 
 # Restart PHP-FPM (adjust version as needed)
 sudo systemctl restart php8.2-fpm

@@ -56,9 +56,9 @@ LEAN_EMAIL_SMTP_SECURE='tls'
 LEAN_EMAIL_SMTP_PORT='587'
 ```
 
-**Test email configuration:**
+**Test email configuration** (run it as the web server user, from the Leantime folder):
 ```bash
-php ./bin/leantime email:testemail --address="test@example.com"
+sudo -u www-data php ./bin/leantime email:testemail --address="test@example.com"
 ```
 
 ---

@@ -25,7 +25,7 @@ sudo chown -R www-data:www-data .   # the web server user becomes the owner
 sudo chmod -R 755 .                 # the owner can change files, everyone else can only read them
 ```
 
-On Debian and Ubuntu the web server user is `www-data`; on Red Hat, Rocky Linux and similar it's `apache`. Leantime needs to write to `storage/`, `bootstrap/cache/`, `userfiles/`, `public/userfiles/` and `app/Plugins/`.
+On Debian and Ubuntu the web server user is `www-data`; on Red Hat, Rocky Linux and similar it's `apache`. Use that user in every command on this page. Leantime needs to write to `storage/`, `bootstrap/cache/`, `userfiles/`, `public/userfiles/` and `app/Plugins/`.
 
 ## Set up the web server
 
@@ -115,9 +115,15 @@ sudo systemctl restart nginx
 
 ## Install Leantime
 
-1. Navigate to the `config/` directory in your leantime installation. Copy `sample.env` to `.env`
+1. Create your settings file from the sample, and make sure only the web server user can read it. It will hold your database password:
 
-2. Fill in your database credentials (username, password, host, dbname), Leantime's address and your own `LEAN_SESSION_PASSWORD` in `.env`:
+```bash
+cd /var/www/html/leantime/config
+sudo -u www-data cp sample.env .env   # the copy belongs to the web server user
+sudo chmod 640 .env                   # the owner can change it, its group can read it, nobody else can
+```
+
+2. Open `.env` (for example with `sudo nano .env`) and fill in your database credentials (username, password, host, dbname), Leantime's address and your own `LEAN_SESSION_PASSWORD`:
 
 ```ini
 LEAN_APP_URL=<the address people use, e.g. https://leantime.example.com>
@@ -144,3 +150,5 @@ It runs Leantime's scheduled jobs every minute. Without it, emails wait until so
 5. Set up email, so Leantime can send invitations, password resets and notifications. See [Email & SMTP Configuration](installation/email-configuration.md).
 
 6. Before your team starts, go through [Secure your Leantime server](installation/security-checklist.md).
+
+When you run Leantime's command line later, run it as the web server user, for example `sudo -u www-data php bin/leantime db:migrate`. Otherwise files it creates belong to root, and Leantime can't change them.

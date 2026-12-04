@@ -108,7 +108,7 @@ These commands assume the official `docker-compose.yml`, where the database serv
    mysql -u <db user> -p <db name> < leantime.sql
    ```
 
-3. **Put the copied folders and `config/.env` back** in the same places. Update the database settings in `.env` if they changed.
+3. **Put the copied folders and `config/.env` back** in the same places. Update the database settings in `.env` if they changed. Keep `.env` readable only by the web server user: `sudo chown www-data:www-data config/.env && sudo chmod 640 config/.env`.
 4. **Make the folders writable** by the web server user (often `www-data`): `storage/`, `bootstrap/cache/`, `userfiles/`, `public/userfiles/` and `app/Plugins/`.
 5. **Move the scheduled jobs.** Only one server may run Leantime's jobs, or people get some emails twice. On the old server, remove the cron job from the crontab and stop Leantime there (or point its web server away from Leantime). Removing the cron job alone isn't enough: anyone who still reaches the old server while the domain switches over makes their browser run the jobs there. Then add the cron job to the new server, as in [How do I run the scheduled jobs?](installation/scheduled-jobs-and-redis.md#how-do-i-run-the-scheduled-jobs). Without it, notification emails on the new server wait until someone opens Leantime.
 6. **Point your domain at the new server**, and update `LEAN_APP_URL` if the address changes.
