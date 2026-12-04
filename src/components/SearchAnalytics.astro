@@ -1,0 +1,70 @@
+---
+/**
+ * Counts what people look for in the site search (Starlight's Pagefind dialog), so the docs can
+ * put the most-searched answers first and fill in what's missing.
+ *
+ * Sends to whichever analytics the page has (Google Analytics and/or PostHog, see Footer.astro):
+ *   docs_search        once someone stops typing: the words, and how many results came back
+ *                      (0 means nothing was found: a page or a wording to add)
+ *   docs_search_click  the result they opened, and its place in the list
+ *
+ * The words are trimmed to 100 characters, and email addresses and long unbroken strings
+ * (tokens, keys, pasted log lines) are replaced before anything is sent.
+ */
+---
+
+<script>
+	type Gtag = (...args: unknown[]) => void;
+	type PostHog = { capture?: (event: string, properties: Record<string, unknown>) => void };
+
+	const WAIT_MS = 1200; // after the last keystroke, so we count searches, not letters
+	const send = (event: string, properties: Record<string, unknown>) => {
+		const analytics = window as unknown as { gtag?: Gtag; posthog?: PostHog };
+		if (typeof analytics.gtag === 'function') analytics.gtag('event', event, properties);
+		if (typeof analytics.posthog?.capture === 'function') analytics.posthog.capture(event, properties);
+	};
+	const clean = (text: string) =>
+		text
+			.trim()
+			.replace(/\S+@\S+\.\S+/g, '[email]')
+			.replace(/\S{30,}/g, '[long text]')
+			.replace(/\s+/g, ' ')
+			.slice(0, 100);
+	// Pagefind writes "12 results for …" or "No results for …" once the results are in.
+	const resultCount = (): number | null => {
+		const message = document.querySelector('#starlight__search .pagefind-ui__message')?.textContent ?? '';
+		if (!message) return null;
+		const number = message.match(/\d+/);
+		return number ? Number(number[0]) : 0;
+	};
+
+	let timer: ReturnType<typeof setTimeout> | undefined;
+	let query = '';
+	let lastSent = '';
+
+	document.addEventListener('input', (event) => {
+		const input = event.target as HTMLElement;
+		if (!(input instanceof HTMLInputElement) || !input.closest('#starlight__search')) return;
+		clearTimeout(timer);
+		timer = setTimeout(() => {
+			query = clean(input.value);
+			if (query.length < 2 || query === lastSent) return;
+			lastSent = query;
+			const results = resultCount();
+			send('docs_search', { search_term: query, results: results ?? -1, page_path: location.pathname });
+		}, WAIT_MS);
+	});
+
+	document.addEventListener('click', (event) => {
+		const link = (event.target as HTMLElement).closest<HTMLAnchorElement>('#starlight__search a[href]');
+		if (!link) return;
+		const all = [...document.querySelectorAll('#starlight__search .pagefind-ui__result')];
+		const position = all.findIndex((result) => result.contains(link)) + 1;
+		const url = new URL(link.href, location.href);
+		send('docs_search_click', {
+			search_term: query || clean(document.querySelector<HTMLInputElement>('#starlight__search input')?.value ?? ''),
+			link_url: url.pathname + url.hash,
+			position,
+		});
+	});
+</script>
