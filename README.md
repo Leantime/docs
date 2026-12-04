@@ -40,7 +40,15 @@ npm run preview   # serve the production build
 
 Every pull request is built by the **Build docs** workflow, which also checks all internal links.
 
-docs.leantime.io is served from Coolify. Merging to `master` doesn't publish anything: redeploy the docs resource in Coolify. It builds the site with `npm ci && npm run build` (Node.js 22.23.4 or later) and serves the `dist/` folder.
+docs.leantime.io is served from Coolify, which builds the `Dockerfile`: `npm ci && npm run build` on Node.js 24, then nginx serves `dist/` with the settings in `nginx.conf` (real 404s, `.md` copies as text, long caching for `/_astro/`). If the build fails, the site that's live stays live. Merging to `master` doesn't publish anything yet: redeploy the docs resource in Coolify.
+
+To try the same image locally:
+
+```sh
+docker build -t leantime-docs . && docker run --rm -p 8080:80 leantime-docs
+```
+
+Then open http://localhost:8080.
 
 The **🚀 Deploy Docs** workflow uploads over FTP, which no longer reaches docs.leantime.io (Cloudflare in front of it doesn't pass FTP). Don't use it.
 
@@ -49,3 +57,5 @@ The **🚀 Deploy Docs** workflow uploads over FTP, which no longer reaches docs
 Each page is static HTML with its own title, description, canonical URL and structured data (schema.org `TechArticle` and `BreadcrumbList` on every page except the home page, plus site-wide `Organization`, `WebSite` and `SoftwareApplication` in `astro.config.mjs` and `src/routeData.ts`). The build also writes `sitemap-index.xml`, `robots.txt` and `llms.txt`, `llms-full.txt` and `llms-small.txt` for AI assistants, and a plain Markdown copy of each page (`/path.md`, not for the home page or drafts).
 
 Old docsify links (`/#/installation/docker`, `?id=section`) are redirected in the browser.
+
+Section folders with no page of their own (`/installation/`, `/using-leantime/`, …) redirect to a page in that section. The list is the `map` at the top of `nginx.conf`. If a section gets its own page, delete its line there (see CONTRIBUTING.md).
