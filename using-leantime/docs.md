@@ -44,7 +44,7 @@ The toolbar above the text has the everyday formatting: bold, italic, lists, lin
 ![A doc's Details panel: Status set to Published (outlined), parent, milestone, author and last update](../_images/using-leantime/leantime-docs-wiki-details.webp)
 
 - **Published** docs are visible to everyone who can see the project.
-- **Drafts** only show in the **Contents** list for the person who wrote them, so the team doesn't come across unfinished pages. A draft isn't private, though: anyone who can see the project can still open it with its link. Don't put anything in a draft that the project team shouldn't read.
+- **Drafts** are only visible to the person who wrote them, until they set **Status** to **Published**. Nobody else can open a draft, not even an Administrator or Owner, even with its link. To ask a teammate for feedback, publish the doc first, then share the link.
 - Writing and changing docs needs the **Editor** role or higher in the project.
 
 For notes only you can see, use [Notes](using-leantime/notes.md) instead.
@@ -54,5 +54,5 @@ Each doc also keeps an **Activity** list under **Details** (who created it, rena
 ## What if something goes wrong?
 
 - **I don't see Docs in the left menu.** Docs may be switched off for this project on the **Modules** tab of **Project Settings** (see [How do I switch features on or off for a project?](using-leantime/managing-projects.md#how-do-i-switch-features-on-or-off-for-a-project)).
-- **A teammate can't find my doc.** Check that its **Status** is **Published**. Drafts don't appear in other people's **Contents** list.
+- **A teammate can't find or open my doc.** Check that its **Status** is **Published**. Only you can see your drafts, in the **Contents** list and by link.
 - **"Save failed" appears under the title.** Your last change didn't reach Leantime, often because the connection dropped. Copy anything you just wrote, reload the page and paste it back in.

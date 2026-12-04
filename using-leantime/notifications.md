@@ -50,10 +50,12 @@ Change the project's level under **Per-Project Notifications**:
 - **My Work Only:** only changes to things you're assigned to, created or are directly involved in.
 - **Muted:** nothing from this project, except @mentions and to-dos you're a collaborator on.
 
-## Can I get notifications in Slack, Teams or another tool?
+## Can I get notifications in Slack, Discord or another chat tool?
 
 - **For a whole project:** a Manager can connect the project to Slack, Mattermost, Zulip, Telegram or Discord on the **Integrations** tab of its settings. Leantime then posts the project's updates to a channel. See [Project Integrations](using-leantime/integrations.md).
 - **For just you:** the **Webhooks** tab in **My Profile** sends your notifications to a web address of your own, as JSON. It follows your notification settings, even with email switched off.
+
+Leantime has no Microsoft Teams connection.
 
 ## How do administrators set the defaults?
 

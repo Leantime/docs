@@ -121,7 +121,7 @@ Copying is useful when you run the same kind of project again, like a yearly eve
 
 ![The Duplicate Project dialog: new name, planned start date, client, and Assign the same users](../_images/using-leantime/leantime-project-duplicate.webp)
 
-The copy gets the project's to-dos and milestones, its Ideas, Goals, Blueprints and Docs, its to-do statuses and its module switches. Dates move so that the copy starts on the new start date. Comments, files and logged time aren't copied.
+The copy gets the project's to-dos and milestones, its Ideas, Goals and Docs, its **Lean Canvas** boards, its to-do statuses and its module switches. Dates move so that the copy starts on the new start date. Other Blueprints (like **SWOT Analysis**, **Project Brief** or **Retrospectives**), comments, files and logged time aren't copied.
 
 ## Should I close or delete a finished project?
 

@@ -14,7 +14,7 @@ Click your profile picture (or your initials) at the top right, then **My Profil
 | **Security** | Your password and two-factor authentication |
 | **Settings** | Language, date format, time format and time zone |
 | **Notifications** | Which notifications you get, by email and on your phone (see [Notifications](using-leantime/notifications.md)) |
-| **Webhooks** | Sending your notifications to a web address of your own (see [Can I get notifications in Slack, Teams or another tool?](using-leantime/notifications.md#can-i-get-notifications-in-slack-teams-or-another-tool)) |
+| **Webhooks** | Sending your notifications to a web address of your own (see [Can I get notifications in Slack, Discord or another chat tool?](using-leantime/notifications.md#can-i-get-notifications-in-slack-discord-or-another-chat-tool)) |
 | **Theme** | Light or dark mode, the font and the colors |
 | **Background** | The color gradient or a picture behind your pages |
 | **Personal Access Tokens** | Tokens for your own scripts and tools (see [Use the Leantime API](api/usage.md#how-do-i-create-a-personal-access-token)) |

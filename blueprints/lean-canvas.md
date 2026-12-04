@@ -31,7 +31,7 @@ Each card has **Assumptions**, **Data** and a **Conclusion**, and a status: **Dr
 
 - **Fill it in quickly.** A first canvas should take less than an hour. Leave a box empty rather than guess at length.
 - **Mark what you know and what you assume.** Most cards start as **Draft**. The riskiest assumptions, often the problem and the early adopters, are the ones to test first.
-- **Test, then update.** Create a milestone from a card's **Linked Milestone** for each test, and change the card's status when you know more. Start a new board when the idea changes a lot, so you keep the history.
+- **Test, then update.** Link a milestone to the card you're testing, under **Linked Milestone** on the saved card. Each card links to one milestone. Change the card's status when you know more. Start a new board when the idea changes a lot, so you keep the history.
 
 ## Sources and further reading
 
