@@ -88,7 +88,7 @@ See [Email & SMTP Configuration](installation/email-configuration.md) for more p
 
 1. **Port and security don't match:** use port 587 with `LEAN_EMAIL_SMTP_SECURE='tls'` (this is STARTTLS), or port 465 with `'ssl'`. For port 25, leave the value empty (`''`).
 2. **Uppercase or other values:** write `tls` and `ssl` in lowercase. Leantime ignores any other value, including `TLS`, `SSL` and `STARTTLS`. With `SSL` on port 465, the connection hangs until it times out.
-3. **Encryption you didn't expect:** `LEAN_EMAIL_SMTP_AUTO_TLS=true` (the default) switches to an encrypted connection whenever the mail server offers it, even with an empty `LEAN_EMAIL_SMTP_SECURE`. If your server offers encryption but the connection then fails, set it to `false`.
+3. **Encryption you didn't expect:** `LEAN_EMAIL_SMTP_AUTO_TLS=true` (the default) switches to an encrypted connection whenever the mail server offers it, even with an empty `LEAN_EMAIL_SMTP_SECURE`. If that encrypted connection fails, fix the mail server's certificate or use port 587 with `'tls'`. Setting `LEAN_EMAIL_SMTP_AUTO_TLS=false` sends your password and emails unencrypted, so only do it for a relay on your own network that you trust.
 4. **Missing authentication:** set `LEAN_EMAIL_SMTP_AUTH=true` if your server requires it.
 5. **Firewall blocking:** make sure the SMTP port is open in your firewall.
 
