@@ -40,7 +40,15 @@ npm run preview   # serve the production build
 
 Every pull request is built by the **Build docs** workflow, which also checks all internal links.
 
-docs.leantime.io is served from Coolify. Merging to `master` doesn't publish anything: redeploy the docs resource in Coolify. It builds the site with `npm ci && npm run build` (Node.js 22.23.4 or later) and serves the `dist/` folder.
+docs.leantime.io is served from Coolify, which builds the `Dockerfile`: `npm ci && npm run build` on Node.js 24, then nginx serves `dist/` with the settings in `nginx.conf` (real 404s, `.md` copies as text, long caching for `/_astro/`). If the build fails, the site that's live stays live. Merging to `master` doesn't publish anything yet: redeploy the docs resource in Coolify.
+
+To try the same image locally:
+
+```sh
+docker build -t leantime-docs . && docker run --rm -p 8080:80 leantime-docs
+```
+
+Then open http://localhost:8080.
 
 The **🚀 Deploy Docs** workflow uploads over FTP, which no longer reaches docs.leantime.io (Cloudflare in front of it doesn't pass FTP). Don't use it.
 
