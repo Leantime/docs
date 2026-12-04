@@ -31,6 +31,8 @@ The bar shows how far you've come from **Start** toward **Goal**, and how much i
 
 **Status** (**On Track**, **At Risk** or **Miss**) is yours to set, under **Details** or with the status button on the goal's card. It doesn't change by itself, so it says what the team thinks, not just what the number says.
 
+An AI assistant connected to Leantime can update the numbers and statuses for you and post a weekly check-in (see [Set goals and check in on them every week](ai/goals-check-in.md)).
+
 ## How do I link a goal to milestones?
 
 A milestone is a group of to-dos with a due date: a step on the way to a goal (see [Milestones](using-leantime/roadmap-planning.md)). Linking milestones to a goal shows which work is meant to move its number.

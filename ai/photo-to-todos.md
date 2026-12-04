@@ -91,5 +91,5 @@ In one test it also gave a neutral title to a line the writer probably wouldn't 
 ## Related
 
 - [Things your AI assistant can do in Leantime](ai/recipes.md): more recipes
-- [Turn meeting notes into to-dos](ai/meeting-notes-to-todos.md)
+- [Turn your notes into to-dos](ai/meeting-notes-to-todos.md)
 - [To-dos](using-leantime/task-management.md)

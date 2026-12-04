@@ -4,6 +4,16 @@ Leantime is a free, open source project management system you can host yourself.
 
 This page lists what's included where, then answers the "Can Leantime…?" questions people ask most, each with a link to the how-to.
 
+## What makes Leantime different?
+
+Most project tools manage tasks. Leantime also keeps in view why the work matters:
+
+- **The why stays next to the work.** Goals and milestones (and, with plugins, strategies and programs) connect to the to-dos that move them forward, so you see what your work is for and how far it has come.
+- **Built for how people actually work.** Leantime is designed with cognitive accessibility in mind, including for people with ADHD.
+- **Project management without the jargon.** Proven practices like Kanban, Scrum and Lean are built in as simple steps, so you don't need training to use them.
+
+To set this up for your team, see [How should I organize my work?](getting-started/organize-your-work.md)
+
 ## Which edition is right for me?
 
 | Detail | Open source | Open source + plugins | Leantime Cloud |
@@ -50,7 +60,7 @@ Trying Leantime Cloud? The marketplace plugins are switched on there (except Adv
 | Timers, timesheets, billable work types, invoiced and paid flags, CSV export | Core | Yes |
 | Calendar feed (iCal) to subscribe from Google, Outlook or Apple Calendar | Core | Yes |
 | Show an external iCal calendar inside Leantime (read-only) | Core | Yes |
-| CalDAV Calendar Sync: two-way sync with Nextcloud, ownCloud, Baikal, Radicale, Apple Calendar and Thunderbird | Free plugin, coming soon | Coming soon |
+| [CalDAV Calendar Sync](plugins/caldav.md): two-way sync with Nextcloud, ownCloud, Baikal, Radicale, Apple Calendar and Thunderbird | Free plugin | Coming soon |
 
 ### Sign-in and security
 
@@ -161,7 +171,7 @@ Yes. Open the to-do's menu and choose **Move To-Do**. You need edit rights in bo
 
 #### Does Leantime have Kanban swimlanes?
 
-Yes. On the [Kanban](knowledge-base/kanban.md) board, group to-dos by assignee, milestone, sprint, priority, due date and more to get swimlanes. See [Task management](using-leantime/task-management.md).
+Yes. On the [Kanban](knowledge-base/kanban.md) board, click **Group By** and choose assignee, milestone, sprint, priority, due date and more to get swimlanes. See [Kanban swimlanes](using-leantime/swimlanes.md).
 
 #### Does Leantime have a Gantt chart?
 
@@ -187,6 +197,10 @@ Yes, with the [Whiteboards](https://marketplace.leantime.io/product/leantime-whi
 
 Yes. **My Work** shows your to-dos across all projects. To run several projects as one program, with their to-dos on one board and their milestones on one timeline, use the [Program Plans](https://marketplace.leantime.io/product/leantime-program-plans/) plugin. See [Programs](plugins/programs.md).
 
+#### Can I search across all my projects?
+
+Yes. The search box at the top of every page, or **⌘K** / **Ctrl+K**, finds to-dos, projects, docs, ideas, goals, Blueprint cards, comments and files in every project you can see, with filters for project, dates and your own work. See [Search](using-leantime/search.md).
+
 ### Time and calendars
 
 #### Does Leantime have time tracking?
@@ -195,7 +209,7 @@ Yes. Start a timer from any to-do or log hours in **Timesheets**. Mark time as b
 
 #### Can I see Leantime in Google Calendar, Outlook or Apple Calendar?
 
-Yes. In **My Calendar**, open **Integrate Calendar**, create your iCal URL and subscribe to it in your calendar app. Two-way sync with Nextcloud, Apple Calendar or Thunderbird is coming soon as a free plugin, CalDAV Calendar Sync.
+Yes. In **My Calendar**, open **Integrate Calendar**, create your iCal URL and subscribe to it in your calendar app. For two-way sync with Nextcloud, Apple Calendar or Thunderbird, use the free [CalDAV Calendar Sync](plugins/caldav.md) plugin.
 
 ### Sign-in and security
 

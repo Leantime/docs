@@ -62,7 +62,7 @@ Everything else is mine. Put them all in the Volunteers trained milestone.
 
 The assistant creates the to-dos, assigns them and sets the dates in one go, then lists what it made.
 
-With a mail connector, the assistant can read the emails itself, or check your inbox every morning. See [Turn emails into tasks](ai/emails-to-tasks.md). For the complete recipe, with tags and a project update, see [Turn meeting notes into to-dos](ai/meeting-notes-to-todos.md). Notes on paper or a whiteboard work too: send a photo (see [Turn a photo of your whiteboard or notebook into to-dos](ai/photo-to-todos.md)).
+With a mail connector, the assistant can read the emails itself, or check your inbox every morning. See [Turn emails into tasks](ai/emails-to-tasks.md). For the complete recipe, with tags and a project update, see [Turn your notes into to-dos](ai/meeting-notes-to-todos.md). Notes on paper or a whiteboard work too: send a photo (see [Turn a photo of your whiteboard or notebook into to-dos](ai/photo-to-todos.md)).
 
 Add people to the project's team before you assign them to-dos, or they may not be able to open them. On Leantime Cloud, and on self-hosted Leantime 3.16.0 or later with MCP Server plugin 2.1.0 or later, the assistant can do that too (see [Add or remove people from a project's team](ai/project-for-someone-else.md#add-or-remove-people-from-a-projects-team)). On older versions, do it on the project's **Team** tab (see [Projects](using-leantime/managing-projects.md)), then ask again.
 
@@ -117,6 +117,8 @@ Compare my calendar and the to-dos I finished this week with the time I logged.
 Which to-dos have no time? Then log what I tell you, as Development.
 ```
 
+Once the time is in, see [Turn timesheets into an invoice](ai/invoice-from-timesheets.md).
+
 **Write a client or team update**
 
 ```
@@ -124,6 +126,8 @@ Write a status update for the Website project: overall health (green,
 yellow or red), what was finished this week, what's in progress,
 upcoming milestones and risks. Show it to me, then post it as a project update.
 ```
+
+For the complete recipe, posted every Friday, see [Get a weekly project summary](ai/weekly-summary.md).
 
 ## How do I get good results?
 
