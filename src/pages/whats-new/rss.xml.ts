@@ -13,8 +13,8 @@ import data from '../../data/whats-new.json';
 const SITE = 'https://docs.leantime.io';
 const PAGE = `${SITE}/whats-new/`;
 
-type Item = { since: string; theme: string; title: string; text: string; link?: string };
-type Step = { since: string; text: string; kind?: 'database' | 'security' };
+type Item = { since: string; theme: string; title: string; text: string; link?: string; plugin?: string };
+type Step = { since: string; text: string; kind?: 'database' | 'security'; plugins?: string };
 
 const cmp = (a: string, b: string) => {
 	const x = a.split('.').map(Number);
@@ -71,13 +71,20 @@ export const GET: APIRoute = async () => {
 					.map((c) => {
 						const title = c.link ? `<a href="${esc(absolute(c.link))}">${esc(c.title)}</a>` : esc(c.title);
 						const theme = themes.get(c.theme);
-						return `<li><strong>${title}</strong>${theme ? ` (${esc(theme)})` : ''}: ${html(c.text)}</li>`;
+						// Same labels as the page: the theme, and the plugin a feature needs.
+						const labels = [theme, c.plugin ? `${c.plugin} plugin` : undefined].filter(Boolean).map((l) => esc(l!));
+						return `<li><strong>${title}</strong>${labels.length ? ` (${labels.join(', ')})` : ''}: ${html(c.text)}</li>`;
 					})
 					.join('')}</ul>`,
 			);
 		}
 		if (upgrade.length) {
-			parts.push(`<p><strong>Before you upgrade:</strong></p><ul>${upgrade.map((s) => `<li>${html(s.text)}</li>`).join('')}</ul>`);
+			// Each step's plugin note too (versions a release needs, plugins that stop running), as on the page.
+			parts.push(
+				`<p><strong>Before you upgrade:</strong></p><ul>${upgrade
+					.map((s) => `<li>${html(s.text)}${s.plugins ? `<br>Plugins: ${html(s.plugins)}` : ''}</li>`)
+					.join('')}</ul>`,
+			);
 		}
 		parts.push(
 			`<p><a href="${esc(link)}">What's new in Leantime</a> · <a href="https://github.com/Leantime/leantime/releases/tag/v${esc(version)}">Release notes on GitHub</a></p>`,
