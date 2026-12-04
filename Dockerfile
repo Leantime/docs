@@ -23,9 +23,17 @@ RUN npm ci --no-audit --no-fund
 
 COPY . .
 
-# A shallow clone has only the latest commit, which would date every page today. Fetch the rest of
-# the history when it's missing; if that fails, the build goes on without it.
-RUN if [ -f .git/shallow ]; then \
+# Each page's "Last updated" date comes from the git history, and the build may not have it: Coolify
+# builds from the files without the .git folder, and a shallow clone has only the latest commit.
+# Fetch it (commits and folder listings only, no file contents: a few MB) when it's missing; if that
+# fails, the build goes on and the pages show no date.
+RUN if [ ! -d .git ]; then \
+		{ git init -q \
+		&& git remote add origin https://github.com/Leantime/docs.git \
+		&& git fetch -q --filter=blob:none origin master \
+		&& git update-ref refs/heads/master FETCH_HEAD; } \
+		|| echo "Couldn't fetch the git history: pages will show no Last updated date."; \
+	elif [ -f .git/shallow ]; then \
 		git fetch --unshallow --quiet || echo "Couldn't fetch the git history: Last updated dates will be off."; \
 	fi
 
