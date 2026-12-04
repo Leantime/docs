@@ -97,10 +97,21 @@
 			if (!show) setActive(-1);
 		};
 
+		// Each search gets a number; an answer that arrives after a newer search, or after the list
+		// was closed (Esc, a click or Tab away), is dropped, so it can't reopen or replace anything.
 		let latest = 0;
+		// True from a keystroke until its suggestions are shown: the ones on screen are for the old
+		// words, so the arrows don't pick them and Enter searches for the new words instead.
+		let stale = false;
+		const close = () => {
+			latest++;
+			open(false);
+		};
 		const update = async () => {
 			const query = input.value.trim();
 			const run = ++latest;
+			stale = true;
+			setActive(-1);
 			delete root.dataset.results;
 			if (query.length < 2) {
 				open(false);
@@ -134,6 +145,7 @@
 			all.href = `/search/?q=${encodeURIComponent(query)}`;
 			all.textContent = total ? `See all ${total} ${total === 1 ? 'result' : 'results'} for “${query}”` : `Search for “${query}”`;
 			status.textContent = total ? `${Math.min(pages.length, SHOWN)} suggestions, ${total} results in all.` : 'No matches.';
+			stale = false;
 			open(true);
 			setActive(-1);
 		};
@@ -141,28 +153,28 @@
 
 		input.addEventListener('keydown', (event) => {
 			if (event.key === 'ArrowDown' || event.key === 'ArrowUp') {
-				if (panel.hidden) return;
+				if (panel.hidden || stale) return;
 				event.preventDefault();
 				const count = options().length;
 				if (!count) return;
 				const step = event.key === 'ArrowDown' ? 1 : -1;
 				setActive(active < 0 ? (step > 0 ? 0 : count - 1) : (active + step + count) % count);
 			} else if (event.key === 'Escape') {
-				open(false);
-			} else if (event.key === 'Enter' && active >= 0) {
+				close();
+			} else if (event.key === 'Enter' && active >= 0 && !stale) {
 				event.preventDefault();
 				options()[active].click();
 			}
 		});
 		// Close when focus or a click leaves the search.
 		document.addEventListener('click', (event) => {
-			if (!root.contains(event.target as Node)) open(false);
+			if (!root.contains(event.target as Node)) close();
 		});
 		root.addEventListener('focusout', (event) => {
-			if (!root.contains(event.relatedTarget as Node | null)) open(false);
+			if (!root.contains(event.relatedTarget as Node | null)) close();
 		});
 		input.addEventListener('focus', () => {
-			if (input.value.trim().length >= 2 && list.children.length) open(true);
+			if (input.value.trim().length >= 2 && list.children.length && !stale) open(true);
 		});
 	}
 </script>

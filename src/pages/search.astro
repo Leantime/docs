@@ -1,7 +1,9 @@
 ---
 /**
  * The full search page, /search/?q=…, where the home page's search goes for every result.
- * The words stay in the address as you type, so a search can be shared or bookmarked.
+ * The words stay in the address as you type, so a search can be shared or bookmarked. They're
+ * cleaned first (src/lib/search-privacy.ts), so an email or token typed in doesn't end up in the
+ * address that analytics see.
  *
  * Not a docs page: it isn't indexed by the site search, and `noindex` keeps it out of
  * search engines. Same Pagefind index and ranking as the pop-up search.
@@ -19,7 +21,11 @@ import StarlightPage from '@astrojs/starlight/components/StarlightPage.astro';
 		lastUpdated: false,
 		prev: false,
 		next: false,
-		head: [{ tag: 'meta', attrs: { name: 'robots', content: 'noindex' } }],
+		head: [
+			{ tag: 'meta', attrs: { name: 'robots', content: 'noindex' } },
+			// A result opened from here doesn't get the search words in its referrer.
+			{ tag: 'meta', attrs: { name: 'referrer', content: 'strict-origin' } },
+		],
 	}}
 >
 	<div id="lt-search-page" class="lt-pagefind not-content"></div>
@@ -28,6 +34,10 @@ import StarlightPage from '@astrojs/starlight/components/StarlightPage.astro';
 
 <script>
 	import { pagefindUserConfig } from 'virtual:starlight/pagefind-config';
+	import { cleanSearch, cleanSearchUrl } from '../lib/search-privacy';
+
+	// An address with raw words in it (from the home field, or a shared link) is cleaned on arrival.
+	if (location.search) history.replaceState(null, '', cleanSearchUrl(location.href));
 
 	const box = document.getElementById('lt-search-page');
 	if (box && !import.meta.env.DEV) {
@@ -50,7 +60,7 @@ import StarlightPage from '@astrojs/starlight/components/StarlightPage.astro';
 		if (query) ui.triggerSearch(query);
 		// Keep the words in the address, so the search can be shared, bookmarked or reloaded.
 		box.addEventListener('input', (event) => {
-			const value = (event.target as HTMLInputElement).value.trim();
+			const value = cleanSearch((event.target as HTMLInputElement).value);
 			const url = new URL(location.href);
 			if (value) url.searchParams.set('q', value);
 			else url.searchParams.delete('q');

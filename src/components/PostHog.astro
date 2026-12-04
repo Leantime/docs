@@ -7,6 +7,9 @@
  * Exposed as window.posthog so the page feedback buttons (Footer.astro) can send
  * their answer to it.
  *
+ * Addresses in events (the page, the referrer) have the search page's words (?q=) cleaned first,
+ * like the search events themselves (src/lib/search-privacy.ts).
+ *
  * Every event carries `site: 'docs'`, so the docs can be told apart from the other
  * leantime.io sites in the same PostHog project. The cookie keeps its default scope
  * (all of leantime.io), so a visit from the blog or the marketplace stays one journey.
@@ -15,6 +18,15 @@
 
 <script>
 	import posthog from 'posthog-js';
+	import { cleanSearchUrl } from '../lib/search-privacy';
+
+	// Clean every address-like property, wherever PostHog puts it ($current_url, $referrer, $set_once…).
+	const cleanUrls = (props: Record<string, unknown> | undefined) => {
+		if (!props) return;
+		for (const [key, value] of Object.entries(props)) {
+			if (typeof value === 'string' && /url|referrer/i.test(key)) props[key] = cleanSearchUrl(value);
+		}
+	};
 
 	const w = window as unknown as { posthog?: typeof posthog };
 	if (!w.posthog) {
@@ -22,6 +34,14 @@
 			api_host: 'https://eu.i.posthog.com',
 			defaults: '2026-08-30',
 			loaded: (ph) => ph.register({ site: 'docs' }),
+			before_send: (event) => {
+				if (event) {
+					cleanUrls(event.properties);
+					cleanUrls(event.$set as Record<string, unknown> | undefined);
+					cleanUrls(event.$set_once as Record<string, unknown> | undefined);
+				}
+				return event;
+			},
 		});
 		w.posthog = posthog;
 	}
