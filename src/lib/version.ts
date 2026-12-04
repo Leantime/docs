@@ -4,7 +4,7 @@
  * Read from the latest GitHub release when the site is built. If GitHub can't be reached
  * (offline, rate limit), the build uses FALLBACK_VERSION instead, so update it now and then.
  */
-export const FALLBACK_VERSION = '3.14.0';
+export const FALLBACK_VERSION = '3.17.0';
 
 const RELEASES_API = 'https://api.github.com/repos/Leantime/leantime/releases/latest';
 
@@ -23,10 +23,10 @@ async function latestRelease(): Promise<string> {
 	return FALLBACK_VERSION;
 }
 
-/** Full version, for example "3.14.0". */
+/** Full version, for example "3.17.0". */
 export const LEANTIME_VERSION = await latestRelease();
 
-/** Major and minor only, for example "3.14". */
+/** Major and minor only, for example "3.17". */
 export const SHORT_VERSION = LEANTIME_VERSION.split('.').slice(0, 2).join('.');
 
 /** The release notes for that version. */

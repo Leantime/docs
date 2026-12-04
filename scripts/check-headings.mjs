@@ -18,6 +18,9 @@ function* pages(dir) {
 	}
 }
 
+// Block quote markers (">") and list markers ("-", "*", "+", "1.", "1)"), any number of them.
+const CONTAINER = /^(?: {0,3}(?:>[ \t]?|(?:[-*+]|\d{1,9}[.)])(?:[ \t]+|$)))+/;
+
 const problems = [];
 for (const path of pages(ROOT)) {
 	const text = readFileSync(path, 'utf8');
@@ -26,7 +29,10 @@ for (const path of pages(ROOT)) {
 	let fence = null;
 	let previous = 1; // the title
 	let paragraphLine = false; // the line before was paragraph text, so a === or --- under it makes a heading
-	body.split('\n').forEach((line, index) => {
+	body.split('\n').forEach((raw, index) => {
+		// Headings and fences can sit inside block quotes and list items ("> # Warning", "1. # Step"),
+		// so read the line without those container markers.
+		const line = raw.replace(CONTAINER, '');
 		// CommonMark fences: up to 3 spaces of indent; a closing fence uses the same character, is at
 		// least as long as the opening one and has nothing after it.
 		const marker = line.match(/^ {0,3}(`{3,}|~{3,})(.*)$/);
@@ -39,7 +45,7 @@ for (const path of pages(ROOT)) {
 		}
 		if (fence) return;
 		// Setext headings: a line of = (H1) or - (H2) directly under paragraph text.
-		const setext = paragraphLine && line.match(/^ {0,3}(=+|-+)\s*$/);
+		const setext = paragraphLine && raw.match(/^ {0,3}(=+|-+)\s*$/);
 		// ATX headings: up to 3 spaces of indent; "##" on its own is an empty H2, and a closing run of
 		// #s isn't part of the text.
 		const atx = line.match(/^ {0,3}(#{1,6})(?:[ \t]+(.*?))?[ \t]*$/);

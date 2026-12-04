@@ -54,7 +54,7 @@ The plan renews automatically. You can cancel the renewal in your marketplace ac
 
 ## How do I add users or move to a bigger tier?
 
-Upgrade in your account on the marketplace. You get credit for what you paid before, so you only pay for the step up.
+Upgrade in your account on the marketplace. You get credit for what you paid before, so you only pay for the step up. If the upgrade doesn't work from your account, [contact the marketplace](https://marketplace.leantime.io/contact/) and we'll help.
 
 ## Where do I find my license key later?
 
