@@ -17,7 +17,7 @@ Show me everything before you create it.
 
 The assistant creates the project and the tasks, and Sam is told: once for being added to the project, and once for each task assigned to them.
 
-**Add people to the team first.** The assistant can assign a task to someone who isn't on the project's team, but that person may not be able to open it. And a project only shows in someone's [Project Hub](using-leantime/managing-projects.md#whats-on-the-project-hub) once they're on its team, even for Owners and Administrators, who can open every project.
+**Add people to the team first.** Leantime won't assign a task to someone who can't see the project. The assistant gets a message like "Sam can't see the Customer Service project because they aren't on its team. Add them to the team first, or pick someone who is on it." and tells you. The exceptions are people who can see the project without being on its team: Administrators and Owners; everyone, when the project is open to **Everyone in this organization**; and people of the project's client, when it's open to **Everyone assigned to this client**. And a project only shows in someone's [Project Hub](using-leantime/managing-projects.md#whats-on-the-project-hub) once they're on its team, even for Owners and Administrators, who can open every project.
 
 ## Add or remove people from a project's team
 

@@ -17,6 +17,16 @@ Leantime cancels your subscription, so you're not charged again, and deletes the
 
 > **Warning:** Deleting can't be undone, and Leantime support can't bring a deleted workspace back. Leantime doesn't send out copies of workspace data, so save anything you want to keep before you delete.
 
+To keep a copy, save these before you delete:
+
+- **To-dos:** in each project, open the to-dos in the **Table** view and click **Export** to download a CSV file (see [Which views can I use?](using-leantime/task-management.md#which-views-can-i-use)).
+- **Time:** open **Company → All Timesheets** and click **Export** to download a CSV file (see [How do I see everyone's time?](using-leantime/timesheets.md#how-do-i-see-everyones-time)).
+- **Blueprints:** on each board, open the **⋮** menu at the top right and click **Export**.
+- **Docs:** copy the text of each doc into another tool.
+- **Draft docs:** only the person who wrote a draft can open it, so ask each person to copy or publish their drafts first (see [Who can see a doc?](using-leantime/docs.md#who-can-see-a-doc)).
+
+There's no single export of the whole workspace.
+
 **Shortcut:** sign in, then open `yourteam.leantime.io/billing/deleteAccount` with your workspace's address. On the Leantime phone app, **Settings → Delete Account** opens the same page in your browser.
 
 ## Why can't I find Billing or Delete Account?

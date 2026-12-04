@@ -23,7 +23,7 @@ If you don't know where to start, try the **Project Value Canvas**: it asks who 
 | **Project Brief** | The short summary everyone can agree on before work starts ([how to use it](blueprints/project-brief.md)) |
 | **SWOT Analysis** | Strengths, weaknesses, opportunities and threats ([how to use it](blueprints/swot-analysis.md)) |
 | **Lean Canvas** | Whether the customer, problem and solution fit together ([how to use it](blueprints/lean-canvas.md)) |
-| **Business Model Canvas** | How a product or service creates and earns value. **Detailed Business Model** is a longer version ([how to use it](blueprints/business-model-canvas.md)) |
+| **Business Model Canvas** | How a product or service creates and earns value ([how to use it](blueprints/business-model-canvas.md)) |
 | **Risk Analysis** | What could go wrong and what you'll do about it ([how to use it](blueprints/risk-analysis.md)) |
 | **Environment Analysis** | The world around your customers ([how to use it](blueprints/environment-analysis.md)) |
 | **Simple Empathy Map** | How your users feel about the problem and the solution |

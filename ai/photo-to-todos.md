@@ -48,7 +48,7 @@ Show me the list before you create anything.
 
 The assistant turns "due 15th" and "(Sat)" into dates, using the date at the top of the page, and asks about the ones it can't be sure of, like "before Jan". A shopping list can be one to-do with the items in its description, or one to-do per item: the assistant asks which you'd like.
 
-If your morning summary is on, Leantime reminds you there about to-dos with a due date. Unless you've changed your reminder settings, that's the day before a to-do is due and the morning it's due. To hear about one earlier, ask the assistant to "remind me more often". You're then reminded every morning from the to-do's start date, or from three days before if it has none.
+If your [morning summary](using-leantime/reminders.md#whats-in-my-morning-summary) is on, Leantime reminds you there about to-dos with a due date. Unless you've changed your reminder settings, that's the day before a to-do is due and the morning it's due. To hear about one earlier, ask the assistant to "remind me more often". You're then reminded every morning from the to-do's start date, or from three days before if it has none.
 
 Reminders from the assistant need Leantime Cloud, or Leantime 3.17 or later with the MCP Server plugin 2.1.0 or later. On an older version, the to-dos are still created, without the reminder.
 

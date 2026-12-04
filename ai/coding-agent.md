@@ -41,7 +41,9 @@ Put the rules where the agent reads them every time. For Claude Code, that's the
 
 You pick up work from the Leantime project "Website Redesign".
 
-1. Find the open to-dos tagged "agent". Work on one at a time, oldest first.
+1. Find the open to-dos whose tags include exactly "agent" (not
+   "agent-done" or "agent-question"). Check each to-do's tags before
+   you start. Work on one at a time, oldest first.
 2. Read the to-do's description and all its comments before you start.
 3. Set it to "In Progress", and add a comment with your plan.
 4. Do the work on a new branch, and open a pull request.
@@ -59,6 +61,7 @@ paragraphs and lists.
 
 Why some of these rules matter:
 
+- **"Exactly agent."** Leantime's search also matches parts of words, so a search for `agent` finds to-dos tagged `agent-done` or `agent-question` too, and any to-do that mentions an agent. Checking the tags keeps the agent from picking up finished or blocked work again.
 - **"Start every comment with Claude:"** The agent signs in as you, so its comments show your name. The prefix tells the team which comments the agent wrote.
 - **"Keep the to-do's other tags."** When the agent changes tags, it sends the whole list. Without this rule, it can drop tags like `accessibility` that someone else added.
 - **"Write comments in HTML."** Line breaks in plain text can run together into one paragraph in Leantime.

@@ -22,7 +22,7 @@ To start one, open **Think → Blueprints** in the project and click **Risk Anal
 
 ## How do I keep risks under control?
 
-- **Give the top risks an owner and a date.** Open the card and use **Linked Milestone** to create a milestone for its mitigation, with to-dos for the work.
+- **Turn the top risks into work.** Open a saved card, and under **Linked Milestone** click **Create and link a new milestone** and give it a name. Then open the [milestone](using-leantime/roadmap-planning.md) to set its owner and dates, and add to-dos for the mitigation work. Each card links to one milestone.
 - **Show where each risk stands** with its status: **Draft**, **In review**, **Validated: Valid**, **On Hold** or **Validated: Invalid**.
 - **Look at the board again** at each milestone or retrospective. Move cards when the impact or probability changes, and add new risks as you learn.
 
