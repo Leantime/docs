@@ -2,7 +2,8 @@ import type { APIRoute } from 'astro';
 import data from '../../data/whats-new.json';
 
 /**
- * The What's new feed, /whats-new/rss.xml: one entry per Leantime release, newest first, built from
+ * The What's new feed, /whats-new/rss.xml: one entry per Leantime release, plugin release and mobile
+ * app release or update, newest first, built from
  * the same data as the What's new page (src/data/whats-new.json), so it needs no upkeep of its own.
  * Chat tools (Discord, Slack) and feed readers can follow it to hear about each release.
  *
@@ -15,6 +16,8 @@ const PAGE = `${SITE}/whats-new/`;
 
 type Item = { since: string; theme: string; title: string; text: string; link?: string; plugin?: string };
 type Step = { since: string; text: string; kind?: 'database' | 'security'; plugins?: string };
+type Plugin = { name: string; version: string; released?: string; needs: string | null; text: string; link?: string };
+type MobileEntry = { version: string; update?: number; released: string; requires?: string; items: { title: string; text: string; link?: string }[] };
 
 const cmp = (a: string, b: string) => {
 	const x = a.split('.').map(Number);
@@ -56,7 +59,10 @@ export const GET: APIRoute = async () => {
 	const today = new Date().toISOString().slice(0, 10);
 	const dateOf = (v: string) => known[v] ?? fromGitHub[v] ?? fromGitHub[short(v)] ?? today;
 
-	const entries = versions.map((version, index) => {
+	type Entry = { date: string; order: number; title: string; category: string; guid: string; link: string; parts: string[] };
+
+	// Leantime releases: everything new in that version, and what to do before upgrading.
+	const core: Entry[] = versions.map((version, index) => {
 		const changes = items.filter((i) => i.since === version);
 		const upgrade = steps.filter((s) => s.since === version);
 		const security = upgrade.some((s) => s.kind === 'security');
@@ -64,7 +70,7 @@ export const GET: APIRoute = async () => {
 		// The page shows everything new since the reader's version: since the release before this one.
 		const link = previous ? `${PAGE}?from=${previous}` : PAGE;
 
-		const parts: string[] = [];
+		const parts: string[] = [`<p><strong>Leantime release</strong></p>`];
 		if (changes.length) {
 			parts.push(
 				`<ul>${changes
@@ -89,16 +95,72 @@ export const GET: APIRoute = async () => {
 		parts.push(
 			`<p><a href="${esc(link)}">What's new in Leantime</a> · <a href="https://github.com/Leantime/leantime/releases/tag/v${esc(version)}">Release notes on GitHub</a></p>`,
 		);
-
-		const title = `Leantime ${short(version)}${security ? ': security release' : ''}`;
-		return `		<item>
-			<title>${xml(title)}</title>
-			<link>${xml(link)}</link>
-			<guid isPermaLink="false">leantime-release-${xml(version)}</guid>
-			<pubDate>${new Date(`${dateOf(version)}T12:00:00Z`).toUTCString()}</pubDate>
-			<description>${xml(parts.join(''))}</description>
-		</item>`;
+		return {
+			date: dateOf(version),
+			order: 0,
+			title: `Leantime ${short(version)}${security ? ': security release' : ''}`,
+			category: 'Leantime',
+			guid: `leantime-release-${version}`,
+			link,
+			parts,
+		};
 	});
+
+	// Plugin releases: each row in "plugins" that has a release date.
+	const plugins: Entry[] = (data.plugins as Plugin[])
+		.filter((p) => p.released)
+		.map((p) => {
+			const link = p.link ? absolute(p.link) : `${PAGE}#plugin-updates`;
+			return {
+				date: p.released!,
+				order: 1,
+				title: `Plugin · ${p.name} ${p.version}`,
+				category: 'Plugin',
+				guid: `plugin-${p.name.toLowerCase().replace(/[^a-z0-9]+/g, '-')}-${p.version}`,
+				link,
+				parts: [
+					`<p><strong>Plugin update</strong>${p.needs ? ` · needs Leantime ${esc(p.needs)} or later` : ''}</p>`,
+					`<p>${html(p.text)}</p>`,
+					`<p><a href="${esc(link)}">${esc(p.name)}</a> · Update it in <strong>My Apps</strong> after you update Leantime.</p>`,
+				],
+			};
+		});
+
+	// Mobile app releases and updates, as the app's own What's new names them ("1.1.0 update 4").
+	const mobile: Entry[] = ((data as { mobile?: MobileEntry[] }).mobile ?? []).map((m) => {
+		const name = `${m.version}${m.update ? ` update ${m.update}` : ''}`;
+		const how = m.update ? 'arrives by itself the next time you open the app' : 'from the App Store and Google Play';
+		return {
+			date: m.released,
+			order: 2,
+			title: `Mobile app · ${name}`,
+			category: 'Mobile app',
+			guid: `mobile-app-${name.replace(/\s+/g, '-')}`,
+			link: `${PAGE}#mobile-app-updates`,
+			parts: [
+				`<p><strong>Leantime app for iPhone and Android</strong> · ${how}${m.requires ? ` · needs Leantime ${esc(m.requires)} or later on your server (Leantime Cloud has it)` : ''}</p>`,
+				`<ul>${m.items
+					.map((i) => `<li><strong>${i.link ? `<a href="${esc(absolute(i.link))}">${esc(i.title)}</a>` : esc(i.title)}</strong>: ${html(i.text)}</li>`)
+					.join('')}</ul>`,
+				`<p><a href="${PAGE}#mobile-app-updates">What's new in the app</a> · <a href="${SITE}/using-leantime/mobile-app-how-to/">Everyday tasks in the app</a></p>`,
+			],
+		};
+	});
+
+	// Newest first; on the same day, Leantime before plugins before the app, newer updates first.
+	const all = [...core, ...plugins, ...mobile].sort(
+		(a, b) => b.date.localeCompare(a.date) || a.order - b.order || b.guid.localeCompare(a.guid, undefined, { numeric: true }),
+	);
+	const entries = all.map(
+		(e) => `		<item>
+			<title>${xml(e.title)}</title>
+			<link>${xml(e.link)}</link>
+			<guid isPermaLink="false">${xml(e.guid)}</guid>
+			<category>${xml(e.category)}</category>
+			<pubDate>${new Date(`${e.date}T12:00:00Z`).toUTCString()}</pubDate>
+			<description>${xml(e.parts.join(''))}</description>
+		</item>`,
+	);
 
 	const body = `<?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
@@ -106,9 +168,9 @@ export const GET: APIRoute = async () => {
 		<title>What's new in Leantime</title>
 		<link>${PAGE}</link>
 		<atom:link href="${PAGE}rss.xml" rel="self" type="application/rss+xml" />
-		<description>New features, fixes and upgrade notes for each Leantime release, from the Leantime documentation.</description>
+		<description>New in Leantime, its plugins and the mobile app: features, fixes and upgrade notes, from the Leantime documentation.</description>
 		<language>en</language>
-		<lastBuildDate>${new Date(`${dateOf(versions[0])}T12:00:00Z`).toUTCString()}</lastBuildDate>
+		<lastBuildDate>${new Date(`${all[0].date}T12:00:00Z`).toUTCString()}</lastBuildDate>
 ${entries.join('\n')}
 	</channel>
 </rss>

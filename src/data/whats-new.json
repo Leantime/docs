@@ -651,6 +651,7 @@
     {
       "name": "Advanced Authentication",
       "version": "1.5.0",
+      "released": "2026-11-22",
       "needs": "3.15",
       "text": "The mobile app can tell whether your server sends phone notifications; sign-in provider fixes.",
       "link": "/plugins/advanced-authentication/"
@@ -658,12 +659,14 @@
     {
       "name": "CalDAV Calendar Sync",
       "version": "1.1.0",
+      "released": "2026-11-23",
       "needs": "3.13.3",
       "text": "Calendar apps can add, change and delete events, and app passwords for people with two-factor or company logins."
     },
     {
       "name": "Custom Fields",
       "version": "1.6.0",
+      "released": "2026-10-31",
       "needs": "3.13",
       "text": "Works with the field editor in 3.14 and later. Update before upgrading Leantime past 3.13.2.",
       "link": "/plugins/custom-fields/"
@@ -671,6 +674,7 @@
     {
       "name": "MCP Server",
       "version": "2.1.0",
+      "released": "2026-11-23",
       "needs": "3.13",
       "text": "Your assistant can add people to a project, set reminders and read your morning summary.",
       "link": "/installation/leantime-mcp/"
@@ -678,6 +682,7 @@
     {
       "name": "Notes",
       "version": "1.5.2",
+      "released": "2026-11-23",
       "needs": "3.13",
       "text": "Dialogs look like the rest of Leantime.",
       "link": "/plugins/notes/"
@@ -685,6 +690,7 @@
     {
       "name": "Programs",
       "version": "1.6.2",
+      "released": "2026-11-23",
       "needs": "3.13",
       "text": "Dialogs look like the rest of Leantime.",
       "link": "/plugins/programs/"
@@ -692,6 +698,7 @@
     {
       "name": "Recurring Tasks",
       "version": "1.4.0",
+      "released": "2026-11-23",
       "needs": null,
       "text": "A repeated to-do keeps each person's Remind me choice (reminders need Leantime 3.17).",
       "link": "/plugins/recurring-todos/"
@@ -699,6 +706,7 @@
     {
       "name": "Strategy",
       "version": "1.6.2",
+      "released": "2026-11-23",
       "needs": "3.13",
       "text": "Logic Model fixes, and dialogs look like the rest of Leantime.",
       "link": "/plugins/strategy-pro/"
@@ -706,9 +714,86 @@
     {
       "name": "Whiteboards",
       "version": "1.5.2",
+      "released": "2026-11-23",
       "needs": "3.13",
       "text": "Dialogs look like the rest of Leantime.",
       "link": "/plugins/whiteboards/"
+    }
+  ],
+  "mobile": [
+    {
+      "version": "1.1.0",
+      "update": 4,
+      "released": "2026-12-04",
+      "items": [
+        {
+          "title": "Project docs",
+          "text": "Read your project's docs, and see who changed each page last. To add or change docs, use Leantime on the web. On a project, under Docs.",
+          "link": "/using-leantime/mobile-app-how-to/#how-do-i-read-a-projects-docs"
+        }
+      ]
+    },
+    {
+      "version": "1.1.0",
+      "update": 3,
+      "released": "2026-11-23",
+      "requires": "3.17",
+      "items": [
+        {
+          "title": "Your morning summary",
+          "text": "Leantime now sends your morning summary, by email too, at your summary time: what's due today, tomorrow and later. Nothing due, no message. See or change the time in Settings → Reminders."
+        },
+        {
+          "title": "Everything coming up",
+          "text": "See all your tasks, milestones and projects that are due soon in one list. Tap \"See everything coming up\" in your morning review, or the summary in your Inbox."
+        },
+        {
+          "title": "Reminders for one task",
+          "text": "Choose how often a task reminds you, or turn it off. Remind me, in the ⋮ menu on a task."
+        }
+      ]
+    },
+    {
+      "version": "1.1.0",
+      "update": 2,
+      "released": "2026-11-16",
+      "items": [
+        {
+          "title": "Phone notifications",
+          "text": "See assignments, mentions and comments on your lock screen, even when the app is closed. Turn them on in Settings → Notification settings. Self-hosted? Your admin turns them on first.",
+          "link": "/using-leantime/mobile-app/#can-i-get-notifications-on-my-phone"
+        }
+      ]
+    },
+    {
+      "version": "1.1.0",
+      "update": 1,
+      "released": "2026-11-16",
+      "items": [
+        {
+          "title": "Your one thing",
+          "text": "Each morning, choose your must-do: the one task that moves your work forward. A morning nudge reminds you; turn it off in Settings → Reminders. At the top of Today.",
+          "link": "/using-leantime/mobile-app-how-to/#how-do-i-choose-my-one-thing-for-today"
+        }
+      ]
+    },
+    {
+      "version": "1.1.0",
+      "released": "2026-11-12",
+      "items": [
+        {
+          "title": "Your Projects",
+          "text": "See every open task in a project and who has it. Star a project to keep it at the top. Under You."
+        },
+        {
+          "title": "Files on tasks",
+          "text": "Open a task's files from the task. On the task screen, under Comments."
+        },
+        {
+          "title": "Assign from the list",
+          "text": "Tap \"Not assigned\" on a task to pick a person."
+        }
+      ]
     }
   ]
 }
