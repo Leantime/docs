@@ -53,7 +53,8 @@
 	};
 
 	const SHOWN = 5;
-	// Generated class reference rarely answers a question; it stays on the full search page.
+	// Generated class reference rarely answers a question: it's suggested only when nothing else
+	// matches, and always on the full search page.
 	const REFERENCE = /^\/(api|technical)\/classes\//;
 
 	const root = document.getElementById('lt-home-search');
@@ -121,9 +122,10 @@
 			}
 			const search = await (await load()).debouncedSearch(query, {}, 150);
 			if (!search || run !== latest) return; // a newer keystroke took over
-			const pages = (await Promise.all(search.results.slice(0, 15).map((r) => r.data())))
-				.filter((page) => !REFERENCE.test(page.url))
-				.slice(0, SHOWN);
+			const found = await Promise.all(search.results.slice(0, 15).map((r) => r.data()));
+			// Reference pages only when nothing else matches, so "No matches" never sits next to "See all".
+			const guides = found.filter((page) => !REFERENCE.test(page.url));
+			const pages = (guides.length ? guides : found).slice(0, SHOWN);
 			if (run !== latest) return;
 			root.dataset.results = String(search.results.length);
 
