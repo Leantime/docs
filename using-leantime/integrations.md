@@ -60,7 +60,7 @@ You need a Telegram bot that posts the messages.
 1. **Create the bot.** In Telegram, open a chat with [@BotFather](https://t.me/BotFather), send `/newbot` and follow the steps. BotFather gives you a token, like `123456789:ABCdefGhIJKlmNoPQRsTUVwxyZ`.
 2. **Add the bot to the chat** where the messages should go:
    - **A chat with just you:** open a chat with your bot and send it a message.
-   - **A group:** add the bot to the group, then send a message that mentions it, like `@YourBot hello`. (Or make the bot an admin of the group, then any message works.)
+   - **A group:** add the bot to the group, then send a command addressed to it, like `/start@YourBot` (with your bot's username). By default, a bot in a group only sees commands addressed to it, so a plain message or an @mention isn't enough. If you make the bot an admin of the group, any message works.
    - **A channel:** add the bot as an admin that can post messages. For a channel, type the ID yourself (see below).
    - **A group with Topics:** add the bot as an admin, then send a message in the topic you want.
 3. **In Leantime,** paste the token into **Bot key** in the **Telegram** section. Leave **Chat / Group ID** and **Topic ID** empty.
@@ -96,14 +96,14 @@ When people on the team have muted the project, the **Integrations** tab tells y
 - **Nothing arrives at all.** Check that the address or token is complete and that you clicked the **Save** in the right section. Then add a to-do in the project to test it. Messages go out the moment something changes; there's no delay or daily batch.
 - **It worked before and stopped.** The webhook or bot may have been deleted, or the channel removed or renamed, in the chat tool. Make a new webhook or bot and save it again.
 - **Discord: only some channels get messages.** Leantime posts to the boxes in order and stops at the first one that doesn't work, so the channels after it get nothing. Remove or replace the broken address.
-- **Telegram: "Telegram integration could not be saved. Send your bot a message first, or provide a Chat ID directly".** Leantime couldn't find a chat that messaged your bot. Make sure the bot is in the chat, send a message (in a group, mention the bot), and click **Save** again within a day. Or type the **Chat / Group ID** yourself, which you always have to do for a channel.
+- **Telegram: "Telegram integration could not be saved. Send your bot a message first, or provide a Chat ID directly".** Leantime couldn't find a chat that messaged your bot. Make sure the bot is in the chat, send a message (in a group, a command addressed to the bot, like `/start@YourBot`), and click **Save** again within a day. Or type the **Chat / Group ID** yourself, which you always have to do for a channel.
 - **Telegram: messages go to the General topic.** Fill in the **Topic ID** of the topic you want.
 - **Mattermost or Zulip on your company's network.** See [If you host Leantime yourself](#if-you-host-leantime-yourself). On Leantime Cloud, the chat server has to be reachable from the internet.
 - **Links in the messages open the wrong address,** like `localhost`. On your own server, set your public address in `LEAN_APP_URL` (see [Configuration](installation/configuration.md)).
 
 ## If you host Leantime yourself
 
-To protect your network, Leantime doesn't send messages to private addresses, like `localhost`, `10.x.x.x`, `172.16.x.x` to `172.31.x.x` or `192.168.x.x`. Slack, Discord, Telegram and Zulip Cloud are on the internet, so they work as they are. If your Mattermost or Zulip server is only on your company's network, allow it with `LEAN_OUTBOUND_ALLOWED_HOSTS` in `config/.env` (or your Docker settings). This needs Leantime 3.17 or later. List hostnames, IP addresses or ranges, separated by commas:
+To protect your network, Leantime doesn't send messages to private addresses, like `localhost`, `10.x.x.x`, `172.16.x.x` to `172.31.x.x` or `192.168.x.x`. Slack, Discord, Telegram and Zulip Cloud are on the internet, so they work as they are. If your Mattermost or Zulip server is only on your company's network, allow it with `LEAN_OUTBOUND_ALLOWED_HOSTS` in `config/.env` (or your Docker settings; after changing those, run `docker compose up -d` so the container picks up the change). This needs Leantime 3.17 or later. List hostnames, IP addresses or ranges, separated by commas:
 
 ```
 LEAN_OUTBOUND_ALLOWED_HOSTS = 'mattermost.lan,192.168.1.0/24'
