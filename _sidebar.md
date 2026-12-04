@@ -87,6 +87,8 @@
 - [Notifications](using-leantime/notifications.md)
 - [Comments and @mentions](using-leantime/comments.md)
 - [Your account and settings](using-leantime/account-settings.md)
+- [Keyboard shortcuts](using-leantime/keyboard-shortcuts.md)
+- [Accessibility](using-leantime/accessibility.md)
 - [Custom Fields](using-leantime/custom-fields.md)
 - [Tags](using-leantime/tags.md)
 - [Goals](using-leantime/goals.md)
