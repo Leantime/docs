@@ -24,7 +24,7 @@ Notes come with the [Notes](/plugins/notes/) plugin. On Leantime Cloud it's alre
 
 The **Notes** box on your [My Work dashboard](/using-leantime/my-work-dashboard/) works the same way: click **New Note** there to start one without leaving the dashboard.
 
-Notes is there for people with the Editor role or higher.
+Notes is there for people with the Editor role or higher, in the browser and in the [Leantime app](/using-leantime/mobile-app-how-to/#how-do-i-take-a-note). If someone's role changes to Read Only or Commenter, their notes are kept, and they come back when the role goes up again.
 
 ## Who can see my notes?
 

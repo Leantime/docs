@@ -51,7 +51,7 @@ Typed your own server's address on the Cloud screen? The app notices: it says **
 
 **Quick test:** open the same address in your phone's browser. If Leantime's login page loads and you can sign in there, your phone can reach the server. If the app still can't sign in, the server may be missing Advanced Authentication or dropping the app's sign-in token; see [What does the app's error message mean?](#what-does-the-apps-error-message-mean).
 
-The **Notes** tab also needs the [Notes](https://marketplace.leantime.io/product/leantime-notes/) plugin on your server. Without it, the app tells you instead of showing an empty tab.
+The **Notes** tab is for people with the Editor role or higher, as in the browser. It also needs the [Notes](https://marketplace.leantime.io/product/leantime-notes/) plugin on your server. Without it, the app tells you instead of showing an empty tab.
 
 ## Can I sign in with my company login (SSO)?
 
@@ -80,9 +80,9 @@ What you can change follows your [role](/using-leantime/user-management/) in the
 
 | Role | In the app |
 | --- | --- |
-| Read Only | See your to-dos, calendar and notes |
+| Read Only | See your to-dos and calendar |
 | Commenter | Also comment and react |
-| Editor and above | Everything: create and edit to-dos, track time, log work |
+| Editor and above | Everything: create and edit to-dos, track time, log work, keep notes |
 
 If the app says your role can't do something, ask your workspace administrator.
 

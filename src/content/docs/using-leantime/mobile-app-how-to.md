@@ -11,7 +11,7 @@ The Leantime app is built for your own day: what to do now, what's next, and the
 
 To install the app and connect it to your workspace, see [Leantime on your phone](/using-leantime/mobile-app/). To look around first, tap **Explore the demo** on the first screen: every screenshot here comes from it, with its sample data.
 
-The app has five tabs at the bottom: **Today**, **Tasks**, **Now**, **Notes** and **You**. In the app, to-dos are called tasks.
+The app has five tabs at the bottom: **Today**, **Tasks**, **Now**, **Notes** and **You**. **Notes** shows for the Editor role and higher. In the app, to-dos are called tasks.
 
 ## How do I start my day?
 
@@ -130,7 +130,7 @@ On Today, tap the question in the **Tomorrow** section, like **What will you wor
 
 ## How do I take a note?
 
-Notes are kept in notebooks. The first time, tap **Create Notebook** to make one.
+Notes is for people with the Editor role or higher, as in the browser. Notes are kept in notebooks. The first time, tap **Create Notebook** to make one.
 
 Then tap **+**, then **New Note**. Choose the notebook, give the note a title, write, and add tags if you like. Tap **Create**. **+** also offers **New Notebook**.
 
