@@ -48,12 +48,12 @@ When you ask a question, the assistant decides which Leantime tools to call (for
 
 You need:
 
-| | Leantime Cloud | Self-hosted |
+| Detail | Leantime Cloud | Self-hosted |
 |---|---|---|
 | Leantime version | Always current | **3.13 or later** (MCP Server plugin 2.x). Signing in from Claude and ChatGPT needs **3.16 or later**. |
 | MCP Server plugin | Included, nothing to install | Install from the [Marketplace](https://marketplace.leantime.io/product/mcp-server/) |
 | HTTPS | Included | Required for Claude and ChatGPT, and strongly recommended for everything else. |
-| Reachable from the internet | Included | Needed for Claude and ChatGPT: they connect from their own servers, not from your computer. |
+| Reachable from the internet | Included | Needed for Claude and ChatGPT: they connect from their own servers, not from your computer. Claude also needs the standard HTTPS port: an address with a port, like `https://pm.example.com:8443`, doesn't connect. |
 
 And an AI assistant that can connect to a remote MCP server:
 
@@ -123,18 +123,43 @@ In every example, replace `https://your-leantime-url` with your Leantime address
 
 ### Claude (claude.ai, Claude Desktop and the phone apps)
 
-1. In Claude, open **Settings → Connectors** and click **Add custom connector**.
-2. Name it "Leantime" and paste `https://your-leantime-url/mcp`. Leave the OAuth client ID and secret fields empty.
-3. Click **Connect**. Leantime opens: sign in as usual (with two-factor or single sign-on if you use them).
-4. Check what Leantime asks, and click **Allow access**.
+> **To verify:** the steps in Claude follow Claude's help pages from November 2026. The Leantime side (signing in, **Allow access**, **Connected apps**) has been tested.
 
-You're back in Claude, and Leantime is connected. A connector you add on claude.ai or in Claude Desktop also shows up in the Claude phone apps.
+1. In Claude on the web, open **Customize → Connectors**, click **+ Add** and choose **Add custom connector**.
+2. Name it "Leantime", enter `https://your-leantime-url/mcp`, and click **Continue**.
+3. Choose how Claude signs in. Claude may have chosen these already and marked them **Detected**:
+   - **Authentication:** **Sign in now**.
+   - **OAuth client:** **Register automatically**. Leantime doesn't support **Use Claude's published identity** yet, even though Claude recommends it.
+4. Click **Add**. Leantime opens: sign in as usual (with two-factor or single sign-on if you use them).
+5. Check what Leantime asks, and click **Allow access**. Leantime warns that it hasn't verified the app: that's expected (see [Why does Leantime say it hasn't verified the app?](#why-does-leantime-say-it-hasnt-verified-the-app)).
+
+You're back in Claude, and Leantime is connected. A connector you add on claude.ai also works in Claude Desktop and the Claude phone apps.
+
+- **Claude Team and Enterprise:** an owner adds the connector for the organization under **Organization settings → Connectors** (**Add → Custom → Web**), with the same choices. Then each person opens **Customize → Connectors**, finds Leantime and clicks **Connect** to sign in with their own Leantime account.
+- **Claude Free** can have one custom connector.
+- **To change these choices later,** remove the connector in **Customize → Connectors** and add it again.
 
 ### ChatGPT
 
 1. In ChatGPT, add a custom MCP server or connector. Where to find this depends on your plan, and OpenAI changes the menus often: see [Connecting custom MCP servers in ChatGPT](https://help.openai.com/en/articles/12584461-developer-mode-and-mcp-apps-in-chatgpt). On some plans you first switch on **Developer mode**; on work plans, an admin may have to allow it.
 2. Paste `https://your-leantime-url/mcp` as the address, and choose **OAuth** for authentication.
-3. Sign in to Leantime and click **Allow access**.
+3. Sign in to Leantime and click **Allow access**. Leantime warns that it hasn't verified the app: that's expected (see the next section).
+
+### Why does Leantime say it hasn't verified the app?
+
+When an assistant connects by signing in, Leantime shows what the assistant asks for and who you're signed in as. It also shows a warning: "Leantime has not verified this app. Only allow access if you just connected Leantime from it."
+
+![Leantime's MCP sign-in screen for Claude: what Claude can do, the not-verified warning, access granted to claude.ai, and Allow access](../_images/installation/leantime-mcp-oauth-allow-access.webp)
+
+You see this warning every time, for Claude and ChatGPT too. Assistants register themselves with Leantime when you connect them, so Leantime has no list of apps to check them against.
+
+Before you click **Allow access**, check three things:
+
+- **You just started it:** you clicked **Add** or **Connect** (or **Authenticate** in Claude Code) in your assistant a moment ago.
+- **The address after "Access is granted to"** is your assistant's: **claude.ai** for Claude, **chatgpt.com** for ChatGPT, or **localhost** (or **127.0.0.1**) for Claude Code and other assistants that run on your computer.
+- **The account under "Signed in as"** is the one the assistant should use. To use another one, click **Not you?** and sign in again.
+
+If you didn't just start connecting, or the address isn't your assistant's, click **Cancel**.
 
 ### Which apps are connected?
 
@@ -148,7 +173,7 @@ Run once in a terminal:
 claude mcp add --transport http leantime https://your-leantime-url/mcp
 ```
 
-Then type `/mcp` inside Claude Code, choose **leantime** and **Authenticate**, and sign in to Leantime in the browser. To use a token instead, add `--header "Authorization: Bearer YOUR_TOKEN"` to the command.
+Then type `/mcp` inside Claude Code, choose **leantime** and **Authenticate**, and sign in to Leantime in the browser (Leantime warns that it hasn't verified the app: see [Why does Leantime say it hasn't verified the app?](#why-does-leantime-say-it-hasnt-verified-the-app)). To use a token instead, add `--header "Authorization: Bearer YOUR_TOKEN"` to the command.
 
 Add `--scope user` to use Leantime in every project, not just the current folder. Check it with `claude mcp list`.
 
@@ -279,7 +304,7 @@ You don't call these tools yourself. The assistant picks them based on what you 
 
 ### Tasks
 
-| Tool | What it does | |
+| Tool | What it does | Effect |
 |---|---|---|
 | `findTasks` | Finds tasks across your projects by assignee, status or last change | Reads |
 | `getTicket` | Shows one task with all its details | Reads |
@@ -296,7 +321,7 @@ You don't call these tools yourself. The assistant picks them based on what you 
 
 ### Milestones
 
-| Tool | What it does | |
+| Tool | What it does | Effect |
 |---|---|---|
 | `findMilestones` | Lists a project's milestones | Reads |
 | `getMilestone` | Shows one milestone | Reads |
@@ -306,7 +331,7 @@ You don't call these tools yourself. The assistant picks them based on what you 
 
 ### Projects
 
-| Tool | What it does | |
+| Tool | What it does | Effect |
 |---|---|---|
 | `getAllProjects` | Lists your projects with progress | Reads |
 | `findProject` | Finds a project by name | Reads |
@@ -315,15 +340,15 @@ You don't call these tools yourself. The assistant picks them based on what you 
 | `getProjectsAssignedToUser` | Lists the projects you're assigned to | Reads |
 | `getUsersAssignedToProject` | Lists a project's team | Reads |
 | `addProject` | Creates a project (Managers and above) | Adds |
-| `addUserToProject` | Adds someone to a project's team and tells them (Managers and above; Leantime Cloud, or Leantime 3.16.0 or later with an MCP Server plugin newer than 2.0.1) | Changes |
-| `removeUserFromProject` | Removes someone from a project's team (Managers and above; Leantime Cloud, or Leantime 3.16.0 or later with an MCP Server plugin newer than 2.0.1) | Changes |
+| `addUserToProject` | Adds someone to a project's team and tells them (Managers and above; Leantime Cloud, or Leantime 3.16.0 or later with MCP Server plugin 2.1.0 or later) | Changes |
+| `removeUserFromProject` | Removes someone from a project's team (Managers and above; Leantime Cloud, or Leantime 3.16.0 or later with MCP Server plugin 2.1.0 or later) | Changes |
 | `editProject`, `patchProject` | Changes a project (Managers and above) | Changes |
 
 > **Known issue:** in the current version, `editProject` also resets the project fields you don't mention (access, client, budget, dates, program). Until this is fixed, change project settings in Leantime itself, not through the assistant.
 
 ### Goals
 
-| Tool | What it does | |
+| Tool | What it does | Effect |
 |---|---|---|
 | `getAllGoals` | Lists a project's goals | Reads |
 | `getGoal` | Shows one goal with its progress | Reads |
@@ -337,7 +362,7 @@ You don't call these tools yourself. The assistant picks them based on what you 
 
 These work on **your own** calendar.
 
-| Tool | What it does | |
+| Tool | What it does | Effect |
 |---|---|---|
 | `getCalendar` | Shows your events and scheduled tasks for a date range | Reads |
 | `getICalUrl` | Gives you the address to subscribe to your Leantime calendar | Reads |
@@ -350,9 +375,20 @@ These work on **your own** calendar.
 
 > **Known issue:** in the current version, editing an event with `editEvent` or `bulkEditEvents` turns it into an all-day event. Until this is fixed, change existing events in Leantime itself. Creating and deleting events works as expected.
 
+### Reminders
+
+These work on **your own** morning summary and reminders. They need Leantime Cloud, or Leantime 3.17 or later with MCP Server plugin 2.1.0 or later.
+
+| Tool | What it does | Effect |
+|---|---|---|
+| `getComingUp` | Shows what's coming up for you: due to-dos, milestones and projects ending soon, the same list as your morning summary | Reads |
+| `setTaskReminder` | Chooses how often one to-do reminds you: the day before, every morning, only the morning it's due, or never | Changes |
+| `getReminderSettings` | Shows your morning summary settings: on or off, the time, and your default for to-dos | Reads |
+| `updateReminderSettings` | Changes your morning summary settings | Changes |
+
 ### Comments and status updates
 
-| Tool | What it does | |
+| Tool | What it does | Effect |
 |---|---|---|
 | `getComments` | Shows comments on a task, goal, idea or doc | Reads |
 | `getAllProjectComments` | Shows a project's status updates | Reads |
@@ -362,7 +398,7 @@ These work on **your own** calendar.
 
 ### Time tracking
 
-| Tool | What it does | |
+| Tool | What it does | Effect |
 |---|---|---|
 | `startTimer`, `stopTimer` | Starts and stops your timer on a task | Changes |
 | `logTime` | Logs hours to a task | Adds |
@@ -373,7 +409,7 @@ These work on **your own** calendar.
 
 ### Search and help
 
-| Tool | What it does | |
+| Tool | What it does | Effect |
 |---|---|---|
 | `search` | Searches tasks, projects, goals, milestones, docs and more, like the search bar in Leantime | Reads |
 | `searchLeantimeDocumentation` | Searches Leantime's online documentation (self-hosted: needs `LEAN_JINA_KEY`, see [Settings for administrators](?id=settings-for-administrators)) | Reads |
@@ -397,7 +433,7 @@ The assistant works best when you are specific about **which project** and **wha
 
 ### What to ask
 
-For examples and routines, like updating to-dos by telling the assistant what you did, turning meeting notes into assigned to-dos, or starting a new project in one message, see [Use Leantime from your AI assistant](ai/use-leantime-from-your-ai-assistant.md). For complete workflows, like turning emails into tasks with a mail connector, see [Everyday workflows](ai/everyday-workflows.md).
+For examples and routines, like updating to-dos by telling the assistant what you did, turning meeting notes into assigned to-dos, or starting a new project in one message, see [Use Leantime from your AI assistant](ai/use-leantime-from-your-ai-assistant.md). For complete recipes, like turning meeting notes into to-dos, a standup report every morning or handing to-dos to a coding agent, see [Things your AI assistant can do in Leantime](ai/recipes.md).
 
 ## Running an AI agent as a team member
 
@@ -417,6 +453,8 @@ You work in the Leantime project "Support Backlog".
 3. When done, add a comment with the result and set the status to "Review". Never set "Done" yourself.
 4. If something is unclear, add a comment with your question and assign the task back to its creator.
 ```
+
+For complete recipes where agents pick up to-dos you tag for them, see [Hand to-dos to a coding agent](ai/coding-agent.md) and [Give each AI agent its own to-do list](ai/agent-todo-lists.md).
 
 Leantime doesn't run the agent on a schedule. The agent runs when you (or your automation) start it. Use your agent platform's scheduler if you want a daily digest or a regular check.
 
@@ -462,6 +500,8 @@ Also make sure the proxy doesn't buffer or time out short requests to `/mcp`, th
 **Claude or ChatGPT can't connect, or the sign-in fails**
 - Self-hosted: sign-in needs Leantime 3.16 or later, with `LEAN_OAUTH_ENABLED` not set to `false`.
 - Leantime has to be reachable from the internet over HTTPS. Claude and ChatGPT connect from their own servers, so an address that only works in your office or over VPN won't do.
+- Claude only connects on the standard HTTPS port. If your address has a port, like `:8443`, put Leantime behind a [reverse proxy](installation/reverse-proxy.md) on port 443.
+- In Claude, the connector must use **Register automatically**. If you chose **Use Claude's published identity**, remove the connector and add it again.
 - Sign-in doesn't work when Leantime is installed in a subfolder (`https://example.com/leantime`): the apps look for sign-in details at the root of the domain. Use a subdomain instead, or connect with a token.
 - Check `LEAN_APP_URL` and your proxy (see [Settings for administrators](?id=settings-for-administrators)).
 - "This sign-in link has expired": start connecting again from the app.
