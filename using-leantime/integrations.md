@@ -103,7 +103,7 @@ When people on the team have muted the project, the **Integrations** tab tells y
 
 ## If you host Leantime yourself
 
-To protect your network, Leantime doesn't send messages to private addresses, like `localhost`, `10.x.x.x`, `172.16.x.x` to `172.31.x.x` or `192.168.x.x`. Slack, Discord, Telegram and Zulip Cloud are on the internet, so they work as they are. If your Mattermost or Zulip server is only on your company's network, allow it with `LEAN_OUTBOUND_ALLOWED_HOSTS` in `config/.env` (or your Docker settings: with Docker Compose, run `docker compose up -d` afterwards; with `docker run`, start a new container with the setting, the same way as for an [update](installation/docker.md#with-docker-run-1)). This needs Leantime 3.17 or later. List hostnames, IP addresses or ranges, separated by commas:
+To protect your network, Leantime doesn't send messages to private addresses, like `localhost`, `10.x.x.x`, `172.16.x.x` to `172.31.x.x` or `192.168.x.x`. Slack, Discord, Telegram and Zulip Cloud are on the internet, so they work as they are. If your Mattermost or Zulip server is only on your company's network, allow it with `LEAN_OUTBOUND_ALLOWED_HOSTS` in `config/.env` (or your Docker settings: with Docker Compose, run `docker compose up -d` afterwards; with `docker run`, start a new container with the setting, as for an [update](installation/docker.md#how-do-i-update-leantime-in-docker)). This needs Leantime 3.17 or later. List hostnames, IP addresses or ranges, separated by commas:
 
 ```
 LEAN_OUTBOUND_ALLOWED_HOSTS = 'mattermost.lan,192.168.1.0/24'
