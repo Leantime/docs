@@ -53,7 +53,7 @@ You need:
 | Leantime version | Always current | **3.13 or later** (MCP Server plugin 2.x). Signing in from Claude and ChatGPT needs **3.16 or later**. |
 | MCP Server plugin | Included, nothing to install | Install from the [Marketplace](https://marketplace.leantime.io/product/mcp-server/) |
 | HTTPS | Included | Required for Claude and ChatGPT, and strongly recommended for everything else. |
-| Reachable from the internet | Included | Needed for Claude and ChatGPT: they connect from their own servers, not from your computer. |
+| Reachable from the internet | Included | Needed for Claude and ChatGPT: they connect from their own servers, not from your computer. Claude also needs the standard HTTPS port: an address with a port, like `https://pm.example.com:8443`, doesn't connect. |
 
 And an AI assistant that can connect to a remote MCP server:
 
@@ -123,12 +123,21 @@ In every example, replace `https://your-leantime-url` with your Leantime address
 
 ### Claude (claude.ai, Claude Desktop and the phone apps)
 
-1. In Claude, open **Settings → Connectors** and click **Add custom connector**.
-2. Name it "Leantime" and paste `https://your-leantime-url/mcp`. Leave the OAuth client ID and secret fields empty.
-3. Click **Connect**. Leantime opens: sign in as usual (with two-factor or single sign-on if you use them).
-4. Check what Leantime asks, and click **Allow access**. Leantime warns that it hasn't verified the app: that's expected (see [Why does Leantime say it hasn't verified the app?](#why-does-leantime-say-it-hasnt-verified-the-app)).
+> **To verify:** the steps in Claude follow Claude's help pages from November 2026. The Leantime side (signing in, **Allow access**, **Connected apps**) has been tested.
 
-You're back in Claude, and Leantime is connected. A connector you add on claude.ai or in Claude Desktop also shows up in the Claude phone apps.
+1. In Claude on the web, open **Customize → Connectors**, click **+ Add** and choose **Add custom connector**.
+2. Name it "Leantime", enter `https://your-leantime-url/mcp`, and click **Continue**.
+3. Choose how Claude signs in. Claude may have chosen these already and marked them **Detected**:
+   - **Authentication:** **Sign in now**.
+   - **OAuth client:** **Register automatically**. Leantime doesn't support **Use Claude's published identity** yet, even though Claude recommends it.
+4. Click **Add**. Leantime opens: sign in as usual (with two-factor or single sign-on if you use them).
+5. Check what Leantime asks, and click **Allow access**. Leantime warns that it hasn't verified the app: that's expected (see [Why does Leantime say it hasn't verified the app?](#why-does-leantime-say-it-hasnt-verified-the-app)).
+
+You're back in Claude, and Leantime is connected. A connector you add on claude.ai also works in Claude Desktop and the Claude phone apps.
+
+- **Claude Team and Enterprise:** an owner adds the connector for the organization under **Organization settings → Connectors** (**Add → Custom → Web**), with the same choices. Then each person opens **Customize → Connectors**, finds Leantime and clicks **Connect** to sign in with their own Leantime account.
+- **Claude Free** can have one custom connector.
+- **To change these choices later,** remove the connector in **Customize → Connectors** and add it again.
 
 ### ChatGPT
 
@@ -142,11 +151,11 @@ When an assistant connects by signing in, Leantime shows what the assistant asks
 
 ![Leantime's MCP sign-in screen for Claude: what Claude can do, the not-verified warning, access granted to claude.ai, and Allow access](../_images/installation/leantime-mcp-oauth-allow-access.webp)
 
-You see this warning every time, for Claude and ChatGPT too. Assistants register themselves with Leantime when you click **Connect**, so Leantime has no list of apps to check them against.
+You see this warning every time, for Claude and ChatGPT too. Assistants register themselves with Leantime when you connect them, so Leantime has no list of apps to check them against.
 
 Before you click **Allow access**, check three things:
 
-- **You just started it:** you clicked **Connect** (or **Authenticate** in Claude Code) in your assistant a moment ago.
+- **You just started it:** you clicked **Add** or **Connect** (or **Authenticate** in Claude Code) in your assistant a moment ago.
 - **The address after "Access is granted to"** is your assistant's: **claude.ai** for Claude, **chatgpt.com** for ChatGPT, or **localhost** (or **127.0.0.1**) for Claude Code and other assistants that run on your computer.
 - **The account under "Signed in as"** is the one the assistant should use. To use another one, click **Not you?** and sign in again.
 
@@ -491,6 +500,8 @@ Also make sure the proxy doesn't buffer or time out short requests to `/mcp`, th
 **Claude or ChatGPT can't connect, or the sign-in fails**
 - Self-hosted: sign-in needs Leantime 3.16 or later, with `LEAN_OAUTH_ENABLED` not set to `false`.
 - Leantime has to be reachable from the internet over HTTPS. Claude and ChatGPT connect from their own servers, so an address that only works in your office or over VPN won't do.
+- Claude only connects on the standard HTTPS port. If your address has a port, like `:8443`, put Leantime behind a [reverse proxy](installation/reverse-proxy.md) on port 443.
+- In Claude, the connector must use **Register automatically**. If you chose **Use Claude's published identity**, remove the connector and add it again.
 - Sign-in doesn't work when Leantime is installed in a subfolder (`https://example.com/leantime`): the apps look for sign-in details at the root of the domain. Use a subdomain instead, or connect with a token.
 - Check `LEAN_APP_URL` and your proxy (see [Settings for administrators](?id=settings-for-administrators)).
 - "This sign-in link has expired": start connecting again from the app.
