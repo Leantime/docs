@@ -53,12 +53,12 @@ Want the Leantime team to install it for you? See [Can someone install Leantime 
 The Leantime container runs as the user `www-data` (user number 1000), not as root, so a normal `docker exec` can't change who owns the files. Run the fix as root, from the folder with your `docker-compose.yml`:
 
 ```bash
-docker compose exec -u root leantime chown -R www-data:www-data \
-  /var/www/html/userfiles \
-  /var/www/html/public/userfiles \
-  /var/www/html/storage/logs \
-  /var/www/html/app/Plugins
+docker compose exec -u root leantime sh -c 'cd /var/www/html && \
+  chown -R www-data:root userfiles public/userfiles storage/logs app/Plugins && \
+  chmod -R ug+rwX userfiles public/userfiles storage/logs app/Plugins'
 ```
+
+This gives the folders back to `www-data` and lets both `www-data` and the group `root` write to them, as in the official image.
 
 If the container doesn't start, fix the volumes from outside it, as in [The container is unhealthy, or nginx keeps restarting](installation/docker-troubleshooting.md#the-container-is-unhealthy-or-nginx-keeps-restarting). For a package installation, see [Which folders must be writable?](installation/system-requirements.md#which-folders-must-be-writable)
 
@@ -86,10 +86,11 @@ See [Email & SMTP Configuration](installation/email-configuration.md) for more p
 
 ### What are the common SMTP configuration mistakes?
 
-1. **Port and security don't match:** use port 587 with `LEAN_EMAIL_SMTP_SECURE='tls'` (this is STARTTLS), or port 465 with `'ssl'`. Port 25 is unencrypted: leave the value empty (`''`).
-2. **Uppercase or other values:** write `tls` and `ssl` in lowercase. Leantime doesn't recognise `TLS`, `SSL` or `STARTTLS`, and the connection can fail or time out.
-3. **Missing authentication:** set `LEAN_EMAIL_SMTP_AUTH=true` if your server requires it.
-4. **Firewall blocking:** make sure the SMTP port is open in your firewall.
+1. **Port and security don't match:** use port 587 with `LEAN_EMAIL_SMTP_SECURE='tls'` (this is STARTTLS), or port 465 with `'ssl'`. For port 25, leave the value empty (`''`).
+2. **Uppercase or other values:** write `tls` and `ssl` in lowercase. Leantime ignores any other value, including `TLS`, `SSL` and `STARTTLS`. With `SSL` on port 465, the connection hangs until it times out.
+3. **Encryption you didn't expect:** `LEAN_EMAIL_SMTP_AUTO_TLS=true` (the default) switches to an encrypted connection whenever the mail server offers it, even with an empty `LEAN_EMAIL_SMTP_SECURE`. If your server offers encryption but the connection then fails, set it to `false`.
+4. **Missing authentication:** set `LEAN_EMAIL_SMTP_AUTH=true` if your server requires it.
+5. **Firewall blocking:** make sure the SMTP port is open in your firewall.
 
 ### How do I configure Office 365 SMTP?
 
@@ -188,13 +189,13 @@ LEAN_OIDC_CLIENT_ID='your-client-id'
 LEAN_OIDC_CLIENT_SECRET='your-client-secret'
 ```
 
-For a basic Keycloak or Authentik connection, only the provider URL, client ID, and client secret are required.
+These four lines connect Leantime to your provider. Also add `https://your-leantime-domain.com/oidc/callback` as an allowed callback (redirect) address in your provider. Only people who already have a Leantime account with the same email can sign in, unless you also set `LEAN_OIDC_CREATE_USER=true`. See [OpenID Connect (OIDC)](installation/authentication-configuration.md#openid-connect-oidc) for each provider.
 
 ### Can I disable local login and only use SSO?
 
-Yes. Set `LEAN_DISABLE_LOGIN_FORM=true` in `config/.env` (or your Docker settings) to hide the email and password form on the sign-in page. Make sure signing in with your provider works first, and keep a way back in: if the provider is down, set it to `false` again (on Docker, then run `docker compose up -d`). With the [Advanced Authentication](plugins/advanced-authentication.md#authentication-settings) plugin, you can also switch on **Hide Login Form** under **Company Settings → Authentication Settings**. That setting hides the form even when `LEAN_DISABLE_LOGIN_FORM` is `false`; to turn it off from the server, see [Authentication Settings](plugins/advanced-authentication.md#authentication-settings).
+Yes. Set `LEAN_DISABLE_LOGIN_FORM=true` in `config/.env` (or your Docker settings) to hide the email and password form on the sign-in page. This only hides the form: accounts keep their passwords. Make sure signing in with your provider works first, and keep a way back in: if the provider is down, set it to `false` again (on Docker, then run `docker compose up -d`). With the [Advanced Authentication](plugins/advanced-authentication.md#authentication-settings) plugin, you can also switch on **Hide Login Form** under **Company Settings → Authentication Settings**. That setting hides the form even when `LEAN_DISABLE_LOGIN_FORM` is `false`; to turn it off from the server, see [Authentication Settings](plugins/advanced-authentication.md#authentication-settings).
 
-To create Leantime accounts when people first sign in with OIDC, set `LEAN_OIDC_CREATE_USER=true`. See [Authentication](installation/authentication-configuration.md).
+See [Authentication](installation/authentication-configuration.md).
 
 ---
 
