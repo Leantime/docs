@@ -60,7 +60,7 @@ Trying Leantime Cloud? The marketplace plugins are switched on there (except Adv
 | Timers, timesheets, billable work types, invoiced and paid flags, CSV export | Core | Yes |
 | Calendar feed (iCal) to subscribe from Google, Outlook or Apple Calendar | Core | Yes |
 | Show an external iCal calendar inside Leantime (read-only) | Core | Yes |
-| [CalDAV Calendar Sync](plugins/caldav.md): two-way sync with Nextcloud, ownCloud, Baikal, Radicale, Apple Calendar and Thunderbird | Free plugin | Coming soon |
+| [CalDAV Calendar Sync](plugins/caldav.md): two-way sync with Nextcloud, ownCloud, Baikal, Radicale, Apple Calendar and Thunderbird | Free plugin | Yes |
 
 ### Sign-in and security
 
