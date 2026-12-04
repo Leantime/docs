@@ -117,6 +117,8 @@ Compare my calendar and the to-dos I finished this week with the time I logged.
 Which to-dos have no time? Then log what I tell you, as Development.
 ```
 
+Once the time is in, see [Turn timesheets into an invoice](ai/invoice-from-timesheets.md).
+
 **Write a client or team update**
 
 ```
@@ -124,6 +126,8 @@ Write a status update for the Website project: overall health (green,
 yellow or red), what was finished this week, what's in progress,
 upcoming milestones and risks. Show it to me, then post it as a project update.
 ```
+
+For the complete recipe, posted every Friday, see [Get a weekly project summary](ai/weekly-summary.md).
 
 ## How do I get good results?
 

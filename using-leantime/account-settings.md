@@ -39,6 +39,8 @@ If your company signs you in with LDAP or single sign-on, your name, email and p
 
 A password needs at least 8 characters, with an uppercase letter, a lowercase letter, a number and a special character.
 
+In Leantime 3.16 and later, changing your password also disconnects the apps you connected by signing in, like an AI assistant connected with OAuth, so connect them again afterwards (see [Which apps are connected?](installation/leantime-mcp.md#which-apps-are-connected)). Personal access tokens you created yourself keep working.
+
 Forgot your password? Click **Forgot password?** on the sign-in page, and Leantime emails you a link to set a new one.
 
 If your company signs you in with LDAP or single sign-on, you can't change your password here. Change it in your company's sign-in system.
@@ -90,7 +92,7 @@ Open the **Theme** tab, choose and click **Save**:
 
 To change what's behind your pages, open the **Background** tab. Choose the **Color gradient** of your color scheme, or upload a picture (JPG, PNG, GIF or WebP).
 
-Each person picks their own look; it doesn't change what anyone else sees.
+Each person picks their own look; it doesn't change what anyone else sees. For the choices that make Leantime easier to read, see [Accessibility](using-leantime/accessibility.md).
 
 ## What if something goes wrong?
 
@@ -103,6 +105,8 @@ Each person picks their own look; it doesn't change what anyone else sees.
 ## Related
 
 - [Notifications](using-leantime/notifications.md)
+- [Accessibility](using-leantime/accessibility.md)
+- [Keyboard shortcuts](using-leantime/keyboard-shortcuts.md)
 - [Use the Leantime API](api/usage.md)
 - [User Management](using-leantime/user-management.md)
 - [Leantime on your phone](using-leantime/mobile-app.md)
