@@ -1,11 +1,13 @@
 ---
 /**
- * Counts what people look for in the site search (Starlight's Pagefind dialog), so the docs can
- * put the most-searched answers first and fill in what's missing.
+ * Counts what people look for in the site search, so the docs can put the most-searched answers
+ * first and fill in what's missing. Both searches count: the pop-up (Search in the header, Ctrl/⌘ K)
+ * and the field on the home page (HomeSearch.astro); `source` says which.
  *
  * Sends to whichever analytics the page has (Google Analytics and/or PostHog, see Footer.astro):
  *   docs_search        once someone stops typing: the words, and how many results came back
- *                      (0 means nothing was found: a page or a wording to add)
+ *                      (0 means nothing was found: a page or a wording to add; -1 means the
+ *                      results hadn't loaded yet)
  *   docs_search_click  the result they opened, and its place in the list
  *
  * The words are trimmed to 100 characters, and email addresses and long unbroken strings
@@ -30,41 +32,45 @@
 			.replace(/\S{30,}/g, '[long text]')
 			.replace(/\s+/g, ' ')
 			.slice(0, 100);
-	// Pagefind writes "12 results for …" or "No results for …" once the results are in.
-	const resultCount = (): number | null => {
-		const message = document.querySelector('#starlight__search .pagefind-ui__message')?.textContent ?? '';
-		if (!message) return null;
-		const number = message.match(/\d+/);
-		return number ? Number(number[0]) : 0;
+	const SEARCHES = '#starlight__search, #lt-home-search';
+	const sourceOf = (box: Element) => (box.id === 'lt-home-search' ? 'home' : 'popup');
+	// Pagefind writes "12 results for …", "No results for …", or "Searching for …" while it works.
+	// Only the number at the start counts, so a search for "error 404" isn't read as 404 results.
+	const resultCount = (box: Element): number | null => {
+		const message = box.querySelector('.pagefind-ui__message')?.textContent?.trim() ?? '';
+		if (/^no results/i.test(message)) return 0;
+		const count = message.match(/^(\d[\d,]*)\s+results?\b/i);
+		return count ? Number(count[1].replace(/,/g, '')) : null;
 	};
 
 	let timer: ReturnType<typeof setTimeout> | undefined;
-	let query = '';
 	let lastSent = '';
 
 	document.addEventListener('input', (event) => {
-		const input = event.target as HTMLElement;
-		if (!(input instanceof HTMLInputElement) || !input.closest('#starlight__search')) return;
+		const input = event.target;
+		const box = input instanceof HTMLInputElement ? input.closest(SEARCHES) : null;
+		if (!box) return;
 		clearTimeout(timer);
 		timer = setTimeout(() => {
-			query = clean(input.value);
+			const query = clean((input as HTMLInputElement).value);
 			if (query.length < 2 || query === lastSent) return;
 			lastSent = query;
-			const results = resultCount();
-			send('docs_search', { search_term: query, results: results ?? -1, page_path: location.pathname });
+			send('docs_search', { search_term: query, results: resultCount(box) ?? -1, source: sourceOf(box), page_path: location.pathname });
 		}, WAIT_MS);
 	});
 
 	document.addEventListener('click', (event) => {
-		const link = (event.target as HTMLElement).closest<HTMLAnchorElement>('#starlight__search a[href]');
-		if (!link) return;
-		const all = [...document.querySelectorAll('#starlight__search .pagefind-ui__result')];
-		const position = all.findIndex((result) => result.contains(link)) + 1;
+		const link = (event.target as HTMLElement).closest<HTMLAnchorElement>('a[href]');
+		const box = link?.closest(SEARCHES);
+		if (!link || !box) return;
+		const position = [...box.querySelectorAll('.pagefind-ui__result')].findIndex((result) => result.contains(link)) + 1;
 		const url = new URL(link.href, location.href);
 		send('docs_search_click', {
-			search_term: query || clean(document.querySelector<HTMLInputElement>('#starlight__search input')?.value ?? ''),
+			// What's in the field now, not the last search sent: they may have changed it since.
+			search_term: clean(box.querySelector<HTMLInputElement>('input')?.value ?? ''),
 			link_url: url.pathname + url.hash,
 			position,
+			source: sourceOf(box),
 		});
 	});
 </script>
