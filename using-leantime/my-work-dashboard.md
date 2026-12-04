@@ -26,7 +26,7 @@ My ToDos lists the to-dos assigned to you, from every project.
 
 ## How do I plan my day with the Calendar widget?
 
-Drag a to-do from My ToDos onto a time in the Calendar widget. This blocks time for it (time boxing), and it counts toward **Time boxed tasks completed**. Switch between **Month**, **Week**, **Day** and **List** with the calendar button at the top of the widget.
+Drag a to-do from My ToDos onto a time in the Calendar widget. This blocks time for it ([time boxing](knowledge-base/timeboxing.md)), and it counts toward **Time boxed tasks completed**. Switch between **Month**, **Week**, **Day** and **List** with the calendar button at the top of the widget.
 
 For more on calendars, see [Calendars](using-leantime/calendars.md).
 
