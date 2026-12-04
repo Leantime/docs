@@ -1080,5 +1080,22 @@
       ],
       "result": "Goals with milestones and to-dos, updated numbers every week, and a check-in under Project Updates"
     }
+  },
+  "ai/photo-to-todos.md": {
+    "plugin": {
+      "name": "MCP Server",
+      "url": "https://marketplace.leantime.io/product/mcp-server/"
+    },
+    "searchTitle": "Turn a whiteboard or notebook photo into Leantime to-dos",
+    "description": "Send a photo of your whiteboard, notebook or sticky notes to an AI assistant connected to Leantime and get to-dos with due dates, priorities and reminders.",
+    "checked": "3.17",
+    "glance": {
+      "minutes": 1,
+      "level": "Beginner",
+      "needs": [
+        "An AI assistant connected to Leantime that accepts photos"
+      ],
+      "result": "A to-do for each item on the board or page, with its due date, priority and a reminder"
+    }
   }
 }

@@ -100,6 +100,7 @@ const AI_RECIPES_LABEL = 'What your AI assistant can do';
 const AI_RECIPES = [
 	'ai/recipes|All recipes',
 	'ai/meeting-notes-to-todos|Notes to to-dos',
+	'ai/photo-to-todos|A photo of your list to to-dos',
 	'ai/standup-report|A standup report every morning',
 	'ai/weekly-summary|A weekly project summary',
 	'ai/coding-agent|To-dos for a coding agent',
