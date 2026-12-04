@@ -60,36 +60,6 @@ const fmt = (s: string) => esc(s).replace(/`([^`]+)`/g, '<code>$1</code>');
 		<span class="lt-wn-where" id="lt-wn-where" role="status" hidden>In Leantime, click <strong>?</strong> at the top right. It's under <strong>System</strong>.</span>
 	</div>
 
-	<section class="lt-wn-upgrade" aria-labelledby="lt-wn-upgrade-title" data-upgrade>
-		<h2 class="lt-wn-section-title" id="lt-wn-upgrade-title" data-upgrade-title>Getting to Leantime {data.latest}</h2>
-		<p>One upgrade takes you straight there. You don't need the versions in between.<span data-old-version hidden> On Leantime 2.x? Read <a href="/installation/upgrade-guide/#from-2x-to-3x">From 2.x to 3.x</a> first.</span></p>
-		<ol class="lt-wn-easy">
-			<li><strong>Back up</strong> your database and files (see <a href="/installation/backup-restore/">Backup and restore</a>).</li>
-			<li><strong>Update.</strong> With Docker: <code>docker compose pull</code>, then <code>docker compose up -d</code>. Other installs: see <a href="/installation/upgrade-guide/">Upgrade Leantime</a>.</li>
-			<li><strong>Open Leantime</strong> and select <strong>Update Now!</strong> if it asks. Then sign in again.</li>
-		</ol>
-		<details class="lt-wn-steps" id="ready-to-upgrade" open>
-			<summary data-steps-summary>Before you start</summary>
-			<div class="lt-wn-acc-body">
-				<ol class="lt-wn-steplist">
-					{steps.map((s) => (
-						<li data-since={s.since} data-kind={s.kind ?? ''}>
-							<span class="lt-wn-labels">
-								<span class="lt-wn-label">Leantime {s.since.replace(/\.0$/, '')}</span>
-								{s.kind === 'security' && <span class="lt-wn-label" data-tone="danger">Security release</span>}
-								{s.kind === 'database' && <span class="lt-wn-label" data-tone="warning">Database update</span>}
-							</span>
-							<span class="lt-wn-block" set:html={fmt(s.text)} />
-							{s.plugins && <span class="lt-wn-block lt-wn-meta-text" set:html={'Plugins: ' + fmt(s.plugins)} />}
-						</li>
-					))}
-				</ol>
-			</div>
-		</details>
-		<p class="lt-wn-upgrade-links"><a href="https://github.com/Leantime/leantime/releases/latest">Download Leantime {data.latest}</a> <span aria-hidden="true">·</span> <a href="/installation/upgrade-guide/">Full upgrade guide</a></p>
-		<p class="lt-wn-meta-text">Need a hand? Ask the <a href="https://discord.gg/4zMzJtAq9z">Leantime community on Discord</a>, or see the <a href="https://marketplace.leantime.io/product-category/services/">Leantime team's paid services</a>. On Leantime Cloud you're always on the latest version.</p>
-	</section>
-
 	<section class="lt-wn-sec" aria-labelledby="lt-wn-missing-title">
 		<h2 class="lt-wn-section-title" id="lt-wn-missing-title" data-missing-title>What's new since Leantime {data.oldest}</h2>
 		<p class="lt-wn-lead" aria-live="polite" data-lead>{items.length} improvements. The biggest:</p>
@@ -139,6 +109,36 @@ const fmt = (s: string) => esc(s).replace(/`([^`]+)`/g, '<code>$1</code>');
 	</details>
 
 	<p class="lt-wn-meta-text lt-wn-more">Every detail is in the <a href="https://github.com/Leantime/leantime/releases">release notes on GitHub</a>.</p>
+
+	<section class="lt-wn-upgrade" aria-labelledby="lt-wn-upgrade-title" data-upgrade>
+		<h2 class="lt-wn-section-title" id="lt-wn-upgrade-title" data-upgrade-title>Getting to Leantime {data.latest}</h2>
+		<p>One upgrade takes you straight there. You don't need the versions in between.<span data-old-version hidden> On Leantime 2.x? Read <a href="/installation/upgrade-guide/#from-2x-to-3x">From 2.x to 3.x</a> first.</span></p>
+		<ol class="lt-wn-easy">
+			<li><strong>Back up</strong> your database and files (see <a href="/installation/backup-restore/">Backup and restore</a>).</li>
+			<li><strong>Update.</strong> With Docker: <code>docker compose pull</code>, then <code>docker compose up -d</code>. Other installs: see <a href="/installation/upgrade-guide/">Upgrade Leantime</a>.</li>
+			<li><strong>Open Leantime</strong> and select <strong>Update Now!</strong> if it asks. Then sign in again.</li>
+		</ol>
+		<details class="lt-wn-steps" id="ready-to-upgrade" open>
+			<summary data-steps-summary>Before you start</summary>
+			<div class="lt-wn-acc-body">
+				<ol class="lt-wn-steplist">
+					{steps.map((s) => (
+						<li data-since={s.since} data-kind={s.kind ?? ''}>
+							<span class="lt-wn-labels">
+								<span class="lt-wn-label">Leantime {s.since.replace(/\.0$/, '')}</span>
+								{s.kind === 'security' && <span class="lt-wn-label" data-tone="danger">Security release</span>}
+								{s.kind === 'database' && <span class="lt-wn-label" data-tone="warning">Database update</span>}
+							</span>
+							<span class="lt-wn-block" set:html={fmt(s.text)} />
+							{s.plugins && <span class="lt-wn-block lt-wn-meta-text" set:html={'Plugins: ' + fmt(s.plugins)} />}
+						</li>
+					))}
+				</ol>
+			</div>
+		</details>
+		<p class="lt-wn-upgrade-links"><a href="https://github.com/Leantime/leantime/releases/latest">Download Leantime {data.latest}</a> <span aria-hidden="true">·</span> <a href="/installation/upgrade-guide/">Full upgrade guide</a></p>
+		<p class="lt-wn-meta-text">Need a hand? Ask the <a href="https://discord.gg/4zMzJtAq9z">Leantime community on Discord</a>, or see the <a href="https://marketplace.leantime.io/product-category/services/">Leantime team's paid services</a>. On Leantime Cloud you're always on the latest version.</p>
+	</section>
 </div>
 
 <script>
@@ -424,10 +424,11 @@ const fmt = (s: string) => esc(s).replace(/`([^`]+)`/g, '<code>$1</code>');
 	.lt-wn-easy code {
 		white-space: nowrap;
 	}
+	/* How to get there: after what's new, so the page answers "what's new?" first. */
 	.lt-wn-upgrade {
 		display: grid;
 		gap: 0.5rem;
-		margin-block-end: 2rem;
+		margin-block: 2rem;
 		padding: 1.25rem;
 		border: 1px solid color-mix(in srgb, var(--lt-fill) 35%, var(--sl-color-gray-5));
 		border-radius: var(--lt-radius);
