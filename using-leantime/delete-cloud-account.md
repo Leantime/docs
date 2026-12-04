@@ -23,6 +23,7 @@ To keep a copy, save these before you delete:
 - **Time:** open **Company → All Timesheets** and click **Export** to download a CSV file (see [How do I see everyone's time?](using-leantime/timesheets.md#how-do-i-see-everyones-time)).
 - **Blueprints:** on each board, open the **⋮** menu at the top right and click **Export**.
 - **Docs:** copy the text of each doc into another tool.
+- **Draft docs:** only the person who wrote a draft can open it, so ask each person to copy or publish their drafts first (see [Who can see a doc?](using-leantime/docs.md#who-can-see-a-doc)).
 
 There's no single export of the whole workspace.
 
