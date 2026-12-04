@@ -9,6 +9,7 @@
 import Default from '@astrojs/starlight/components/Footer.astro';
 import SiteFooter from './SiteFooter.astro';
 import PostHog from './PostHog.astro';
+import SearchAnalytics from './SearchAnalytics.astro';
 
 // The home page gets the full footer and no "Was this page helpful?".
 const showFeedback = Astro.url.pathname.replace(/\/$/, '') !== '';
@@ -44,6 +45,7 @@ const showFeedback = Astro.url.pathname.replace(/\/$/, '') !== '';
 <SiteFooter compact={showFeedback} />
 
 <PostHog />
+<SearchAnalytics />
 
 <script>
 	type CrispQueue = { push: (command: unknown[]) => void };

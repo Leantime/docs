@@ -1,0 +1,72 @@
+---
+/**
+ * The full search page, /search/?q=…, where the home page's search goes for every result.
+ * The words stay in the address as you type, so a search can be shared or bookmarked. They're
+ * cleaned first (src/lib/search-privacy.ts), so an email or token typed in doesn't end up in the
+ * address that analytics see.
+ *
+ * Not a docs page: it isn't indexed by the site search, and `noindex` keeps it out of
+ * search engines. Same Pagefind index and ranking as the pop-up search.
+ */
+import StarlightPage from '@astrojs/starlight/components/StarlightPage.astro';
+---
+
+<StarlightPage
+	frontmatter={{
+		title: 'Search the docs',
+		description: 'Search all of the Leantime documentation.',
+		tableOfContents: false,
+		pagefind: false,
+		editUrl: false,
+		lastUpdated: false,
+		prev: false,
+		next: false,
+		head: [
+			{ tag: 'meta', attrs: { name: 'robots', content: 'noindex' } },
+			// A result opened from here doesn't get the search words in its referrer.
+			{ tag: 'meta', attrs: { name: 'referrer', content: 'strict-origin' } },
+		],
+	}}
+>
+	{/* ph-no-capture: PostHog's automatic click tracking skips the results; SearchAnalytics.astro counts them. */}
+	<div id="lt-search-page" class="lt-pagefind not-content ph-no-capture"></div>
+	<noscript><p>Search needs JavaScript. You can also browse the menu, or use your search engine with <code>site:docs.leantime.io</code>.</p></noscript>
+</StarlightPage>
+
+<script>
+	import { pagefindUserConfig } from 'virtual:starlight/pagefind-config';
+	import { cleanSearch, cleanSearchUrl } from '../lib/search-privacy';
+
+	// The words as typed, for searching. The address itself is cleaned on arrival (a search from the
+	// home field, or a shared link), so analytics never see the raw words.
+	const query = new URLSearchParams(location.search).get('q') ?? '';
+	if (location.search) history.replaceState(null, '', cleanSearchUrl(location.href));
+
+	const box = document.getElementById('lt-search-page');
+	if (box && !import.meta.env.DEV) {
+		// @ts-expect-error: @pagefind/default-ui has no types.
+		const { PagefindUI } = await import('@pagefind/default-ui');
+		const ui = new PagefindUI({
+			...pagefindUserConfig,
+			element: '#lt-search-page',
+			bundlePath: import.meta.env.BASE_URL.replace(/\/$/, '') + '/pagefind/',
+			baseUrl: import.meta.env.BASE_URL,
+			showImages: false,
+			showSubResults: true,
+			resetStyles: false,
+			autofocus: true,
+			pageSize: 10,
+			translations: { placeholder: 'What do you need help with?' },
+		});
+		box.querySelector('input')?.setAttribute('aria-label', 'Search the docs');
+		if (query) ui.triggerSearch(query);
+		// Keep the words in the address, so the search can be shared, bookmarked or reloaded.
+		box.addEventListener('input', (event) => {
+			const value = cleanSearch((event.target as HTMLInputElement).value);
+			const url = new URL(location.href);
+			if (value) url.searchParams.set('q', value);
+			else url.searchParams.delete('q');
+			history.replaceState(null, '', url);
+		});
+	}
+</script>

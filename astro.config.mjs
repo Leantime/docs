@@ -1,6 +1,7 @@
 // @ts-check
 import { existsSync, readdirSync } from 'node:fs';
 import { defineConfig } from 'astro/config';
+import sitemap from '@astrojs/sitemap';
 import starlight from '@astrojs/starlight';
 import starlightLinksValidator from 'starlight-links-validator';
 import starlightLlmsTxt from 'starlight-llms-txt';
@@ -284,7 +285,12 @@ document.addEventListener('DOMContentLoaded',tables);window.addEventListener('re
 
 const crisp = `window.$crisp=[];window.CRISP_WEBSITE_ID="-K4sjRan9gm59MvONQG-";(function(){var d=document,s=d.createElement("script");s.src="https://client.crisp.chat/l.js";s.async=1;d.getElementsByTagName("head")[0].appendChild(s);})();`;
 
-const gtag = `window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-FKZP7LPS4X');`;
+// The page address and referrer go to Google Analytics with the search page's words (?q=) cleaned
+// the same way as src/lib/search-privacy.ts, so an email or token typed into search isn't sent.
+const gtag = `window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());
+(function(){function c(t){return t.trim().replace(/\\S+@\\S+\\.\\S+/g,'[email]').replace(/\\S{30,}/g,function(w){return /^[A-Z_]+$/.test(w)?w:'[long text]';}).replace(/\\s+/g,' ').slice(0,100);}
+function u(v){try{var x=new URL(v);var q=x.searchParams.get('q');if(q===null)return v;x.searchParams.set('q',c(q));return x.toString();}catch(e){return v;}}
+var o={page_location:u(location.href)};if(document.referrer)o.page_referrer=u(document.referrer);gtag('config','G-FKZP7LPS4X',o);})();`;
 
 export default defineConfig({
 	site: SITE,
@@ -315,6 +321,9 @@ export default defineConfig({
 		'/ai/everyday-workflows': '/ai/recipes/',
 	},
 	integrations: [
+		// Starlight adds this itself unless it's listed here. It's listed to leave out the search page
+		// (src/pages/search.astro), which is noindex.
+		sitemap({ filter: (page) => new URL(page).pathname !== '/search/' }),
 		starlight({
 			title: 'Leantime Documentation',
 			description:

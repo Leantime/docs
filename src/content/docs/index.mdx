@@ -20,9 +20,12 @@ hero:
 ---
 
 import { Card, CardGrid } from '@astrojs/starlight/components';
+import HomeSearch from '../../components/HomeSearch.astro';
 
 {/* Marks the home page, so custom.css can give it a wider column than the reading pages. */}
 <span class="lt-home" hidden></span>
+
+<HomeSearch />
 
 ## What do you want to do?
 

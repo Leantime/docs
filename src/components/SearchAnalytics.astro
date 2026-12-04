@@ -1,0 +1,110 @@
+---
+/**
+ * Counts what people look for in the site search, so the docs can put the most-searched answers
+ * first and fill in what's missing. Every search counts, and `source` says which: `popup` (Search in
+ * the header, Ctrl/⌘ K), `home` (the field on the home page, HomeSearch.astro) or `page` (the search
+ * page, src/pages/search.astro).
+ *
+ * Sends to whichever analytics the page has (Google Analytics and/or PostHog, see Footer.astro):
+ *   docs_search        once someone stops typing: the words, and how many results came back
+ *                      (0 means nothing was found: a page or a wording to add; -1 means the
+ *                      results hadn't loaded yet)
+ *   docs_search_click  the result they opened, and its place in the list
+ *
+ * The words are trimmed to 100 characters, and email addresses and long unbroken strings
+ * (tokens, keys, pasted log lines) are replaced before anything is sent (src/lib/search-privacy.ts).
+ * Only results count as clicks: the home field's numbered suggestions and "See all", and the
+ * results in Pagefind's lists; other links in a search box (like "ask on Discord") don't.
+ */
+---
+
+<script>
+	import { cleanSearch } from '../lib/search-privacy';
+
+	type Gtag = (...args: unknown[]) => void;
+	type PostHog = { capture?: (event: string, properties: Record<string, unknown>) => void };
+
+	const WAIT_MS = 1200; // after the last keystroke, so we count searches, not letters
+	const send = (event: string, properties: Record<string, unknown>) => {
+		const analytics = window as unknown as { gtag?: Gtag; posthog?: PostHog };
+		if (typeof analytics.gtag === 'function') analytics.gtag('event', event, properties);
+		if (typeof analytics.posthog?.capture === 'function') analytics.posthog.capture(event, properties);
+	};
+	const clean = cleanSearch;
+	const SEARCHES = '#starlight__search, #lt-home-search, #lt-search-page';
+	const SOURCES: Record<string, string> = { 'lt-home-search': 'home', 'lt-search-page': 'page' };
+	const sourceOf = (box: Element) => SOURCES[box.id] ?? 'popup';
+	// Pagefind writes "12 results for …", "No results for …", or "Searching for …" while it works.
+	// Only the number at the start counts, so a search for "error 404" isn't read as 404 results.
+	const resultCount = (box: HTMLElement): number | null => {
+		// The home field writes its own count; the others show Pagefind's message.
+		if (box.dataset.results !== undefined) return Number(box.dataset.results);
+		const message = box.querySelector('.pagefind-ui__message')?.textContent?.trim() ?? '';
+		if (/^no results/i.test(message)) return 0;
+		const count = message.match(/^(\d[\d,]*)\s+results?\b/i);
+		return count ? Number(count[1].replace(/,/g, '')) : null;
+	};
+
+	// Each search box keeps its own timer and last search, so one can't cancel or hide another's.
+	type State = { timer?: ReturnType<typeof setTimeout>; lastSent: string };
+	const states = new WeakMap<HTMLElement, State>();
+	const stateOf = (box: HTMLElement) => {
+		let state = states.get(box);
+		if (!state) states.set(box, (state = { lastSent: '' }));
+		return state;
+	};
+
+	const record = (box: HTMLElement, input: HTMLInputElement) => {
+		const state = stateOf(box);
+		const query = clean(input.value);
+		if (query.length < 2 || query === state.lastSent) return;
+		state.lastSent = query;
+		send('docs_search', { search_term: query, results: resultCount(box) ?? -1, source: sourceOf(box), page_path: location.pathname });
+	};
+
+	document.addEventListener('input', (event) => {
+		const input = event.target;
+		const box = input instanceof HTMLInputElement ? input.closest<HTMLElement>(SEARCHES) : null;
+		if (!box) return;
+		const state = stateOf(box);
+		clearTimeout(state.timer);
+		// An emptied field starts over: the same words searched again later count again.
+		if (!clean((input as HTMLInputElement).value)) state.lastSent = '';
+		state.timer = setTimeout(() => record(box, input as HTMLInputElement), WAIT_MS);
+	});
+
+	// Pressing Enter in the home field opens the search page right away: count the search first.
+	document.addEventListener('submit', (event) => {
+		const form = event.target as HTMLElement;
+		const box = form.closest<HTMLElement>(SEARCHES);
+		const input = form.querySelector<HTMLInputElement>('input');
+		if (!box || !input) return;
+		clearTimeout(stateOf(box).timer);
+		record(box, input);
+	});
+
+	document.addEventListener('click', (event) => {
+		const link = (event.target as HTMLElement).closest<HTMLAnchorElement>('a[href]');
+		const box = link?.closest<HTMLElement>(SEARCHES);
+		if (!link || !box) return;
+		const result = link.closest('.pagefind-ui__result');
+		if (link.dataset.position === undefined && !result) return; // not a result: a help link
+		// The page is about to change: count the search now, if its timer hasn't fired yet.
+		const input = box.querySelector<HTMLInputElement>('input');
+		const state = stateOf(box);
+		clearTimeout(state.timer);
+		if (input) record(box, input);
+		// The home field numbers its suggestions (0 = "See all results"); in Pagefind's list, count the results.
+		const position = link.dataset.position !== undefined
+			? Number(link.dataset.position)
+			: [...box.querySelectorAll('.pagefind-ui__result')].indexOf(result!) + 1;
+		const url = new URL(link.href, location.href);
+		send('docs_search_click', {
+			// What's in the field now, not the last search sent: they may have changed it since.
+			search_term: clean(input?.value ?? ''),
+			link_url: url.pathname + url.hash,
+			position,
+			source: sourceOf(box),
+		});
+	});
+</script>

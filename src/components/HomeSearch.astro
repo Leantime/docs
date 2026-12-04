@@ -1,0 +1,316 @@
+---
+/**
+ * The home page's search field. As you type, a short list of the best matches opens under it:
+ * each goes straight to the part of the page that matches, with its section label. The last line,
+ * or Enter, opens the full search page (/search/?q=…, src/pages/search.astro).
+ *
+ * It's a form that submits to the search page, so it also works before the script loads. It uses
+ * the same Pagefind index and ranking as Search in the header (Ctrl/⌘ K), which still opens the
+ * pop-up on every page. The index only exists in a built site, so `astro dev` shows no suggestions.
+ *
+ * Keyboard: ↓/↑ move through the suggestions, Enter opens the one you're on (or the search page),
+ * Esc closes the list. SearchAnalytics.astro counts the searches and clicks from data-results and
+ * data-position.
+ */
+---
+
+{/* ph-no-capture: PostHog's automatic click tracking skips this box. Its links and text hold the
+    search words; SearchAnalytics.astro records the search and the click, cleaned. */}
+<div class="lt-home-search not-content ph-no-capture" id="lt-home-search">
+	<form class="lt-hs-form" role="search" action="/search/" method="get" autocomplete="off">
+		<label class="sr-only" for="lt-hs-input">Search the docs</label>
+		<svg class="lt-hs-icon" aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M21.71 20.29 18 16.61A9 9 0 1 0 16.61 18l3.68 3.68a.999.999 0 0 0 1.42 0 1 1 0 0 0 0-1.39ZM11 18a7 7 0 1 1 0-14 7 7 0 0 1 0 14Z"/></svg>
+		<input
+			id="lt-hs-input"
+			class="lt-hs-input"
+			name="q"
+			type="search"
+			placeholder="What do you need help with?"
+			role="combobox"
+			aria-expanded="false"
+			aria-controls="lt-hs-list"
+			aria-autocomplete="list"
+			enterkeyhint="search"
+		/>
+	</form>
+	<div class="lt-hs-panel" hidden>
+		<ul class="lt-hs-list" id="lt-hs-list" role="listbox" aria-label="Suggestions"></ul>
+		<p class="lt-hs-empty" hidden>No matches yet. Try other words, or <a href="https://discord.gg/4zMzJtAq9z" rel="noopener">ask on Discord</a>.</p>
+		<a class="lt-hs-all" href="/search/" data-position="0"></a>
+	</div>
+	<p class="sr-only" aria-live="polite" data-lt-hs-status></p>
+</div>
+
+<script>
+	import { pagefindUserConfig } from 'virtual:starlight/pagefind-config';
+	import { SECTION_NAMES, sectionOf } from '../lib/sections';
+
+	type SubResult = { title: string; url: string; excerpt: string; locations?: number[] };
+	type ResultData = { url: string; excerpt: string; meta: { title?: string }; sub_results?: SubResult[] };
+	type Pagefind = {
+		options: (o: Record<string, unknown>) => Promise<void>;
+		debouncedSearch: (q: string, o?: object, ms?: number) => Promise<{ results: Array<{ data: () => Promise<ResultData> }> } | null>;
+	};
+
+	const SHOWN = 5;
+	// Generated class reference rarely answers a question: it's suggested only when nothing else
+	// matches, and always on the full search page.
+	const REFERENCE = /^\/(api|technical)\/classes\//;
+
+	const root = document.getElementById('lt-home-search');
+	const input = root?.querySelector<HTMLInputElement>('.lt-hs-input');
+	if (root && input && !import.meta.env.DEV) {
+		const panel = root.querySelector<HTMLElement>('.lt-hs-panel')!;
+		const list = root.querySelector<HTMLUListElement>('.lt-hs-list')!;
+		const empty = root.querySelector<HTMLElement>('.lt-hs-empty')!;
+		const all = root.querySelector<HTMLAnchorElement>('.lt-hs-all')!;
+		const status = root.querySelector<HTMLElement>('[data-lt-hs-status]')!;
+		let pagefind: Pagefind | undefined;
+		let active = -1;
+
+		const load = async () => {
+			if (pagefind) return pagefind;
+			const url = import.meta.env.BASE_URL.replace(/\/$/, '') + '/pagefind/pagefind.js';
+			pagefind = (await import(/* @vite-ignore */ url)) as Pagefind;
+			const ranking = (pagefindUserConfig as { ranking?: object }).ranking;
+			await pagefind.options({ baseUrl: import.meta.env.BASE_URL, ...(ranking ? { ranking } : {}) });
+			return pagefind;
+		};
+		input.addEventListener('focus', () => load(), { once: true });
+
+		// Pagefind's excerpts are plain text with <mark> around the matched words; keep only those.
+		const excerptHtml = (html: string) =>
+			html
+				.replace(/<(?!\/?mark>)[^>]*>/g, '')
+				.replace(/&(?!(amp|lt|gt|quot|#39);)/g, '&amp;');
+		const escape = (text: string) => text.replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]!);
+
+		const options = () => [...list.querySelectorAll<HTMLAnchorElement>('[role="option"]')];
+		// -1 means no suggestion is highlighted, so Enter opens the search page.
+		const setActive = (index: number) => {
+			const items = options();
+			active = index >= 0 && index < items.length ? index : -1;
+			items.forEach((item, i) => item.setAttribute('aria-selected', String(i === active)));
+			if (active >= 0) input.setAttribute('aria-activedescendant', items[active].id);
+			else input.removeAttribute('aria-activedescendant');
+		};
+		const open = (show: boolean) => {
+			panel.hidden = !show;
+			input.setAttribute('aria-expanded', String(show));
+			if (!show) setActive(-1);
+		};
+
+		// Each search gets a number; an answer that arrives after a newer search, or after the list
+		// was closed (Esc, a click or Tab away), is dropped, so it can't reopen or replace anything.
+		let latest = 0;
+		// True from a keystroke until its suggestions are shown: the ones on screen are for the old
+		// words, so the arrows don't pick them and Enter searches for the new words instead.
+		let stale = false;
+		const close = () => {
+			latest++;
+			open(false);
+		};
+		const update = async () => {
+			const query = input.value.trim();
+			const run = ++latest;
+			stale = true;
+			// The suggestions on screen are for the old words: they can't be clicked until the new
+			// ones arrive, and "See all" already goes to a search for the new words.
+			list.dataset.stale = '';
+			setActive(-1);
+			delete root.dataset.results;
+			if (query.length < 2) {
+				open(false);
+				return;
+			}
+			all.href = `/search/?q=${encodeURIComponent(query)}`;
+			all.textContent = `Search for “${query}”`;
+			const search = await (await load()).debouncedSearch(query, {}, 150);
+			if (!search || run !== latest) return; // a newer keystroke took over
+			// Reference pages only when no guide matches, so "No matches" never sits next to "See all".
+			// Results load in batches, in ranking order, until there are enough guides or none are left.
+			const guides = [];
+			const references = [];
+			for (let start = 0; start < search.results.length && guides.length < SHOWN; start += 15) {
+				const batch = await Promise.all(search.results.slice(start, start + 15).map((r) => r.data()));
+				if (run !== latest) return;
+				for (const page of batch) (REFERENCE.test(page.url) ? references : guides).push(page);
+			}
+			const pages = (guides.length ? guides : references).slice(0, SHOWN);
+			root.dataset.results = String(search.results.length);
+
+			list.innerHTML = pages
+				.map((page, i) => {
+					// Go straight to the part of the page that matches best, when there is one.
+					const best = [...(page.sub_results ?? [])].sort((a, b) => (b.locations?.length ?? 0) - (a.locations?.length ?? 0))[0];
+					const title = page.meta.title ?? page.url;
+					const target = best && best.url !== page.url && best.title !== title ? best : undefined;
+					const id = page.url.replace(/^\/|\/$/g, '').replace(/#.*$/, '');
+					const section = sectionOf(id);
+					return `<li role="presentation"><a role="option" id="lt-hs-opt-${i}" aria-selected="false" href="${escape(target?.url ?? page.url)}" data-position="${i + 1}">
+						${section ? `<span class="lt-hs-section" data-section="${section}">${SECTION_NAMES[section]}</span>` : ''}
+						<span class="lt-hs-title">${escape(title)}${target ? `<span class="lt-hs-sub"> › ${escape(target.title)}</span>` : ''}</span>
+						<span class="lt-hs-excerpt">${excerptHtml(target?.excerpt ?? page.excerpt)}</span>
+					</a></li>`;
+				})
+				.join('');
+			empty.hidden = pages.length > 0;
+			const total = search.results.length;
+			all.href = `/search/?q=${encodeURIComponent(query)}`;
+			all.textContent = total ? `See all ${total} ${total === 1 ? 'result' : 'results'} for “${query}”` : `Search for “${query}”`;
+			status.textContent = total ? `${Math.min(pages.length, SHOWN)} suggestions, ${total} results in all.` : 'No matches.';
+			stale = false;
+			delete list.dataset.stale;
+			open(true);
+			setActive(-1);
+		};
+		input.addEventListener('input', update);
+
+		input.addEventListener('keydown', (event) => {
+			// While a word is being composed (Japanese, Chinese, Korean keyboards), Enter, Esc and the arrows belong to the keyboard.
+			if (event.isComposing || event.keyCode === 229) return;
+			if (event.key === 'ArrowDown' || event.key === 'ArrowUp') {
+				if (panel.hidden || stale) return;
+				event.preventDefault();
+				const count = options().length;
+				if (!count) return;
+				const step = event.key === 'ArrowDown' ? 1 : -1;
+				setActive(active < 0 ? (step > 0 ? 0 : count - 1) : (active + step + count) % count);
+			} else if (event.key === 'Escape') {
+				close();
+			} else if (event.key === 'Enter' && active >= 0 && !stale) {
+				event.preventDefault();
+				options()[active].click();
+			}
+		});
+		// Close when focus or a click leaves the search.
+		document.addEventListener('click', (event) => {
+			if (!root.contains(event.target as Node)) close();
+		});
+		root.addEventListener('focusout', (event) => {
+			if (!root.contains(event.relatedTarget as Node | null)) close();
+		});
+		// Coming back to the field: show the suggestions again, or fetch them if the last search was
+		// dropped when the list closed.
+		input.addEventListener('focus', () => {
+			if (input.value.trim().length < 2) return;
+			if (stale || !list.children.length) update();
+			else open(true);
+		});
+	}
+</script>
+
+<style>
+	.lt-home-search {
+		position: relative;
+		max-width: 40rem;
+		margin-block: 0 2.5rem;
+	}
+	.lt-hs-form {
+		position: relative;
+		display: flex;
+		align-items: center;
+	}
+	.lt-hs-icon {
+		position: absolute;
+		inset-inline-start: 1.25rem;
+		color: var(--sl-color-text-accent);
+		pointer-events: none;
+	}
+	.lt-hs-input {
+		width: 100%;
+		min-height: 3.5rem;
+		padding: 0.5rem 1.25rem 0.5rem 3.25rem;
+		border: 1px solid var(--sl-color-gray-4);
+		border-radius: 999px;
+		background: var(--sl-color-black);
+		color: var(--sl-color-white);
+		font: inherit;
+		font-size: var(--sl-text-lg);
+	}
+	.lt-hs-input::placeholder {
+		color: var(--sl-color-gray-3);
+		opacity: 1;
+	}
+	.lt-hs-input:focus {
+		outline: 2px solid var(--sl-color-text-accent);
+		outline-offset: 2px;
+	}
+	.lt-hs-panel {
+		position: absolute;
+		inset-inline: 0;
+		top: calc(100% + 0.5rem);
+		z-index: 10;
+		padding: 0.5rem;
+		border: 1px solid var(--sl-color-gray-5);
+		border-radius: var(--lt-radius);
+		background: var(--sl-color-bg-nav, var(--sl-color-black));
+		box-shadow: var(--sl-shadow-lg);
+	}
+	.lt-hs-list {
+		margin: 0;
+		padding: 0;
+		list-style: none;
+	}
+	.lt-hs-list :global(a) {
+		display: grid;
+		gap: 0.2rem;
+		padding: 0.6rem 0.75rem;
+		border-radius: var(--lt-radius-small);
+		color: var(--sl-color-gray-2);
+		text-decoration: none;
+	}
+	.lt-hs-list :global(a:hover),
+	.lt-hs-list :global(a[aria-selected='true']) {
+		background: color-mix(in srgb, var(--sl-color-text-accent) 12%, transparent);
+	}
+	.lt-hs-list :global(.lt-hs-section) {
+		font-size: var(--lt-label-size);
+		font-weight: 600;
+		letter-spacing: var(--lt-label-tracking);
+		text-transform: uppercase;
+		color: var(--lt-accent);
+	}
+	.lt-hs-list :global(.lt-hs-title) {
+		font-weight: 600;
+		color: var(--sl-color-white);
+	}
+	.lt-hs-list :global(.lt-hs-sub) {
+		font-weight: 400;
+		color: var(--sl-color-gray-2);
+	}
+	.lt-hs-list :global(.lt-hs-excerpt) {
+		display: -webkit-box;
+		-webkit-line-clamp: 2;
+		-webkit-box-orient: vertical;
+		overflow: hidden;
+		font-size: var(--sl-text-sm);
+		color: var(--sl-color-gray-3);
+	}
+	.lt-hs-list :global(mark) {
+		background: transparent;
+		color: var(--sl-color-white);
+		font-weight: 600;
+	}
+	.lt-hs-list[data-stale] :global(a) {
+		pointer-events: none;
+		opacity: 0.6;
+	}
+	.lt-hs-empty {
+		margin: 0;
+		padding: 0.6rem 0.75rem;
+		color: var(--sl-color-gray-3);
+	}
+	.lt-hs-all {
+		display: block;
+		margin-top: 0.25rem;
+		padding: 0.6rem 0.75rem;
+		border-top: 1px solid var(--sl-color-gray-5);
+		font-weight: 600;
+	}
+	@media (max-width: 50rem) {
+		.lt-hs-input {
+			font-size: var(--sl-text-base);
+		}
+	}
+</style>
