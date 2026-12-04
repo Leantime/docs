@@ -25,7 +25,7 @@ A domain has some or all of these folders:
 | --- | --- |
 | `Controllers/` | Page controllers, reached at `/{domain}/{controller}` |
 | `Hxcontrollers/` | HTMX controllers that return page fragments, reached at `/hx/{domain}/{controller}` |
-| `Services/` | Business logic. Public service methods are also the [JSON-RPC API](api/usage.md). |
+| `Services/` | Business logic. Service methods with an `@api` tag in their docblock can also be called through the [JSON-RPC API](api/usage.md); other methods return "Method is not available via API". |
 | `Repositories/` | Database access |
 | `Models/` | Data objects |
 | `Events/` | Class-based events and filters (see [Event hooks and filters](technical/hooks.md)) |
