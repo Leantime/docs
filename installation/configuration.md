@@ -1,6 +1,6 @@
 # Configuration
 
-Leantime can be configured via environment variables in your `.env` file or through your container orchestrator. This guide covers database, file storage, email, authentication, theming, and system settings.
+You set up Leantime with settings in its `config/.env` file. In Docker or Kubernetes, you can pass the same settings as environment variables instead. This page covers file storage, email, sign-in, the look of Leantime, scheduled jobs, usage statistics, sessions and debug mode. For the database settings, see [How should the database be set up?](installation/system-requirements.md#how-should-the-database-be-set-up)
 
 ## S3 File Storage
 
@@ -37,7 +37,7 @@ LEAN_S3_USE_PATH_STYLE_ENDPOINT=true          # Endpoint style:
 
 Leantime uses email for user invitations, password resets, notifications, and project updates. SMTP is recommended for reliable delivery.
 
-**→ See the [Email Configuration Guide](email-configuration.md)** for complete setup instructions including:
+**→ See the [Email Configuration Guide](installation/email-configuration.md)** for complete setup instructions including:
 - Provider-specific configurations (Gmail, Microsoft 365, SendGrid, Mailgun, Amazon SES)
 - Port and security settings
 - Testing and troubleshooting
@@ -56,9 +56,9 @@ LEAN_EMAIL_SMTP_SECURE='tls'
 LEAN_EMAIL_SMTP_PORT='587'
 ```
 
-**Test email configuration:**
+**Test email configuration** (run it as the web server user, from the Leantime folder):
 ```bash
-php ./bin/leantime email:testemail --address="test@example.com"
+sudo -u www-data php ./bin/leantime email:testemail --address="test@example.com"
 ```
 
 ---
@@ -67,7 +67,7 @@ php ./bin/leantime email:testemail --address="test@example.com"
 
 Leantime supports single sign-on via OpenID Connect and enterprise directory integration via LDAP/Active Directory.
 
-**→ See the [Authentication Configuration Guide](authentication-configuration.md)** for complete setup including:
+**→ See the [Authentication Configuration Guide](installation/authentication-configuration.md)** for complete setup including:
 - OIDC provider examples (Keycloak, Authentik, Google, GitHub, Azure AD)
 - LDAP/Active Directory configuration
 - Field mapping and group role assignment
@@ -148,44 +148,45 @@ Set `LEAN_APP_URL` too, so links in emails work. What each job does, what happen
 
 ## Plesk Nginx Configuration
 
-If running Leantime on Plesk with Nginx, add these rewrite rules to **Additional nginx directives** under **Apache & nginx Settings**:
+Set the domain's **Document root** to Leantime's `public` folder.
+
+Leantime sends every address that isn't a real file to `public/index.php`. When Apache serves Leantime (nginx in front of it as a proxy), Apache reads this rule from Leantime's `public/.htaccess`, so there's nothing to add. When nginx serves Leantime on its own, add this to **Additional nginx directives** under **Apache & nginx Settings**:
 
 ```nginx
+# Send http:// requests to https://
 if ($ssl_protocol = "") {
     rewrite ^/(.*) https://$server_name/$1 permanent;
 }
 
-rewrite ^/resetPassword$ /index.php?resetPassword=true;
-rewrite ^/resetPassword/([^/\.]+)/?$ /index.php?resetPassword=true&hash=$1;
-rewrite ^/install$ /index.php?install=true;
-rewrite ^/install/([^/\.]+)/?$ /index.php?install=true;
-rewrite ^/update /index.php?update=true;
-rewrite ^/update/([^/\.]+)/?$ /index.php?update=true;
-rewrite ^/?$ /index.php?act=dashboard.show;
-rewrite ^/([^/\.]+)/([^/\.]+)/?$ /index.php?act=$1.$2;
-rewrite ^/([^/\.]+)/([^/\.]+)/([^/\.]+)/?$ /index.php?act=$1.$2&id=$3;
+# Send every address that isn't a file to Leantime
+location / {
+    try_files $uri $uri/ /index.php?$query_string;
+}
 ```
+
+The `location` block is the same rule Leantime's own Docker image uses. Older guides show rules with `index.php?act=…`: those are for Leantime 2 and break Leantime 3.
 
 ---
 
 ## Telemetry
 
-Leantime can optionally share anonymous usage data to help improve the software. No personally identifiable information is collected.
+Unless you turn it off, Leantime sends a short usage summary to `telemetry.leantime.io` once a day. It holds counts and version information. It doesn't send names, email addresses, project titles or anything people wrote.
 
-**Data collected:**
-- Instance UUID (anonymous identifier)
-- Leantime version and configured language
-- Aggregate counts: users, projects, clients, tickets, milestones, comments, boards, timesheets
-- Last user login timestamp
+**What's in it:**
+- **About your installation:** a random ID made for your installation, the date, the Leantime version, and the default language.
+- **Counts:** users (all, and active in the last 7 and 30 days), projects (and how many are green, yellow, red or without a status), strategies, programs, clients, comments, milestones, to-dos, hours logged, ideas, the boards of each kind and their cards, reactions on to-dos, and the date of the most recent sign-in.
+- **About the server:** the web server software, the PHP version, the operating system, whether Leantime runs in Docker, and the database, cache, session and queue drivers.
+- **Plugins:** the names of the marketplace plugins that are switched on, and how many other plugins you have.
 
-**Not collected:** Company names, user names, email addresses, IP addresses, or any content.
+**How do I turn it off?**
+- In Leantime: an Administrator or Owner switches off **Help make Leantime better!** in **Company Settings** and clicks **Save**. Leantime sends one last message with the installation's ID, the Leantime version and the fact that you opted out, then nothing more.
+- For the whole server: add this to `config/.env`. Leantime then sends nothing at all, not even the opt-out message, and hides the switch in Company Settings.
 
-**Opt out:**
 ```env
 LEAN_ALLOW_TELEMETRY=false
 ```
 
-This removes your instance ID and stops all telemetry submission.
+Turning it off stops the summaries. Your installation keeps its ID; the same ID goes to the marketplace if you use marketplace plugins (see [What does Leantime send to the internet?](installation/security-checklist.md#what-does-leantime-send-to-the-internet)). More about the switch: [Telemetry in Company Settings](using-leantime/company-settings.md#telemetry).
 
 ---
 
@@ -211,7 +212,7 @@ Enable detailed error logging for troubleshooting:
 LEAN_DEBUG=1
 ```
 
-Logs are written to `storage/logs/leantime-YYYY-MM-DD.log`
+Logs are written to `storage/logs/leantime-YYYY-MM-DD.log`. Leantime keeps the last 5 days of logs.
 
 **Warning:** Do not enable debug mode in production as it may expose sensitive information.
 

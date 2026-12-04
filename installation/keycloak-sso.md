@@ -2,7 +2,7 @@
 
 Your team can sign in to Leantime with their Keycloak accounts, using the OpenID Connect (OIDC) support built into Leantime. No plugin is needed for the web app. This guide gives every step for doing it by hand, and the prompts to use if an AI assistant is helping you.
 
-> **Note:** **How this guide was made.** An AI assistant (Claude Code) set this up from scratch on 12 November 2026, with Leantime 3.14.0 and Keycloak 26.8.2 in Docker, and a person checked the result. It hit two errors along the way. They're in [What can go wrong?](installation/keycloak-sso.md?id=what-can-go-wrong) with their fixes, because you might hit them too.
+> **Note:** Checked with Leantime 3.14 and Keycloak 26.8. The errors you're most likely to see, and their fixes, are in [What can go wrong?](installation/keycloak-sso.md#what-can-go-wrong)
 
 **At a glance**
 
@@ -72,7 +72,7 @@ LEAN_OIDC_DEFAULT_ROLE = 20
 
 - `LEAN_OIDC_PROVIDER_URL` must be **exactly** the issuer: the realm address, with no `/.well-known/...` on the end. A trailing slash doesn't matter: Leantime removes it before comparing.
 - `LEAN_OIDC_CREATE_USER = true` creates a Leantime account the first time someone signs in. With `false`, only people who already have a Leantime account with the same email can sign in.
-- `LEAN_OIDC_DEFAULT_ROLE` is the role for new accounts: 5 Read Only, 10 Commenter, 20 Editor, 30 Manager, 40 Administrator.
+- `LEAN_OIDC_DEFAULT_ROLE` is the role for new accounts: 5 Read Only, 10 Commenter, 20 Editor, 30 Company Manager, 40 Administrator.
 - Leantime reads the email, first name and last name from Keycloak's standard `email`, `given_name` and `family_name` claims, so no mapping is needed.
 
 Then apply the settings. In Docker, run `docker compose up -d`; a restart alone keeps the old settings. On a server, reload PHP-FPM or your web server.
@@ -81,7 +81,7 @@ Then apply the settings. In Docker, run `docker compose up -d`; a restart alone 
 
 1. Open Leantime's login page in a private browser window. Below the login form you'll see **OIDC Login**.
 2. Click it, sign in with a Keycloak user, and you land on the Leantime dashboard.
-3. As an administrator, open **Users** in Leantime: the new person is there with the default role. Change their role or add them to projects as usual.
+3. As an administrator, open **Company → User Management** in Leantime: the new person is there with the default role. Change their role or add them to projects as usual.
 
 ## What can go wrong?
 
@@ -89,7 +89,7 @@ Then apply the settings. In Docker, run `docker compose up -d`; a restart alone 
 
 `LEAN_OIDC_PROVIDER_URL` isn't exactly the issuer in Keycloak's token. Copy the `issuer` value from `https://auth.example.com/realms/leantime/.well-known/openid-configuration` and paste it as the setting.
 
-This happened in our test because Leantime and Keycloak ran on the same computer. See [Testing on one machine](installation/keycloak-sso.md?id=testing-on-one-machine).
+This also happens when Leantime and Keycloak run on the same computer. See [Testing on one machine](installation/keycloak-sso.md#testing-on-one-machine).
 
 ### "Your identity provider reports that the email address of your account is not verified."
 

@@ -48,7 +48,7 @@ If a plugin isn't compatible with the new version, Leantime shows it as **Not co
 - **PHP is too old, or an extension is missing.** Leantime needs PHP 8.2 or later and the extensions on the [System requirements](installation/system-requirements.md) page. Check what the web server actually runs, not just the command line: shared hosts often run a different PHP version for websites.
   - `Call to undefined method ReflectionFunction::isAnonymous()` means PHP older than 8.2 is running.
   - `A facade root has not been set` means Leantime failed very early, usually because of a missing extension.
-- **`LEAN_SESSION_SECURE = true` over http.** See [the login section](installation/common-issues.md?id=the-login-page-just-reloads-or-im-logged-out-on-every-click).
+- **`LEAN_SESSION_SECURE = true` over http.** See [the login section](installation/common-issues.md#the-login-page-just-reloads-or-im-logged-out-on-every-click).
 
 ## Folder 'vendor' cannot be found
 

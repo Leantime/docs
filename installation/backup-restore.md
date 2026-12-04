@@ -63,7 +63,10 @@ tar -czvf leantime_files_$(date +%Y%m%d).tar.gz \
     userfiles/ \
     public/userfiles/ \
     app/Plugins/
+chmod 600 leantime_files_*.tar.gz
 ```
+
+The archive holds `config/.env` with your passwords, and the database dump holds all your data. `chmod 600` makes the archive readable only by you; do the same for the `.sql` file.
 
 ### Docker
 
@@ -74,7 +77,10 @@ docker compose cp leantime:/var/www/html/userfiles ./userfiles_backup
 docker compose cp leantime:/var/www/html/public/userfiles ./public_userfiles_backup
 docker compose cp leantime:/var/www/html/app/Plugins ./plugins_backup
 cp .env ./env_backup
+chmod 600 ./env_backup
 ```
+
+`chmod 600` makes the copy of your settings readable only by you. Do the same for the database dump (`.sql` file).
 
 ### Shared Hosting (cPanel)
 
@@ -89,26 +95,40 @@ cp .env ./env_backup
 
 ## Automated Backup Script
 
-Save as `backup_leantime.sh`:
+This script backs up a package installation with MySQL or MariaDB. Save it as `backup_leantime.sh`, and change `LEANTIME_DIR` to your Leantime folder:
 
 ```bash
 #!/bin/bash
+# New files are readable only by the user who runs the script: they hold passwords and all your data
+umask 077
+LEANTIME_DIR="/var/www/leantime"
 BACKUP_DIR="/backups/leantime"
 DATE=$(date +%Y%m%d)
 
+# Work in the Leantime folder, so the file paths below are found
+cd "$LEANTIME_DIR" || exit 1
 mkdir -p "$BACKUP_DIR/$DATE"
 
-# Database
-mysqldump --no-tablespaces -u leantime -p'password' leantime | gzip > "$BACKUP_DIR/$DATE/db.sql.gz"
+# Database (the user name and password come from ~/.my.cnf)
+mysqldump --no-tablespaces leantime | gzip > "$BACKUP_DIR/$DATE/db.sql.gz"
 
 # Files
-tar -czvf "$BACKUP_DIR/$DATE/files.tar.gz" config/.env userfiles/ public/userfiles/ app/Plugins/
+tar -czf "$BACKUP_DIR/$DATE/files.tar.gz" config/.env userfiles/ public/userfiles/ app/Plugins/
 
-# Cleanup old backups (30 days)
-find "$BACKUP_DIR" -type d -mtime +30 -exec rm -rf {} +
+# Delete backups older than 30 days
+find "$BACKUP_DIR" -mindepth 1 -maxdepth 1 -type d -mtime +30 -exec rm -rf {} +
 ```
 
-Add to cron for daily backups:
+Keep the database password out of the script. Put it in a `.my.cnf` file in the home folder of the user who runs the script, and make that file readable only by them (`chmod 600 ~/.my.cnf`):
+
+```ini
+[mysqldump]
+user=leantime
+password=your-database-password
+```
+
+Make the script executable (`chmod +x backup_leantime.sh`) and add it to that user's crontab (`crontab -e`) to back up every night at 2:00:
+
 ```bash
 0 2 * * * /path/to/backup_leantime.sh
 ```
@@ -126,6 +146,9 @@ mysql -u leantime -p leantime < backup.sql
 
 # From compressed
 gunzip < backup.sql.gz | mysql -u leantime -p leantime
+
+# PostgreSQL (into an empty database)
+psql -U leantime leantime < backup.sql
 ```
 
 ### Restore Files
@@ -138,6 +161,10 @@ tar -xzvf files.tar.gz -C /var/www/leantime/
 chown -R www-data:www-data /var/www/leantime/userfiles
 chown -R www-data:www-data /var/www/leantime/public/userfiles
 chown -R www-data:www-data /var/www/leantime/app/Plugins
+
+# Settings: only the web server user can read them
+chown www-data:www-data /var/www/leantime/config/.env
+chmod 640 /var/www/leantime/config/.env
 ```
 
 ### Restore a Docker installation
@@ -196,12 +223,14 @@ This restores the Docker backup above: the database dump, the three copied folde
 
 ### Post-Restore
 
+Run Leantime's commands as the web server user, so the files they create belong to it and not to root:
+
 ```bash
 # Clear cache
-php ./bin/leantime cache:clearAll
+sudo -u www-data php ./bin/leantime cache:clearAll
 
 # Check migrations
-php ./bin/leantime db:migrate
+sudo -u www-data php ./bin/leantime db:migrate
 
 # Start web server
 sudo systemctl start apache2
@@ -252,6 +281,7 @@ GRANT SELECT, LOCK TABLES, SHOW VIEW, TRIGGER ON leantime.* TO 'leantime'@'local
 chown -R www-data:www-data /var/www/leantime
 chmod -R 755 /var/www/leantime
 chmod -R 775 /var/www/leantime/userfiles
+chmod 640 /var/www/leantime/config/.env   # your passwords: not readable by other users
 ```
 
 ### Database import fails with "too large"
