@@ -19,7 +19,7 @@ glance:
 
 Leantime's repository includes a Helm chart in its `helm` folder. It runs one Leantime pod and its own MariaDB database, with volumes for uploaded files. It isn't published in a Helm repository, so you install it from a copy of the repository.
 
-The steps below were tested with Leantime 3.15.3 on a local Kubernetes cluster; the chart is the same in 3.16.0. If you don't need Kubernetes, [Docker Compose](/installation/docker/) is simpler and covers more settings.
+The steps below were tested with Leantime 3.15.3 on a local Kubernetes cluster; the chart is the same in 3.17.0. If you don't need Kubernetes, [Docker Compose](/installation/docker/) is simpler and covers more settings.
 
 ## Before you start
 
@@ -30,10 +30,10 @@ The steps below were tested with Leantime 3.15.3 on a local Kubernetes cluster; 
 
 ## How do I install Leantime with Helm?
 
-1. **Get the chart** from the latest release (3.16.0 in this example):
+1. **Get the chart** from the latest release (3.17.0 in this example):
 
    ```sh
-   git clone --depth 1 --branch v3.16.0 https://github.com/Leantime/leantime
+   git clone --depth 1 --branch v3.17.0 https://github.com/Leantime/leantime
    ```
 
 2. **Get the chart's MariaDB dependency.** It comes from Bitnami's Helm repository, so add that first:
@@ -47,7 +47,7 @@ The steps below were tested with Leantime 3.15.3 on a local Kubernetes cluster; 
 
    ```yaml
    image:
-     tag: "3.16.0"                 # the Leantime version; don't use "latest"
+     tag: "3.17.0"                 # the Leantime version; don't use "latest"
    app:
      url: "https://projects.example.com"
      session:
@@ -78,7 +78,7 @@ The steps below were tested with Leantime 3.15.3 on a local Kubernetes cluster; 
 To try Leantime before you set up a domain, add `leanSessionSecure: "false"` under `app:` and `url: "http://localhost:8080"`, run `helm upgrade leantime -f values.yaml ./leantime/helm`, then `kubectl port-forward svc/leantime 8080:80`, and open `http://localhost:8080`. Without `leanSessionSecure: "false"`, you can't sign in over plain `http://`. Put both back before you go live.
 :::
 
-If you name the release something other than `leantime`, the service is called `<release>-leantime`.
+The service is named after the release: `leantime` here. With another release name, the service name can differ, so check it with `kubectl get svc`.
 
 ## How do I use my own domain?
 
@@ -132,6 +132,8 @@ Other settings, like OpenID Connect, Redis or the sign-in limits, can't be set t
   value: {{ .Values.app.ldap.keys | quote }}
   value: {{ .Values.app.ldap.groupAssignment | quote }}
   ```
+
+  Do the same for `app.ldap.defaultRoleKey` if you set it: `value: {{ .Values.app.ldap.defaultRoleKey | quote }}`. Kubernetes only accepts text for these values, not numbers.
 
 Each restart or update of the Leantime pod also signs everyone out, because sign-ins are kept inside the pod.
 

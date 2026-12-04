@@ -7,7 +7,7 @@ Lean is a way of working that asks one question again and again: what does the c
 
 ## Where does Lean come from?
 
-Lean grew out of the Toyota Production System, developed at Toyota from the late 1940s onward, with Taiichi Ohno as its best-known architect. The word "lean" came later: researchers James Womack, Daniel Jones and Daniel Roos used it in *The Machine That Changed the World* (1990) to describe how Toyota made more with less. In *Lean Thinking* (1996), Womack and Jones turned it into five principles that could be used outside car factories.
+Lean grew out of the Toyota Production System, developed at Toyota from the late 1940s onward, with Taiichi Ohno as its best-known architect. The word "lean" came later. John Krafcik, a researcher in MIT's study of the car industry, called it "lean production" in 1988. His colleagues James Womack, Daniel Jones and Daniel Roos made the word famous in *The Machine That Changed the World* (1990), which described how Toyota made more with less. In *Lean Thinking* (1996), Womack and Jones turned it into five principles that could be used outside car factories.
 
 Since then, Lean has spread to hospitals, offices, software and startups.
 
@@ -71,6 +71,7 @@ Yes, but it needs translating. Factory work repeats; projects, research and crea
 
 - James P. Womack and Daniel T. Jones, *Lean Thinking* (1996)
 - James P. Womack, Daniel T. Jones and Daniel Roos, *The Machine That Changed the World* (1990)
+- John F. Krafcik, "Triumph of the Lean Production System", *Sloan Management Review* 30, no. 1 (1988)
 - Lean Enterprise Institute, [Lean thinking and practice](https://www.lean.org/lexicon-terms/lean-thinking-and-practice/)
 - Eric Ries, *The Lean Startup* (2011), and [the Lean Startup principles](https://theleanstartup.com/principles)
 - Ash Maurya, [Lean Canvas](https://leanstack.com/lean-canvas)

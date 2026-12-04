@@ -14,7 +14,7 @@ Company Settings holds what applies to your whole Leantime: its language and nam
 
 Click **Company** at the top, then **Company Settings** under **Administration** in the left menu. You need the Administrator or Owner role.
 
-The other pages under **Company** are **All Timesheets**, **All Projects**, **All Clients** and [User Management](/using-leantime/user-management/) under **Management**, and **Leantime Apps** ([plugins](/installation/using-plugins/)) and [Integrations](/using-leantime/integrations/) under **Administration**. Some plugins add their own, like [Custom Fields](/using-leantime/custom-fields/), or an **Authentication Settings** tab here from [Advanced Authentication](/plugins/advanced-authentication/).
+The other pages under **Company** are **All Timesheets**, **All Projects**, **All Clients** and [User Management](/using-leantime/user-management/) under **Management**, and **Leantime Apps** ([plugins](/installation/using-plugins/)) and [Integrations](/using-leantime/import-csv/) (for imports) under **Administration**. Some plugins add their own, like [Custom Fields](/using-leantime/custom-fields/), or an **Authentication Settings** tab here from [Advanced Authentication](/plugins/advanced-authentication/).
 
 ## What can I set on the Details tab?
 
@@ -24,6 +24,7 @@ The other pages under **Company** are **All Timesheets**, **All Projects**, **Al
 | **Company Name** | Shown in the browser tab and in emails |
 | **Help make Leantime better!** | Sends a daily usage summary to Leantime (see [Telemetry](#telemetry)) |
 | **Email frequency** | The shortest wait between two update emails, for everyone. Each person can choose a longer wait, not a shorter one (see [Notifications](/using-leantime/notifications/)) |
+| **Send morning summaries** (under **Reminders**, with its own **Save**) | Turns the daily morning summary and to-do reminders on or off for everyone. Leantime 3.17 and later (see [Reminders and the morning summary](/using-leantime/reminders/)) |
 | **Default notification types for new users** | Which kinds of changes people hear about until they save their own choice: Tasks & Milestones, Comments, Goals, Ideas, Project Updates, and Boards & Whiteboards |
 | **Default notification level** | **All Activity** or **My Work Only**, for people who haven't chosen their own |
 | **Mobile push notifications** | On your own server only: send notifications to the Leantime mobile app through Leantime's relay (see [Set up the mobile app](/installation/mobile-app-setup/#how-do-i-turn-on-phone-notifications)) |

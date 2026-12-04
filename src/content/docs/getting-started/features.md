@@ -10,12 +10,22 @@ Leantime is a free, open source project management system you can host yourself.
 
 This page lists what's included where, then answers the "Can Leantime…?" questions people ask most, each with a link to the how-to.
 
+## What makes Leantime different?
+
+Most project tools manage tasks. Leantime also keeps in view why the work matters:
+
+- **The why stays next to the work.** Goals and milestones (and, with plugins, strategies and programs) connect to the to-dos that move them forward, so you see what your work is for and how far it has come.
+- **Built for how people actually work.** Leantime is designed with cognitive accessibility in mind, including for people with ADHD.
+- **Project management without the jargon.** Proven practices like Kanban, Scrum and Lean are built in as simple steps, so you don't need training to use them.
+
+To set this up for your team, see [How should I organize my work?](/getting-started/organize-your-work/)
+
 ## Which edition is right for me?
 
 | Detail | Open source | Open source + plugins | Leantime Cloud |
 |---|---|---|---|
-| **What it is** | Leantime on your own server, free under the AGPLv3 licence | The same, plus the plugins you choose | Leantime hosted by us |
-| **You pay** | Nothing | Once per plugin licence, sized by number of users. Includes one year of updates. | A monthly or yearly subscription per user |
+| **What it is** | Leantime on your own server, free under the AGPLv3 license | The same, plus the plugins you choose | Leantime hosted by us |
+| **You pay** | Nothing | Once per plugin license, sized by number of users. Includes one year of updates. | A monthly or yearly subscription per user |
 | **Who runs it** | You | You | Leantime |
 | **Features** | All core features below | Core features plus the plugins you buy | Everything, including AI features |
 | **Support** | Community ([Discord](https://discord.gg/4zMzJtAq9z), [GitHub](https://github.com/Leantime/leantime/issues)) | Community; [priority support plans](https://marketplace.leantime.io/) available | Yes |
@@ -46,8 +56,8 @@ Trying Leantime Cloud? The marketplace plugins are switched on there (except Adv
 | [Notes](https://marketplace.leantime.io/product/leantime-notes/): private notes on your dashboard | Plugin | Yes |
 | [Pomodoro Timer](https://marketplace.leantime.io/product/leantime-pomodoro/): focus sessions with breaks | Plugin | Yes |
 | [Daily Intentions](/plugins/daily-intentions/): plan when you'll start a to-do and what the first step is | No, Leantime Cloud only | Yes |
-| [Program Plans](https://marketplace.leantime.io/product/leantime-program-plans/): coordinate several projects as one program | Plugin | Yes |
-| [Leantime Strategies](https://marketplace.leantime.io/product/leantime-strategies/): connect projects to long-term strategy | Plugin | Yes |
+| [Programs](/plugins/programs/): coordinate several projects as one program | Plugin | Yes |
+| [Strategy Pro](/plugins/strategy-pro/): connect projects to long-term strategy | Plugin | Yes |
 
 ### Time and calendars
 
@@ -56,13 +66,13 @@ Trying Leantime Cloud? The marketplace plugins are switched on there (except Adv
 | Timers, timesheets, billable work types, invoiced and paid flags, CSV export | Core | Yes |
 | Calendar feed (iCal) to subscribe from Google, Outlook or Apple Calendar | Core | Yes |
 | Show an external iCal calendar inside Leantime (read-only) | Core | Yes |
-| CalDAV Calendar Sync: two-way sync with Nextcloud, ownCloud, Baikal, Radicale, Apple Calendar and Thunderbird | Free plugin, coming soon | Coming soon |
+| [CalDAV Calendar Sync](/plugins/caldav/): two-way sync with Nextcloud, ownCloud, Baikal, Radicale, Apple Calendar and Thunderbird | Free plugin | Yes |
 
 ### Sign-in and security
 
 | Feature | Open source | Cloud |
 |---|---|---|
-| Six roles: Read Only, Commenter, Editor, Manager, Administrator, Owner | Core | Yes |
+| Six roles: Read Only, Commenter, Editor, Company Manager, Administrator, Owner | Core | Yes |
 | Clients with access to their own projects | Core | Yes |
 | Two-factor authentication (authenticator apps) | Core | Yes |
 | Single sign-on with OpenID Connect (Keycloak, Authentik, Entra ID and others) | Core | No |
@@ -99,7 +109,7 @@ The app is the personal side of your workspace:
 
 | Feature | Open source | Cloud |
 |---|---|---|
-| AI features (L.E.O.): to-do prioritisation, task breakdown, status updates and reports | No, Leantime Cloud only | Yes |
+| AI features (L.E.O.): to-do prioritization, task breakdown, status updates and reports | No, Leantime Cloud only | Yes |
 
 ### Hosting and administration
 
@@ -108,8 +118,8 @@ The app is the personal side of your workspace:
 | MySQL, MariaDB or PostgreSQL | Core | Managed for you |
 | Docker image for amd64 and ARM | Core | Managed for you |
 | S3-compatible file storage and Redis | Core | Managed for you |
-| 44 languages, light and dark mode, colour schemes, Atkinson Hyperlegible font | Core | Yes |
-| Company logo and colours (white labelling) | Core | Yes |
+| 44 languages, light and dark mode, color schemes, Atkinson Hyperlegible font | Core | Yes |
+| Company logo and colors (white labeling) | Core | Yes |
 
 ## Can Leantime…?
 
@@ -117,7 +127,7 @@ The app is the personal side of your workspace:
 
 #### Is Leantime free?
 
-Yes. The open source edition is free to download, use and host under the AGPLv3 licence, with no limits on users, projects or to-dos. Plugins and Leantime Cloud are paid.
+Yes. The open source edition is free to download, use and host under the AGPLv3 license, with no limits on users, projects or to-dos. Plugins and Leantime Cloud are paid.
 
 #### Can Leantime run in Docker?
 
@@ -149,6 +159,10 @@ Yes. We can migrate your data for a small fee. Ask through the chat on [leantime
 
 ### Planning and to-dos
 
+#### Can Leantime remind me when something is due?
+
+Yes, from Leantime 3.17. Each person gets a morning summary of their to-dos due soon, milestones ending and, for project managers, projects ending, in the bell, by email and on their phone. Each to-do's **Remind me** chooses how often it shows up. See [Reminders and the morning summary](/using-leantime/reminders/).
+
 #### Can a to-do have more than one person assigned?
 
 Yes. A to-do has one assignee, who owns it, and any number of collaborators, who are notified and see it in their work.
@@ -167,7 +181,7 @@ Yes. Open the to-do's menu and choose **Move To-Do**. You need edit rights in bo
 
 #### Does Leantime have Kanban swimlanes?
 
-Yes. On the [Kanban](/knowledge-base/kanban/) board, group to-dos by assignee, milestone, sprint, priority, due date and more to get swimlanes. See [Task management](/using-leantime/task-management/).
+Yes. On the [Kanban](/knowledge-base/kanban/) board, click **Group By** and choose assignee, milestone, sprint, priority, due date and more to get swimlanes. See [Kanban swimlanes](/using-leantime/swimlanes/).
 
 #### Does Leantime have a Gantt chart?
 
@@ -191,7 +205,11 @@ Yes, with the [Whiteboards](https://marketplace.leantime.io/product/leantime-whi
 
 #### Can I manage several projects together?
 
-Yes. **My Work** shows your to-dos across all projects. To run several projects as one program, with their to-dos on one board and their milestones on one timeline, use the [Program Plans](https://marketplace.leantime.io/product/leantime-program-plans/) plugin. See [Programs](/plugins/programs/).
+Yes. **My Work** shows your to-dos across all projects. To run several projects as one program, with their to-dos on one board and their milestones on one timeline, use the [Programs](/plugins/programs/) plugin.
+
+#### Can I search across all my projects?
+
+Yes. The search box at the top of every page, or **⌘K** / **Ctrl+K**, finds to-dos, projects, docs, ideas, goals, Blueprint cards, comments and files in every project you can see, with filters for project, dates and your own work. See [Search](/using-leantime/search/).
 
 ### Time and calendars
 
@@ -201,7 +219,7 @@ Yes. Start a timer from any to-do or log hours in **Timesheets**. Mark time as b
 
 #### Can I see Leantime in Google Calendar, Outlook or Apple Calendar?
 
-Yes. In **My Calendar**, open **Integrate Calendar**, create your iCal URL and subscribe to it in your calendar app. Two-way sync with Nextcloud, Apple Calendar or Thunderbird is coming soon as a free plugin, CalDAV Calendar Sync.
+Yes. In **My Calendar**, open **Integrate Calendar**, create your iCal URL and subscribe to it in your calendar app. For two-way sync with Nextcloud, Apple Calendar or Thunderbird, use the free [CalDAV Calendar Sync](/plugins/caldav/) plugin.
 
 ### Sign-in and security
 
@@ -215,7 +233,7 @@ Yes. Each user can turn it on in **My Profile** with an authenticator app. See [
 
 #### Which roles does Leantime have?
 
-Read Only, Commenter, Editor, Manager, Administrator and Owner. Clients can be limited to their own projects. See [User management](/using-leantime/user-management/).
+Read Only, Commenter, Editor, Company Manager, Administrator and Owner. Clients can be limited to their own projects. See [User management](/using-leantime/user-management/).
 
 #### Can an administrator reset a user's password?
 
@@ -259,7 +277,7 @@ Yes, with the [MCP Server](https://marketplace.leantime.io/product/mcp-server/) 
 
 #### Does Leantime have built-in AI?
 
-Yes, in Leantime Cloud: to-do prioritisation, task breakdown, status updates and status reports. These aren't part of the open source edition.
+Yes, in Leantime Cloud: to-do prioritization, task breakdown, status updates and status reports. These aren't part of the open source edition.
 
 ### Mobile
 
@@ -278,7 +296,7 @@ To look around before you connect, tap **Explore the demo** on the app's first s
 
 #### Is Leantime accessible for people with ADHD, dyslexia or low vision?
 
-Leantime is designed for neurodivergent people. It has light and dark mode, colour schemes, and the Atkinson Hyperlegible font for readers with low vision. Each user chooses these in **My Profile → Theme** (see [How do I change how Leantime looks?](/using-leantime/account-settings/#how-do-i-change-how-leantime-looks)).
+Leantime is designed for neurodivergent people. It has light and dark mode, color schemes, and the Atkinson Hyperlegible font for readers with low vision. Each user chooses these in **My Profile → Theme** (see [How do I change how Leantime looks?](/using-leantime/account-settings/#how-do-i-change-how-leantime-looks)).
 
 #### Which languages does Leantime support?
 

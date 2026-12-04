@@ -13,7 +13,7 @@ To-Dos are the work in a project: each one has an owner, a status, a priority an
 ## How do I add a to-do in Leantime?
 
 - **From anywhere on the page:** click **+ New → Add To-Do**. A window opens where you fill in everything at once.
-- **Straight into a column:** click **Add To-Do** at the top of a Kanban column, type the title and press **Enter**. **Shift+Enter** saves it and starts the next one, **Esc** cancels. The to-do starts in that column's status and is assigned to you.
+- **Straight into a column:** click **Add To-Do** at the top of a Kanban column, type the title and press **Enter**. **Shift+Enter** saves it and starts the next one, **Esc** cancels (see [Keyboard shortcuts](/using-leantime/keyboard-shortcuts/)). The to-do starts in that column's status and is assigned to you.
 - **In the List view:** type in the **Create new task** box.
 
 Adding to-dos needs the Editor role or higher.
@@ -29,14 +29,14 @@ Click a to-do's title to open it. The **Details** tab holds everything about it:
 | **Status** | Where the work is: New, In Progress, Done and so on (see [How do I change the statuses?](#how-do-i-change-the-statuses)) |
 | **Priority** | Critical, High, Medium, Low or Lowest |
 | **Effort** | How big it is: < 2min, XS, S, M, L, XL or XXL |
-| **Assigned to** | The one person who owns it. **Assign to me** takes it yourself. |
+| **Assigned to** | The one person who owns it. **Assign to me** takes it yourself. You can only pick people who can see the project. |
 | **Collaborators** | Others who work on it or need to follow it |
 | **Due Date** | When it's due, with an optional time |
-| **Tags** | Your own labels, to find related to-dos |
+| **Tags** | Your own labels, to find related to-dos (see [Tags](/using-leantime/tags/)) |
 | **Type**, **Project**, **Milestone**, **Sprint**, **Related To** | Under **Organization**: what kind of to-do it is (Task, Subtask, Story or Bug), which project and milestone it belongs to, which sprint, and which to-do it's part of |
 | **Work Start**, **Work End**, **Planned Hours / Hours Left** | Under **Schedule**: when you plan to work on it and how long it should take |
 
-Below the form are the to-do's **Subtasks** and the **Discussion**, where your team comments and @mentions each other. The other tabs hold the to-do's **Files**, its **Time Tracking** and its **History**.
+Below the form are the to-do's **Subtasks** and the **Discussion**, where your team comments and @mentions each other (see [Comments, @mentions and reactions](/using-leantime/comments/)). The other tabs hold the to-do's **Files** (see [Files](/using-leantime/files/#how-do-i-attach-a-file-to-a-to-do)), its **Time Tracking** and its **History**.
 
 ## Can a to-do have more than one person?
 
@@ -66,6 +66,20 @@ Leantime links to-dos in one way: a subtask belongs to its parent (**Related To*
 - **Waiting on something?** Move the to-do to **Blocked**, and say what it's waiting for in a comment.
 - **One stage can't start before another ends?** Use milestones. A milestone can **depend on** another milestone, and the Milestones timeline draws an arrow between them (see [Milestones](/using-leantime/roadmap-planning/)).
 - **Work that has to happen in order inside one to-do?** Break it into subtasks and work through them.
+
+## What do planned and time-boxed mean?
+
+**Work Start** and **Work End**, under **Schedule**, say when you plan to work on a to-do. Each has a date and an optional time, and the time decides what kind of plan it is:
+
+| Kind | What you set | How it shows on your calendar |
+| --- | --- | --- |
+| **Planned** | A **Work Start** date, without a time | An all-day "Planned:" item. With a later **Work End** date, one on every day from **Work Start** up to the day before **Work End**. |
+| **Time-boxed** | A time on **Work Start** or **Work End** | A "Planned Edit:" block from **Work Start** to **Work End** |
+
+- **A time-boxed to-do is planned too.** Both kinds put the to-do on your calendar for the days they cover.
+- **The Due Date is separate.** It's when the to-do has to be done, not when you'll work on it.
+- **Only time-boxed to-dos count** toward **Time boxed tasks completed** on [My Work](/using-leantime/my-work-dashboard/). To time-box a to-do quickly, drag it from **My ToDos** onto a time in the calendar there.
+- **All-day "Planned:" items are new in Leantime 3.17.** Before 3.17, every planned to-do showed as "Planned Edit:". To hide them, open **My Calendar**, then **Calendar Settings**, and under **Planned days** clear **Show planned days on my calendar**.
 
 ## How do I make a to-do repeat?
 
@@ -107,7 +121,7 @@ Deleting the most recent to-do in the series also stops it from repeating.
 
 ## Can I add my own fields to a to-do?
 
-Yes, for the details your team tracks that Leantime doesn't have a field for, like a budget code or a cost estimate. An Admin or Owner sets them up once, and they show on a **Custom Fields** tab on the to-do. See [Custom Fields](/using-leantime/custom-fields/).
+Yes, for the details your team tracks that Leantime doesn't have a field for, like a budget code or a cost estimate. An Administrator or Owner sets them up once, and they show on a **Custom Fields** tab on the to-do. See [Custom Fields](/using-leantime/custom-fields/).
 
 ## Which views can I use?
 
@@ -121,17 +135,11 @@ The timeline isn't here: it's under **Milestones** in the project menu, where **
 
 ## How do I use swimlanes?
 
-Swimlanes split the Kanban board into rows, so a busy board is easier to scan. Click **Group By** and choose what each row stands for:
+Swimlanes split the Kanban board into rows, so a busy board is easier to scan. In Leantime they're under **Group By**: click it and choose what each row stands for, like **User**, **Milestone**, **Priority**, **Sprint** or **Due Date**. Choose **No Grouping** to go back.
 
 ![Kanban swimlanes grouped by priority: a Critical row and a High row, with Group By outlined](/_images/using-leantime/leantime-kanban-swimlanes.webp)
 
-- **Priority**, **Effort**, **Type** or **Milestone**
-- **User:** one row per assignee
-- **Sprint**
-- **Due Date:** Overdue, Due This Week, Due Next Week, Due Later and No Due Date
-- **Parent Task:** a row for each to-do's subtasks, named after the parent. Subtasks of subtasks go under the top-level parent. To-dos without a parent, including the parents themselves, stay in **No Parent Task**.
-
-Click a row's name to collapse it. **Add To-Do** inside a row fills in that row's value for you, like the priority, the assignee or the milestone. Two exceptions: in a **Parent Task** row the new to-do isn't a subtask (add subtasks from the parent's **Subtasks** section, or set **Related To**), and in the **Overdue** row it gets today's date, so it moves to **Due This Week**. Grouping is just a view: choose **No Grouping** to go back, and nothing about your to-dos changes. In the Table and List views you can also group by **Status**.
+Dragging a card to another row changes that field, like its assignee or milestone. Grouped by **Type** or **Parent Task**, it changes only the status. See [Kanban swimlanes](/using-leantime/swimlanes/) for every grouping, what the rows show, and how to add to-dos straight into a row.
 
 ## How do I filter or find to-dos?
 
@@ -139,13 +147,13 @@ Click **Filter** and choose a **User**, **Milestone**, **Type**, **Priority** or
 
 ![The to-dos Filter panel: User, Milestone, Type, Priority, Status and Search Term, with the Search button](/_images/using-leantime/leantime-todos-filter.webp)
 
-To find a to-do in any project, use the search box at the top of every page.
+To find a to-do in any project, use the search box at the top of every page, or press **⌘K** or **Ctrl+K** (see [Search](/using-leantime/search/)).
 
 ## How do I change the statuses?
 
 Every project starts with **New**, **Blocked**, **In Progress**, **Waiting for Approval** and **Done**, plus **Archived**, which is hidden from the board.
 
-To rename, add, reorder or hide statuses, open **Project Settings → To-Do Status Settings**. For each status you set its label, color, whether it shows on the Kanban board, and how Reports count it (**Report As**: New, In Progress, Done, or not at all). A to-do in a status reported as Done counts as finished in Reports and milestone progress. If you move it there while your timer runs on it, your timer stops; other people's timers keep running. **Archived** can't be renamed or removed. You need the Manager role or higher.
+To rename, add, reorder or hide statuses, open **Project Settings → To-Do Status Settings**. For each status you set its label, color, whether it shows on the Kanban board, and how Reports count it (**Report As**: New, In Progress, Done, or not at all). A to-do in a status reported as Done counts as finished in Reports and milestone progress. If you move it there while your timer runs on it, your timer stops; other people's timers keep running. **Archived** can't be renamed or removed. You need the Company Manager role or higher.
 
 ![To-Do Status Settings (outlined): each status with its position, label, color, Report As and Show on Kanban Board](/_images/using-leantime/leantime-todo-status-settings.webp)
 
@@ -160,6 +168,10 @@ Open the to-do's **⋮** menu and choose **Move To-Do**, then pick the project. 
 Open the to-do's **⋮** menu, on its card on the board or at the top of the to-do, and choose **Delete To-Do**. Then click **Yes, delete!** Deleting can't be undone. You need the Editor role or higher.
 
 **"Task has timesheets attached":** Leantime doesn't delete a to-do that has time logged on it, so the hours stay in your timesheets and reports. Either delete its time entries first, or move the to-do to the **Archived** status instead. You can delete your own entries (see [How do I fill in a week at a time?](/using-leantime/timesheets/#how-do-i-fill-in-a-week-at-a-time)). Entries other people logged can only be deleted by them, or by a Company Manager, Administrator or Owner from **Company → All Timesheets** (see [How do I see everyone's time?](/using-leantime/timesheets/#how-do-i-see-everyones-time)). Archived to-dos are hidden from the board and keep their hours.
+
+## Can Leantime remind me about a to-do?
+
+Yes, from Leantime 3.17. Your morning summary lists your to-dos that are due soon. To choose how often one to-do reminds you, open its **⋮** menu and choose **Remind me** (see [Reminders and the morning summary](/using-leantime/reminders/)).
 
 ## How do I track time on a to-do?
 
@@ -176,13 +188,13 @@ Sprints are optional. Use the menu next to **To-Dos** at the top of the page to 
 | Read Only | See them |
 | Commenter | Also comment and add files |
 | Editor and above | Create, edit, move and delete them |
-| Manager and above | Also change the project's statuses |
+| Company Manager and above | Also change the project's statuses |
 
 See [User Management](/using-leantime/user-management/) for the roles.
 
 ## Can an AI assistant create and update to-dos?
 
-Yes. Connected to Leantime, an assistant like Claude can turn meeting notes into assigned to-dos, report on what's done and blocked, or work through the to-dos you tag for it. See [Things your AI assistant can do in Leantime](/ai/recipes/), for example [Turn meeting notes into to-dos](/ai/meeting-notes-to-todos/) and [Hand to-dos to a coding agent](/ai/coding-agent/).
+Yes. Connected to Leantime, an assistant like Claude can turn your notes or a meeting's notes into assigned to-dos, report on what's done and blocked, or work through the to-dos you tag for it. See [Things your AI assistant can do in Leantime](/ai/recipes/), for example [Turn meeting notes into to-dos](/ai/meeting-notes-to-todos/) and [Hand to-dos to a coding agent](/ai/coding-agent/).
 
 ## Related
 

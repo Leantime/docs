@@ -119,6 +119,8 @@ This is the most common source of configuration issues. Use the following combin
 | **25** | `LEAN_EMAIL_SMTP_SECURE=''` | None | Unencrypted (not recommended, often blocked) |
 | **2525** | `LEAN_EMAIL_SMTP_SECURE='tls'` | STARTTLS | Alternative when 587 is blocked |
 
+Both STARTTLS and SSL encrypt the connection. They only differ in when the encryption starts, so use the pair your provider names.
+
 **Common mistake:** Using port 465 with `tls`, or port 587 with `ssl`. These are not interchangeable—each port expects a specific security protocol.
 
 ## All Email Environment Variables
@@ -157,14 +159,14 @@ Use the built-in test command to verify your email configuration:
 # For Docker installations
 docker exec -it leantime php ./bin/leantime email:testemail --address="test@example.com"
 
-# For package installations
+# For package installations, as the web server user
 cd /var/www/html  # or your Leantime directory
-php ./bin/leantime email:testemail --address="test@example.com"
+sudo -u www-data php ./bin/leantime email:testemail --address="test@example.com"
 ```
 
 ### Method 2: Invite a Test User
 
-1. Go to **Settings > Users**
+1. Go to **Company → User Management**
 2. Click **Invite User**
 3. Enter an email address you can access
 4. Check if the invitation email arrives
@@ -212,7 +214,7 @@ tail -f /var/www/html/storage/logs/leantime-$(date +%Y-%m-%d).log
 
 **Check:**
 1. Recipient's spam/junk folder
-2. Your domain's SPF and DKIM records
+2. Your domain's SPF and DKIM records. These are settings at your domain's DNS provider that prove your mail server may send email for your domain; your email provider tells you what to add.
 3. Whether the SMTP provider requires domain verification
 
 #### "Connection timed out"
@@ -232,15 +234,15 @@ tail -f /var/www/html/storage/logs/leantime-$(date +%Y-%m-%d).log
 **For Docker installations:**
 
 ```bash
-docker-compose down
-docker-compose up -d
+docker compose down
+docker compose up -d
 ```
 
 **For package installations:**
 
 ```bash
-# Clear any cached configuration
-php ./bin/leantime cache:clearAll
+# Clear any cached configuration (as the web server user, so new cache files don't belong to root)
+sudo -u www-data php ./bin/leantime cache:clearAll
 
 # Restart PHP-FPM (adjust version as needed)
 sudo systemctl restart php8.2-fpm
@@ -248,13 +250,13 @@ sudo systemctl restart php8.2-fpm
 
 #### Verify Environment Variables Are Loaded
 
-```bash
-# Docker
-docker exec -it leantime printenv | grep LEAN_EMAIL
+In Docker, list the email settings the container started with:
 
-# Package install (from Leantime directory)
-php -r "echo getenv('LEAN_EMAIL_USE_SMTP');"
+```bash
+docker exec -it leantime printenv | grep LEAN_EMAIL
 ```
+
+On a package install, Leantime reads `config/.env` itself, so the shell doesn't show these settings. Run the test email instead (see [Method 1: CLI Test Email](/installation/email-configuration/#method-1-cli-test-email)). It prints the whole conversation with your mail server, including the server name, port and any error.
 
 ## Shared Hosting Notes
 

@@ -15,6 +15,7 @@ You don't need a method to start. Most teams borrow a few practices that fit, li
 - **[Kanban](/knowledge-base/kanban/):** make work visible, limit how much is in progress, and keep it flowing.
 - **[Phases of a project](/knowledge-base/phasesofproject/):** the stages most projects go through, and when to plan them all up front.
 - **[Design thinking](/knowledge-base/idea-development/):** understand people's needs before deciding what to build.
+- **[Time boxing](/knowledge-base/timeboxing/):** give work a fixed block of time on your calendar, and stop when it's up.
 
 ## How do these methods fit together?
 

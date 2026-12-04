@@ -14,7 +14,7 @@ For game studios, software and product teams, and startups: you build something,
 |---|---|
 | **One to three people, one product or game** | One project. A milestone per release ("Demo build", "Early access", "1.0"), with its to-dos under it. |
 | **A larger team, one product** | A project per area, like "Game client", "Backend" and "Art and audio", if each has its own people and pace. Otherwise keep one project and use milestones. |
-| **Several products or games** | A [client](/using-leantime/managing-clients/) per product (the field is called **Client / Product**), with its projects under it. The Program Plans plugin can group the projects of one product line. |
+| **Several products or games** | A [client](/using-leantime/managing-clients/) per product (the field is called **Client / Product**), with its projects under it. The [Programs](/plugins/programs/) plugin can group the projects of one product line. |
 
 ## How do I plan releases with milestones in Leantime?
 

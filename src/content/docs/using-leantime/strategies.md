@@ -26,7 +26,7 @@ Strategies come with the [Strategy Pro](/plugins/strategy-pro/) plugin. On Leant
 5. **Choose who can see it** under **Who can access this project?**: only the people you choose under **Team**, everyone assigned to the client, or everyone in your organization.
 6. **Click Save.** The **Strategy Overview** opens.
 
-Creating a strategy needs the Editor role or higher. Changing its settings needs Manager or higher.
+Creating a strategy needs the Editor role or higher. Changing its settings needs the Company Manager role or higher.
 
 A strategy has its own menu: **Strategy Overview**, **Goals & Outcomes**, **Docs**, **Logic Model**, **Planning Boards**, **Files**, **Report** (in beta) and, at the bottom, **Settings**.
 
@@ -69,10 +69,10 @@ A project can only link to the goals of the strategy it belongs to, directly or 
 ## How do I connect a project or program to my strategy?
 
 1. **Open the project** and click **Project Settings** at the bottom of the menu.
-2. **Under Part of Program or Strategy (or Part of Plan or Strategy), choose the strategy.**
+2. **Under Part of Plan or Strategy, choose the strategy.** ("Plan" here means a program.)
 3. **Click Save.**
 
-A program goes under a strategy the same way, in its **Program Settings** (or **Plan Settings**), and its projects then sit under both. The Strategy Overview shows the programs and projects directly under the strategy in **Programs & Projects** (or **Plans & Projects**), each with its progress.
+A program goes under a strategy the same way, in its **Plan Settings**, and its projects then sit under both. The Strategy Overview shows the programs and projects directly under the strategy in **Plans & Projects**, each with its progress.
 
 ## What are the Logic Model, Planning Boards and Report?
 
@@ -84,7 +84,7 @@ A program goes under a strategy the same way, in its **Program Settings** (or **
 
 - **Who can access this project?** in the strategy's settings decides who can see it.
 - **If everyone in your organization can see it,** only the people on the strategy's **Team** can change it. Everyone else can look but not edit.
-- **Settings** need the Manager role or higher, and so does deleting a strategy.
+- **Settings** need the Company Manager role or higher, and so does deleting a strategy.
 
 ## Related
 

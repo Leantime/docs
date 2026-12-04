@@ -18,7 +18,7 @@ Take a food network that wants to feed more families:
 | **[Program](/using-leantime/programs/)** | Community Pantries | One funded area of work, with its own dates and team |
 | **Project** | Open the Eastside pantry | The work itself: milestones, to-dos and docs |
 
-Strategies and programs come from the [Strategy Pro](/plugins/strategy-pro/) and [Programs](/plugins/programs/) plugins (Leantime Strategies and Program Plans on the marketplace) when you self-host, and are included in Leantime Cloud. A small team without them can start with one project per program and add the levels above later.
+Strategies and programs come from the [Strategy Pro](/plugins/strategy-pro/) and [Programs](/plugins/programs/) plugins when you self-host, and are included in Leantime Cloud. A small team without them can start with one project per program and add the levels above later.
 
 ![Leantime's Projects menu: a strategy, a program under it, and a project under the program](/_images/getting-started/leantime-strategy-program-project-structure.webp)
 
@@ -46,6 +46,6 @@ How to fill one out, step by step: [Logic Model](/blueprints/logic-model/). New 
 
 - **Keep grant reports simple:** for the quarter you pick, the Status Report shows the milestones finished, what's in progress and the project updates, and it prints to PDF. Its goals show where each one stands today, even for a past quarter. To show a funder how a goal moved, post a project update with the goal's number at each reporting date; the report for that period includes it.
 - **Write procedures once in Docs,** like volunteer onboarding or food-safety checks, and link them to the milestone they belong to (see [Docs](/using-leantime/docs/)).
-- **Small team, many hats?** Star the one or two projects you're on this week, and let the rest wait.
+- **Small team, many hats?** Mark the one or two projects you're on this week as favorites (the star), and let the rest wait.
 
 Back to [How should I organize my work in Leantime?](/getting-started/organize-your-work/)

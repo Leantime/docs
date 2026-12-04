@@ -39,11 +39,11 @@ Leantime checks the marketplace for plugin updates every day and tells administr
 
 ## Who can use it?
 
-Setting up fields needs the Admin or Owner role. Filling them in on a to-do needs the Editor role or higher in the project.
+Setting up fields needs the Administrator or Owner role. Filling them in on a to-do needs the Editor role or higher in the project.
 
 ## What if something goes wrong?
 
-- **There's no Custom Fields under Company:** check that the plugin is switched on under **Company → Leantime Apps → My Apps**, and that you're an Admin or Owner.
+- **There's no Custom Fields under Company:** check that the plugin is switched on under **Company → Leantime Apps → My Apps**, and that you're an Administrator or Owner.
 - **A field doesn't show on a to-do:** check its **Display Conditions**. A field with no conditions shows nowhere (see [How do I show a field only on some to-dos?](/using-leantime/custom-fields/#how-do-i-show-a-field-only-on-some-to-dos)).
 - **There's no Date field type:** not yet. Custom Fields has Text, Textarea, Select, Checkbox, Radio, Number and Boolean fields (see [Which field types can I use?](/using-leantime/custom-fields/#which-field-types-can-i-use)).
 - **The plugin switched itself off:** your Leantime has more users than the license allows, or the plugin kept causing errors. See [Plugin licenses, updates and problems](/installation/plugin-licenses/#what-happens-when-we-have-more-users-than-the-license-allows).

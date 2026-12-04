@@ -17,7 +17,7 @@ Docs are the written pages of a project: checklists, meeting notes, how-tos, dec
    ![A document in Leantime Docs, the wiki: the contents list with a nested page, the checklist, and Details on the right](/_images/using-leantime/leantime-docs-wiki-page.webp)
 
 3. **Give it a title** at the top. The button left of the title picks an icon for it.
-4. **Write.** Leantime saves as you type: **Saving…** and then **Saved** appear under the title.
+4. **Write.** Leantime saves as you type: **Saving…** and then **Saved** appear under the title. **⌘E** / **Ctrl+E** starts and stops editing (see [Keyboard shortcuts](/using-leantime/keyboard-shortcuts/#what-are-the-shortcuts-in-docs)).
 
 New documents start as **Drafts**. When it's ready for the team, set **Status** to **Published** under **Details**.
 
@@ -41,7 +41,7 @@ The toolbar above the text has the everyday formatting: bold, italic, lists, lin
 
 - **Put a page under another one.** Under **Details**, choose the page it belongs to in **Parent**. The **Contents** list on the left shows pages nested under their parent.
 - **Connect a doc to a milestone.** Choose it under **Milestone**. The doc then shows the [milestone](/using-leantime/roadmap-planning/)'s due date and progress under its text, so a launch checklist sits right next to how the launch is going.
-- **Add tags** under the title to label docs that belong together.
+- **Add [tags](/using-leantime/tags/)** under the title to label docs that belong together.
 - **Make more than one space.** A project starts with one space called **Default**. To add another, for example one per team or for "Processes" and "Meeting notes", click the space name next to **Docs** and choose **Create a new wiki**.
 
 ![The Docs space menu, with Create a new wiki outlined above the default space](/_images/using-leantime/leantime-docs-wiki-spaces.webp)
@@ -51,7 +51,7 @@ The toolbar above the text has the everyday formatting: bold, italic, lists, lin
 ![A doc's Details panel: Status set to Published (outlined), parent, milestone, author and last update](/_images/using-leantime/leantime-docs-wiki-details.webp)
 
 - **Published** docs are visible to everyone who can see the project.
-- **Drafts** only show in the **Contents** list for the person who wrote them, so the team doesn't come across unfinished pages. A draft isn't private, though: anyone who can see the project can still open it with its link. Don't put anything in a draft that the project team shouldn't read.
+- **Drafts** are only visible to the person who wrote them, until they set **Status** to **Published**. Nobody else can open a draft, not even an Administrator or Owner, even with its link. To ask a teammate for feedback, publish the doc first, then share the link.
 - Writing and changing docs needs the **Editor** role or higher in the project.
 
 For notes only you can see, use [Notes](/using-leantime/notes/) instead.
@@ -61,5 +61,5 @@ Each doc also keeps an **Activity** list under **Details** (who created it, rena
 ## What if something goes wrong?
 
 - **I don't see Docs in the left menu.** Docs may be switched off for this project on the **Modules** tab of **Project Settings** (see [How do I switch features on or off for a project?](/using-leantime/managing-projects/#how-do-i-switch-features-on-or-off-for-a-project)).
-- **A teammate can't find my doc.** Check that its **Status** is **Published**. Drafts don't appear in other people's **Contents** list.
+- **A teammate can't find or open my doc.** Check that its **Status** is **Published**. Only you can see your drafts, in the **Contents** list and by link.
 - **"Save failed" appears under the title.** Your last change didn't reach Leantime, often because the connection dropped. Copy anything you just wrote, reload the page and paste it back in.

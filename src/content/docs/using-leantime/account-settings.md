@@ -21,7 +21,7 @@ Click your profile picture (or your initials) at the top right, then **My Profil
 | **Security** | Your password and two-factor authentication |
 | **Settings** | Language, date format, time format and time zone |
 | **Notifications** | Which notifications you get, by email and on your phone (see [Notifications](/using-leantime/notifications/)) |
-| **Webhooks** | Sending your notifications to a web address of your own (see [Can I get notifications in Slack, Teams or another tool?](/using-leantime/notifications/#can-i-get-notifications-in-slack-teams-or-another-tool)) |
+| **Webhooks** | Sending your notifications to a web address of your own (see [Can I get notifications in Slack, Discord or another chat tool?](/using-leantime/notifications/#can-i-get-notifications-in-slack-discord-or-another-chat-tool)) |
 | **Theme** | Light or dark mode, the font and the colors |
 | **Background** | The color gradient or a picture behind your pages |
 | **Personal Access Tokens** | Tokens for your own scripts and tools (see [Use the Leantime API](/api/usage/#how-do-i-create-a-personal-access-token)) |
@@ -45,6 +45,8 @@ If your company signs you in with LDAP or single sign-on, your name, email and p
 3. Click **Save**.
 
 A password needs at least 8 characters, with an uppercase letter, a lowercase letter, a number and a special character.
+
+In Leantime 3.16 and later, changing your password also disconnects the apps you connected by signing in, like an AI assistant connected with OAuth, so connect them again afterwards (see [Which apps are connected?](/installation/leantime-mcp/#which-apps-are-connected)). Personal access tokens you created yourself keep working.
 
 Forgot your password? Click **Forgot password?** on the sign-in page, and Leantime emails you a link to set a new one.
 
@@ -97,7 +99,7 @@ Open the **Theme** tab, choose and click **Save**:
 
 To change what's behind your pages, open the **Background** tab. Choose the **Color gradient** of your color scheme, or upload a picture (JPG, PNG, GIF or WebP).
 
-Each person picks their own look; it doesn't change what anyone else sees.
+Each person picks their own look; it doesn't change what anyone else sees. For the choices that make Leantime easier to read, see [Accessibility](/using-leantime/accessibility/).
 
 ## What if something goes wrong?
 
@@ -110,6 +112,8 @@ Each person picks their own look; it doesn't change what anyone else sees.
 ## Related
 
 - [Notifications](/using-leantime/notifications/)
+- [Accessibility](/using-leantime/accessibility/)
+- [Keyboard shortcuts](/using-leantime/keyboard-shortcuts/)
 - [Use the Leantime API](/api/usage/)
 - [User Management](/using-leantime/user-management/)
 - [Leantime on your phone](/using-leantime/mobile-app/)

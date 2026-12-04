@@ -19,8 +19,8 @@ For a ready-made starting point, see the examples at the end.
 | **To-do** | One piece of work, with subtasks if it has steps | Always |
 | **Goal** | A number you want to reach, like orders a week or families reached | You want to know whether the work is paying off |
 | **Client** | Who the work is for: a customer, a product or a department | Your work is for different customers, or outsiders need to see their own projects |
-| **[Program](/using-leantime/programs/)** | A group of projects that serve the same area or focus (Program Plans plugin; the app may call it a "Plan") | Several projects belong together and you want to see them side by side |
-| **[Strategy](/using-leantime/strategies/)** | Your mission, vision and the goals above everything else (Leantime Strategies plugin) | You want every program and project to show the bigger why it serves |
+| **[Program](/using-leantime/programs/)** | A group of projects that serve the same area or focus (Programs plugin; some screens call it a "Plan") | Several projects belong together and you want to see them side by side |
+| **[Strategy](/using-leantime/strategies/)** | Your mission, vision and the goals above everything else (Strategy Pro plugin) | You want every program and project to show the bigger why it serves |
 
 Programs and Strategies come from the [Programs](/plugins/programs/) and [Strategy Pro](/plugins/strategy-pro/) plugins when you self-host, and are included in Leantime Cloud. Everything else is core.
 
@@ -48,7 +48,7 @@ Working towards a target, and seeing progress on it, keeps you going. When a big
 - **Give results a number.** A [goal](/using-leantime/goals/) like "100 online orders a week" moves as the work pays off, and you can link it to the milestones that are meant to move it.
 - **Let progress show.** Milestones, goals and the Project Hub all show progress bars, so finished work is visible, not just the work still left.
 
-With the Strategies and Program Plans plugins, the why goes one level higher: each project sits in a program, and each program serves a strategy. The Projects menu shows each project under its program and strategy, a program's dashboard shows its projects, and a strategy's overview shows the plans and projects that serve it. Even a small to-do connects to the mission it's part of.
+With the Strategy Pro and Programs plugins, the why goes one level higher: each project sits in a program, and each program serves a strategy. The Projects menu shows each project under its program and strategy, a program's dashboard shows its projects, and a strategy's overview shows the programs and projects that serve it. Even a small to-do connects to the mission it's part of.
 
 To put an existing project under a program or strategy, open its **Project Settings** and choose one under **Part of Plan or Strategy** (the app still says "Plan" there for programs).
 
@@ -88,7 +88,7 @@ Let the size of the team and the work decide:
 
 | Your situation | A good setup |
 |---|---|
-| **One or two people** | One project. Split the topics (marketing, sales, website) into milestones, so the to-do board can group by them. Simpler: one to-do status per topic, if you only need to see what's open in each. |
+| **One or two people** | One project. Split the topics (marketing, sales, website) into milestones, so the to-do board can group by them. Simpler: [tag](/using-leantime/tags/) each to-do with its topic, and filter by the tag. |
 | **A few people with their own areas** | A project per area, with its own team |
 | **Customers, or several teams** | A [client](/using-leantime/managing-clients/) per customer or department, and projects under each. Add programs when several projects serve the same focus. |
 | **Several programs with a shared mission** | A strategy above the programs, with goals that show whether the mission is moving |
@@ -114,7 +114,7 @@ These help everyone, and especially people with ADHD or anyone who gets overwhel
 
 - **Start with fewer projects.** You can always add more; merging later is harder.
 - **Switch off the features you don't use** on each project's **Modules** tab, so the menu stays short (see [Projects](/using-leantime/managing-projects/#how-do-i-switch-features-on-or-off-for-a-project)).
-- **Star the projects you're working on now.** They move to the top of the [Project Hub](/using-leantime/managing-projects/#whats-on-the-project-hub), so the rest doesn't compete for your attention.
+- **Mark the projects you're working on now as favorites** (the star). They move to the top of the [Project Hub](/using-leantime/managing-projects/#whats-on-the-project-hub), so the rest doesn't compete for your attention.
 - **Plan your day in My Work.** Drag to-dos onto the calendar to give them a time (see [My Work Dashboard](/using-leantime/my-work-dashboard/)).
 - **Decide when and how you'll start.** On Leantime Cloud, the [Daily Intentions](/plugins/daily-intentions/) plugin lets you pick a to-do, choose when you'll work on it (before lunch, or at the end of your work day) and write down the first step. These if-then plans, also called implementation intentions, are a research-backed way to follow through, and planning them the evening before works best.
 - **Make outcomes small enough to finish often.** A win every day or two keeps momentum better than one big one at the end.

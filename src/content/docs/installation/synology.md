@@ -16,12 +16,12 @@ glance:
   result: "Leantime running on your NAS, with all its data in `/volume1/docker/leantime` where you can back it up."
 ---
 
-Leantime runs well on a Synology NAS using Container Manager (DSM 7.2+) and the official [Docker image](https://hub.docker.com/r/leantime/leantime). This guide uses bind mounts, so all data lives in one shared folder you can back up with Hyper Backup.
+Leantime runs well on a Synology NAS using Container Manager (DSM 7.2+) and the official [Docker image](https://hub.docker.com/r/leantime/leantime). This guide uses bind mounts (folders on the NAS that the containers use directly), so all data lives in one shared folder you can back up with Hyper Backup.
 
 Two things trip up most Synology installs:
 
-1. **Slow first start.** On its very first start MySQL builds its data directory. On HDD arrays (SHR, SHR-2, RAID 5/6) this can take several minutes, even with an SSD cache (we measured about 3 minutes on a 4-disk SHR with NVMe cache). Without a grace period in the healthcheck, MySQL is marked unhealthy and Leantime never starts. The compose file below handles this.
-2. **Folder permissions.** The Leantime image runs as uid `1000`, while DSM users start at uid `1026`. Bind-mounted folders must be writable by the container's user or uploads, logos and plugin installs fail.
+1. **Slow first start.** On its very first start MySQL builds its data directory. On HDD arrays (SHR, SHR-2, RAID 5/6) this can take several minutes, even with an SSD cache (about 3 minutes on a 4-disk SHR with an NVMe cache). Without a grace period in the healthcheck, MySQL is marked unhealthy and Leantime never starts. The compose file below handles this.
+2. **Folder permissions.** The Leantime image runs as uid `1000` (the user number the Leantime container runs as), while DSM users start at uid `1026`. Bind-mounted folders must be writable by the container's user or uploads, logos and plugin installs fail.
 
 Your RAID level, BTRFS and whether you have an SSD cache don't matter much. Leantime's database is small and fits in memory once it's running. Plan for about 650 MB of RAM for the two containers.
 

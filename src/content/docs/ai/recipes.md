@@ -18,11 +18,16 @@ For shorter examples of what to ask, see [Use Leantime from your AI assistant](/
 
 | You want | Recipe | Works with |
 | --- | --- | --- |
-| A meeting's decisions to become assigned to-dos, and the team to see what was decided | [Turn meeting notes into to-dos](/ai/meeting-notes-to-todos/) | Any connected assistant |
+| What's on your mind, or a meeting's action items, to become assigned to-dos | [Turn your notes into to-dos](/ai/meeting-notes-to-todos/) | Any connected assistant |
+| Your whiteboard, notebook page or sticky notes to become to-dos, without typing them again | [Turn a photo of your whiteboard or notebook into to-dos](/ai/photo-to-todos/) | Any connected assistant that accepts photos |
 | A short report every morning: what got done, what's in progress, what's blocked, and the time logged | [Get a standup report every morning](/ai/standup-report/) | Any connected assistant; Claude for the morning schedule |
+| A weekly summary posted for the team, your manager or a client: done, blocked, coming up, milestones and decisions | [Get a weekly project summary](/ai/weekly-summary/) | Any connected assistant; Claude for the Friday schedule |
 | A coding agent to pick up to-dos you tag for it, and hand them back for review | [Hand to-dos to a coding agent](/ai/coding-agent/) | Claude Code, or another coding agent |
+| Several AI agents, each working through the to-dos tagged for it, in the order you set | [Give each AI agent its own to-do list](/ai/agent-todo-lists/) | Any connected assistant or agent |
 | Customer emails to become tasks with an owner, a priority and a due date | [Turn emails into tasks](/ai/emails-to-tasks/) | Claude with the Gmail connector |
-| A project ready for a teammate: the project, its team and their first tasks | [Set up a project for someone else](/ai/project-for-someone-else/) | Any connected assistant |
+| A project ready for a teammate: the project, its team and their first to-dos | [Set up a project for someone else](/ai/project-for-someone-else/) | Any connected assistant |
+| An invoice from the billable time your team logged, and the time marked as invoiced | [Turn timesheets into an invoice](/ai/invoice-from-timesheets/) | Any connected assistant; one that makes files for a PDF or spreadsheet |
+| Goals with a number to move, the milestones behind them, and a check-in every week | [Set goals and check in on them every week](/ai/goals-check-in/) | Any connected assistant; Claude for the weekly schedule |
 
 ## Connect your assistant
 
@@ -32,14 +37,14 @@ With **Claude, ChatGPT and Claude Code**, you connect by signing in: there's not
 
 ### Add Leantime as a connector in Claude
 
-> **To verify:** the steps in Claude follow Claude's help pages. The Leantime side (signing in, **Allow access**, **Connected apps**) has been tested.
+> These steps follow Claude's help pages, and Claude's menus can change. The Leantime side (signing in, **Allow access**, **Connected apps**) was tested.
 
-1. In Claude on the web, open **Customize → Connectors**, click **+** and choose **Add custom connector**.
-2. Name it "Leantime" and enter `https://your-leantime-url/mcp`.
-3. If Claude asks how to sign in, choose **Register automatically**. Leantime registers Claude by itself, and doesn't use a client ID or secret.
-4. Click **Connect**, sign in to Leantime, and click **Allow access**. Leantime warns that it hasn't verified the app; that's expected when you've just clicked Connect (see [Why does Leantime say it hasn't verified the app?](/installation/leantime-mcp/#why-does-leantime-say-it-hasnt-verified-the-app)).
+1. In Claude on the web, open **Customize → Connectors**, click **+ Add** and choose **Add custom connector**.
+2. Name it "Leantime", enter `https://your-leantime-url/mcp`, and click **Continue**.
+3. Choose **Sign in now**, and **Register automatically** for the OAuth client. Leantime doesn't support **Use Claude's published identity** yet, even though Claude recommends it. Claude may have chosen these already.
+4. Click **Add**, sign in to Leantime, and click **Allow access**. Leantime warns that it hasn't verified the app; that's expected when you've just added the connector (see [Why does Leantime say it hasn't verified the app?](/installation/leantime-mcp/#why-does-leantime-say-it-hasnt-verified-the-app)).
 
-On Claude Team and Enterprise, an owner adds the connector for the organization first; then each person connects their own Leantime account. On the Free plan you can add one custom connector.
+On Claude Team and Enterprise, an owner adds the connector for the organization first, under **Organization settings → Connectors**; then each person connects their own Leantime account under **Customize → Connectors**. On the Free plan you can add one custom connector.
 
 A connector you add in Claude works in Claude on the web, in Claude Desktop and in the phone apps, and in scheduled tasks. If you sign in to Claude Code with the same Claude account, it works there too.
 

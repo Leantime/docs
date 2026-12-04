@@ -28,7 +28,7 @@ Yes. Programs is already on in every Leantime Cloud workspace. To start, see [Ho
 ## How do I install it on my own server?
 
 - **Leantime version:** 3.13 or later. To check yours, click the **?** (help) icon at the top right; the version is under **System**.
-- **Get a license:** on the Leantime Marketplace it's called [Program Plans](https://marketplace.leantime.io/product/leantime-program-plans/). The license is sized by the number of users in your Leantime (see [What counts as a user?](/installation/plugin-licenses/#what-counts-as-a-user-for-a-plugin-license)).
+- **Get a license** from the [Leantime Marketplace](https://marketplace.leantime.io/product/leantime-program-plans/). The license is sized by the number of users in your Leantime (see [What counts as a user?](/installation/plugin-licenses/#what-counts-as-a-user-for-a-plugin-license)).
 - **Install it** from **Company → Leantime Apps** with the license key (see [Installing from the Marketplace](/installation/plugin-installation/#installing-from-the-marketplace)), or upload it by hand (see [Manual plugin installation](/installation/plugin-installation/#manual-plugin-installation)). Leantime creates the plugin's tables when you install it.
 - **Nothing else to set up:** Programs has no settings in `.env` and no scheduled jobs.
 - **For Resources,** give people their **Weekly hours** under **Company → User Management** (see [How do I set how many hours someone works?](/using-leantime/user-management/#how-do-i-set-how-many-hours-someone-works)). Without them, planners type each person's hours on the Resources page.
@@ -42,7 +42,7 @@ Leantime checks the marketplace for plugin updates every day and tells administr
 
 ## Who can use it?
 
-Creating a program needs the Editor role or higher; **Program Settings** (or **Plan Settings**) need Manager or higher. Who can see a program is set in its settings, like a project.
+Creating a program needs the Editor role or higher; its **Plan Settings** need the Company Manager role or higher. Who can see a program is set in its settings, like a project.
 
 ## What if something goes wrong?
 

@@ -19,6 +19,8 @@ glance:
 
 A coding agent like Claude Code can work through to-dos in Leantime. You tag the to-dos you want it to do with `agent`. The agent finds them, comments with its plan, does the work, comments with the result and a link to the pull request, and moves the to-do to **Waiting for Approval** for you to review. The to-do stays assigned to the person who's responsible for it, and the tags show where each one is.
 
+Running several agents, or one that isn't a coding agent, like Claude or ChatGPT in the chat or on a schedule? See [Give each AI agent its own to-do list](/ai/agent-todo-lists/).
+
 ## How the hand-off works
 
 Tags work like labels in an inbox: anyone on the project can add one, everyone sees them, and they don't change who the to-do belongs to.
@@ -50,7 +52,9 @@ Put the rules where the agent reads them every time. For Claude Code, that's the
 
 You pick up work from the Leantime project "Website Redesign".
 
-1. Find the open to-dos tagged "agent". Work on one at a time, oldest first.
+1. Find the open to-dos whose tags include exactly "agent" (not
+   "agent-done" or "agent-question"). Check each to-do's tags before
+   you start. Work on one at a time, oldest first.
 2. Read the to-do's description and all its comments before you start.
 3. Set it to "In Progress", and add a comment with your plan.
 4. Do the work on a new branch, and open a pull request.
@@ -68,6 +72,7 @@ paragraphs and lists.
 
 Why some of these rules matter:
 
+- **"Exactly agent."** Leantime's search also matches parts of words, so a search for `agent` finds to-dos tagged `agent-done` or `agent-question` too, and any to-do that mentions an agent. Checking the tags keeps the agent from picking up finished or blocked work again.
 - **"Start every comment with Claude:"** The agent signs in as you, so its comments show your name. The prefix tells the team which comments the agent wrote.
 - **"Keep the to-do's other tags."** When the agent changes tags, it sends the whole list. Without this rule, it can drop tags like `accessibility` that someone else added.
 - **"Write comments in HTML."** Line breaks in plain text can run together into one paragraph in Leantime.

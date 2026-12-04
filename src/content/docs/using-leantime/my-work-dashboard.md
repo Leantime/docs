@@ -13,7 +13,7 @@ My Work is your personal start page: your to-dos from every project, your calend
 
 ## What do the numbers at the top mean?
 
-- **Time boxed tasks completed:** of the to-dos you planned on your calendar for today, how many are done.
+- **Time boxed tasks completed:** of today's to-dos with a set time (a **Work Start** or **Work End** time), how many are done. To-dos planned for today without a time don't count (see [What do planned and time-boxed mean?](/using-leantime/task-management/#what-do-planned-and-time-boxed-mean)).
 - **Tasks completed (last 7 days):** to-dos you finished this week.
 - **Total tasks left:** your open to-dos across all projects.
 - **Goals you are contributing to:** goals that your to-dos help reach.
@@ -33,7 +33,7 @@ My ToDos lists the to-dos assigned to you, from every project.
 
 ## How do I plan my day with the Calendar widget?
 
-Drag a to-do from My ToDos onto a time in the Calendar widget. This blocks time for it (time boxing), and it counts toward **Time boxed tasks completed**. Switch between **Month**, **Week**, **Day** and **List** with the calendar button at the top of the widget.
+Drag a to-do from My ToDos onto a time in the Calendar widget. This blocks time for it ([time boxing](/knowledge-base/timeboxing/)), and it counts toward **Time boxed tasks completed**. Switch between **Month**, **Week**, **Day** and **List** with the calendar button at the top of the widget.
 
 For more on calendars, see [Calendars](/using-leantime/calendars/).
 
@@ -93,7 +93,7 @@ Yesterday's card says "I worked on", so you can look back at what you planned.
 
 - **Make the first step small and concrete.** "Open the budget sheet and fill in March" is easier to start than "work on the budget".
 - **Tie it to something that happens anyway.** Lunch or the start of your work day is a cue you won't miss. The plan becomes: when that moment comes, I start.
-- **Plan the evening before.** Deciding the night before means the morning starts with a decision already made. In one sleep study, people who wrote down their tasks for the next few days fell asleep faster than people who wrote about what they'd already done.
+- **Plan the evening before.** Deciding the night before means the morning starts with a decision already made.
 - **Think about what could get in the way.** If mornings get taken over by email, plan for after lunch instead, or plan what you'll do when the interruption comes.
 - **One or two a day is enough.** Intentions help most for the to-dos you keep putting off.
 

@@ -11,7 +11,7 @@ Leantime tells you when something changes in your projects: a new comment, a to-
 
 ## Where do I see my notifications?
 
-Click the bell at the top right. **Notifications** lists recent changes in your projects. **Mentions** lists the times someone wrote your name with @, like `@Ada`.
+Click the bell at the top right. **Notifications** lists recent changes in your projects. **Mentions** lists the times someone wrote your name with @, like `@Ada` (see [How do I @mention someone?](/using-leantime/comments/#how-do-i-mention-someone)).
 
 ![Leantime's notifications panel under the bell, with the Notifications and Mentions tabs and a comment from a teammate](/_images/using-leantime/leantime-notifications-panel.webp)
 
@@ -36,6 +36,19 @@ Click a notification to open what it's about.
 
 @Mentions always reach you, whatever you switch off, and so do changes to to-dos you're a collaborator on.
 
+From Leantime 3.17, you also get a morning summary of what's coming up, with these same email and phone switches. Its settings are at the bottom of this tab (see [Reminders and the morning summary](/using-leantime/reminders/)).
+
+## What do notification emails look like?
+
+Leantime sends one email, **Updates on your work**, with what changed since your last email. Changes are grouped by to-do, with times in your own time zone. **New** lists what you haven't seen yet, and **Already seen** lists what you've already read in Leantime, so the email is complete. **Open in Leantime** takes you there.
+
+Since Leantime 3.16, you also hear:
+
+- **When someone adds you to a project:** "You were added to" the project, in the bell, by email and on your phone.
+- **About @mentions on boards, goals and ideas,** on your phone too, like mentions on to-dos.
+
+On your phone, each change arrives as one notification: assigning a to-do to you and changing it at the same time doesn't push twice. The bell and the update emails can still list them separately.
+
 ## How do I get fewer notifications from a busy project?
 
 Change the project's level under **Per-Project Notifications**:
@@ -44,10 +57,12 @@ Change the project's level under **Per-Project Notifications**:
 - **My Work Only:** only changes to things you're assigned to, created or are directly involved in.
 - **Muted:** nothing from this project, except @mentions and to-dos you're a collaborator on.
 
-## Can I get notifications in Slack, Teams or another tool?
+## Can I get notifications in Slack, Discord or another chat tool?
 
-- **For a whole project:** a Manager can connect the project to Slack, Mattermost, Zulip, Telegram or Discord on the **Integrations** tab of its settings. Leantime then posts the project's updates to a channel. See [Project Integrations](/using-leantime/integrations/).
+- **For a whole project:** a Company Manager can connect the project to Slack, Mattermost, Zulip, Telegram or Discord on the **Integrations** tab of its settings. Leantime then posts the project's updates to a channel. See [Project Integrations](/using-leantime/integrations/).
 - **For just you:** the **Webhooks** tab in **My Profile** sends your notifications to a web address of your own, as JSON. It follows your notification settings, even with email switched off.
+
+Leantime has no Microsoft Teams connection.
 
 ## How do administrators set the defaults?
 

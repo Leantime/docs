@@ -10,7 +10,7 @@ For managed service providers (MSPs), agencies, consultancies and development fi
 
 ## How should an agency or MSP set up Leantime?
 
-| | What to create |
+| For | What to create |
 |---|---|
 | **Each customer** | A [client](/using-leantime/managing-clients/), with a project per piece of work: "Website rebuild", "Managed IT, 2027", "Security audit" |
 | **Your own business** | Projects for your internal work, for example "Sales and marketing" and "Internal tools", with no client or with a client named after your company |
@@ -38,7 +38,7 @@ Never set a customer project, or your internal projects, to **Everyone in this o
 
 - **Track time per project** if you bill by the hour (see [Time tracking](/using-leantime/timesheets/)).
 - **Copy a project** for work you repeat, like onboarding a new customer (see [How do I copy or duplicate a project in Leantime?](/using-leantime/managing-projects/#how-do-i-copy-or-duplicate-a-project-in-leantime)).
-- **Star the projects you're busy with this week** so they sit at the top of your Project Hub. To see only one customer's projects, choose the customer under **All Clients**.
+- **Mark the projects you're busy with this week as favorites** (the star), so they sit at the top of your Project Hub. To see only one customer's projects, choose the customer under **All Clients**.
 - **Several projects for one big customer?** A [program](/using-leantime/programs/) groups them, so you can see the whole account in one place.
 
 Back to [How should I organize my work in Leantime?](/getting-started/organize-your-work/)

@@ -52,9 +52,7 @@ If a plugin isn't compatible with the new version, Leantime shows it as **Not co
 Never empty the database of a Leantime that's already in use. An existing install that suddenly redirects to `/install` usually has wrong database settings in `.env`; fix those instead, and back up before you change anything.
 :::
 
-:::note
-A log line like `Table 'leantime.zp_user' doesn't exist` before you've run the installer is expected. It means Leantime hasn't been installed yet.
-:::
+**Note:** A log line like `Table 'leantime.zp_user' doesn't exist` before you've run the installer is expected. It means Leantime hasn't been installed yet.
 
 ## 500 Internal Server Error right after installing
 
@@ -70,7 +68,7 @@ You downloaded the source code instead of the release package. Use the release p
 
 ## Leantime looks unstyled after installing
 
-If the pages show plain text without colours or layout, the stylesheets didn't load.
+If the pages show plain text without colors or layout, the stylesheets didn't load.
 
 - **You installed from source:** the stylesheets have to be built first. See [Local development setup](/installation/development/), or use the release package instead.
 - **You run Leantime in a subfolder or behind HTTPS:** set `LEAN_APP_URL` to the full address. A `https://` site with `LEAN_APP_URL` on `http://` (or empty) makes the browser block the stylesheets as mixed content. See [Run Leantime in a subfolder](/installation/subfolder/).

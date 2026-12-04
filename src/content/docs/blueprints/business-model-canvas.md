@@ -40,7 +40,9 @@ Each card has **Assumptions**, **Data** and a **Conclusion**, and a status: **Dr
 
 ## What's the Detailed Business Model?
 
-**Detailed Business Model** is a longer version in the same list of templates, with 15 boxes. It splits customers into segments, jobs-to-be-done, relationships and delivery; activities into competitive advantage, cost advantage and outsourced; and resources into perishable, capital, labor and skills. It comes from the book *Design Thinking for Strategy*. Use it when the nine boxes are too broad for your discussion.
+**Detailed Business Model** is a longer version with 15 boxes. It isn't in the **Templates** list in Leantime 3.17. If your project already has one, it shows under **Jump right back in** and works like any other board.
+
+It splits customers into segments, jobs-to-be-done, relationships and delivery; activities into competitive advantage, cost advantage and outsourced; and resources into perishable, capital, labor and skills. It comes from the book *Design Thinking for Strategy*. Use it when the nine boxes are too broad for your discussion.
 
 ## Sources and further reading
 

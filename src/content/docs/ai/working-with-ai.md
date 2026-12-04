@@ -43,7 +43,7 @@ The assistant doesn't need real secrets to help; placeholders work just as well.
 
 ## How do I know the answer is right?
 
-- **Check setting names against the docs.** Leantime settings start with `LEAN_` and are listed in the [configuration reference](/installation/configuration/). If the assistant suggests a name you can't find there, ask where it comes from.
+- **Check setting names against the docs.** Leantime's own settings start with `LEAN_` and are listed in the [configuration reference](/installation/configuration/). Some plugins add settings that don't, like `GOOGLE_CLIENT_ID` and `AUTH_CREATE_USER` for [Advanced Authentication](/plugins/advanced-authentication/); those are on the plugin's page. If the assistant suggests a name you can't find in either place, ask where it comes from.
 - **Ask how to test each step,** and test before you move on.
 - **Change one thing at a time,** so you know which change fixed or broke something.
 - **Back up before upgrades or database commands.** See [Backup and restore](/installation/backup-restore/).

@@ -21,7 +21,7 @@ Found a security issue? Don't report it in public. Follow the [security policy](
 
 1. **Set up Leantime for development** (see [Development setup](/installation/development/)).
 2. **Fork the repository** and create a branch from `master`: `feature/your-feature`, `fix/what-you-fixed` or `docs/what-you-documented`.
-3. **Make your change,** with tests for anything new. Leantime follows the [PSR-12](https://www.php-fig.org/psr/psr-12/) coding style.
+3. **Make your change,** with tests for anything new. Code style is checked with Laravel Pint; `make fix-code-style` fixes most issues.
 4. **Check it** before you open the pull request:
 
 ```bash
