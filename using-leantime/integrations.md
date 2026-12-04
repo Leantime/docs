@@ -109,4 +109,4 @@ To protect your network, Leantime doesn't send messages to private addresses, li
 LEAN_OUTBOUND_ALLOWED_HOSTS = 'mattermost.lan,192.168.1.0/24'
 ```
 
-Everything not on the list stays blocked. When Leantime blocks an address, its log shows "SSRF guard: blocked private/reserved IP". When a chat tool refuses a message, the log shows "Messenger notification was not delivered", with the tool's name and the error code.
+Public addresses always work. The list only adds the private addresses you name; other private addresses stay blocked. When Leantime blocks an address, its log shows "SSRF guard: blocked private/reserved IP". When a chat tool refuses a message, the log shows "Messenger notification was not delivered", with the tool's name and the error code.
