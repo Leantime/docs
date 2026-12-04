@@ -26,12 +26,14 @@ docker run -d \
   leantime/leantime:latest
 ```
 
-The `www-data` user must have write access to the Plugins folder:
+The `www-data` user must have write access to the Plugins folder. The Leantime container runs as `www-data`, not as root, so it can't change who owns the files itself. If the folder belongs to another user, for example a volume made by an older image, fix it once as root:
 
 ```bash
-docker exec -it <container_name> chown -R www-data:www-data /var/www/html/app/Plugins
-docker exec -it <container_name> chmod -R 755 /var/www/html/app/Plugins
+docker exec -u root <container_name> chown -R www-data:root /var/www/html/app/Plugins
+docker exec -u root <container_name> chmod -R g=u /var/www/html/app/Plugins
 ```
+
+The first line makes the container's `www-data` user the owner. The second gives the root group the same rights, as the folders in the image have. With Docker Compose, use `docker compose exec -u root leantime` instead of `docker exec -u root <container_name>`. For volumes that hold other folders, see [Docker troubleshooting](installation/docker-troubleshooting.md#the-container-is-unhealthy-or-nginx-keeps-restarting).
 
 ### Package/Traditional Installations
 
@@ -120,9 +122,11 @@ chmod -R 755 PluginName
 # Copy plugin to container
 docker cp /path/to/PluginName <container_name>:/var/www/html/app/Plugins/
 
-# Fix permissions
-docker exec -it <container_name> chown -R www-data:www-data /var/www/html/app/Plugins/PluginName
+# Give the files to the container's www-data user (run as root)
+docker exec -u root <container_name> chown -R www-data:root /var/www/html/app/Plugins/PluginName
 ```
+
+`docker cp` creates the files as root, and Leantime runs as `www-data`. Without the second command, Leantime can't update or remove the plugin.
 
 **cPanel File Manager:**
 
@@ -306,18 +310,19 @@ volumes:
 
 Restart with:
 ```bash
-docker-compose down
-docker-compose up -d
+docker compose down
+docker compose up -d
 ```
 
-**Permission issues:**
+**Permission issues:** the container runs as `www-data`, so fix the owner as root:
 ```bash
-docker exec -it <container_name> chown -R www-data:www-data /var/www/html/app/Plugins
+docker exec -u root <container_name> chown -R www-data:root /var/www/html/app/Plugins
+docker exec -u root <container_name> chmod -R g=u /var/www/html/app/Plugins
 ```
 
 ### Plugin Disappears After Container Restart
 
-This indicates the Plugins folder is not properly mounted as a volume. Without a volume mount, container data is ephemeral.
+This indicates the Plugins folder is not properly mounted as a volume. Without a volume, everything in the container is lost when the container is recreated.
 
 1. Stop the container
 2. Update `docker-compose.yml` to mount the Plugins volume
@@ -352,16 +357,12 @@ UPDATE zp_plugins SET enabled = 0 WHERE foldername = 'PluginName';
 
 ### Database Schema Mismatch After Upgrade
 
-If you upgraded from Leantime 2.x to 3.x and have plugin issues:
+If plugins fail after you upgraded Leantime, the database update probably didn't finish. Back up your database, then:
 
-1. The `zp_plugins` table may have additional columns in 3.x
-2. Run database migrations: navigate to `yourdomain.com/update`
-3. Or manually add missing columns:
+1. Open Leantime in your browser. If it shows **Update Database**, click **Update Now!**
+2. Or run the update from the server: `php ./bin/leantime db:migrate` (in Docker: `docker compose exec leantime php bin/leantime db:migrate`)
 
-```sql
-ALTER TABLE zp_plugins ADD COLUMN license TEXT;
-ALTER TABLE zp_plugins ADD COLUMN format VARCHAR(45);
-```
+Don't add columns to the database by hand. The update adds them, and changes made by hand can make it fail.
 
 ### Sign-in provider or SAML problems
 

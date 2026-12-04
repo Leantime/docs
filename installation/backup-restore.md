@@ -89,26 +89,38 @@ cp .env ./env_backup
 
 ## Automated Backup Script
 
-Save as `backup_leantime.sh`:
+This script backs up a package installation with MySQL or MariaDB. Save it as `backup_leantime.sh`, and change `LEANTIME_DIR` to your Leantime folder:
 
 ```bash
 #!/bin/bash
+LEANTIME_DIR="/var/www/leantime"
 BACKUP_DIR="/backups/leantime"
 DATE=$(date +%Y%m%d)
 
+# Work in the Leantime folder, so the file paths below are found
+cd "$LEANTIME_DIR" || exit 1
 mkdir -p "$BACKUP_DIR/$DATE"
 
-# Database
-mysqldump --no-tablespaces -u leantime -p'password' leantime | gzip > "$BACKUP_DIR/$DATE/db.sql.gz"
+# Database (the user name and password come from ~/.my.cnf)
+mysqldump --no-tablespaces leantime | gzip > "$BACKUP_DIR/$DATE/db.sql.gz"
 
 # Files
-tar -czvf "$BACKUP_DIR/$DATE/files.tar.gz" config/.env userfiles/ public/userfiles/ app/Plugins/
+tar -czf "$BACKUP_DIR/$DATE/files.tar.gz" config/.env userfiles/ public/userfiles/ app/Plugins/
 
-# Cleanup old backups (30 days)
-find "$BACKUP_DIR" -type d -mtime +30 -exec rm -rf {} +
+# Delete backups older than 30 days
+find "$BACKUP_DIR" -mindepth 1 -maxdepth 1 -type d -mtime +30 -exec rm -rf {} +
 ```
 
-Add to cron for daily backups:
+Keep the database password out of the script. Put it in a `.my.cnf` file in the home folder of the user who runs the script, and make that file readable only by them (`chmod 600 ~/.my.cnf`):
+
+```ini
+[mysqldump]
+user=leantime
+password=your-database-password
+```
+
+Make the script executable (`chmod +x backup_leantime.sh`) and add it to that user's crontab (`crontab -e`) to back up every night at 2:00:
+
 ```bash
 0 2 * * * /path/to/backup_leantime.sh
 ```
@@ -126,6 +138,9 @@ mysql -u leantime -p leantime < backup.sql
 
 # From compressed
 gunzip < backup.sql.gz | mysql -u leantime -p leantime
+
+# PostgreSQL (into an empty database)
+psql -U leantime leantime < backup.sql
 ```
 
 ### Restore Files

@@ -107,8 +107,9 @@ These commands assume the official `docker-compose.yml`, where the database serv
    ```
 
 3. **Put the copied folders and `config/.env` back** in the same places. Update the database settings in `.env` if they changed.
-4. **Make the folders writable** by the web server user (often `www-data`): `storage/`, `userfiles/`, `public/userfiles/` and `app/Plugins/`.
-5. **Point your domain at the new server**, and update `LEAN_APP_URL` if the address changes.
+4. **Make the folders writable** by the web server user (often `www-data`): `storage/`, `bootstrap/cache/`, `userfiles/`, `public/userfiles/` and `app/Plugins/`.
+5. **Move the cron job.** Add it to the new server, as in [How do I run the scheduled jobs?](installation/scheduled-jobs-and-redis.md#how-do-i-run-the-scheduled-jobs), and remove it from the old server's crontab, so only one server runs Leantime's jobs. Without the cron job, notification emails on the new server wait until someone opens Leantime.
+6. **Point your domain at the new server**, and update `LEAN_APP_URL` if the address changes.
 
 > **Tip:** Moving from a package install to Docker works the same way: import `leantime.sql` into the Docker database, and copy the file folders into the `userfiles`, `public_userfiles` and `plugins` volumes.
 

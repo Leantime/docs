@@ -1,6 +1,6 @@
 # Run Leantime behind a reverse proxy
 
-A reverse proxy is the web server people actually reach: it holds your domain's HTTPS certificate and passes each request on to Leantime. This page has what Leantime needs from the proxy, the settings that go with it, and ready-to-use configurations for nginx, Apache, Caddy, Traefik and Cloudflare. Each configuration was tested in front of Leantime 3.15.3 in Docker (with test certificates in place of Let's Encrypt ones): signing in, links and stylesheets on `https://`, the `Authorization` header and a large upload.
+A reverse proxy is the web server people actually reach: it holds your domain's HTTPS certificate and passes each request on to Leantime. This page has what Leantime needs from the proxy, the settings that go with it, and ready-to-use configurations for nginx, Apache, Caddy, Traefik and Cloudflare. Each configuration was checked with Leantime 3.15.3.
 
 ## What does Leantime need from the proxy?
 

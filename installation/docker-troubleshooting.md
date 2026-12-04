@@ -110,7 +110,7 @@ Don't mount all of `/var/www/html/storage`: that hides folders the image needs f
 The image accepts uploads up to 100 MB.
 
 - **Files under 100 MB fail** (often with `413 Request Entity Too Large`): your reverse proxy has a lower limit. Raise it, for example `client_max_body_size 100M;` on Nginx.
-- **Files over 100 MB:** the image's own limits apply too (`client_max_body_size` in its Nginx and `upload_max_filesize` / `post_max_size` in PHP). Raising them means mounting your own configuration files over the image's, so consider [S3 file storage](installation/configuration.md?id=s3-file-storage) or sharing large files by link instead.
+- **Files over 100 MB:** the image's own limits apply too (`client_max_body_size` in its Nginx and `upload_max_filesize` / `post_max_size` in PHP). Raising them means mounting your own configuration files over the image's, so consider [S3 file storage](installation/configuration.md#s3-file-storage) or sharing large files by link instead.
 
 ## Leantime is slow
 

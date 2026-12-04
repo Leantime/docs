@@ -137,14 +137,26 @@ Without the same `LEAN_SESSION_PASSWORD`, a restored server builds different cal
 
 ## What does Leantime send to the internet?
 
-Nothing that's needed to run it. If your server has to stay offline or private, turn these off:
+Nothing that's needed to run it. This is what Leantime itself sends out. Plugins can add their own connections, for example to sync calendars.
+
+- **The daily usage summary** goes to `telemetry.leantime.io`: counts and version information, no names or content. See [Telemetry](installation/configuration.md#telemetry) for what's in it.
+- **Leantime news:** Leantime loads its news from `leantime.io` to show it in the app.
+- **Marketplace plugins** talk to `marketplace.leantime.io`:
+  - When you install or update a plugin, Leantime sends the license key, your installation's ID (the same random ID the usage summary uses), your Leantime version, your number of active users (see [What counts as a user?](installation/plugin-licenses.md#what-counts-as-a-user-for-a-plugin-license)), and the PHP, OpenSSL and operating system versions of your server. After the install it reports whether it worked, with the error message if it didn't.
+  - Once a day, and when you enable a plugin, Leantime checks its license. When you disable a plugin, Leantime tells the marketplace. Both send the license key, your installation's ID, your Leantime version, your number of active users and a fingerprint of the plugin file.
+  - Once a day, and when you click **Check for updates**, Leantime asks for newer versions. It sends the names of your marketplace plugins and your Leantime version.
+  - When you open **Leantime Apps**, the list of plugins loads from the marketplace.
+- **Phone notifications**, only if you turn them on: notifications for the mobile app go through Leantime's relay at `accounts.leantime.io` (see [Set up the mobile app](installation/mobile-app-setup.md#how-do-i-turn-on-phone-notifications)).
+- **Updating from the command line:** `php bin/leantime system:update` downloads the new release from GitHub.
+
+If your server has to stay offline or private, turn these off:
 
 ```ini
-LEAN_ALLOW_TELEMETRY = false     # the daily anonymous usage summary (see Configuration)
+LEAN_ALLOW_TELEMETRY = false     # the daily usage summary
 LEAN_NEWS_ENABLED = false        # Leantime news in the app
 ```
 
-Plugins from the marketplace also check for updates and their licenses there.
+Marketplace plugins can't be installed, updated or kept licensed without the marketplace.
 
 ## Found a security issue?
 

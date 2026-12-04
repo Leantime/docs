@@ -141,7 +141,7 @@ php ./bin/leantime email:testemail --address="test@example.com"
 
 ### Method 2: Invite a Test User
 
-1. Go to **Settings > Users**
+1. Go to **Company → User Management**
 2. Click **Invite User**
 3. Enter an email address you can access
 4. Check if the invitation email arrives
@@ -225,13 +225,13 @@ sudo systemctl restart php8.2-fpm
 
 #### Verify Environment Variables Are Loaded
 
-```bash
-# Docker
-docker exec -it leantime printenv | grep LEAN_EMAIL
+In Docker, list the email settings the container started with:
 
-# Package install (from Leantime directory)
-php -r "echo getenv('LEAN_EMAIL_USE_SMTP');"
+```bash
+docker exec -it leantime printenv | grep LEAN_EMAIL
 ```
+
+On a package install, Leantime reads `config/.env` itself, so the shell doesn't show these settings. Run the test email instead (see [Method 1: CLI Test Email](installation/email-configuration.md#method-1-cli-test-email)). It prints the whole conversation with your mail server, including the server name, port and any error.
 
 ## Shared Hosting Notes
 
