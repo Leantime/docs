@@ -95,7 +95,7 @@ This service has no page of its own yet.
 
 | Available Services | Description |
 |---    |---          |
-| [Files](api/classes/Leantime/Domain/Files/Services/Files.md) | Files on to-dos, projects and other items: list, upload and delete them. You can't download a file's contents through the API.|
+| [Files](api/classes/Leantime/Domain/Files/Services/Files.md) | Files on to-dos, projects and other items: list them and delete them. You can't upload or download a file's contents through a JSON-RPC call: uploading expects a file that was already sent to the server through a form.|
 
 ## `leantime.rpc.Goalcanvas`
 
