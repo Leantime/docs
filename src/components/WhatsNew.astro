@@ -15,7 +15,9 @@
  * (/whats-new/?from=3.9.2#security-and-privacy).
  *
  * Each release: add its items, steps and plugin rows to whats-new.json, its date under "released",
- * and bump "latest". The RSS feed (src/pages/whats-new/rss.xml.ts) is built from the same data.
+ * and bump "latest". A plugin release adds a row to "plugins" (with its "released" date), and a
+ * mobile app release or update an entry to "mobile". The RSS feed (src/pages/whats-new/rss.xml.ts)
+ * is built from the same data.
  */
 import data from '../data/whats-new.json';
 import Card from './WhatsNewCard.astro';
@@ -23,7 +25,8 @@ import Card from './WhatsNewCard.astro';
 type Requested = { issues: number[]; since: string; votes: number };
 type Item = { since: string; theme: string; title: string; text: string; link?: string; plugin?: string; requested?: Requested; highlight?: boolean };
 type Step = { since: string; text: string; kind?: 'database' | 'security'; plugins?: string };
-type Plugin = { name: string; version: string; needs: string | null; text: string; link?: string };
+type Plugin = { name: string; version: string; released?: string; needs: string | null; text: string; link?: string };
+type MobileEntry = { version: string; update?: number; released: string; requires?: string; items: { title: string; text: string; link?: string }[] };
 
 function cmp(a: string, b: string) {
 	const x = a.split('.').map(Number);
@@ -36,7 +39,11 @@ const items = (data.items as Item[]).slice().sort((a, b) => cmp(b.since, a.since
 const highlights = items.filter((i) => i.highlight);
 const asked = items.filter((i) => i.requested);
 const steps = [...(data.steps as Step[])].sort((a, b) => cmp(a.since, b.since));
-const plugins = data.plugins as Plugin[];
+// "plugins" keeps every plugin release (the RSS feed lists them all); the page shows each plugin's newest.
+const plugins = [...new Map((data.plugins as Plugin[]).slice().sort((a, b) => cmp(a.version, b.version)).map((p) => [p.name, p])).values()].sort((a, b) => a.name.localeCompare(b.name));
+const mobile = ((data as { mobile?: MobileEntry[] }).mobile ?? []).slice().sort((a, b) => b.released.localeCompare(a.released) || (b.update ?? 0) - (a.update ?? 0));
+// As the app's own What's new sheet names it: "Version 1.1.0 update 4".
+const appVersion = (m: MobileEntry) => `App ${m.version}${m.update ? ` update ${m.update}` : ''}`;
 const slug = (s: string) => s.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 const themes = data.themes
 	.map((t) => ({ ...t, slug: slug(t.title), list: items.filter((i) => i.theme === t.id) }))
@@ -88,7 +95,7 @@ const fmt = (s: string) => esc(s).replace(/`([^`]+)`/g, '<code>$1</code>');
 		</details>
 	))}
 
-	<details class="lt-wn-acc lt-wn-plugins-box">
+	<details class="lt-wn-acc lt-wn-plugins-box" id="plugin-updates">
 		<summary>
 			<span class="lt-wn-acc-title">Plugin updates</span>
 			<span class="lt-wn-meta-text">The latest version of each plugin</span>
@@ -108,6 +115,31 @@ const fmt = (s: string) => esc(s).replace(/`([^`]+)`/g, '<code>$1</code>');
 			</ul>
 		</div>
 	</details>
+
+	{mobile.length > 0 && (
+		<details class="lt-wn-acc lt-wn-plugins-box" id="mobile-app-updates">
+			<summary>
+				<span class="lt-wn-acc-title">Mobile app updates</span>
+				<span class="lt-wn-meta-text">The Leantime app for iPhone and Android</span>
+			</summary>
+			<div class="lt-wn-acc-body">
+				<p class="lt-wn-meta-text">The app has its own versions. Some updates arrive by themselves the next time you open the app; new versions come from the App Store or Google Play (see <a href="/using-leantime/mobile-app/">Leantime on your phone</a>).</p>
+				<ul class="lt-wn-list">
+					{mobile.flatMap((m) =>
+						m.items.map((i) => (
+							<li class="lt-wn-item">
+								<strong class="lt-wn-name">{i.link ? <a href={i.link}>{i.title}</a> : i.title}</strong>: <span set:html={fmt(i.text)} />
+								<span class="lt-wn-labels">
+									<span class="lt-wn-label" data-tone="mobile">{appVersion(m)}</span>
+									{m.requires && <span class="lt-wn-label">Needs Leantime {m.requires}</span>}
+								</span>
+							</li>
+						)),
+					)}
+				</ul>
+			</div>
+		</details>
+	)}
 
 	<p class="lt-wn-meta-text lt-wn-more">Every detail is in the <a href="https://github.com/Leantime/leantime/releases">release notes on GitHub</a>. To hear about each new release, follow the <a href="/whats-new/rss.xml">RSS feed</a> in a feed reader, Slack or Discord.</p>
 
@@ -273,7 +305,11 @@ const fmt = (s: string) => esc(s).replace(/`([^`]+)`/g, '<code>$1</code>');
 		});
 		const openFromHash = () => {
 			const id = decodeURIComponent(location.hash.slice(1));
-			const target = id === 'ready-to-upgrade' ? stepsBox : sections.find((x) => x.id === id);
+			// The upgrade steps, a category, or the plugin and mobile app boxes (linked from the RSS feed).
+			const target =
+				id === 'ready-to-upgrade'
+					? stepsBox
+					: (sections.find((x) => x.id === id) ?? (['plugin-updates', 'mobile-app-updates'].includes(id) ? $<HTMLDetailsElement>(`#${id}`) : null));
 			if (target) {
 				target.open = true;
 				target.scrollIntoView();
@@ -513,6 +549,7 @@ const fmt = (s: string) => esc(s).replace(/`([^`]+)`/g, '<code>$1</code>');
 		color: var(--sl-color-gray-2);
 		background: color-mix(in srgb, var(--sl-color-gray-5) 45%, transparent);
 	}
+	.lt-wn :global(.lt-wn-label[data-tone='mobile']),
 	.lt-wn :global(.lt-wn-label[data-tone='plugin']) {
 		color: var(--lt-section-ai);
 		background: color-mix(in srgb, var(--lt-fill-ai) 16%, transparent);

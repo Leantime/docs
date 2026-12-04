@@ -8,7 +8,8 @@ import data from '../data/whats-new.json';
  */
 type Item = { since: string; theme: string; title: string; text: string; link?: string; plugin?: string; requested?: unknown; highlight?: boolean };
 type Step = { since: string; text: string; kind?: 'database' | 'security'; plugins?: string };
-type Plugin = { name: string; version: string; needs: string | null; text: string; link?: string };
+type Plugin = { name: string; version: string; released?: string; needs: string | null; text: string; link?: string };
+type MobileEntry = { version: string; update?: number; released: string; requires?: string; items: { title: string; text: string; link?: string }[] };
 
 function cmp(a: string, b: string) {
 	const x = a.split('.').map(Number);
@@ -27,7 +28,9 @@ function itemLine(i: Item): string {
 export function whatsNewMarkdown(): string {
 	const items = (data.items as Item[]).slice().sort((a, b) => cmp(b.since, a.since));
 	const steps = (data.steps as Step[]).slice().sort((a, b) => cmp(a.since, b.since));
-	const plugins = data.plugins as Plugin[];
+	// Each plugin's newest release, as on the page.
+	const plugins = [...new Map((data.plugins as Plugin[]).slice().sort((a, b) => cmp(a.version, b.version)).map((p) => [p.name, p])).values()].sort((a, b) => a.name.localeCompare(b.name));
+	const mobile = ((data as { mobile?: MobileEntry[] }).mobile ?? []).slice().sort((a, b) => b.released.localeCompare(a.released) || (b.update ?? 0) - (a.update ?? 0));
 	const out: string[] = [];
 
 	out.push(
@@ -81,5 +84,17 @@ export function whatsNewMarkdown(): string {
 		'',
 		...plugins.map((p) => `- **${p.link ? `[${p.name}](${p.link})` : p.name} ${p.version}**${p.needs ? ` (needs Leantime ${p.needs})` : ''}: ${p.text}`),
 	);
+	if (mobile.length) {
+		out.push(
+			'',
+			'## Mobile app updates',
+			'',
+			'The Leantime app for iPhone and Android has its own versions. Some updates arrive by themselves the next time you open the app; new versions come from the App Store or Google Play (see [Leantime on your phone](/using-leantime/mobile-app/)).',
+			'',
+			...mobile.flatMap((m) =>
+				m.items.map((i) => `- **${i.link ? `[${i.title}](${i.link})` : i.title}** (app ${m.version}${m.update ? ` update ${m.update}` : ''}${m.requires ? `, needs Leantime ${m.requires}` : ''}): ${i.text}`),
+			),
+		);
+	}
 	return out.join('\n') + '\n';
 }
