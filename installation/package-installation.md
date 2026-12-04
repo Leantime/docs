@@ -151,4 +151,4 @@ It runs Leantime's scheduled jobs every minute. Without it, emails wait until so
 
 6. Before your team starts, go through [Secure your Leantime server](installation/security-checklist.md).
 
-When you run Leantime's command line later, run it as the web server user, for example `sudo -u www-data php bin/leantime db:migrate`. Otherwise files it creates belong to root, and Leantime can't change them.
+When you run Leantime's command line later, run it from the Leantime folder as the web server user, for example `cd /var/www/html/leantime && sudo -u www-data php bin/leantime db:migrate`. Otherwise files it creates belong to root, and Leantime can't change them.
