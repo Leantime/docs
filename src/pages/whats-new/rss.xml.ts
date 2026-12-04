@@ -121,7 +121,8 @@ export const GET: APIRoute = async () => {
 				parts: [
 					`<p><strong>Plugin update</strong>${p.needs ? ` · needs Leantime ${esc(p.needs)} or later` : ''}</p>`,
 					`<p>${html(p.text)}</p>`,
-					`<p><a href="${esc(link)}">${esc(p.name)}</a> · Update it in <strong>My Apps</strong> after you update Leantime.</p>`,
+					// No blanket "update after Leantime": some releases must go first (see the text above).
+					`<p><a href="${esc(link)}">${esc(p.name)}</a> · Update it in <strong>My Apps</strong> (see <a href="${SITE}/installation/plugin-licenses/#how-do-plugin-updates-work">How do plugin updates work?</a>)</p>`,
 				],
 			};
 		});
