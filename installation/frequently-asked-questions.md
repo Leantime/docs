@@ -1,6 +1,6 @@
 # Leantime Frequently Asked Questions (FAQ)
 
-This FAQ document addresses common questions and issues gathered from GitHub issues, discussions, and community feedback.
+Short answers to common questions about installing and running Leantime yourself, with links to the full guides.
 
 ---
 
@@ -18,19 +18,25 @@ For Docker installations, you need Docker and Docker Compose installed. See [Sys
 
 ### How do I install Leantime with Docker?
 
-The recommended method is using Docker Compose:
+Use Docker Compose:
 
-```bash
-git clone https://github.com/Leantime/docker-leantime.git
-cd docker-leantime
-docker-compose up -d
-```
+1. Download the Compose files and create your settings file:
 
-Then access Leantime at `http://localhost:8080` and complete the installation wizard.
+   ```bash
+   git clone https://github.com/Leantime/docker-leantime.git
+   cd docker-leantime
+   cp sample.env .env
+   ```
+
+2. Open `.env` and change the sample passwords: `MYSQL_ROOT_PASSWORD`, `MYSQL_PASSWORD`, `LEAN_DB_PASSWORD` (the same as `MYSQL_PASSWORD`) and `LEAN_SESSION_PASSWORD`. The sample passwords are public, so never keep them.
+3. Start Leantime with `docker compose up -d`.
+4. Open `http://localhost:8080` and fill in the installer.
+
+For every step, see [Install Leantime with Docker](installation/docker.md).
 
 ### Why does my Docker container show "unhealthy" status?
 
-Usually because something still expects the old port. Since Leantime 3.4 the container listens on port 8080, so port mappings, reverse proxies and any health check you added yourself must use 8080 (for example `http://localhost:8080/health`). Old volumes owned by root can also stop the container from starting. See [Docker troubleshooting](installation/docker-troubleshooting.md?id=the-container-is-unhealthy-or-nginx-keeps-restarting).
+Usually because something still expects the old port. Since Leantime 3.4 the container listens on port 8080, so port mappings, reverse proxies and any health check you added yourself must use 8080 (for example `http://localhost:8080/health`). Old volumes owned by root can also stop the container from starting. See [Docker troubleshooting](installation/docker-troubleshooting.md#the-container-is-unhealthy-or-nginx-keeps-restarting).
 
 ### What installation methods does Leantime officially support?
 
@@ -44,19 +50,17 @@ Want the Leantime team to install it for you? See [Can someone install Leantime 
 
 ### How do I set the correct file permissions?
 
-For Docker installations, run:
+The Leantime container runs as the user `www-data` (user number 1000), not as root, so a normal `docker exec` can't change who owns the files. Run the fix as root, from the folder with your `docker-compose.yml`:
 
 ```bash
-docker exec -it leantime chown -R www-data:www-data /var/www/html/userfiles \
-  /var/www/html/public/userfiles \
-  /var/www/html/storage/logs \
-  /var/www/html/app/Plugins
-
-docker exec -it leantime chmod -R 775 /var/www/html/userfiles \
+docker compose exec -u root leantime chown -R www-data:www-data \
+  /var/www/html/userfiles \
   /var/www/html/public/userfiles \
   /var/www/html/storage/logs \
   /var/www/html/app/Plugins
 ```
+
+If the container doesn't start, fix the volumes from outside it, as in [The container is unhealthy, or nginx keeps restarting](installation/docker-troubleshooting.md#the-container-is-unhealthy-or-nginx-keeps-restarting). For a package installation, see [Which folders must be writable?](installation/system-requirements.md#which-folders-must-be-writable)
 
 ---
 
@@ -74,23 +78,25 @@ LEAN_EMAIL_SMTP_AUTH=true
 LEAN_EMAIL_SMTP_USERNAME='your-username'
 LEAN_EMAIL_SMTP_PASSWORD='your-password'
 LEAN_EMAIL_SMTP_AUTO_TLS=true
-LEAN_EMAIL_SMTP_SECURE='TLS'
+LEAN_EMAIL_SMTP_SECURE='tls'
 LEAN_EMAIL_SMTP_PORT='587'
 ```
 
+See [Email & SMTP Configuration](installation/email-configuration.md) for more providers.
+
 ### What are the common SMTP configuration mistakes?
 
-1. **Wrong port:** Use 587 for TLS, 465 for SSL, 25 for unencrypted
-2. **Missing authentication:** Set `LEAN_EMAIL_SMTP_AUTH=true` if your server requires it
-3. **Incorrect security protocol:** Match `LEAN_EMAIL_SMTP_SECURE` to your server's requirements (TLS, SSL, or STARTTLS)
-4. **Firewall blocking:** Ensure the SMTP port is open in your firewall
+1. **Port and security don't match:** use port 587 with `LEAN_EMAIL_SMTP_SECURE='tls'` (this is STARTTLS), or port 465 with `'ssl'`. Port 25 is unencrypted: leave the value empty (`''`).
+2. **Uppercase or other values:** write `tls` and `ssl` in lowercase. Leantime doesn't recognise `TLS`, `SSL` or `STARTTLS`, and the connection can fail or time out.
+3. **Missing authentication:** set `LEAN_EMAIL_SMTP_AUTH=true` if your server requires it.
+4. **Firewall blocking:** make sure the SMTP port is open in your firewall.
 
 ### How do I configure Office 365 SMTP?
 
 ```env
 LEAN_EMAIL_SMTP_HOSTS='smtp.office365.com'
 LEAN_EMAIL_SMTP_PORT='587'
-LEAN_EMAIL_SMTP_SECURE='STARTTLS'
+LEAN_EMAIL_SMTP_SECURE='tls'
 LEAN_EMAIL_SMTP_AUTO_TLS=true
 LEAN_EMAIL_SMTP_AUTH=true
 ```
@@ -100,7 +106,7 @@ LEAN_EMAIL_SMTP_AUTH=true
 ```env
 LEAN_EMAIL_SMTP_HOSTS='smtp.gmail.com'
 LEAN_EMAIL_SMTP_PORT='587'
-LEAN_EMAIL_SMTP_SECURE='TLS'
+LEAN_EMAIL_SMTP_SECURE='tls'
 LEAN_EMAIL_SMTP_AUTH=true
 LEAN_EMAIL_SMTP_USERNAME='your-email@gmail.com'
 LEAN_EMAIL_SMTP_PASSWORD='your-app-password'
@@ -110,9 +116,8 @@ LEAN_EMAIL_SMTP_PASSWORD='your-app-password'
 
 ### How do I test if SMTP is working?
 
-1. Enable debug mode by setting `LEAN_DEBUG=true`
-2. Try sending a password reset email
-3. Check the logs at `/var/www/html/storage/logs/error.log` (or the logs volume in Docker)
+1. Send a test email. In the Leantime folder, run `php bin/leantime email:testemail --address="you@example.com"`. On Docker, run `docker compose exec leantime php bin/leantime email:testemail --address="you@example.com"`.
+2. If it doesn't arrive, set `LEAN_DEBUG=1` (on Docker, then run `docker compose up -d`), send it again, and read the log (see [Where are the log files?](#where-are-the-log-files)). The conversation with the mail server is written there. Set `LEAN_DEBUG` back to `0` afterwards.
 
 ---
 
@@ -120,39 +125,29 @@ LEAN_EMAIL_SMTP_PASSWORD='your-app-password'
 
 ### What user roles are available in Leantime?
 
-Leantime has six roles with decreasing permission levels:
-
-| Role | Description |
-|------|-------------|
-| **Owner** | Full access to all features, users, and settings |
-| **Admin** | Full access except cannot delete owners |
-| **Company Manager** | Can manage projects and tasks, but cannot manage users or company settings |
-| **Editor** | Can create, edit, and delete tasks, milestones, and project content |
-| **Commenter** | Can view and comment on items, upload files, but cannot edit |
-| **Read-Only** | Can only view project content |
+Six roles, from the fewest rights to the most: **Read Only**, **Commenter**, **Editor**, **Company Manager**, **Administrator** and **Owner**. Each role can do everything the roles before it can. See [Roles](using-leantime/user-management.md#roles) for what each one can do.
 
 ### Can I set different permissions per project?
 
-Yes. Users can have different roles on different projects. When adding a user to a project, you can set their project-specific role. The "Inherit" option uses their company-level role.
+Yes, for people whose company role is Editor or below. On the project's **Team** tab, pick their role for that project from the dropdown on their card. **Inherit** keeps their company role.
 
-**Note:** Owner and Admin roles cannot be overridden by project-level permissions.
+Company Managers, Administrators and Owners keep their company role on every project. See [Can someone have a different role on one project?](using-leantime/user-management.md#can-someone-have-a-different-role-on-one-project)
 
 ### How do I add a new user?
 
-1. Click the company icon in the top-right corner
-2. Select **User Management**
-3. Click **Add User**
-4. Enter their name, email, and select a role
-5. Assign them to projects
+1. Click **Company** at the top, then **User Management**.
+2. Click **Add User**.
+3. Enter their name and email, and choose a **Role**.
+4. Tick their projects under **Project Assignment**.
+5. Click **Invite User**.
 
-The user will receive an email invitation to set their password.
+They get an email invitation and set their own password. See [How do I add someone to Leantime?](using-leantime/user-management.md#how-do-i-add-someone-to-leantime)
 
 ### Why can't my user see certain projects?
 
-Users only see projects they're assigned to. To give access:
-1. Go to **User Management**
-2. Click the user's name
-3. Use the project assignment arrows to move projects to the "Assigned" column
+It depends on the project's **Who can access this project?** setting, in its **Project Details**: only the people on the project's team, everyone at the project's client, or everyone in your organization. Administrators and Owners see every project.
+
+To add someone to a project, open them in **User Management** and tick the project under **Project Assignment**, or tick them on the project's **Team** tab. See [Who can see a project?](using-leantime/user-management.md#who-can-see-a-project)
 
 ### Why is the Commenter role unable to comment?
 
@@ -164,26 +159,15 @@ This is a known bug in some versions. Ensure you're running the latest version o
 
 ### Does Leantime support Single Sign-On?
 
-Yes, Leantime supports:
-- **LDAP** (OpenLDAP and Active Directory)
-- **OIDC** (OpenID Connect) - works with Keycloak, Authentik, etc.
-- **Google SSO**
+Yes. Built into Leantime:
+- **OpenID Connect (OIDC):** works with Keycloak, Authentik, Google Workspace, Microsoft Entra ID and other OIDC providers
+- **LDAP:** OpenLDAP and Active Directory
 
-These features may require the Advanced Authentication plugin for some configurations.
+The [Advanced Authentication](plugins/advanced-authentication.md) plugin, from the Leantime Marketplace, adds ready-made sign-in buttons (Google, Microsoft, GitHub, Okta and more), SAML 2.0, and sign-in from the Leantime mobile app. It's for self-hosted Leantime; Leantime Cloud has its own sign-in. See [Authentication](installation/authentication-configuration.md).
 
 ### How do I configure LDAP?
 
-Add these variables to your `.env` file:
-
-```env
-LEAN_LDAP_USE_LDAP=true
-LEAN_LDAP_LDAP_TYPE='OL'  # 'OL' for OpenLDAP, 'AD' for Active Directory
-LEAN_LDAP_HOST='ldap.example.com'
-LEAN_LDAP_PORT=389
-LEAN_LDAP_DN='ou=Users,dc=example,dc=com'
-LEAN_LDAP_KEYS='{"username":"uid","groups":"memberOf","email":"mail","firstname":"givenName","lastname":"sn"}'
-LEAN_LDAP_DEFAULT_ROLE_KEY=5  # Default role for new LDAP users
-```
+Set `LEAN_LDAP_USE_LDAP=true` in `config/.env`, then add your directory server, the place in the directory where your users are, and which directory fields hold the username, email and name (`LEAN_LDAP_KEYS`). Every setting, an Active Directory example and how to give roles by LDAP group are in [LDAP Configuration](installation/authentication-configuration.md#ldap-configuration).
 
 ### Why isn't LDAP authentication working?
 
@@ -192,6 +176,8 @@ Common issues:
 2. **Incorrect DN:** Verify your base DN matches your directory structure
 3. **Missing key mappings:** Ensure `LEAN_LDAP_KEYS` maps to your directory's attribute names
 4. **Port blocked:** Check that port 389 (or 636 for LDAPS) is accessible
+
+More fixes are in [LDAP Troubleshooting](installation/authentication-configuration.md#ldap-troubleshooting).
 
 ### How do I configure OIDC?
 
@@ -206,7 +192,9 @@ For a basic Keycloak or Authentik connection, only the provider URL, client ID, 
 
 ### Can I disable local login and only use SSO?
 
-Not directly, but you can set `LEAN_OIDC_CREATE_USER=true` to auto-create users on first OIDC login, reducing the need for local accounts.
+Yes. Set `LEAN_DISABLE_LOGIN_FORM=true` in `config/.env` (or your Docker settings) to hide the email and password form on the sign-in page. Make sure signing in with your provider works first, and keep a way back in: if the provider is down, set it to `false` again. With the [Advanced Authentication](plugins/advanced-authentication.md#authentication-settings) plugin, you can also switch on **Hide Login Form** under **Company Settings → Authentication Settings**.
+
+To create Leantime accounts when people first sign in with OIDC, set `LEAN_OIDC_CREATE_USER=true`. See [Authentication](installation/authentication-configuration.md).
 
 ---
 
@@ -261,18 +249,20 @@ Not directly. Each project has one set of task statuses. However, you can use mi
 
 ### How do I track time on a task?
 
-Three methods:
-1. **Start Work button:** Click the three dots on a task and select "Start Work" to begin a timer
-2. **Manual entry:** Go to **My Timesheet** and add entries directly
-3. **Timer bar:** Use the timer that appears at the top of the screen
+Three ways:
+1. **Timer:** open the to-do's ⋮ menu and click **Start Work**. The timer shows at the top of the page while it runs.
+2. **On the to-do:** open its **Time Tracking** tab and enter the hours.
+3. **A week at a time:** click **My Work**, then **Timesheets**.
+
+See [Time tracking](using-leantime/timesheets.md).
 
 ### Why doesn't my timesheet show all projects?
 
-Users only see timesheets for projects they're assigned to. Admins and Owners can view timesheets across all projects via **Company → Timesheets**.
+Your timesheet shows your own time on the projects you're on. Company Managers, Administrators and Owners see everyone's time across all projects under **Company → All Timesheets**. See [How do I see everyone's time?](using-leantime/timesheets.md#how-do-i-see-everyones-time)
 
 ### Can I export timesheet data?
 
-Yes. Navigate to the timesheet view and use the export function to download CSV files.
+Yes. In **Company → All Timesheets**, filter the list, then click **Export** to download it as a CSV file.
 
 ### Why are closed projects still showing in timesheets?
 
@@ -311,19 +301,14 @@ Plugins are located in `/var/www/html/app/Plugins/` (or the corresponding Docker
 
 ### How do I install a plugin?
 
-1. Download the plugin ZIP file
-2. Extract to the Plugins directory
-3. Log out and back in
-4. The plugin should appear in **Company Settings → Plugins**
-5. Enable the plugin
+- **From the marketplace:** go to **Company → Leantime Apps**, open the plugin, enter its license key and click **Install**. Then open **My Apps** and click **Enable**.
+- **By hand:** put the plugin folder in `app/Plugins/`. Then go to **Company → Leantime Apps → My Apps**, click **Activate** next to it under **Downloaded Plugins**, and then **Enable**.
 
-For Docker, copy files to the plugins volume and restart the container.
+See [Plugin Installation](installation/plugin-installation.md), which also covers Docker.
 
 ### What plugins are available?
 
-Core plugins include: Custom Fields, Notes, Pomodoro Timer, Recurring Tasks, Whiteboards, Strategy Pro, PgmPro (Programs & Portfolios), CalDAV, Copilot (AI), and more.
-
-Visit the Leantime Marketplace for the full list.
+Plugins come from the [Leantime Marketplace](https://marketplace.leantime.io/), each with its own license. In Leantime Cloud, they're already switched on. See [Plugins](installation/using-plugins.md) for what each one does.
 
 ### How do I customize the theme colors?
 
@@ -370,8 +355,8 @@ Yes, if you made a backup. Put the old files back and restore the database backu
 
 ### Where are the log files?
 
-- **Standard installation:** `/var/www/html/storage/logs/error.log`
-- **Docker:** Check the logs volume or run `docker logs leantime`
+- **Package installation:** in the `storage/logs/` folder inside the Leantime folder, in `leantime.log` or a dated file such as `leantime-2026-11-12.log`. Leantime keeps the dated files for 5 days.
+- **Docker:** run `docker compose logs leantime`, or read Leantime's own log with `docker compose exec leantime sh -c 'tail -n 50 storage/logs/leantime*.log'`.
 
 ### How do I enable debug mode?
 
@@ -430,21 +415,26 @@ The roles are `readonly`, `commenter`, `editor`, `manager`, `admin` and `owner`.
 
 ### How do I access the Leantime API?
 
-1. Create an API key in **Company Settings → API**
-2. Use the JSON-RPC endpoint: `https://yourdomain.com/api/jsonrpc`
-3. Include your API key in requests
+1. Get a key. Administrators and Owners create API keys under **Company → Company Settings → API Keys**. Everyone can create a personal access token under **My Profile → Personal Access Tokens**.
+2. Send your requests to `https://yourdomain.com/api/jsonrpc`, with the key or token in the header.
+
+See [Use the Leantime API](api/usage.md).
 
 ### Can regular users create API keys?
 
-By default, only admins can create API keys in [Company Settings](using-leantime/company-settings.md). There's a feature request to allow per-user API keys.
+Not API keys: those are for Administrators and Owners, in [Company Settings](using-leantime/company-settings.md#how-do-i-create-an-api-key). But every user can create a personal access token under **My Profile → Personal Access Tokens**. A token works like a key, and acts as that person, with their own role and projects. See [Which key should I use?](api/usage.md#which-key-should-i-use)
 
 ### Does Leantime have webhooks?
 
-Not built-in, but you can use the API or extend functionality with plugins.
+Yes, two kinds:
+- **For one person:** the **Webhooks** tab in **My Profile** sends your notifications to a web address of your own (see [Can I get notifications in Slack, Teams or another tool?](using-leantime/notifications.md#can-i-get-notifications-in-slack-teams-or-another-tool)).
+- **For a project:** the **Integrations** tab in a project's settings posts its updates to Slack, Discord, Mattermost, Telegram or Zulip (see [Project Integrations](using-leantime/integrations.md)).
+
+Project messages go out right away. On your own server, personal webhooks are sent by Leantime's [scheduled jobs](installation/scheduled-jobs-and-redis.md), so keep those running.
 
 ### Is there an MCP (Model Context Protocol) server?
 
-Yes, the MCP Server Plugin allows AI assistants like Claude to interact with Leantime directly. It's available in the Leantime Marketplace and built into Leantime Cloud. Clients connect straight to `https://your-leantime-url/mcp` with a Personal Access Token — see [Leantime's MCP Server](installation/leantime-mcp.md).
+Yes. The MCP Server plugin lets AI assistants like Claude and ChatGPT work in your Leantime. It's included in Leantime Cloud; on your own server, install it from the Leantime Marketplace. Claude and ChatGPT connect by signing in (Leantime 3.16 or later). Other assistants use a personal access token. See [Leantime MCP Server](installation/leantime-mcp.md).
 
 ---
 
@@ -469,7 +459,3 @@ Include:
 ### Does Leantime offer paid support?
 
 Yes, Leantime offers managed hosting, installation services, and support plans. Visit [leantime.io](https://leantime.io) for details.
-
----
-
-*This FAQ is based on community questions from GitHub Issues and Discussions. For the most current information, check the official documentation at [docs.leantime.io](https://docs.leantime.io).*
