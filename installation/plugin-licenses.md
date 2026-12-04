@@ -37,7 +37,7 @@ Leantime switches the plugin off at its next daily license check, and every Owne
 To turn it back on, do one of these, then click **Enable** in **My Apps** (Leantime checks the license again when you enable it):
 
 - **Deactivate users who no longer need access.** Deactivated users don't count.
-- **Move to a bigger tier.** [Contact the marketplace](https://marketplace.leantime.io/contact/) to change your license.
+- **Move to a bigger tier.** Upgrade in your account on the marketplace. You get credit for what you paid before, so you only pay for the step up (see [How do I add users or move to a bigger tier?](installation/buy-plugins.md#how-do-i-add-users-or-move-to-a-bigger-tier)).
 
 The same count is checked when you install or update a plugin. If you're over the limit, the install screen shows the marketplace's error and nothing is installed.
 
