@@ -122,11 +122,16 @@
 			}
 			const search = await (await load()).debouncedSearch(query, {}, 150);
 			if (!search || run !== latest) return; // a newer keystroke took over
-			const found = await Promise.all(search.results.slice(0, 15).map((r) => r.data()));
-			// Reference pages only when nothing else matches, so "No matches" never sits next to "See all".
-			const guides = found.filter((page) => !REFERENCE.test(page.url));
-			const pages = (guides.length ? guides : found).slice(0, SHOWN);
-			if (run !== latest) return;
+			// Reference pages only when no guide matches, so "No matches" never sits next to "See all".
+			// Results load in batches, in ranking order, until there are enough guides or none are left.
+			const guides = [];
+			const references = [];
+			for (let start = 0; start < search.results.length && guides.length < SHOWN; start += 15) {
+				const batch = await Promise.all(search.results.slice(start, start + 15).map((r) => r.data()));
+				if (run !== latest) return;
+				for (const page of batch) (REFERENCE.test(page.url) ? references : guides).push(page);
+			}
+			const pages = (guides.length ? guides : references).slice(0, SHOWN);
 			root.dataset.results = String(search.results.length);
 
 			list.innerHTML = pages
