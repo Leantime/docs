@@ -45,7 +45,7 @@ for (const path of pages(ROOT)) {
 		}
 		if (fence) return;
 		// Setext headings: a line of = (H1) or - (H2) directly under paragraph text.
-		const setext = paragraphLine && raw.match(/^ {0,3}(=+|-+)\s*$/);
+		const setext = paragraphLine && line.match(/^ {0,3}(=+|-+)\s*$/);
 		// ATX headings: up to 3 spaces of indent; "##" on its own is an empty H2, and a closing run of
 		// #s isn't part of the text.
 		const atx = line.match(/^ {0,3}(#{1,6})(?:[ \t]+(.*?))?[ \t]*$/);
