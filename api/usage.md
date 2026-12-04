@@ -23,6 +23,8 @@ To work with Leantime from an AI assistant like Claude or ChatGPT, you don't nee
 
 Changes made with an API key show the key's name as the author. Changes made with a token show your name.
 
+Both are part of Leantime. You don't need a plugin for either.
+
 ## How do I create an API key?
 
 1. **Open Company Settings:** click **Company** at the top, then **Company Settings** in the left menu.
@@ -75,19 +77,23 @@ Every request has the same four parts:
 
 ## How are methods named?
 
-A method name is `leantime.rpc.` followed by the area and the method: `leantime.rpc.tickets.getTicket` gets one to-do. When an area has more than one service, the service comes in between: `leantime.rpc.api.config.getSystemInfo`.
+A method name is `leantime.rpc.` followed by the area and the method: `leantime.rpc.tickets.getTicket` gets one to-do. Some areas have several services, groups of related methods. Then the service name goes between the area and the method: `leantime.rpc.api.config.getSystemInfo`.
 
-Only methods made for the API can be called. Others answer with "Method is not available via API". The [API reference](api/README.md) lists the areas and their methods.
+The area and service can start with a small or a capital letter, so `leantime.rpc.Tickets.getTicket` works too. Write the rest as the reference shows it.
+
+Leantime only runs methods that its code marks for the API with an `@api` tag. Any other method answers with "Method is not available via API". The [API reference](api/README.md) lists the methods meant for integrations.
 
 Methods from a plugin only work while the plugin is on. Otherwise you get error `-32004`, or "Service doesn't exist".
 
 ## What does a request look like?
 
-**List the projects** the key or token can see:
+**List the open projects** the key or token can see:
 
 ```json
 {"jsonrpc":"2.0","id":1,"method":"leantime.rpc.projects.getAll"}
 ```
+
+To include closed projects too, add `"params":{"showClosedProjects":true}`.
 
 **Create a to-do** in project 6, with Medium priority. The answer is the new to-do's ID:
 
@@ -125,11 +131,22 @@ Methods from a plugin only work while the plugin is on. Otherwise you get error 
 ]
 ```
 
-A request without an `id` gets no answer, even when it fails. Always send an `id` unless you don't need the result.
+### What if I leave out the `id`?
+
+A request without an `id` is a notification: a call you don't need an answer to. What you get back depends on where it stops:
+
+- **It works:** an empty answer (HTTP 200, no body).
+- **It fails while the method runs,** for example because the key isn't allowed or the item doesn't exist: also an empty answer. You don't see the error.
+- **The request itself is wrong:** you still get the error, with `"id": null`. This happens when the method name is wrong or isn't in the API, a parameter is missing or has the wrong type, `jsonrpc` is missing or isn't `"2.0"`, or the method's plugin is off.
+- **The body isn't valid JSON:** you get the error with `"id": 0`.
+
+In a list of calls, a call without an `id` gets `null` in its place in the answer list, unless the request itself is wrong.
+
+Always send an `id` unless you really don't need the result.
 
 ### Can I use GET instead of POST?
 
-Yes, for calls that only read. Put `method`, `jsonrpc` and `id` in the address, and the `params` as JSON encoded with Base64:
+Yes. A GET request works the same as a POST and can call any method, also ones that change data. It's best kept for reading. Put `method`, `jsonrpc` and `id` in the address, and the `params` as JSON encoded with Base64:
 
 ```bash
 curl -G https://your-leantime-url/api/jsonrpc \
@@ -139,6 +156,8 @@ curl -G https://your-leantime-url/api/jsonrpc \
   --data-urlencode "method=leantime.rpc.tickets.getTicket" \
   --data-urlencode "params=$(printf '{"id":25}' | base64)"
 ```
+
+Always send `params`. For a method without parameters, send `e30=`, which is `{}` in Base64. If the Base64 text contains a `+`, use POST instead: Leantime turns the `+` into a space and can't read the `params`.
 
 ## What do the errors mean?
 
@@ -154,11 +173,14 @@ Leantime answers most errors with HTTP status 200 and an `error` in the body, li
 | HTTP `429`, `Too many requests` | Too many calls in a minute. Wait the seconds in the `Retry-After` header. See below. |
 | `-32700` Parse error | The body isn't valid JSON. |
 | `-32600` Invalid Request | `jsonrpc` is missing or isn't `"2.0"`. |
-| `-32601` Method not found | The method name is wrong, or the method isn't made for the API. The `data` says which. |
-| `-32602` Invalid params | A parameter is missing or has the wrong type. The `data` names it. |
+| `-32601` Method not found | The area, service or method doesn't exist, or the method isn't in the API. The `data` says which. |
+| `-32602` Invalid params | A parameter is missing, has the wrong type or isn't valid, or the method name doesn't follow the `leantime.rpc.…` pattern. The `data` names the problem. |
 | `-32001` | The key or token isn't allowed to do this: its role is too low, or it can't see the project. |
+| `-32002` | Not found: the item you asked for doesn't exist, or the key or token can't see it. |
 | `-32004` | The method belongs to a plugin that isn't on. |
-| `-32000` Server error | Something failed inside Leantime. The server's log has the details. |
+| `-32005` | Already exists: for example, you tried to create a client with a name that's already used. |
+| `-32603` | Leantime couldn't finish the action. The `message` says what failed. |
+| `-32000` Server error | Something unexpected failed inside Leantime. The answer has no details; the server's log has them. |
 
 ## How many calls can I make?
 
