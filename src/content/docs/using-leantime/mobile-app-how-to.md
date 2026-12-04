@@ -1,6 +1,6 @@
 ---
 title: "Everyday tasks in the Leantime app"
-description: "How to use the Leantime phone app each day: the Today screen and day bar, your one thing, adding and finishing tasks, tracking time, reminders and notes."
+description: "How to use the Leantime phone app each day: the Today screen, your one thing, adding and finishing tasks, tracking time, reminders, notes and project docs."
 head:
   - tag: title
     content: "Leantime mobile app how-to: Today, tasks, time and notes"
@@ -138,6 +138,19 @@ The chips at the top filter by notebook or tag, and the magnifier searches your 
 
 On a self-hosted server, Notes needs the [Notes](https://marketplace.leantime.io/product/leantime-notes/) plugin; without it the app tells you so. On Leantime Cloud, Notes is there with nothing to set up.
 
+## How do I read a project's docs?
+
+Open **You → Your Projects** and tap a project. **Docs**, under the project's description, shows how many pages it has. Tap it for the list of page titles. A page that sits under another one is indented. Once a project has 10 or more pages, **Find a doc** at the top searches the titles. Pull down to refresh.
+
+Tap a page to read it. Under the title, you see when it last changed and who changed it, like "Updated 2 days ago by Ben". Links open in your phone's browser. Pictures saved in Leantime show as **Picture** links: tap one to open it in the browser, where you need to be signed in to Leantime. Pictures from other websites show in the page.
+
+The app is for reading. To add or change a doc, or to see its tags, milestone, activity and comments, use Leantime in the browser (see [Docs](/using-leantime/docs/)).
+
+Your own drafts are in the list, marked **Draft**. Other people's drafts don't show, as in the browser. Every role can read docs, from **Read Only** up.
+
+- **The project says None yet:** it has no docs you can see.
+- **There's no Docs row on the project:** your server doesn't share docs with the app. You can still read them in the browser.
+
 ## How do I keep up with what changed?
 
 Open **You → Inbox**: comments, @mentions and updates on your tasks, newest first. Tap one to open it, or swipe it right and tap **Read** or **Unread**. **Mark all read** asks before it marks everything. To get them as phone notifications instead, see [Can I get notifications on my phone?](/using-leantime/mobile-app/#can-i-get-notifications-on-my-phone)
@@ -174,3 +187,4 @@ The sparkle at the top of **You** shows what's new in the app, with a dot when t
 - [Leantime on your phone](/using-leantime/mobile-app/): install, connect, notifications and troubleshooting
 - [Time tracking](/using-leantime/timesheets/)
 - [Notes](/using-leantime/notes/)
+- [Docs](/using-leantime/docs/)

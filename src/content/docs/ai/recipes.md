@@ -18,16 +18,16 @@ For shorter examples of what to ask, see [Use Leantime from your AI assistant](/
 
 | You want | Recipe | Works with |
 | --- | --- | --- |
-| What's on your mind, or a meeting's action items, to become assigned to-dos | [Turn your notes into to-dos](/ai/meeting-notes-to-todos/) | Any connected assistant |
-| Your whiteboard, notebook page or sticky notes to become to-dos, without typing them again | [Turn a photo of your whiteboard or notebook into to-dos](/ai/photo-to-todos/) | Any connected assistant that accepts photos |
-| A short report every morning: what got done, what's in progress, what's blocked, and the time logged | [Get a standup report every morning](/ai/standup-report/) | Any connected assistant; Claude for the morning schedule |
-| A weekly summary posted for the team, your manager or a client: done, blocked, coming up, milestones and decisions | [Get a weekly project summary](/ai/weekly-summary/) | Any connected assistant; Claude for the Friday schedule |
-| A coding agent to pick up to-dos you tag for it, and hand them back for review | [Hand to-dos to a coding agent](/ai/coding-agent/) | Claude Code, or another coding agent |
-| Several AI agents, each working through the to-dos tagged for it, in the order you set | [Give each AI agent its own to-do list](/ai/agent-todo-lists/) | Any connected assistant or agent |
-| Customer emails to become tasks with an owner, a priority and a due date | [Turn emails into tasks](/ai/emails-to-tasks/) | Claude with the Gmail connector |
-| A project ready for a teammate: the project, its team and their first to-dos | [Set up a project for someone else](/ai/project-for-someone-else/) | Any connected assistant |
-| An invoice from the billable time your team logged, and the time marked as invoiced | [Turn timesheets into an invoice](/ai/invoice-from-timesheets/) | Any connected assistant; one that makes files for a PDF or spreadsheet |
-| Goals with a number to move, the milestones behind them, and a check-in every week | [Set goals and check in on them every week](/ai/goals-check-in/) | Any connected assistant; Claude for the weekly schedule |
+| What's on your mind, or a meeting's action items, to become assigned to-dos | [Turn your notes into to-dos](/ai/meeting-notes-to-todos/) <span class="lt-pills"><span class="lt-pill lt-pill-time">About 1 min</span> <span class="lt-pill">Capture</span></span> | Any connected assistant |
+| Your whiteboard, notebook page or sticky notes to become to-dos, without typing them again | [Turn a photo of your whiteboard or notebook into to-dos](/ai/photo-to-todos/) <span class="lt-pills"><span class="lt-pill lt-pill-time">About 1 min</span> <span class="lt-pill">Capture</span></span> | Any connected assistant that accepts photos |
+| A short report every morning: what got done, what's in progress, what's blocked, and the time logged | [Get a standup report every morning](/ai/standup-report/) <span class="lt-pills"><span class="lt-pill lt-pill-time">About 10 min</span> <span class="lt-pill">Reporting</span></span> | Any connected assistant; Claude for the morning schedule |
+| A weekly summary posted for the team, your manager or a client: done, blocked, coming up, milestones and decisions | [Get a weekly project summary](/ai/weekly-summary/) <span class="lt-pills"><span class="lt-pill lt-pill-time">About 10 min</span> <span class="lt-pill">Reporting</span></span> | Any connected assistant; Claude for the Friday schedule |
+| A coding agent to pick up to-dos you tag for it, and hand them back for review | [Hand to-dos to a coding agent](/ai/coding-agent/) <span class="lt-pills"><span class="lt-pill lt-pill-time">About 15 min</span> <span class="lt-pill">Agents</span></span> | Claude Code, or another coding agent |
+| Several AI agents, each working through the to-dos tagged for it, in the order you set | [Give each AI agent its own to-do list](/ai/agent-todo-lists/) <span class="lt-pills"><span class="lt-pill lt-pill-time">About 15 min</span> <span class="lt-pill">Agents</span></span> | Any connected assistant or agent |
+| Customer emails to become tasks with an owner, a priority and a due date | [Turn emails into tasks](/ai/emails-to-tasks/) <span class="lt-pills"><span class="lt-pill lt-pill-time">About 10 min</span> <span class="lt-pill">Capture</span></span> | Claude with the Gmail connector |
+| A project ready for a teammate: the project, its team and their first to-dos | [Set up a project for someone else](/ai/project-for-someone-else/) <span class="lt-pills"><span class="lt-pill">Planning</span></span> | Any connected assistant |
+| An invoice from the billable time your team logged, and the time marked as invoiced | [Turn timesheets into an invoice](/ai/invoice-from-timesheets/) <span class="lt-pills"><span class="lt-pill lt-pill-time">About 10 min</span> <span class="lt-pill">Finance</span></span> | Any connected assistant; one that makes files for a PDF or spreadsheet |
+| Goals with a number to move, the milestones behind them, and a check-in every week | [Set goals and check in on them every week](/ai/goals-check-in/) <span class="lt-pills"><span class="lt-pill lt-pill-time">About 5 min</span> <span class="lt-pill">Goals</span></span> | Any connected assistant; Claude for the weekly schedule |
 
 ## Connect your assistant
 
