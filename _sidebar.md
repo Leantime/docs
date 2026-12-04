@@ -22,6 +22,7 @@
   - [Configuration](installation/configuration.md)
     - [Email](installation/email-configuration.md)
     - [Plugin](installation/plugin-installation.md)
+        - [Buy a plugin](installation/buy-plugins.md)
         - [Plugin Licenses & Updates](installation/plugin-licenses.md)
     - [Authentication](installation/authentication-configuration.md)
         - [Keycloak SSO](installation/keycloak-sso.md)
@@ -40,7 +41,12 @@
 
 - [Overview](ai/README.md)
 - [Use Leantime from your AI assistant](ai/use-leantime-from-your-ai-assistant.md)
-- [Everyday workflows with your AI assistant](ai/everyday-workflows.md)
+- [Things your AI assistant can do](ai/recipes.md)
+    - [Turn meeting notes into to-dos](ai/meeting-notes-to-todos.md)
+    - [Get a standup report every morning](ai/standup-report.md)
+    - [Hand to-dos to a coding agent](ai/coding-agent.md)
+    - [Turn emails into tasks](ai/emails-to-tasks.md)
+    - [Set up a project for someone else](ai/project-for-someone-else.md)
 - [AI in Leantime Cloud (L.E.O.)](ai/leantime-cloud-ai.md)
 - [MCP server: connect your own assistant](installation/leantime-mcp.md)
 - [Working with AI assistants](ai/working-with-ai.md)
@@ -65,6 +71,7 @@
 
 - [My Work Dashboard](using-leantime/my-work-dashboard.md)
 - [Leantime on your phone](using-leantime/mobile-app.md)
+  - [Everyday tasks in the app](using-leantime/mobile-app-how-to.md)
 - [Billing on Leantime Cloud](using-leantime/cloud-billing.md)
 - [Delete your Cloud account](using-leantime/delete-cloud-account.md)
 - [Projects](using-leantime/managing-projects.md)
@@ -82,6 +89,7 @@
 - [Goals](using-leantime/goals.md)
 - [Ideas](using-leantime/idea-management.md)
 - [Docs](using-leantime/docs.md)
+- [Files](using-leantime/files.md)
 - [Notes](using-leantime/notes.md)
 - [Whiteboards](using-leantime/whiteboards.md)
 - [Blueprints](using-leantime/blueprints.md)
@@ -117,6 +125,7 @@
     - [Whiteboards](plugins/whiteboards.md)
     - [Daily Intentions](plugins/daily-intentions.md)
     - [Advanced Authentication](plugins/advanced-authentication.md)
+    - [CalDAV Calendar Sync](plugins/caldav.md)
  - [Frequently Asked Questions (FAQ)](installation/frequently-asked-questions.md)
 
 **External Links**

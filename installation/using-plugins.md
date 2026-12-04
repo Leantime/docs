@@ -3,7 +3,7 @@
 Plugins add features to Leantime. Each one does one job, like planning a strategy above your projects, sketching on a whiteboard, or repeating a to-do every week. Pick the ones your team needs.
 
 - **In Leantime Cloud,** the marketplace plugins are already switched on, except Advanced Authentication, which is for self-hosted servers.
-- **On your own server,** get a plugin from the [Leantime Marketplace](https://marketplace.leantime.io/) and install it with its license key: see [Installing plugins](installation/plugin-installation.md) and [Plugin licenses and updates](installation/plugin-licenses.md).
+- **On your own server,** buy a plugin on the [Leantime Marketplace](https://marketplace.leantime.io/) and install it with its license key: see [Buy a plugin](installation/buy-plugins.md), [Installing plugins](installation/plugin-installation.md) and [Plugin licenses and updates](installation/plugin-licenses.md).
 
 ## Which plugin do I need?
 
@@ -31,6 +31,7 @@ Plugins add features to Leantime. Each one does one job, like planning a strateg
 
 - **[Advanced Authentication](plugins/advanced-authentication.md):** sign in with Google, Microsoft, GitHub, Okta and more, and use the [Leantime Mobile](https://leantime.io/mobile) app, including phone notifications (see [Set up the mobile app](installation/mobile-app-setup.md) and [Leantime on your phone](using-leantime/mobile-app.md)). Self-hosted only.
 - **[MCP Server](installation/leantime-mcp.md):** let AI assistants like Claude work with your Leantime projects.
+- **[CalDAV Calendar Sync](plugins/caldav.md):** sync your Leantime calendar both ways with Apple Calendar, Thunderbird, Android and calendar servers like Nextcloud. Free.
 
 ## How do I switch a plugin on?
 
