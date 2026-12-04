@@ -36,7 +36,9 @@ import StarlightPage from '@astrojs/starlight/components/StarlightPage.astro';
 	import { pagefindUserConfig } from 'virtual:starlight/pagefind-config';
 	import { cleanSearch, cleanSearchUrl } from '../lib/search-privacy';
 
-	// An address with raw words in it (from the home field, or a shared link) is cleaned on arrival.
+	// The words as typed, for searching. The address itself is cleaned on arrival (a search from the
+	// home field, or a shared link), so analytics never see the raw words.
+	const query = new URLSearchParams(location.search).get('q') ?? '';
 	if (location.search) history.replaceState(null, '', cleanSearchUrl(location.href));
 
 	const box = document.getElementById('lt-search-page');
@@ -56,7 +58,6 @@ import StarlightPage from '@astrojs/starlight/components/StarlightPage.astro';
 			translations: { placeholder: 'What do you need help with?' },
 		});
 		box.querySelector('input')?.setAttribute('aria-label', 'Search the docs');
-		const query = new URLSearchParams(location.search).get('q') ?? '';
 		if (query) ui.triggerSearch(query);
 		// Keep the words in the address, so the search can be shared, bookmarked or reloaded.
 		box.addEventListener('input', (event) => {

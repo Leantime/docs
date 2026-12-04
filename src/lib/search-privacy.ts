@@ -5,12 +5,16 @@
  * rules inline, because it runs before any module loads; keep the two in step.
  */
 
-/** Trims to 100 characters and replaces email addresses and unbroken strings of 30+ characters. */
+/**
+ * Trims to 100 characters and replaces email addresses and unbroken strings of 30+ characters
+ * (tokens, keys, pasted log lines). Setting names in capitals and underscores, like
+ * LEAN_OIDC_REQUIRE_VERIFIED_EMAIL, are kept: people search for them, and they're not secret.
+ */
 export const cleanSearch = (text: string) =>
 	text
 		.trim()
 		.replace(/\S+@\S+\.\S+/g, '[email]')
-		.replace(/\S{30,}/g, '[long text]')
+		.replace(/\S{30,}/g, (word) => (/^[A-Z_]+$/.test(word) ? word : '[long text]'))
 		.replace(/\s+/g, ' ')
 		.slice(0, 100);
 

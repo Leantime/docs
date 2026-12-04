@@ -173,8 +173,12 @@
 		root.addEventListener('focusout', (event) => {
 			if (!root.contains(event.relatedTarget as Node | null)) close();
 		});
+		// Coming back to the field: show the suggestions again, or fetch them if the last search was
+		// dropped when the list closed.
 		input.addEventListener('focus', () => {
-			if (input.value.trim().length >= 2 && list.children.length && !stale) open(true);
+			if (input.value.trim().length < 2) return;
+			if (stale || !list.children.length) update();
+			else open(true);
 		});
 	}
 </script>

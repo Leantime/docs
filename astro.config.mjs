@@ -288,7 +288,7 @@ const crisp = `window.$crisp=[];window.CRISP_WEBSITE_ID="-K4sjRan9gm59MvONQG-";(
 // The page address and referrer go to Google Analytics with the search page's words (?q=) cleaned
 // the same way as src/lib/search-privacy.ts, so an email or token typed into search isn't sent.
 const gtag = `window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());
-(function(){function c(t){return t.trim().replace(/\\S+@\\S+\\.\\S+/g,'[email]').replace(/\\S{30,}/g,'[long text]').replace(/\\s+/g,' ').slice(0,100);}
+(function(){function c(t){return t.trim().replace(/\\S+@\\S+\\.\\S+/g,'[email]').replace(/\\S{30,}/g,function(w){return /^[A-Z_]+$/.test(w)?w:'[long text]';}).replace(/\\s+/g,' ').slice(0,100);}
 function u(v){try{var x=new URL(v);var q=x.searchParams.get('q');if(q===null)return v;x.searchParams.set('q',c(q));return x.toString();}catch(e){return v;}}
 var o={page_location:u(location.href)};if(document.referrer)o.page_referrer=u(document.referrer);gtag('config','G-FKZP7LPS4X',o);})();`;
 
