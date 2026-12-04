@@ -58,6 +58,10 @@ For notes only you can see, use [Notes](/using-leantime/notes/) instead.
 
 Each doc also keeps an **Activity** list under **Details** (who created it, renamed it or changed the text) and has a **Discussion** at the bottom for comments.
 
+## Can I read docs on my phone?
+
+Yes, in the [Leantime mobile app](/using-leantime/mobile-app/). Open **You → Your Projects**, tap a project, then tap **Docs**. You see the published docs and your own drafts. The app is for reading: writing and changing docs stays in the browser. See [How do I read a project's docs?](/using-leantime/mobile-app-how-to/#how-do-i-read-a-projects-docs)
+
 ## What if something goes wrong?
 
 - **I don't see Docs in the left menu.** Docs may be switched off for this project on the **Modules** tab of **Project Settings** (see [How do I switch features on or off for a project?](/using-leantime/managing-projects/#how-do-i-switch-features-on-or-off-for-a-project)).

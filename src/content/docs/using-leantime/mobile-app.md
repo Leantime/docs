@@ -71,6 +71,7 @@ For step-by-step help with each of these, see [Everyday tasks in the Leantime ap
 - **Tasks:** your to-dos from every project. Add, update and finish them, and log time.
 - **Now:** a timer for one to-do. Count up while you work, or count down a set length (Pomodoro style). Pause, resume, then stop and log the time to the to-do, even if you only worked for five minutes. It also offers short moments to breathe.
 - **Notes:** your notes, kept with your projects.
+- **Docs:** read your projects' docs. To write or change them, use the browser (see [How do I read a project's docs?](/using-leantime/mobile-app-how-to/#how-do-i-read-a-projects-docs)).
 - **You:** your calendar, timesheet, inbox and settings, and **Progress**: swipe between **Present** (where you stand right now), **This week** and **This month** (what you closed and helped with). Progress is only in the app and is just for you.
 - **Plan tomorrow:** pick a few to-dos for the next day. They move to tomorrow's date.
 
@@ -80,7 +81,7 @@ What you can change follows your [role](/using-leantime/user-management/) in the
 
 | Role | In the app |
 | --- | --- |
-| Read Only | See your to-dos and calendar |
+| Read Only | See your to-dos, calendar and project docs |
 | Commenter | Also comment and react |
 | Editor and above | Everything: create and edit to-dos, track time, log work, keep notes |
 
