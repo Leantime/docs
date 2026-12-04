@@ -29,6 +29,8 @@ Click a notification to open what it's about.
 
 @Mentions always reach you, whatever you switch off, and so do changes to to-dos you're a collaborator on.
 
+From Leantime 3.17, you also get a morning summary of what's coming up, with these same email and phone switches. Its settings are at the bottom of this tab (see [Reminders and the morning summary](using-leantime/reminders.md)).
+
 ## What do notification emails look like?
 
 Leantime sends one email, **Updates on your work**, with what changed since your last email. Changes are grouped by to-do, with times in your own time zone. **New** lists what you haven't seen yet, and **Already seen** lists what you've already read in Leantime, so the email is complete. **Open in Leantime** takes you there.

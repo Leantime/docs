@@ -91,6 +91,7 @@
 - [User Management](using-leantime/user-management.md)
 - [Notifications](using-leantime/notifications.md)
 - [Comments and @mentions](using-leantime/comments.md)
+- [Reminders](using-leantime/reminders.md)
 - [Your account and settings](using-leantime/account-settings.md)
 - [Keyboard shortcuts](using-leantime/keyboard-shortcuts.md)
 - [Accessibility](using-leantime/accessibility.md)
