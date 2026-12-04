@@ -1,4 +1,4 @@
-# Authentication Configuration
+# Authentication configuration
 
 Leantime supports multiple authentication methods to integrate with your organization's identity infrastructure. This guide covers OpenID Connect (OIDC) and LDAP configuration.
 
@@ -255,8 +255,8 @@ Configure how Leantime maps LDAP attributes to user fields. Write the JSON on **
 LEAN_LDAP_KEYS='{"username":"uid","groups":"memberof","email":"mail","firstname":"givenname","lastname":"sn","phone":"telephonenumber","jobTitle":"title","jobLevel":"level","department":"department"}'
 ```
 
-- **Use lowercase attribute names** (`memberof`, `userprincipalname`, `givenname`). PHP returns LDAP attribute names in lowercase. In current versions, mixed-case names like `memberOf` or `userPrincipalName` fail for email and groups: login breaks, or nobody gets a group role.
-- **Include all nine keys.** In current versions, a missing key breaks every login with a server error.
+- **Capitals don't matter in attribute names.** `memberOf` and `memberof` both work; Leantime compares them in lowercase.
+- **Keys you leave out use the defaults:** `uid` for username, `memberof` for groups, `mail` for email, `displayname` for first name, no last name, `telephonenumber` for phone, `title`, `level` and `department`. List every key your directory names differently.
 - **The Leantime setting wins.** If the `companysettings.ldap.ldapKeys` setting exists in the database, it is used instead of `LEAN_LDAP_KEYS`.
 
 **Common attribute mappings:**
@@ -272,7 +272,7 @@ LEAN_LDAP_KEYS='{"username":"uid","groups":"memberof","email":"mail","firstname"
 
 ### Group Role Assignment
 
-Map LDAP groups to Leantime roles. Each `ldapRole` is matched as text inside the user's group DNs (`memberof` values), so use a distinctive part of the DN, for example `CN=Leantime-Admins`. In current versions the match is case-sensitive.
+Map LDAP groups to Leantime roles. Each `ldapRole` is matched as text inside the user's group DNs (`memberof` values), so use a distinctive part of the DN, for example `CN=Leantime-Admins`. Capitals don't matter.
 
 ```env
 LEAN_LDAP_GROUP_ASSIGNMENT='{"30":{"ltRole":"manager","ldapRole":"CN=Leantime-Managers"},"40":{"ltRole":"admin","ldapRole":"CN=Leantime-Admins"},"50":{"ltRole":"owner","ldapRole":"CN=Leantime-Owners"}}'
@@ -324,12 +324,12 @@ If the LDAP bind fails, Leantime quietly falls back to its own user database, so
 
 #### "Could Not Retrieve User by Email"
 
-The bind worked, but the `email` attribute was empty. Use the lowercase attribute name (`mail` or `userprincipalname`), and check that users have that attribute set.
+The bind worked, but the `email` attribute was empty. Check that the `email` key names the right attribute (`mail` or `userPrincipalName`), and that users have that attribute set.
 
 #### Everyone Gets the Default Role
 
-- Write `groups` as lowercase `memberof`.
-- Make each `ldapRole` match text in the group DN exactly, including case.
+- Check that `groups` names the attribute that holds the user's groups (usually `memberOf`).
+- Make each `ldapRole` match text in the group DN. Capitals don't matter.
 - Roles are only assigned when the account is created. Existing users keep their role.
 
 #### "Ldap Keys Failed to Parse" or "Group Assignment Array Failed to Parse" in the Log
@@ -340,13 +340,13 @@ The JSON isn't valid, so Leantime uses its defaults. Write it on one line in sin
 
 ## General Login Troubleshooting
 
-#### Correct Password, but the Login Page Just Reloads
+### Correct Password, but the Login Page Just Reloads
 
 The session cookie isn't being kept:
 - If `LEAN_SESSION_SECURE=true` is set but you serve plain HTTP, the browser drops the cookie. Use HTTPS, or set `LEAN_SESSION_SECURE=false` for an intentional HTTP-only install. On HTTPS, set it to `true`: it isn't detected automatically.
 - Check the session cookie in the browser's developer tools (Application → Cookies). It belongs only to the exact host you opened (for example `pm.example.com`, not `www.pm.example.com`). If `LEAN_APP_URL` points to a different host than the one users type, Leantime's redirects move them to that host and the cookie from the first one is lost. Make `LEAN_APP_URL` the address people actually use.
 
-#### There's No Password Field on the Login Page
+### There's No Password Field on the Login Page
 
 Either `LEAN_DISABLE_LOGIN_FORM=true` is set, or the AdvancedAuth plugin's **Hide Login Form** setting is on. See the [AdvancedAuth plugin docs](plugins/advanced-authentication.md) for how to turn it back on from the server.
 

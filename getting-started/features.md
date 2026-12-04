@@ -18,8 +18,8 @@ To set this up for your team, see [How should I organize my work?](getting-start
 
 | Detail | Open source | Open source + plugins | Leantime Cloud |
 |---|---|---|---|
-| **What it is** | Leantime on your own server, free under the AGPLv3 licence | The same, plus the plugins you choose | Leantime hosted by us |
-| **You pay** | Nothing | Once per plugin licence, sized by number of users. Includes one year of updates. | A monthly or yearly subscription per user |
+| **What it is** | Leantime on your own server, free under the AGPLv3 license | The same, plus the plugins you choose | Leantime hosted by us |
+| **You pay** | Nothing | Once per plugin license, sized by number of users. Includes one year of updates. | A monthly or yearly subscription per user |
 | **Who runs it** | You | You | Leantime |
 | **Features** | All core features below | Core features plus the plugins you buy | Everything, including AI features |
 | **Support** | Community ([Discord](https://discord.gg/4zMzJtAq9z), [GitHub](https://github.com/Leantime/leantime/issues)) | Community; [priority support plans](https://marketplace.leantime.io/) available | Yes |
@@ -50,8 +50,8 @@ Trying Leantime Cloud? The marketplace plugins are switched on there (except Adv
 | [Notes](https://marketplace.leantime.io/product/leantime-notes/): private notes on your dashboard | Plugin | Yes |
 | [Pomodoro Timer](https://marketplace.leantime.io/product/leantime-pomodoro/): focus sessions with breaks | Plugin | Yes |
 | [Daily Intentions](plugins/daily-intentions.md): plan when you'll start a to-do and what the first step is | No, Leantime Cloud only | Yes |
-| [Program Plans](https://marketplace.leantime.io/product/leantime-program-plans/): coordinate several projects as one program | Plugin | Yes |
-| [Leantime Strategies](https://marketplace.leantime.io/product/leantime-strategies/): connect projects to long-term strategy | Plugin | Yes |
+| [Programs](plugins/programs.md): coordinate several projects as one program | Plugin | Yes |
+| [Strategy Pro](plugins/strategy-pro.md): connect projects to long-term strategy | Plugin | Yes |
 
 ### Time and calendars
 
@@ -66,7 +66,7 @@ Trying Leantime Cloud? The marketplace plugins are switched on there (except Adv
 
 | Feature | Open source | Cloud |
 |---|---|---|
-| Six roles: Read Only, Commenter, Editor, Manager, Administrator, Owner | Core | Yes |
+| Six roles: Read Only, Commenter, Editor, Company Manager, Administrator, Owner | Core | Yes |
 | Clients with access to their own projects | Core | Yes |
 | Two-factor authentication (authenticator apps) | Core | Yes |
 | Single sign-on with OpenID Connect (Keycloak, Authentik, Entra ID and others) | Core | No |
@@ -103,7 +103,7 @@ The app is the personal side of your workspace:
 
 | Feature | Open source | Cloud |
 |---|---|---|
-| AI features (L.E.O.): to-do prioritisation, task breakdown, status updates and reports | No, Leantime Cloud only | Yes |
+| AI features (L.E.O.): to-do prioritization, task breakdown, status updates and reports | No, Leantime Cloud only | Yes |
 
 ### Hosting and administration
 
@@ -112,8 +112,8 @@ The app is the personal side of your workspace:
 | MySQL, MariaDB or PostgreSQL | Core | Managed for you |
 | Docker image for amd64 and ARM | Core | Managed for you |
 | S3-compatible file storage and Redis | Core | Managed for you |
-| 44 languages, light and dark mode, colour schemes, Atkinson Hyperlegible font | Core | Yes |
-| Company logo and colours (white labelling) | Core | Yes |
+| 44 languages, light and dark mode, color schemes, Atkinson Hyperlegible font | Core | Yes |
+| Company logo and colors (white labeling) | Core | Yes |
 
 ## Can Leantime…?
 
@@ -121,7 +121,7 @@ The app is the personal side of your workspace:
 
 #### Is Leantime free?
 
-Yes. The open source edition is free to download, use and host under the AGPLv3 licence, with no limits on users, projects or to-dos. Plugins and Leantime Cloud are paid.
+Yes. The open source edition is free to download, use and host under the AGPLv3 license, with no limits on users, projects or to-dos. Plugins and Leantime Cloud are paid.
 
 #### Can Leantime run in Docker?
 
@@ -145,7 +145,7 @@ Yes. See [Synology NAS](installation/synology.md) and [Other installation method
 
 #### Can Leantime store files in S3?
 
-Yes, in Amazon S3 or any S3-compatible storage such as DigitalOcean Spaces or MinIO. See [S3 file storage](installation/configuration.md?id=s3-file-storage).
+Yes, in Amazon S3 or any S3-compatible storage such as DigitalOcean Spaces or MinIO. See [S3 file storage](installation/configuration.md#s3-file-storage).
 
 #### Can I move from self-hosted Leantime to Leantime Cloud?
 
@@ -199,7 +199,7 @@ Yes, with the [Whiteboards](https://marketplace.leantime.io/product/leantime-whi
 
 #### Can I manage several projects together?
 
-Yes. **My Work** shows your to-dos across all projects. To run several projects as one program, with their to-dos on one board and their milestones on one timeline, use the [Program Plans](https://marketplace.leantime.io/product/leantime-program-plans/) plugin. See [Programs](plugins/programs.md).
+Yes. **My Work** shows your to-dos across all projects. To run several projects as one program, with their to-dos on one board and their milestones on one timeline, use the [Programs](plugins/programs.md) plugin.
 
 #### Can I search across all my projects?
 
@@ -227,7 +227,7 @@ Yes. Each user can turn it on in **My Profile** with an authenticator app. See [
 
 #### Which roles does Leantime have?
 
-Read Only, Commenter, Editor, Manager, Administrator and Owner. Clients can be limited to their own projects. See [User management](using-leantime/user-management.md).
+Read Only, Commenter, Editor, Company Manager, Administrator and Owner. Clients can be limited to their own projects. See [User management](using-leantime/user-management.md).
 
 #### Can an administrator reset a user's password?
 
@@ -271,7 +271,7 @@ Yes, with the [MCP Server](https://marketplace.leantime.io/product/mcp-server/) 
 
 #### Does Leantime have built-in AI?
 
-Yes, in Leantime Cloud: to-do prioritisation, task breakdown, status updates and status reports. These aren't part of the open source edition.
+Yes, in Leantime Cloud: to-do prioritization, task breakdown, status updates and status reports. These aren't part of the open source edition.
 
 ### Mobile
 
@@ -290,7 +290,7 @@ To look around before you connect, tap **Explore the demo** on the app's first s
 
 #### Is Leantime accessible for people with ADHD, dyslexia or low vision?
 
-Leantime is designed for neurodivergent people. It has light and dark mode, colour schemes, and the Atkinson Hyperlegible font for readers with low vision. Each user chooses these in **My Profile → Theme** (see [How do I change how Leantime looks?](using-leantime/account-settings.md#how-do-i-change-how-leantime-looks)).
+Leantime is designed for neurodivergent people. It has light and dark mode, color schemes, and the Atkinson Hyperlegible font for readers with low vision. Each user chooses these in **My Profile → Theme** (see [How do I change how Leantime looks?](using-leantime/account-settings.md#how-do-i-change-how-leantime-looks)).
 
 #### Which languages does Leantime support?
 

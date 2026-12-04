@@ -31,7 +31,7 @@ Leantime checks the marketplace for plugin updates every day and tells administr
 
 ## Who can use it?
 
-Creating a strategy needs the Editor role or higher; its settings, and deleting it, need Manager or higher. Who can see a strategy, and who can change it, is set per strategy (see [Who can see and change a strategy?](using-leantime/strategies.md#who-can-see-and-change-a-strategy)).
+Creating a strategy needs the Editor role or higher; its settings, and deleting it, need the Company Manager role or higher. Who can see a strategy, and who can change it, is set per strategy (see [Who can see and change a strategy?](using-leantime/strategies.md#who-can-see-and-change-a-strategy)).
 
 ## What if something goes wrong?
 

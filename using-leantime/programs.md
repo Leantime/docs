@@ -4,7 +4,7 @@ A program groups projects that work toward the same result, like "Community Pant
 
 Use it when you run several related projects and keep switching between them to see where things stand.
 
-Some screens still say "Plan" where they mean a program, like **Plan Settings**. Plan and program are the same thing, so this page gives both names.
+Some screens say "Plan" where they mean a program, like **Plan Settings**. Plan and program are the same thing.
 
 ![A program's Projects page in Leantime: two pantry projects in the New column, with Add Project outlined](../_images/plugins/leantime-program-projects.webp)
 
@@ -20,18 +20,18 @@ Programs come with the [Programs](plugins/programs.md) plugin. On Leantime Cloud
 6. **Choose who can see it** under **Who can access this program?**: only the people you choose under **Team**, everyone assigned to the client, or everyone in your organization.
 7. **Click Save.**
 
-Creating a program needs the Editor role or higher. Changing its **Program Settings** (or **Plan Settings**) needs Manager or higher.
+Creating a program needs the Editor role or higher. Changing its **Plan Settings** needs the Company Manager role or higher.
 
-A program has its own menu: **Dashboard**, **Projects**, **Tasks**, **Timeline**, **Resources** (in beta), **Ideas**, **Goals**, **Docs**, **Files**, **Retrospectives**, **Blueprints**, **Report** and, at the bottom, **Program Settings** (or **Plan Settings**).
+A program has its own menu: **Dashboard**, **Projects**, **Tasks**, **Timeline**, **Resources** (in beta), **Ideas**, **Goals**, **Docs**, **Files**, **Retrospectives**, **Blueprints**, **Report** and, at the bottom, **Plan Settings**.
 
 ## How do I add projects to a program?
 
 - **A new project:** open **Projects** in the program's menu and click **Add Project**. The new project starts out in the program.
-- **A project you already have:** open the project, click **Project Settings**, choose the program under **Part of Program or Strategy** (or **Part of Plan or Strategy**), and click **Save**.
+- **A project you already have:** open the project, click **Project Settings**, choose the program under **Part of Plan or Strategy** (just **Part of Plan** if you don't use Strategy Pro), and click **Save**.
 
-![Project Settings with Part of Program or Strategy outlined and set to the Community Pantries program](../_images/plugins/leantime-program-project-settings.webp)
+![Project Settings with Part of Plan or Strategy outlined and set to the Community Pantries program](../_images/plugins/leantime-program-project-settings.webp)
 
-A project belongs to one program at a time. A program can itself sit under a [strategy](using-leantime/strategies.md): choose the strategy under **Part of Program or Strategy** (or **Part of Plan or Strategy**) in **Program Settings**.
+A project belongs to one program at a time. A program can itself sit under a [strategy](using-leantime/strategies.md): choose the strategy under **Part of Plan or Strategy** in **Plan Settings**.
 
 ## How do I see all of the program's work?
 

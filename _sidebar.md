@@ -9,11 +9,11 @@
     - [Your own work and career](getting-started/your-own-work.md)
 
 - **Installation & Updates**
-  - [System Requirements](installation/system-requirements.md)
+  - [System requirements](installation/system-requirements.md)
   - [Installation](installation/installation-types.md)
-    - [Package based Installation](installation/package-installation.md)
-    - [Docker based Installation](installation/docker.md)
-        - [Docker Troubleshooting](installation/docker-troubleshooting.md)
+    - [Package-based installation](installation/package-installation.md)
+    - [Docker-based installation](installation/docker.md)
+        - [Docker troubleshooting](installation/docker-troubleshooting.md)
         - [Synology NAS](installation/synology.md)
         - [Kubernetes (Helm)](installation/kubernetes.md)
     - [Shared hosting (cPanel)](installation/shared-hosting.md)
@@ -21,20 +21,20 @@
     - [One-click installs](installation/one-click-installs.md)
   - [Configuration](installation/configuration.md)
     - [Email](installation/email-configuration.md)
-    - [Plugin](installation/plugin-installation.md)
+    - [Plugins](installation/plugin-installation.md)
         - [Buy a plugin](installation/buy-plugins.md)
-        - [Plugin Licenses & Updates](installation/plugin-licenses.md)
+        - [Plugin licenses and updates](installation/plugin-licenses.md)
     - [Authentication](installation/authentication-configuration.md)
         - [Keycloak SSO](installation/keycloak-sso.md)
     - [Reverse proxy](installation/reverse-proxy.md)
     - [Scheduled jobs and Redis](installation/scheduled-jobs-and-redis.md)
     - [Secure your server](installation/security-checklist.md)
     - [Mobile app](installation/mobile-app-setup.md)
-   - [Backup & Restore](installation/backup-restore.md)
-   - [Move to a New Server](installation/move-server.md)
-   - [Import from Jira, Trello, Asana or CSV](using-leantime/import-csv.md)
-   - [Upgrade Leantime](installation/upgrade-guide.md)
-   - [Common Issues](installation/common-issues.md)
+  - [Backup and restore](installation/backup-restore.md)
+  - [Move to a new server](installation/move-server.md)
+  - [Import from Jira, Trello, Asana or CSV](using-leantime/import-csv.md)
+  - [Upgrade Leantime](installation/upgrade-guide.md)
+  - [Common issues](installation/common-issues.md)
 
 **AI with Leantime**
 
@@ -130,19 +130,18 @@
 
 **Everything Else**
 
- - [Leantime's MCP Server](installation/leantime-mcp.md)
- - [Plugins](installation/using-plugins.md)
+- [Plugins](installation/using-plugins.md)
     - [Strategy Pro](plugins/strategy-pro.md)
     - [Programs](plugins/programs.md)
     - [Whiteboards](plugins/whiteboards.md)
     - [Daily Intentions](plugins/daily-intentions.md)
     - [Advanced Authentication](plugins/advanced-authentication.md)
     - [CalDAV Calendar Sync](plugins/caldav.md)
- - [Frequently Asked Questions (FAQ)](installation/frequently-asked-questions.md)
+- [Frequently asked questions (FAQ)](installation/frequently-asked-questions.md)
 
 **External Links**
 
-- [Github Repository](https://github.com/Leantime/leantime/)
+- [GitHub repository](https://github.com/Leantime/leantime/)
 - [Report a Bug](https://github.com/Leantime/leantime/issues/new)
 - [Community Chat](https://discord.gg/4zMzJtAq9z)
 - [Community Forum](https://community.leantime.io/)

@@ -13,19 +13,19 @@ This page is the setup. For what to ask once you're connected, see [Use Leantime
 
 **On this page**
 
-1. [How it works](?id=how-it-works)
-2. [Before you start](?id=before-you-start)
-3. [Step 1: Install the plugin (self-hosted only)](?id=step-1-install-the-plugin-self-hosted-only)
-4. [Step 2: Create a token](?id=step-2-create-a-token)
-5. [Step 3: Connect your AI assistant](?id=step-3-connect-your-ai-assistant)
-6. [Step 4: Check the connection](?id=step-4-check-the-connection)
-7. [What the assistant can do](?id=what-the-assistant-can-do)
-8. [Getting good results](?id=getting-good-results)
-9. [Running an AI agent as a team member](?id=running-an-ai-agent-as-a-team-member)
-10. [Security and privacy](?id=security-and-privacy)
-11. [Settings for administrators](?id=settings-for-administrators)
-12. [Troubleshooting](?id=troubleshooting)
-13. [FAQ](?id=faq)
+1. [How it works](#how-it-works)
+2. [Before you start](#before-you-start)
+3. [Step 1: Install the plugin (self-hosted only)](#step-1-install-the-plugin-self-hosted-only)
+4. [Step 2: Create a token](#step-2-create-a-token)
+5. [Step 3: Connect your AI assistant](#step-3-connect-your-ai-assistant)
+6. [Step 4: Check the connection](#step-4-check-the-connection)
+7. [What the assistant can do](#what-the-assistant-can-do)
+8. [Getting good results](#getting-good-results)
+9. [Running an AI agent as a team member](#running-an-ai-agent-as-a-team-member)
+10. [Security and privacy](#security-and-privacy)
+11. [Settings for administrators](#settings-for-administrators)
+12. [Troubleshooting](#troubleshooting)
+13. [FAQ](#faq)
 
 ## How it works
 
@@ -68,7 +68,7 @@ And an AI assistant that can connect to a remote MCP server:
 | OpenAI Codex CLI | Token | Built in |
 | CoChat | Token | Built in, as a custom server |
 
-> Your Leantime data goes to the AI provider you use (Anthropic, OpenAI, Cursor, …) as part of the conversation. Check that this is allowed for your organisation before connecting.
+> Your Leantime data goes to the AI provider you use (Anthropic, OpenAI, Cursor, …) as part of the conversation. Check that this is allowed for your organization before connecting.
 
 ## Step 1: Install the plugin (self-hosted only)
 
@@ -83,7 +83,7 @@ The server is now live at `https://your-leantime-url/mcp`. If Leantime is instal
 
 ## Step 2: Create a token
 
-Connecting Claude or ChatGPT by signing in? Skip this step and go to [Step 3](?id=step-3-connect-your-ai-assistant).
+Connecting Claude or ChatGPT by signing in? Skip this step and go to [Step 3](#step-3-connect-your-ai-assistant).
 
 The MCP server accepts two kinds of credentials. Use a **Personal Access Token** unless you are setting up a shared automation.
 
@@ -93,7 +93,7 @@ A personal token acts as **you**: "my tasks", "log time for me" and "assign it t
 
 1. Click your avatar and open **My Profile**.
 2. Open the **Personal Access Tokens** tab.
-3. Click **Create Token** and give it a name you'll recognise later, such as "Claude Code – laptop".
+3. Click **Create Token** and give it a name you'll recognize later, such as "Claude Code – laptop".
 4. Copy the token. **It is only shown once.**
 
 The assistant sends it as a header:
@@ -123,7 +123,7 @@ In every example, replace `https://your-leantime-url` with your Leantime address
 
 ### Claude (claude.ai, Claude Desktop and the phone apps)
 
-> **To verify:** the steps in Claude follow Claude's help pages from November 2026. The Leantime side (signing in, **Allow access**, **Connected apps**) has been tested.
+> These steps follow Claude's help pages from November 2026, and Claude's menus can change. The Leantime side (signing in, **Allow access**, **Connected apps**) was tested.
 
 1. In Claude on the web, open **Customize → Connectors**, click **+ Add** and choose **Add custom connector**.
 2. Name it "Leantime", enter `https://your-leantime-url/mcp`, and click **Continue**.
@@ -292,7 +292,7 @@ curl https://your-leantime-url/mcp \
 | Result | Meaning |
 |---|---|
 | JSON with `"serverInfo":{"name":"Leantime MCP Server"` | The server and your token work. Check the assistant's configuration. |
-| `401` | The token is wrong, revoked, or a proxy removed the header. See [Troubleshooting](?id=troubleshooting). |
+| `401` | The token is wrong, revoked, or a proxy removed the header. See [Troubleshooting](#troubleshooting). |
 | `404` or a Leantime web page | The plugin isn't enabled, or the URL is missing a subfolder. |
 | `429` | Too many requests. Wait a minute. |
 
@@ -339,10 +339,10 @@ You don't call these tools yourself. The assistant picks them based on what you 
 | `getFullProjectOverview` | Project details, progress, tasks, status updates and time in one answer | Reads |
 | `getProjectsAssignedToUser` | Lists the projects you're assigned to | Reads |
 | `getUsersAssignedToProject` | Lists a project's team | Reads |
-| `addProject` | Creates a project (Managers and above) | Adds |
-| `addUserToProject` | Adds someone to a project's team and tells them (Managers and above; Leantime Cloud, or Leantime 3.16.0 or later with MCP Server plugin 2.1.0 or later) | Changes |
-| `removeUserFromProject` | Removes someone from a project's team (Managers and above; Leantime Cloud, or Leantime 3.16.0 or later with MCP Server plugin 2.1.0 or later) | Changes |
-| `editProject`, `patchProject` | Changes a project (Managers and above) | Changes |
+| `addProject` | Creates a project (Company Managers and above) | Adds |
+| `addUserToProject` | Adds someone to a project's team and tells them (Company Managers and above; Leantime Cloud, or Leantime 3.16.0 or later with MCP Server plugin 2.1.0 or later) | Changes |
+| `removeUserFromProject` | Removes someone from a project's team (Company Managers and above; Leantime Cloud, or Leantime 3.16.0 or later with MCP Server plugin 2.1.0 or later) | Changes |
+| `editProject`, `patchProject` | Changes a project (Company Managers and above) | Changes |
 
 > **Known issue:** in the current version, `editProject` also resets the project fields you don't mention (access, client, budget, dates, program). Until this is fixed, change project settings in Leantime itself, not through the assistant.
 
@@ -412,7 +412,7 @@ These work on **your own** morning summary and reminders. They need Leantime Clo
 | Tool | What it does | Effect |
 |---|---|---|
 | `search` | Searches tasks, projects, goals, milestones, docs and more, like the search bar in Leantime | Reads |
-| `searchLeantimeDocumentation` | Searches Leantime's online documentation (self-hosted: needs `LEAN_JINA_KEY`, see [Settings for administrators](?id=settings-for-administrators)) | Reads |
+| `searchLeantimeDocumentation` | Searches Leantime's online documentation (self-hosted: needs `LEAN_JINA_KEY`, see [Settings for administrators](#settings-for-administrators)) | Reads |
 | `seedResourcesFromProjects` | Fills a program's resource plan from its projects (only with the Program Management plugin) | Adds |
 
 Whether a tool works also depends on your role and the project. For example, a Read Only user can use the "Reads" tools but not change tasks, and Goals tools don't work in a project that has Goals switched off.
@@ -439,7 +439,7 @@ For examples and routines, like updating to-dos by telling the assistant what yo
 
 You can have an AI agent pick up and work on tasks next to your team. Set it up so its work is visible and easy to undo:
 
-1. **Create a separate Leantime user for the agent**, for example "AI Assistant" with its own email. Give it the **Editor** role, not Manager or Administrator.
+1. **Create a separate Leantime user for the agent**, for example "AI Assistant" with its own email. Give it the **Editor** role, not Company Manager or Administrator.
 2. **Add that user only to the projects it should work in.**
 3. **Sign in as that user once, and create a Personal Access Token** for it (Step 2). Configure the agent with that token.
 4. Assign tasks to the agent user. Everything it creates, edits or comments on shows its name, so the team can see what was done by the agent.
@@ -503,13 +503,13 @@ Also make sure the proxy doesn't buffer or time out short requests to `/mcp`, th
 - Claude only connects on the standard HTTPS port. If your address has a port, like `:8443`, put Leantime behind a [reverse proxy](installation/reverse-proxy.md) on port 443.
 - In Claude, the connector must use **Register automatically**. If you chose **Use Claude's published identity**, remove the connector and add it again.
 - Sign-in doesn't work when Leantime is installed in a subfolder (`https://example.com/leantime`): the apps look for sign-in details at the root of the domain. Use a subdomain instead, or connect with a token.
-- Check `LEAN_APP_URL` and your proxy (see [Settings for administrators](?id=settings-for-administrators)).
+- Check `LEAN_APP_URL` and your proxy (see [Settings for administrators](#settings-for-administrators)).
 - "This sign-in link has expired": start connecting again from the app.
 
 **`401 Unauthorized`**
 - Check the header format: `Authorization: Bearer <token>` (with a space after `Bearer`) or `x-api-key: lt_...`.
 - The token may have been revoked. Create a new one.
-- A reverse proxy may be removing the `Authorization` header. See [Settings for administrators](?id=settings-for-administrators). Test with the curl command from Step 4 on the server itself.
+- A reverse proxy may be removing the `Authorization` header. See [Settings for administrators](#settings-for-administrators). Test with the curl command from Step 4 on the server itself.
 
 **`404 Not Found` on `/mcp`**
 - Self-hosted: the MCP Server plugin isn't installed or enabled.
@@ -545,7 +545,7 @@ Also make sure the proxy doesn't buffer or time out short requests to `/mcp`, th
 Yes. Use the address you open Leantime Cloud with, plus `/mcp`. Connect Claude or ChatGPT by signing in, and other assistants with a Personal Access Token.
 
 **Can I use it with ChatGPT or Claude.ai in the browser, or on my phone?**
-Yes, on Leantime Cloud and on self-hosted Leantime 3.16 or later: add it as a connector and sign in (see [Step 3](?id=step-3-connect-your-ai-assistant)). A Claude connector you add on the web also works in the Claude phone apps. Your Leantime has to be reachable from the internet over HTTPS, and not installed in a subfolder.
+Yes, on Leantime Cloud and on self-hosted Leantime 3.16 or later: add it as a connector and sign in (see [Step 3](#step-3-connect-your-ai-assistant)). A Claude connector you add on the web also works in the Claude phone apps. Your Leantime has to be reachable from the internet over HTTPS, and not installed in a subfolder.
 
 **Can I give the assistant read-only access?**
 Not with a token setting yet. Use your assistant's tool approval settings to allow only the read tools, or connect with a separate user that has the **Read Only** role. (In the current version, a Read Only user can still add, edit and delete events on their own calendar through MCP.)

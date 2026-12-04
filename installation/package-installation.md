@@ -1,4 +1,4 @@
-# Package based Installation
+# Package-based installation
 
 <!-- These are the steps required to install Leantime. They work for most configurations. -->
 

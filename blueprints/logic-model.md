@@ -46,7 +46,9 @@ Give each card a **Status** as you learn: **Hypothesis**, **Testing**, **Validat
 
 ## How do I connect the Logic Model to the work?
 
-**With Strategy Pro:** a [strategy](using-leantime/strategies.md) has its own **Logic Model** in its menu, and there it connects to the programs, projects, goals and milestones under the strategy. Everything below is part of the [Strategy Pro](plugins/strategy-pro.md) plugin (**Get it:** [Leantime Strategies on the Leantime Marketplace](https://marketplace.leantime.io/product/leantime-strategies/); it's already on in Leantime Cloud). You need to be on the strategy's team to use these features.
+> **Everything in this section needs the [Strategy Pro](plugins/strategy-pro.md) plugin.** On Leantime Cloud it's already on. On your own server, see [Strategy Pro](plugins/strategy-pro.md) to install it.
+
+A [strategy](using-leantime/strategies.md) has its own **Logic Model** in its menu, and there it connects to the programs, projects, goals and milestones under the strategy. You need to be on the strategy's team to use these features.
 
 ### Build it from the work you already have
 

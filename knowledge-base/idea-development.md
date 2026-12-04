@@ -30,7 +30,7 @@ They work well together, at different moments:
 
 ## Doing it in Leantime
 
-- **Empathize and define:** the **Simple Empathy Map**, **Observe / Learn – Insights** and **Project Value Canvas** [blueprints](using-leantime/blueprints.md) give your research and problem statement a shared home.
+- **Empathize and define:** the **Simple Empathy Map**, **Observe / Learn - Insights** and **Project Value Canvas** [blueprints](using-leantime/blueprints.md) give your research and problem statement a shared home.
 - **Ideate:** collect ideas on the [Ideas](using-leantime/idea-management.md) board, where the team can comment and build on them.
 - **Prototype and test:** turn the ideas worth trying into [to-dos](using-leantime/task-management.md) and a [milestone](using-leantime/roadmap-planning.md), and capture what you learned back on the boards.
 

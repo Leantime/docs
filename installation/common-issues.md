@@ -56,7 +56,7 @@ You downloaded the source code instead of the release package. Use the release p
 
 ## Leantime looks unstyled after installing
 
-If the pages show plain text without colours or layout, the stylesheets didn't load.
+If the pages show plain text without colors or layout, the stylesheets didn't load.
 
 - **You installed from source:** the stylesheets have to be built first. See [Local development setup](installation/development.md), or use the release package instead.
 - **You run Leantime in a subfolder or behind HTTPS:** set `LEAN_APP_URL` to the full address. A `https://` site with `LEAN_APP_URL` on `http://` (or empty) makes the browser block the stylesheets as mixed content. See [Run Leantime in a subfolder](installation/subfolder.md).

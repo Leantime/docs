@@ -69,7 +69,7 @@ From you, unless the assistant can read them somewhere. Leantime keeps the goal'
 
 ### Can it run every week on its own?
 
-> **To verify:** the requests above haven't been run in an assistant yet, and neither has a scheduled run. Each step they ask for was tested with the Leantime tools in Leantime 3.17.
+> Each step these requests ask for was tested with Leantime 3.17, but the requests weren't run as a whole in an assistant, either by hand or on a schedule. Check the first few check-ins before you rely on them.
 
 Yes, with a scheduled task in Claude, set up the same way as the [morning standup](ai/standup-report.md#every-morning-on-a-schedule). The task needs the numbers from somewhere it can read them. Otherwise it can only update the statuses from the milestones and post a reminder to add the numbers.
 

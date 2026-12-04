@@ -22,7 +22,7 @@ The open source edition is free: you can host it yourself at no cost, for as man
 2. **Install Leantime.** With [Docker](installation/docker.md) it takes about 10 minutes. You can also install it [on a server with PHP and MySQL](installation/package-installation.md).
 3. **Create the first account.** The first person to finish the installer becomes the Owner.
 4. **Invite your team** from **Company → User Management** (see [User Management](using-leantime/user-management.md)). Sending invitations needs [email set up](installation/email-configuration.md).
-5. **Optional: add plugins** from the [marketplace](https://marketplace.leantime.io/), for example Strategies and Programs, or Advanced Authentication for the mobile app (see [Plugins](installation/plugin-installation.md)).
+5. **Optional: add plugins** from the [marketplace](https://marketplace.leantime.io/), for example Strategy Pro and Programs, or Advanced Authentication for the mobile app (see [Plugins](installation/plugin-installation.md)).
 
 The open source edition is free under the AGPLv3 license. You can move a self-hosted Leantime to Cloud later.
 
