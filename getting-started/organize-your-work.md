@@ -18,6 +18,8 @@ For a ready-made starting point, see the examples at the end.
 
 Programs and Strategies come from the [Programs](plugins/programs.md) and [Strategy Pro](plugins/strategy-pro.md) plugins when you self-host, and are included in Leantime Cloud. Everything else is core.
 
+Coming from Jira? [Switch from Jira to Leantime](getting-started/switch-from-jira.md) maps epics, versions, sprints, workflows and the rest to these blocks.
+
 ## Can a to-do have more than one person in Leantime?
 
 Yes. A to-do has one **assignee**, who owns it, so it's always clear who is moving it forward. Anyone else who works on it or needs to follow it can be added as a **collaborator**: they show next to the assignee and get notified when the to-do changes, even if they've turned other notifications down.

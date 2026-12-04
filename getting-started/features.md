@@ -253,7 +253,7 @@ Yes, a JSON-RPC API with API keys and personal access tokens. See [Use the Leant
 
 #### Can I import from Jira, Trello or Asana?
 
-Yes, through a CSV file. Export your data from the other tool as CSV, then in Leantime open **Integrations** (administrators only), choose CSV import, and match each column to a Leantime field. You can import to-dos, projects, users, ideas, goals and milestones.
+Yes, through a CSV file. Export your data from the other tool as CSV, then in Leantime open **Integrations** (administrators only), choose CSV import, and match each column to a Leantime field. You can import to-dos, projects, users, ideas, goals and milestones. Moving from Jira? [Switch from Jira to Leantime](getting-started/switch-from-jira.md) shows what each Jira idea is called in Leantime.
 
 #### Can I export my data?
 
