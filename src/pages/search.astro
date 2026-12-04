@@ -28,7 +28,8 @@ import StarlightPage from '@astrojs/starlight/components/StarlightPage.astro';
 		],
 	}}
 >
-	<div id="lt-search-page" class="lt-pagefind not-content"></div>
+	{/* ph-no-capture: PostHog's automatic click tracking skips the results; SearchAnalytics.astro counts them. */}
+	<div id="lt-search-page" class="lt-pagefind not-content ph-no-capture"></div>
 	<noscript><p>Search needs JavaScript. You can also browse the menu, or use your search engine with <code>site:docs.leantime.io</code>.</p></noscript>
 </StarlightPage>
 
