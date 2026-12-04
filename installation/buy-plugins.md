@@ -42,9 +42,7 @@ What renews every year is the **updates and support plan**:
 - **With the plan,** you get plugin updates, including updates for new Leantime versions, and email support.
 - **Without it,** the plugin keeps working on the Leantime versions it supports. We can't guarantee that it works with Leantime versions released after your plan ends. When you update Leantime, a plugin that doesn't support the new version shows **Not compatible** and stops loading. It stays switched on, and loads again once you install a version that supports your Leantime version (see [What happens to plugins when I update Leantime?](installation/plugin-licenses.md#what-happens-to-plugins-when-i-update-leantime)).
 
-Because of how the marketplace works, the plan is set to renew automatically. You can cancel the renewal in your marketplace account at any time, even right after you buy. Cancelling doesn't take away your license.
-
-The plan also helps keep the open source Leantime project running and maintained.
+The plan renews automatically. You can cancel the renewal in your marketplace account at any time, even right after you buy. Cancelling doesn't take away your license.
 
 ## How do I add users or move to a bigger tier?
 

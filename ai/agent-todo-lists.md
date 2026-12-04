@@ -81,7 +81,7 @@ Why some of these rules matter:
 
 ## Step 3: Set it up on your platform
 
-> **To verify:** these platforms change often. The table follows each vendor's documentation as of 30 November 2026. The Leantime side has been tested.
+> These platforms change often. The table follows each vendor's documentation as of 30 November 2026; the Leantime side was tested.
 
 Connect the platform to Leantime first (see [Step 3: Connect your AI assistant](installation/leantime-mcp.md#step-3-connect-your-ai-assistant)). Then put the rules where it reads them every time:
 

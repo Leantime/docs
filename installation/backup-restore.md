@@ -1,4 +1,4 @@
-# Backup & Restore Guide
+# Backup and restore
 
 Regular backups are essential to protect your Leantime data. This guide covers what to backup, how to create backups, and how to restore.
 

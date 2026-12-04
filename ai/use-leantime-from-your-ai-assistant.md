@@ -80,7 +80,7 @@ before you create them.
 
 The assistant creates the project and the [milestones](using-leantime/roadmap-planning.md), shows you the to-dos it suggests, and creates them once you agree. Then ask it to add your team (or add them on the **Team** tab) and to hand out the to-dos. For a complete example, see [Set up a project for someone else](ai/project-for-someone-else.md).
 
-Creating projects needs the Manager role or higher, the same as in Leantime.
+Creating projects needs the Company Manager role or higher, the same as in Leantime.
 
 ## Know where things stand without clicking around
 

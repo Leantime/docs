@@ -1,10 +1,10 @@
-# Plugin Installation & Configuration
+# Plugin installation and configuration
 
-Leantime supports plugins to extend core functionality without modifying the codebase. Plugins are available through the [Leantime Marketplace](https://marketplace.leantime.io/) and can also be installed manually for custom development.
+Plugins add features to Leantime. You get them from the [Leantime Marketplace](https://marketplace.leantime.io/), or install your own plugin by hand.
 
 ## Prerequisites
 
-Before installing plugins, ensure your Leantime installation is properly configured for plugin support.
+Before you install a plugin, make sure Leantime can write to its plugins folder (`app/Plugins/`).
 
 ### Docker Installations
 
@@ -142,7 +142,7 @@ A properly structured plugin folder should look like:
 ```
 app/Plugins/
 └── PluginName/
-    ├── composer.json      # Required: plugin name, version and supported Leantime versions
+    ├── composer.json      # Required: plugin name, version, homepage, authors and supported Leantime versions
     ├── register.php       # Registers menus, events and settings
     ├── Controllers/       # Pages
     ├── Templates/         # Blade templates
@@ -158,6 +158,13 @@ The `composer.json` needs at least:
   "description": "Plugin description",
   "version": "1.0.0",
   "type": "leantime-plugin",
+  "homepage": "https://example.com/pluginname",
+  "authors": [
+    {
+      "name": "Your name",
+      "email": "you@example.com"
+    }
+  ],
   "extra": {
     "leantime": {
       "requires": ">=3.6 <4.0"
@@ -165,6 +172,8 @@ The `composer.json` needs at least:
   }
 }
 ```
+
+Leantime needs `name`, `description`, `version`, `homepage` and `authors` to list the plugin. If one is missing, the plugin doesn't show under **Downloaded Plugins**.
 
 `extra.leantime.requires` lists the Leantime versions the plugin supports. Leantime doesn't load a plugin on other versions. A plugin that leaves it out is treated as supporting Leantime 3.x. See [Plugin Development](development/plugin-development.md).
 

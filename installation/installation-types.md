@@ -1,6 +1,6 @@
 # Installation
 
-Leantime can be installed in different ways. The following are few options of installation:
+Choose how to install Leantime. Check the [system requirements](installation/system-requirements.md) first. If you'd rather not run a server, [Leantime Cloud](https://leantime.io/pricing/) runs Leantime for you.
 
 - [Package based installation](installation/package-installation.md)
 - [Shared hosting (cPanel)](installation/shared-hosting.md)

@@ -48,7 +48,7 @@ The words that come up when you install and run Leantime, in plain language. Kno
 
 ## Leantime configuration
 
-**Environment variable.** A named setting passed to an application, like `LEAN_APP_URL`. All of Leantime's settings start with `LEAN_`.
+**Environment variable.** A named setting passed to an application, like `LEAN_APP_URL`. Leantime's own settings start with `LEAN_`. Some plugins add settings that don't, like Advanced Authentication's `GOOGLE_CLIENT_ID`; those are listed on the plugin's page.
 
 **`.env` file.** A text file with one setting per line, `NAME = 'value'`. Leantime reads `config/.env`; Docker Compose reads the `.env` next to `docker-compose.yml`.
 

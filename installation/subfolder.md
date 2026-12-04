@@ -1,4 +1,4 @@
-# Subfolder Installation
+# Subfolder installation
 
 We recommend running Leantime on its own domain or subdomain (for example `leantime.yourcompany.com`). You can also run it in a subfolder of an existing website (for example `yourcompany.com/leantime`).
 

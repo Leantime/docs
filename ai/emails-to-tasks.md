@@ -60,7 +60,7 @@ Besides the title and description, the assistant can set the **assignee**, **pri
 
 ## Every morning, on a schedule
 
-> **To verify:** this workflow hasn't been tested end to end yet.
+> This scheduled version wasn't tested from start to finish. Check the tasks it creates on the first few mornings before you rely on it.
 
 Instead of asking each time, mark the emails that need a task, and let a scheduled Claude task turn them into tasks every morning.
 

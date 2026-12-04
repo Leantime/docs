@@ -86,7 +86,7 @@ Yesterday's card says "I worked on", so you can look back at what you planned.
 
 - **Make the first step small and concrete.** "Open the budget sheet and fill in March" is easier to start than "work on the budget".
 - **Tie it to something that happens anyway.** Lunch or the start of your work day is a cue you won't miss. The plan becomes: when that moment comes, I start.
-- **Plan the evening before.** Deciding the night before means the morning starts with a decision already made. In one sleep study, people who wrote down their tasks for the next few days fell asleep faster than people who wrote about what they'd already done.
+- **Plan the evening before.** Deciding the night before means the morning starts with a decision already made.
 - **Think about what could get in the way.** If mornings get taken over by email, plan for after lunch instead, or plan what you'll do when the interruption comes.
 - **One or two a day is enough.** Intentions help most for the to-dos you keep putting off.
 

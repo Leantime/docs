@@ -27,9 +27,11 @@ Leantime checks the marketplace for plugin updates every day and tells administr
 
 ## Who can use it?
 
-Owners and Admins set it up under **Company Settings → Authentication Settings**. Everyone with a Leantime account can then sign in with an enabled provider, in the browser and in the mobile app (except SAML, which is browser-only for now).
+Owners and Administrators set it up under **Company Settings → Authentication Settings**. Everyone with a Leantime account can then sign in with an enabled provider, in the browser and in the mobile app (except SAML, which is browser-only for now).
 
-## General Setup
+## General setup
+
+Each provider below has a key, like `GOOGLE`. The key is the start of the provider's setting names and, in lowercase, the end of its callback URL.
 
 All providers require at least:
 
@@ -52,18 +54,18 @@ https://yourdomain.com/advancedAuth/callback/{provider}
 
 `{provider}` is the provider's key in lowercase, for example `https://yourdomain.com/advancedAuth/callback/google`. Leantime builds this URL from `LEAN_APP_URL` and sends it to the provider, and most providers require an exact match.
 
-Once provider configuration is added to the environment file, the UI will show a toggle that adds or removes the provider's button on the login page.
+Once a provider's settings are in the environment file, **Authentication Settings** shows a switch for it. Turn it on to show its button on the login page.
 
 > **Note:** In AdvancedAuth 1.4.1 and earlier, switching a provider off only hides its button. Anyone who knows the sign-in URL can still use a configured provider. To fully disable a provider, remove its credentials from the environment file.
 
-## Enabling a Provider
+## Enabling a provider
 
-1. Add the provider's variables to `config/.env` (or your container's environment variables) and restart PHP-FPM or the container.
-2. Sign in as an Owner or Admin and go to **Company Settings → Authentication Settings**.
+1. Add the provider's variables to `config/.env` (or your container's environment variables) and restart Leantime (the container, or PHP on a package install) so it reads the new settings.
+2. Sign in as an Owner or Administrator and go to **Company Settings → Authentication Settings**.
 3. The provider's tile now shows a toggle instead of **(Not configured)**. Switch it on and click **Save Settings**.
 4. Open the login page in a private window. A button for the provider appears below the login form.
 
-## How Users Are Matched
+## How users are matched
 
 Leantime signs a user in by matching the email address the provider returns to the email of an existing Leantime user.
 
@@ -74,7 +76,7 @@ If no user has that email, the login is refused unless automatic account creatio
 AUTH_CREATE_USER=true
 ```
 
-New accounts get the **Manager** role and use the provider's display name as their first name. You can change both afterwards in user management.
+New accounts get the **Company Manager** role and use the provider's display name as their first name. You can change both afterwards in user management.
 
 **Note:** The **Automatically create user accounts** toggle in Authentication Settings does not control this in AdvancedAuth 1.4.1 and earlier. Set `AUTH_CREATE_USER=true` instead.
 
@@ -102,11 +104,11 @@ php ./bin/leantime setting:save --key=auth.hideDefaultLogin --value=off
 
 If `LEAN_APP_URL` isn't set, the website and the command line use separate setting caches, and the website can keep serving the old value for up to an hour. To apply the change immediately, delete the contents of `storage/framework/cache/` (with the default file cache).
 
-## Mobile App Sign-In
+## Mobile app sign-in
 
 With AdvancedAuth 1.4.0 or later on Leantime 3.10.2 or later, the Leantime mobile app shows a button for each enabled provider on its login screen. You don't need to configure anything else: the app uses the same callback URL as the browser. Leantime's two-factor authentication applies in the app too. SAML 2.0 isn't available in the mobile app yet. Everything else the server needs for the app is in [Set up the mobile app on a self-hosted server](installation/mobile-app-setup.md).
 
-## Supported Providers
+## Supported providers
 
 ### Authentik (Key: `AUTHENTIK`)
 [Documentation](https://github.com/SocialiteProviders/Authentik)
@@ -316,7 +318,7 @@ PROPELAUTH_CLIENT_SECRET=your-client-secret
 PROPELAUTH_AUTH_URL=https://your-propelauth-url.com
 ```
 
-### EduID (Key: `EDUID`)
+### eduID (Key: `EDUID`)
 [Documentation](https://github.com/SocialiteProviders/EduID)
 
 ```ini
@@ -377,7 +379,7 @@ SAML2_SP_ORG_URL=https://yourdomain.com
 
 ## Troubleshooting
 
-### OAuth Callback Errors
+### OAuth callback errors
 
 1. Verify `LEAN_APP_URL` matches your actual domain exactly (including https://)
 2. Check the callback URL in your identity provider settings:
@@ -388,15 +390,15 @@ SAML2_SP_ORG_URL=https://yourdomain.com
 
 A GitHub error that says *"The redirect_uri is not associated with this application"* (Microsoft shows this as error `AADSTS50011`) means the callback URL Leantime sent doesn't match the one registered with the provider. Compare them for http vs https, a subfolder, or a trailing slash. If `LEAN_APP_URL` is empty, Leantime builds the callback from the incoming request, which behind a reverse proxy can come out as `http://` or an internal hostname. Set `LEAN_APP_URL` to your public URL.
 
-### Provider Not Showing in UI
+### Provider not showing on the login page
 
 1. Verify environment variables are set correctly (check for typos)
-2. Restart your web server or PHP-FPM after changing `.env`
+2. Restart Leantime (the container, or PHP on a package install) after changing `.env`
 3. Clear cache: `php ./bin/leantime cache:clear`
 4. Check that both `CLIENT_ID` and `CLIENT_SECRET` are set for the provider
 5. If the tile shows a toggle but there's no button on the login page, switch the toggle on and click **Save Settings**
 
-### Returned to the Login Page After Signing In
+### Returned to the login page after signing in
 
 - **"Invalid user":** no Leantime user has the email the provider returned, and `AUTH_CREATE_USER` isn't `true`. Create the user with that email, or [turn on automatic account creation](#how-users-are-matched).
 - **"Invalid domain":** **Restrict to specific domain** is on and the email is at a different domain.

@@ -168,7 +168,7 @@ The notes below are the changes that affect an upgrade. Changes for plugin devel
 - **3.13.2:** Database update.
 - Leantime runs on Laravel 12. PHP 8.2 is still the minimum. The Docker images use PHP 8.4.
 - **MCP Server plugin:** update to version 2.0. Version 1.x doesn't run on 3.13.
-- The 3.13 releases of Custom Fields, Notes, Programs (PgmPro), Strategy (StrategyPro) and Whiteboards need Leantime 3.13. Update Leantime first, then the plugins.
+- The 3.13 releases of Custom Fields, Notes, Programs (PgmPro), Strategy Pro (StrategyPro) and Whiteboards need Leantime 3.13. Update Leantime first, then the plugins.
 
 ### 3.12
 

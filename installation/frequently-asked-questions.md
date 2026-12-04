@@ -199,56 +199,56 @@ See [Authentication](installation/authentication-configuration.md).
 
 ---
 
-## Tasks, Milestones & Project Management
+## To-Dos, Milestones & Project Management
 
-### What's the difference between a task and a subtask?
+### What's the difference between a to-do and a subtask?
 
-- **Tasks (To-Dos):** Primary work items that appear on the [Kanban](knowledge-base/kanban.md) board and can have time tracked
-- **Subtasks:** Child items under a parent task; they have their own status but roll up to the parent
+- **To-dos:** the main pieces of work. They show on the [Kanban](knowledge-base/kanban.md) board, and you can track time on them.
+- **Subtasks:** smaller steps inside a to-do. Each has its own status and counts toward its to-do's progress.
 
-Subtasks appear with a subtask identifier on the Kanban board and their completion contributes to the parent task's progress.
+Subtasks show on the Kanban board with a subtask marker.
 
 ### What's the difference between a milestone and a goal?
 
-- **Milestones:** Groups of tasks bundled together with a date range, displayed on the Timeline/Gantt chart
+- **Milestones:** Groups of to-dos with a date range, displayed on the Timeline/Gantt chart
 - **Goals:** OKR-style objectives with measurable metrics (start value, current value, target value)
 
 Goals track outcomes; [milestones](using-leantime/roadmap-planning.md) track delivery timelines.
 
-### How do I view tasks on a Gantt chart?
+### How do I see to-dos on a Gantt chart?
 
-Tasks must be assigned to a milestone to appear on the Timeline view:
+To-dos must be assigned to a milestone to appear on the Timeline view:
 1. Create a milestone with start and end dates
-2. Assign tasks to that milestone
+2. Assign to-dos to that milestone
 3. Navigate to **Timeline** to see the Gantt chart
 
 ### Can I log time against subtasks?
 
-In [timesheets](using-leantime/timesheets.md), you select the parent task. Time logged rolls up to the parent task's total hours.
+In [timesheets](using-leantime/timesheets.md), you select the parent to-do. Time logged rolls up to the parent to-do's total hours.
 
-### How do I filter tasks by multiple criteria?
+### How do I filter to-dos by several things at once?
 
 On the Kanban or Table view:
 1. Click the filter icon
 2. Select filters for: User, Milestone, Type, Priority
 3. Use the search box for text-based filtering
 
-### How do I move a task to a different project?
+### How do I move a to-do to a different project?
 
-1. Open the task
+1. Open the to-do
 2. Click the three dots (⋮) menu
 3. Select **Move To-Do**
 4. Choose the destination project
 
 ### Can I have multiple Kanban boards per project?
 
-Not directly. Each project has one set of task statuses. However, you can use milestones to organize work into logical groupings and filter by milestone.
+Not directly. Each project has one set of to-do statuses. However, you can use milestones to organize work into logical groupings and filter by milestone.
 
 ---
 
 ## Timesheets & Time Tracking
 
-### How do I track time on a task?
+### How do I track time on a to-do?
 
 Three ways:
 1. **Timer:** open the to-do's ⋮ menu and click **Start Work**. The timer shows at the top of the page while it runs.
@@ -279,7 +279,7 @@ Each person can subscribe to their Leantime calendar from Google Calendar, Outlo
 
 ### What appears on the calendar?
 
-- Tasks with due dates
+- To-dos with due dates
 - To-dos you've planned to work on: their **Work Start** and **Work End**, as an all-day "Planned:" item or a "Planned Edit:" block
 - Milestones with dates
 - Calendar events created in Leantime
@@ -288,7 +288,7 @@ Each person can subscribe to their Leantime calendar from Google Calendar, Outlo
 
 The iCal export is one-way: Leantime → your calendar app (see [Calendars](using-leantime/calendars.md)). For two-way sync, use the free [CalDAV Calendar Sync](plugins/caldav.md) plugin, with Apple Calendar, Thunderbird, DAVx5 or a CalDAV server like Nextcloud. The plugin doesn't connect to Google Calendar or Outlook; use the one-way iCal subscription with them.
 
-### Can I schedule tasks on my calendar?
+### Can I schedule to-dos on my calendar?
 
 Yes. Open the to-do and, under **Schedule**, set **Work Start** and **Work End**. A date alone plans the day; a time blocks out the hours (time-boxing). This is when you plan to work on it, separate from the due date. See [What do planned and time-boxed mean?](using-leantime/task-management.md#what-do-planned-and-time-boxed-mean)
 
@@ -428,7 +428,7 @@ Not API keys: those are for Administrators and Owners, in [Company Settings](usi
 ### Does Leantime have webhooks?
 
 Yes, two kinds:
-- **For one person:** the **Webhooks** tab in **My Profile** sends your notifications to a web address of your own (see [Can I get notifications in Slack, Teams or another tool?](using-leantime/notifications.md#can-i-get-notifications-in-slack-teams-or-another-tool)).
+- **For one person:** the **Webhooks** tab in **My Profile** sends your notifications to a web address of your own (see [Can I get notifications in Slack, Teams or another tool?](using-leantime/notifications.md#can-i-get-notifications-in-slack-discord-or-another-chat-tool)).
 - **For a project:** the **Integrations** tab in a project's settings posts its updates to Slack, Discord, Mattermost, Telegram or Zulip (see [Project Integrations](using-leantime/integrations.md)).
 
 Project messages go out right away. On your own server, personal webhooks are sent by Leantime's [scheduled jobs](installation/scheduled-jobs-and-redis.md), so keep those running.

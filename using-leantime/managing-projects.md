@@ -1,6 +1,6 @@
 # Projects
 
-A project holds your to-dos, [milestones](using-leantime/roadmap-planning.md), [goals](using-leantime/goals.md) and docs, and the people who work on them. Managers, Administrators and Owners can create projects and change their settings. Everyone else works in the projects they're part of.
+A project holds your to-dos, [milestones](using-leantime/roadmap-planning.md), [goals](using-leantime/goals.md) and docs, and the people who work on them. Company Managers, Administrators and Owners can create projects and change their settings. Everyone else works in the projects they're part of.
 
 ## How do I create a project in Leantime?
 
@@ -35,7 +35,7 @@ Administrators and Owners can always see every project.
 1. **Open the project** and click **Project Settings** at the bottom of the left menu.
 2. **Open the Team tab.** Current team members are at the top. Everyone else is under **Assign additional users to this project**.
 3. **Tick the people you want to add.** Untick someone to remove them from the project.
-4. **Choose each person's role for this project.** **Inherit** gives them the role they have everywhere in Leantime. To change it for this project only, pick **Read Only**, **Commenter**, **Editor** or **Manager**.
+4. **Choose each person's role for this project.** **Inherit** gives them the role they have everywhere in Leantime. To change it for this project only, pick **Read Only**, **Commenter**, **Editor** or **Company Manager**.
 5. **Click Save.**
 
 ![A project's Team tab: three team members, with one person's project role outlined](../_images/using-leantime/leantime-project-team.webp)
@@ -77,13 +77,13 @@ The **Archived** status can't be renamed or removed.
 
 - **The Projects menu** at the top lists your projects under **My Projects**, **Favorites**, **Recent** and **All Projects**. You can filter it by client and group it.
 - **My Work → Project Hub** shows your projects as cards, with your favorites at the top (see [What's on the Project Hub?](#whats-on-the-project-hub)).
-- **Company → All Projects** lists every project in a table, closed ones included, for Managers, Administrators and Owners. The **Project Status** column shows which are closed.
+- **Company → All Projects** lists every project in a table, closed ones included, for Company Managers, Administrators and Owners. The **Project Status** column shows which are closed.
 
 **Several projects that belong together?** A [program](using-leantime/programs.md) groups them, with one view of their to-dos, milestones and people. A [strategy](using-leantime/strategies.md) goes a level up, to the goals your programs and projects serve.
 
 ## What's on the Project Hub?
 
-The Projects menu is a list of names. That works when you know which project you want. A long list can be hard to scan, though, and it doesn't tell you how anything is going. The Project Hub shows the same projects as cards, with the ones you care about first and enough on each card to see where things stand without opening the project.
+The Project Hub shows your projects as cards, favorites first, with enough on each card to see where things stand without opening the project.
 
 ![The Project Hub: a favorite project with 20% progress and On Track, its star outlined, and all assigned projects below](../_images/using-leantime/leantime-project-hub.webp)
 
@@ -132,6 +132,6 @@ The copy gets the project's to-dos and milestones, its Ideas, Goals and Docs, it
 
 ## What if something goes wrong?
 
-- **I don't see Project Settings or Start something new.** Creating projects and changing their settings needs the Manager role or higher. Ask an Administrator.
+- **I don't see Project Settings or Start something new.** Creating projects and changing their settings needs the Company Manager role or higher. Ask an Administrator.
 - **A teammate can't see the project.** Check that they're ticked on the **Team** tab, or change **Who can access this project?**. See also [Why can't my user see certain projects?](installation/frequently-asked-questions.md#why-cant-my-user-see-certain-projects)
 - **A feature disappeared from a project's menu.** Someone may have switched it off on the **Modules** tab. Switching it on again brings everything back.

@@ -8,7 +8,7 @@ Custom fields come with the [Custom Fields](plugins/custom-fields.md) plugin. On
 
 ## How do I add a custom field?
 
-Custom fields are set up once for your whole Leantime, by an Admin or Owner.
+Custom fields are set up once for your whole Leantime, by an Administrator or Owner.
 
 1. **Click Company** at the top of the page, then **Custom Fields** under **Administration** in the left menu.
 2. **Choose the Field Type** and click **Add Field**.

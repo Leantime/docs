@@ -37,7 +37,7 @@ To read it yourself without posting it, leave out the last four lines of the req
 
 ## Every Friday, on a schedule
 
-> **To verify:** the scheduled run hasn't been tested end to end yet. The request itself has.
+> The request was tested with Leantime; a full scheduled run in Claude wasn't. Read the first few summaries it posts before you rely on it.
 
 1. **Add Leantime as a connector in Claude** (see [Add Leantime as a connector in Claude](ai/recipes.md#add-leantime-as-a-connector-in-claude)). A scheduled task runs in the cloud. It uses the connectors of your Claude account, not a Leantime connection you added in Claude Code on your computer.
 2. **Create a scheduled task** at [claude.ai/code/routines](https://claude.ai/code/routines), or with `/schedule` in Claude Code. Choose Friday afternoon, and give it instructions like these:

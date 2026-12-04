@@ -8,7 +8,7 @@ Reminders are in Leantime 3.17 and later, and on Leantime Cloud.
 
 - **Your to-dos that are due soon.** Yours are the to-dos assigned to you, and unassigned to-dos you created. When each one shows up depends on its reminder (see [How do I choose how often a to-do reminds me?](#how-do-i-choose-how-often-a-to-do-reminds-me)).
 - **Milestones you own,** a week before and the day before they end.
-- **Projects ending,** a week before and the day before, for the project's managers. If nobody on the project is a manager, everyone on it gets them.
+- **Projects ending,** a week before and the day before, for the people on the project with the Company Manager role or higher, in Leantime or for this project. If nobody on the project has that role, everyone on it gets them.
 - **To-dos that repeat every day or every weekday and are due today,** as one line, like "Routine tasks today: 3". If you chose an earlier reminder for one of them, the days before it's due list it on its own, like any other to-do.
 - **To-dos that were due earlier and are still open,** as one quiet line, like "2 still open from earlier". They're never listed one by one, and on their own they don't send a summary.
 

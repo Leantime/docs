@@ -48,7 +48,7 @@ Open **Reports** (under **Data Room** in the left menu) and click **Delivery Met
 - The chart grows one point a day. Leantime takes a snapshot of each project once a day, so a new sprint's chart stays empty until the first snapshot.
 - The starting point is the first day's snapshot. Put the to-dos in the sprint before it starts, so the chart starts from the full amount.
 - **Effort** and **Hours** only show numbers when the to-dos have an effort, or hours remaining.
-- On a self-hosted server, the daily snapshot needs Leantime's [cron job](installation/configuration.md#cron-jobs).
+- On a self-hosted server, the daily snapshot needs Leantime's [cron job](installation/scheduled-jobs-and-redis.md#how-do-i-run-the-scheduled-jobs).
 
 ## What happens when a sprint ends?
 

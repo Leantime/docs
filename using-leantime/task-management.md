@@ -115,7 +115,7 @@ Deleting the most recent to-do in the series also stops it from repeating.
 
 ## Can I add my own fields to a to-do?
 
-Yes, for the details your team tracks that Leantime doesn't have a field for, like a budget code or a cost estimate. An Admin or Owner sets them up once, and they show on a **Custom Fields** tab on the to-do. See [Custom Fields](using-leantime/custom-fields.md).
+Yes, for the details your team tracks that Leantime doesn't have a field for, like a budget code or a cost estimate. An Administrator or Owner sets them up once, and they show on a **Custom Fields** tab on the to-do. See [Custom Fields](using-leantime/custom-fields.md).
 
 ## Which views can I use?
 
@@ -147,7 +147,7 @@ To find a to-do in any project, use the search box at the top of every page, or 
 
 Every project starts with **New**, **Blocked**, **In Progress**, **Waiting for Approval** and **Done**, plus **Archived**, which is hidden from the board.
 
-To rename, add, reorder or hide statuses, open **Project Settings → To-Do Status Settings**. For each status you set its label, color, whether it shows on the Kanban board, and how Reports count it (**Report As**: New, In Progress, Done, or not at all). A to-do in a status reported as Done counts as finished in Reports and milestone progress. If you move it there while your timer runs on it, your timer stops; other people's timers keep running. **Archived** can't be renamed or removed. You need the Manager role or higher.
+To rename, add, reorder or hide statuses, open **Project Settings → To-Do Status Settings**. For each status you set its label, color, whether it shows on the Kanban board, and how Reports count it (**Report As**: New, In Progress, Done, or not at all). A to-do in a status reported as Done counts as finished in Reports and milestone progress. If you move it there while your timer runs on it, your timer stops; other people's timers keep running. **Archived** can't be renamed or removed. You need the Company Manager role or higher.
 
 ![To-Do Status Settings (outlined): each status with its position, label, color, Report As and Show on Kanban Board](../_images/using-leantime/leantime-todo-status-settings.webp)
 
@@ -182,7 +182,7 @@ Sprints are optional. Use the menu next to **To-Dos** at the top of the page to 
 | Read Only | See them |
 | Commenter | Also comment and add files |
 | Editor and above | Create, edit, move and delete them |
-| Manager and above | Also change the project's statuses |
+| Company Manager and above | Also change the project's statuses |
 
 See [User Management](using-leantime/user-management.md) for the roles.
 
