@@ -117,7 +117,7 @@ LEAN_EMAIL_SMTP_PASSWORD='your-app-password'
 ### How do I test if SMTP is working?
 
 1. Send a test email. In the Leantime folder, run `php bin/leantime email:testemail --address="you@example.com"`. On Docker, run `docker compose exec leantime php bin/leantime email:testemail --address="you@example.com"`.
-2. If it doesn't arrive, set `LEAN_DEBUG=1` (on Docker, then run `docker compose up -d`), send it again, and read the log (see [Where are the log files?](#where-are-the-log-files)). The conversation with the mail server is written there. Set `LEAN_DEBUG` back to `0` afterwards.
+2. If it doesn't arrive, set `LEAN_DEBUG=1` (on Docker, then run `docker compose up -d`), send it again, and read the log (see [Where are the log files?](#where-are-the-log-files)). The conversation with the mail server is written there. Set `LEAN_DEBUG` back to `0` afterwards (on Docker, run `docker compose up -d` again).
 
 ---
 
@@ -192,7 +192,7 @@ For a basic Keycloak or Authentik connection, only the provider URL, client ID, 
 
 ### Can I disable local login and only use SSO?
 
-Yes. Set `LEAN_DISABLE_LOGIN_FORM=true` in `config/.env` (or your Docker settings) to hide the email and password form on the sign-in page. Make sure signing in with your provider works first, and keep a way back in: if the provider is down, set it to `false` again. With the [Advanced Authentication](plugins/advanced-authentication.md#authentication-settings) plugin, you can also switch on **Hide Login Form** under **Company Settings → Authentication Settings**.
+Yes. Set `LEAN_DISABLE_LOGIN_FORM=true` in `config/.env` (or your Docker settings) to hide the email and password form on the sign-in page. Make sure signing in with your provider works first, and keep a way back in: if the provider is down, set it to `false` again (on Docker, then run `docker compose up -d`). With the [Advanced Authentication](plugins/advanced-authentication.md#authentication-settings) plugin, you can also switch on **Hide Login Form** under **Company Settings → Authentication Settings**. That setting hides the form even when `LEAN_DISABLE_LOGIN_FORM` is `false`; to turn it off from the server, see [Authentication Settings](plugins/advanced-authentication.md#authentication-settings).
 
 To create Leantime accounts when people first sign in with OIDC, set `LEAN_OIDC_CREATE_USER=true`. See [Authentication](installation/authentication-configuration.md).
 
@@ -308,7 +308,7 @@ See [Plugin Installation](installation/plugin-installation.md), which also cover
 
 ### What plugins are available?
 
-Plugins come from the [Leantime Marketplace](https://marketplace.leantime.io/), each with its own license. In Leantime Cloud, they're already switched on. See [Plugins](installation/using-plugins.md) for what each one does.
+Plugins come from the [Leantime Marketplace](https://marketplace.leantime.io/), each with its own license. In Leantime Cloud, they're already switched on, except Advanced Authentication, which is for self-hosted servers. See [Plugins](installation/using-plugins.md) for what each one does.
 
 ### How do I customize the theme colors?
 
