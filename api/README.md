@@ -21,8 +21,7 @@ These services have no page of their own yet, so their methods are listed here.
 | Available Services | Description |
 |---    |---          |
 | `Config` | `getSystemInfo()`: your Leantime version and the plugins that are on. Call it first to check which plugin methods you can use.|
-| `Api` | Manage API keys: `getAPIKeys()`, `getApiKeyFormValues(id)`, `getProjectRelationIds(id)`, `createApiKeyWithProjects(values, projects)`, `updateApiKey(id, postValues, projects)` and `deleteApiKey(id)`. Needs a role that can manage API keys (Administrator or Owner). The service's other methods, like `setMainMenuState` or `generateFormToken`, are for Leantime's own screens.|
-| `I18n` | `buildJsDictionary()`: the text of Leantime's screens in the caller's language, as JavaScript. Leantime's own pages use it.|
+| `Api` | Manage API keys: `getAPIKeys()`, `getApiKeyFormValues(id)`, `getProjectRelationIds(id)`, `createApiKeyWithProjects(values, projects)`, `updateApiKey(id, postValues, projects)` and `deleteApiKey(id)`. Needs a role that can manage API keys (Administrator or Owner).|
 
 ## `leantime.rpc.Auth`
 
@@ -31,7 +30,6 @@ These services have no page of their own yet, so their methods are listed here.
 | Available Services | Description |
 |---    |---          |
 | `AccessToken` | `revokeCurrentToken()`: deletes the personal access token you sent with this call, so it stops working. Use it when someone signs out of your app. Returns `false` when the call didn't use a token.|
-| `Auth` | `resetPassword(password, passwordConfirm, hash)`, `resolveSafeRedirect(redirect)`, `shouldHideLoginForm()` and `getLoginInputPlaceholder()`. These are for Leantime's own sign-in and password reset screens.|
 
 ## `leantime.rpc.Blueprints`
 
@@ -246,7 +244,7 @@ This service has no page of its own yet, so its methods are listed here.
 
 ## What isn't listed
 
-The Help and Install areas have methods too, but only Leantime's own screens use them: the first-login steps and the installer. They aren't useful to an integration, so they aren't listed.
+Some services and methods exist only for Leantime's own screens, like signing in, the first-login steps and the installer. They aren't meant for integrations, so they aren't listed.
 
 ---
 > The service pages are generated from source code comments on 2026-11-23 using [phpDocumentor](http://www.phpdoc.org/)
