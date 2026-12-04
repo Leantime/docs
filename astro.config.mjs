@@ -1,6 +1,7 @@
 // @ts-check
 import { existsSync, readdirSync } from 'node:fs';
 import { defineConfig } from 'astro/config';
+import sitemap from '@astrojs/sitemap';
 import starlight from '@astrojs/starlight';
 import starlightLinksValidator from 'starlight-links-validator';
 import starlightLlmsTxt from 'starlight-llms-txt';
@@ -315,6 +316,9 @@ export default defineConfig({
 		'/ai/everyday-workflows': '/ai/recipes/',
 	},
 	integrations: [
+		// Starlight adds this itself unless it's listed here. It's listed to leave out the search page
+		// (src/pages/search.astro), which is noindex.
+		sitemap({ filter: (page) => new URL(page).pathname !== '/search/' }),
 		starlight({
 			title: 'Leantime Documentation',
 			description:

@@ -519,3 +519,67 @@
 .site-title img[src*='leantime-logo-white'] {
 	height: 1.85rem;
 }
+
+/* Pagefind's own search box and results, outside the pop-up: the search page (src/pages/search.astro). */
+.lt-pagefind {
+	--pagefind-ui-scale: 0.9;
+	--pagefind-ui-primary: var(--sl-color-text-accent);
+	--pagefind-ui-text: var(--sl-color-gray-2);
+	--pagefind-ui-font: var(--__sl-font);
+	--pagefind-ui-background: var(--sl-color-black);
+	--pagefind-ui-border: var(--sl-color-gray-4);
+	--pagefind-ui-border-width: 1px;
+	--pagefind-ui-tag: var(--sl-color-gray-5);
+}
+.lt-pagefind .pagefind-ui__search-input {
+	border-radius: 999px;
+	color: var(--sl-color-white);
+	font-weight: 400;
+}
+.lt-pagefind .pagefind-ui__search-input::placeholder {
+	color: var(--sl-color-gray-3);
+	opacity: 1;
+}
+.lt-pagefind .pagefind-ui__search-input:focus {
+	outline: 2px solid var(--sl-color-text-accent);
+	outline-offset: 2px;
+}
+.lt-pagefind .pagefind-ui__form::before {
+	background-color: var(--sl-color-text-accent);
+	opacity: 1;
+}
+.lt-pagefind .pagefind-ui__search-clear {
+	inset-inline-end: 0.75rem;
+	padding-inline: 0.6rem;
+	border: 0;
+	border-radius: 999px;
+	background: transparent;
+	color: var(--sl-color-gray-2);
+	font-size: var(--sl-text-sm);
+}
+.lt-pagefind .pagefind-ui__search-clear:hover {
+	color: var(--sl-color-white);
+}
+.lt-pagefind .pagefind-ui__search-clear:focus-visible {
+	outline: 2px solid var(--sl-color-text-accent);
+}
+.lt-pagefind .pagefind-ui__message {
+	color: var(--sl-color-gray-3);
+	font-size: var(--sl-text-sm);
+}
+.lt-pagefind .pagefind-ui__result-link {
+	color: var(--sl-color-text-accent);
+}
+.lt-pagefind mark {
+	background: color-mix(in srgb, var(--sl-color-text-accent) 25%, transparent);
+	color: var(--sl-color-white);
+}
+.lt-pagefind .pagefind-ui__result-excerpt,
+.lt-pagefind .pagefind-ui__result-title {
+	overflow-wrap: anywhere; /* long setting names and commands wrap instead of widening the page */
+}
+.lt-pagefind .pagefind-ui__button {
+	border-radius: 999px;
+	background: transparent;
+	color: var(--sl-color-text-accent);
+}

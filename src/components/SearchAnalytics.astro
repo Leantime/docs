@@ -1,8 +1,9 @@
 ---
 /**
  * Counts what people look for in the site search, so the docs can put the most-searched answers
- * first and fill in what's missing. Both searches count: the pop-up (Search in the header, Ctrl/⌘ K)
- * and the field on the home page (HomeSearch.astro); `source` says which.
+ * first and fill in what's missing. Every search counts, and `source` says which: `popup` (Search in
+ * the header, Ctrl/⌘ K), `home` (the field on the home page, HomeSearch.astro) or `page` (the search
+ * page, src/pages/search.astro).
  *
  * Sends to whichever analytics the page has (Google Analytics and/or PostHog, see Footer.astro):
  *   docs_search        once someone stops typing: the words, and how many results came back
@@ -32,38 +33,64 @@
 			.replace(/\S{30,}/g, '[long text]')
 			.replace(/\s+/g, ' ')
 			.slice(0, 100);
-	const SEARCHES = '#starlight__search, #lt-home-search';
-	const sourceOf = (box: Element) => (box.id === 'lt-home-search' ? 'home' : 'popup');
+	const SEARCHES = '#starlight__search, #lt-home-search, #lt-search-page';
+	const SOURCES: Record<string, string> = { 'lt-home-search': 'home', 'lt-search-page': 'page' };
+	const sourceOf = (box: Element) => SOURCES[box.id] ?? 'popup';
 	// Pagefind writes "12 results for …", "No results for …", or "Searching for …" while it works.
 	// Only the number at the start counts, so a search for "error 404" isn't read as 404 results.
-	const resultCount = (box: Element): number | null => {
+	const resultCount = (box: HTMLElement): number | null => {
+		// The home field writes its own count; the others show Pagefind's message.
+		if (box.dataset.results !== undefined) return Number(box.dataset.results);
 		const message = box.querySelector('.pagefind-ui__message')?.textContent?.trim() ?? '';
 		if (/^no results/i.test(message)) return 0;
 		const count = message.match(/^(\d[\d,]*)\s+results?\b/i);
 		return count ? Number(count[1].replace(/,/g, '')) : null;
 	};
 
-	let timer: ReturnType<typeof setTimeout> | undefined;
-	let lastSent = '';
+	// Each search box keeps its own timer and last search, so one can't cancel or hide another's.
+	type State = { timer?: ReturnType<typeof setTimeout>; lastSent: string };
+	const states = new WeakMap<HTMLElement, State>();
+	const stateOf = (box: HTMLElement) => {
+		let state = states.get(box);
+		if (!state) states.set(box, (state = { lastSent: '' }));
+		return state;
+	};
+
+	const record = (box: HTMLElement, input: HTMLInputElement) => {
+		const state = stateOf(box);
+		const query = clean(input.value);
+		if (query.length < 2 || query === state.lastSent) return;
+		state.lastSent = query;
+		send('docs_search', { search_term: query, results: resultCount(box) ?? -1, source: sourceOf(box), page_path: location.pathname });
+	};
 
 	document.addEventListener('input', (event) => {
 		const input = event.target;
-		const box = input instanceof HTMLInputElement ? input.closest(SEARCHES) : null;
+		const box = input instanceof HTMLInputElement ? input.closest<HTMLElement>(SEARCHES) : null;
 		if (!box) return;
-		clearTimeout(timer);
-		timer = setTimeout(() => {
-			const query = clean((input as HTMLInputElement).value);
-			if (query.length < 2 || query === lastSent) return;
-			lastSent = query;
-			send('docs_search', { search_term: query, results: resultCount(box) ?? -1, source: sourceOf(box), page_path: location.pathname });
-		}, WAIT_MS);
+		const state = stateOf(box);
+		clearTimeout(state.timer);
+		state.timer = setTimeout(() => record(box, input as HTMLInputElement), WAIT_MS);
+	});
+
+	// Pressing Enter in the home field opens the search page right away: count the search first.
+	document.addEventListener('submit', (event) => {
+		const form = event.target as HTMLElement;
+		const box = form.closest<HTMLElement>(SEARCHES);
+		const input = form.querySelector<HTMLInputElement>('input');
+		if (!box || !input) return;
+		clearTimeout(stateOf(box).timer);
+		record(box, input);
 	});
 
 	document.addEventListener('click', (event) => {
 		const link = (event.target as HTMLElement).closest<HTMLAnchorElement>('a[href]');
-		const box = link?.closest(SEARCHES);
+		const box = link?.closest<HTMLElement>(SEARCHES);
 		if (!link || !box) return;
-		const position = [...box.querySelectorAll('.pagefind-ui__result')].findIndex((result) => result.contains(link)) + 1;
+		// The home field numbers its suggestions (0 = "See all results"); in Pagefind's list, count the results.
+		const position = link.dataset.position !== undefined
+			? Number(link.dataset.position)
+			: [...box.querySelectorAll('.pagefind-ui__result')].findIndex((result) => result.contains(link)) + 1;
 		const url = new URL(link.href, location.href);
 		send('docs_search_click', {
 			// What's in the field now, not the last search sent: they may have changed it since.
