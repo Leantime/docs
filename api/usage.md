@@ -81,7 +81,7 @@ A method name is `leantime.rpc.` followed by the area and the method: `leantime.
 
 The area and service can start with a small or a capital letter, so `leantime.rpc.Tickets.getTicket` works too. Write the rest as the reference shows it.
 
-You can only call the methods listed in the [API reference](api/README.md). Others answer with "Method is not available via API".
+Leantime only runs methods that its code marks for the API with an `@api` tag. Any other method answers with "Method is not available via API". The [API reference](api/README.md) lists the methods meant for integrations.
 
 Methods from a plugin only work while the plugin is on. Otherwise you get error `-32004`, or "Service doesn't exist".
 

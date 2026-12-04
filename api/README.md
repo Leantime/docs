@@ -95,7 +95,7 @@ This service has no page of its own yet.
 
 | Available Services | Description |
 |---    |---          |
-| [Files](api/classes/Leantime/Domain/Files/Services/Files.md) | Files on to-dos, projects and other items: list, upload and delete them, and get one file you can see.|
+| [Files](api/classes/Leantime/Domain/Files/Services/Files.md) | Files on to-dos, projects and other items: list, upload and delete them. You can't download a file's contents through the API.|
 
 ## `leantime.rpc.Goalcanvas`
 
@@ -170,7 +170,7 @@ This service has no page of its own yet, so its methods are listed here.
 
 | Available Services | Description |
 |---    |---          |
-| [ReportEngine](api/classes/Leantime/Domain/Reports/Services/ReportEngine.md) | Report data for one or more projects over a period: milestones, goals, status updates, summaries and time spent.|
+| [ReportEngine](api/classes/Leantime/Domain/Reports/Services/ReportEngine.md) | Report data for one or more projects. You can call `getGoalReportForProjects` and `getProjectSummaries`. The methods that take a `period` (`buildReport`, `getMilestoneReportForProjects`, `getStatusUpdatesForProjects`, `getEffortForProjects`) always fail with error `-32602` in Leantime 3.15 to 3.17, because the period can't be sent as JSON.|
 | [Reports](api/classes/Leantime/Domain/Reports/Services/Reports.md) | A project's report: the sprint burndown, the saved history of its to-do numbers, and the numbers right now.|
 
 ## `leantime.rpc.Search`
