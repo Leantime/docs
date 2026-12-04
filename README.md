@@ -57,3 +57,5 @@ The **🚀 Deploy Docs** workflow uploads over FTP, which no longer reaches docs
 Each page is static HTML with its own title, description, canonical URL and structured data (schema.org `TechArticle` and `BreadcrumbList` on every page except the home page, plus site-wide `Organization`, `WebSite` and `SoftwareApplication` in `astro.config.mjs` and `src/routeData.ts`). The build also writes `sitemap-index.xml`, `robots.txt` and `llms.txt`, `llms-full.txt` and `llms-small.txt` for AI assistants, and a plain Markdown copy of each page (`/path.md`, not for the home page or drafts).
 
 Old docsify links (`/#/installation/docker`, `?id=section`) are redirected in the browser.
+
+Section folders with no page of their own (`/installation/`, `/using-leantime/`, …) redirect to a page in that section. The list is the `map` at the top of `nginx.conf`. If a section gets its own page, delete its line there (see CONTRIBUTING.md).
