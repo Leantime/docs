@@ -1,0 +1,30 @@
+---
+/**
+ * One change on the What's new page, as a list item: its short name (linked to the docs when
+ * there's a page), what it does for you, and its labels. Labels follow the design system: read-only
+ * labels (version, plugin) are a soft tint. Items that started as requests are listed in their own
+ * section ("From your requests"), so they carry no label here.
+ */
+interface Props {
+	item: {
+		since: string;
+		title: string;
+		text: string;
+		link?: string;
+		plugin?: string;
+		requested?: { issues: number[]; since: string; votes: number };
+	};
+}
+const { item } = Astro.props;
+const esc = (s: string) => s.replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]!);
+const fmt = (s: string) => esc(s).replace(/`([^`]+)`/g, '<code>$1</code>');
+const req = item.requested;
+---
+
+<li class="lt-wn-item" data-since={item.since} data-key={item.title} data-requested={req ? "" : undefined}>
+	<strong class="lt-wn-name">{item.link ? <a href={item.link}>{item.title}</a> : item.title}</strong>: <span set:html={fmt(item.text)} />
+	<span class="lt-wn-labels">
+		<span class="lt-wn-label" title={`New in Leantime ${item.since}`}>{item.since.replace(/\.0$/, '')}</span>
+		{item.plugin && <span class="lt-wn-label" data-tone="plugin">{item.plugin} plugin</span>}
+	</span>
+</li>

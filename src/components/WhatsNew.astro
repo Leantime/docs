@@ -1,0 +1,637 @@
+---
+/**
+ * "What's new in Leantime": every change since the oldest version in src/data/whats-new.json,
+ * filtered to the version the reader has.
+ *
+ * Layout, from the Leantime design system (app/Views/Templates/components/COMPONENTS.md) as the
+ * docs already use it: a summary card like "At a glance" (header strip, two stat tiles: what you
+ * get / what it takes, then "In short"), the upgrade steps right under it, then one accordion
+ * (<details>) per category. Labels are the docs' 20px labels: soft tint when read-only, solid when
+ * they're a link. One size per role; at most two sizes in one element.
+ *
+ * Everything renders on the server, so search engines, AI tools and readers without JavaScript
+ * see every change, open, with its version. The script only hides what the reader already has,
+ * updates the numbers, closes the categories, and keeps ?from= and #category in the address
+ * (/whats-new/?from=3.9.2#security-and-privacy).
+ *
+ * Each release: add its items, steps and plugin rows to whats-new.json, and bump "latest".
+ */
+import data from '../data/whats-new.json';
+import Card from './WhatsNewCard.astro';
+
+type Requested = { issues: number[]; since: string; votes: number };
+type Item = { since: string; theme: string; title: string; text: string; link?: string; plugin?: string; requested?: Requested; highlight?: boolean };
+type Step = { since: string; text: string; kind?: 'database' | 'security'; plugins?: string };
+type Plugin = { name: string; version: string; needs: string | null; text: string; link?: string };
+
+function cmp(a: string, b: string) {
+	const x = a.split('.').map(Number);
+	const y = b.split('.').map(Number);
+	for (let i = 0; i < 3; i++) if ((x[i] ?? 0) !== (y[i] ?? 0)) return (x[i] ?? 0) - (y[i] ?? 0);
+	return 0;
+}
+const minor = (v: string) => v.split('.').slice(0, 2).join('.');
+const items = (data.items as Item[]).slice().sort((a, b) => cmp(b.since, a.since));
+const highlights = items.filter((i) => i.highlight);
+const asked = items.filter((i) => i.requested);
+const steps = [...(data.steps as Step[])].sort((a, b) => cmp(a.since, b.since));
+const plugins = data.plugins as Plugin[];
+const slug = (s: string) => s.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+const themes = data.themes
+	.map((t) => ({ ...t, slug: slug(t.title), list: items.filter((i) => i.theme === t.id) }))
+	.filter((t) => t.list.length);
+// Text from whats-new.json is plain; `backticks` mark setting names and commands.
+const esc = (s: string) => s.replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]!);
+const fmt = (s: string) => esc(s).replace(/`([^`]+)`/g, '<code>$1</code>');
+---
+
+<div class="lt-wn not-content" data-latest={data.latest} data-oldest={data.oldest}>
+	<div class="lt-wn-pick" hidden>
+		<label for="lt-wn-version">My Leantime version is:</label>
+		<select id="lt-wn-version">
+			<option value="">Choose</option>
+			{data.versions.map((v) => (
+				<option value={v}>{v === data.versions[0] ? `Version ${v} or older` : v === data.latest ? `Version ${v} (the latest)` : `Version ${v}`}</option>
+			))}
+		</select>
+		<button type="button" class="lt-wn-info" aria-expanded="false" aria-controls="lt-wn-where" aria-label="Where do I find my version?">
+			<svg aria-hidden="true" viewBox="0 0 16 16" width="18" height="18"><circle cx="8" cy="8" r="7" fill="none" stroke="currentColor" stroke-width="1.5" /><path d="M8 7v4.5M8 4.6v.1" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" /></svg>
+		</button>
+		<span class="lt-wn-where" id="lt-wn-where" role="status" hidden>In Leantime, click <strong>?</strong> at the top right. It's under <strong>System</strong>.</span>
+	</div>
+
+	<section class="lt-wn-upgrade" aria-labelledby="lt-wn-upgrade-title" data-upgrade>
+		<h2 class="lt-wn-section-title" id="lt-wn-upgrade-title" data-upgrade-title>Getting to Leantime {data.latest}</h2>
+		<p>One upgrade takes you straight there. You don't need the versions in between.<span data-old-version hidden> On Leantime 2.x? Read <a href="/installation/upgrade-guide/#from-2x-to-3x">From 2.x to 3.x</a> first.</span></p>
+		<ol class="lt-wn-easy">
+			<li><strong>Back up</strong> your database and files (see <a href="/installation/backup-restore/">Backup and restore</a>).</li>
+			<li><strong>Update.</strong> With Docker: <code>docker compose pull</code>, then <code>docker compose up -d</code>. Other installs: see <a href="/installation/upgrade-guide/">Upgrade Leantime</a>.</li>
+			<li><strong>Open Leantime</strong> and select <strong>Update Now!</strong> if it asks. Then sign in again.</li>
+		</ol>
+		<details class="lt-wn-steps" id="ready-to-upgrade" open>
+			<summary data-steps-summary>Before you start</summary>
+			<div class="lt-wn-acc-body">
+				<ol class="lt-wn-steplist">
+					{steps.map((s) => (
+						<li data-since={s.since} data-kind={s.kind ?? ''}>
+							<span class="lt-wn-labels">
+								<span class="lt-wn-label">Leantime {s.since.replace(/\.0$/, '')}</span>
+								{s.kind === 'security' && <span class="lt-wn-label" data-tone="danger">Security release</span>}
+								{s.kind === 'database' && <span class="lt-wn-label" data-tone="warning">Database update</span>}
+							</span>
+							<span class="lt-wn-block" set:html={fmt(s.text)} />
+							{s.plugins && <span class="lt-wn-block lt-wn-meta-text" set:html={'Plugins: ' + fmt(s.plugins)} />}
+						</li>
+					))}
+				</ol>
+			</div>
+		</details>
+		<p class="lt-wn-upgrade-links"><a href="https://github.com/Leantime/leantime/releases/latest">Download Leantime {data.latest}</a> <span aria-hidden="true">·</span> <a href="/installation/upgrade-guide/">Full upgrade guide</a></p>
+		<p class="lt-wn-meta-text">Need a hand? Ask the <a href="https://discord.gg/4zMzJtAq9z">Leantime community on Discord</a>, or see the <a href="https://marketplace.leantime.io/product-category/services/">Leantime team's paid services</a>. On Leantime Cloud you're always on the latest version.</p>
+	</section>
+
+	<section class="lt-wn-sec" aria-labelledby="lt-wn-missing-title">
+		<h2 class="lt-wn-section-title" id="lt-wn-missing-title" data-missing-title>What's new since Leantime {data.oldest}</h2>
+		<p class="lt-wn-lead" aria-live="polite" data-lead>{items.length} improvements. The biggest:</p>
+		<ul class="lt-wn-list lt-wn-short">{highlights.map((i) => <Card item={i} />)}</ul>
+	</section>
+
+	<section class="lt-wn-sec" aria-labelledby="lt-wn-asked-title" data-asked>
+		<h2 class="lt-wn-section-title" id="lt-wn-asked-title">From your requests</h2>
+		<p class="lt-wn-lead">These started as requests on GitHub.</p>
+		<ul class="lt-wn-list lt-wn-asked">{asked.map((i) => <Card item={i} />)}</ul>
+	</section>
+
+	<div class="lt-wn-allhead" id="lt-wn-categories">
+		<h2 class="lt-wn-section-title">Everything new <span class="lt-wn-count" data-count-total>{items.length}</span></h2>
+		<button type="button" class="lt-wn-all" data-all hidden>Open all</button>
+	</div>
+
+	{themes.map((t) => (
+		<details class="lt-wn-acc lt-wn-theme" id={t.slug} data-theme={t.id} open>
+			<summary>
+				<h2 class="lt-wn-acc-title">{t.title}</h2>
+				<span class="lt-wn-count" data-count>{t.list.length}</span>
+			</summary>
+			<ul class="lt-wn-list lt-wn-acc-body">{t.list.map((i) => <Card item={i} />)}</ul>
+		</details>
+	))}
+
+	<details class="lt-wn-acc lt-wn-plugins-box">
+		<summary>
+			<span class="lt-wn-acc-title">Plugin updates</span>
+			<span class="lt-wn-meta-text">The latest version of each plugin</span>
+		</summary>
+		<div class="lt-wn-acc-body">
+			<p class="lt-wn-meta-text">Plugins have their own versions. Update them in <strong>My Apps</strong> after you update Leantime (see <a href="/installation/plugin-licenses/#how-do-plugin-updates-work">How do plugin updates work?</a>).</p>
+			<ul class="lt-wn-list lt-wn-plugins">
+				{plugins.map((p) => (
+					<li class="lt-wn-item" data-needs={p.needs ?? ''}>
+						<strong class="lt-wn-name">{p.link ? <a href={p.link}>{p.name}</a> : p.name} {p.version}</strong>: {p.text}
+						<span class="lt-wn-labels">
+							{p.needs && <span class="lt-wn-label">Needs Leantime {p.needs}</span>}
+							<span class="lt-wn-label" data-tone="warning" data-too-old hidden>Update Leantime first</span>
+						</span>
+					</li>
+				))}
+			</ul>
+		</div>
+	</details>
+
+	<p class="lt-wn-meta-text lt-wn-more">Every detail is in the <a href="https://github.com/Leantime/leantime/releases">release notes on GitHub</a>.</p>
+</div>
+
+<script>
+	const root = document.querySelector<HTMLElement>('.lt-wn');
+	if (root) {
+		const latest = root.dataset.latest!;
+		const oldest = root.dataset.oldest!;
+		const $ = <T extends Element = HTMLElement>(s: string) => root.querySelector<T>(s)!;
+		const $$ = <T extends Element = HTMLElement>(s: string) => [...root.querySelectorAll<T>(s)];
+		const select = $<HTMLSelectElement>('#lt-wn-version');
+		const stepsBox = $<HTMLDetailsElement>('#ready-to-upgrade');
+		const upgradeBox = $('[data-upgrade]');
+		const sections = $$<HTMLDetailsElement>('.lt-wn-theme');
+		const allButton = $<HTMLButtonElement>('[data-all]');
+		$('.lt-wn-pick').hidden = false;
+
+		const info = $<HTMLButtonElement>('.lt-wn-info');
+		info.addEventListener('click', () => {
+			const open = info.getAttribute('aria-expanded') !== 'true';
+			info.setAttribute('aria-expanded', String(open));
+			$('#lt-wn-where').hidden = !open;
+		});
+
+		const parts = (v: string) => v.split('.').map((n) => parseInt(n, 10) || 0);
+		const cmp = (a: string, b: string) => {
+			const x = parts(a), y = parts(b);
+			for (let i = 0; i < 3; i++) if ((x[i] ?? 0) !== (y[i] ?? 0)) return (x[i] ?? 0) - (y[i] ?? 0);
+			return 0;
+		};
+		const minor = (v: string) => v.split('.').slice(0, 2).join('.');
+		const valid = (v: string | null) => !!v && /^\d+\.\d+(\.\d+)?$/.test(v);
+		const isNew = (since: string, from: string) => !from || cmp(since, from) > 0;
+		const plural = (n: number, one: string, many: string) => `${n} ${n === 1 ? one : many}`;
+
+		// Categories are closed until opened; each has its own address (#security-and-privacy).
+		const updateAll = () => {
+			const anyClosed = sections.some((s) => !s.hidden && !s.open);
+			allButton.textContent = anyClosed ? 'Open all' : 'Close all';
+		};
+
+		function show(from: string) {
+			const upToDate = !!from && cmp(from, latest) >= 0;
+
+			let total = 0;
+			sections.forEach((s) => {
+				let n = 0;
+				s.querySelectorAll<HTMLElement>('.lt-wn-item').forEach((c) => {
+					const on = isNew(c.dataset.since!, from);
+					c.hidden = !on;
+					if (on) n++;
+				});
+				total += n;
+				s.hidden = n === 0;
+				s.querySelector<HTMLElement>('[data-count]')!.textContent = String(n);
+			});
+
+			// The biggest: the five newest highlights the reader doesn't have yet.
+			let shown = 0;
+			const featured = new Set<string>();
+			$$('.lt-wn-short .lt-wn-item').forEach((c) => {
+				const on = isNew(c.dataset.since!, from) && shown < 5;
+				c.hidden = !on;
+				if (on) {
+					shown++;
+					featured.add(c.dataset.key!);
+				}
+			});
+			$('.lt-wn-short').hidden = shown === 0;
+
+			// You asked for these: requested items the reader doesn't have, not already listed above.
+			let askedCount = 0;
+			$$('.lt-wn-asked .lt-wn-item').forEach((c) => {
+				const on = isNew(c.dataset.since!, from) && !featured.has(c.dataset.key!);
+				c.hidden = !on;
+				if (on) askedCount++;
+			});
+			$('[data-asked]').hidden = askedCount === 0;
+
+			let stepCount = 0, databases = 0, security = false;
+			$$('.lt-wn-steplist li').forEach((li) => {
+				const on = isNew(li.dataset.since!, from);
+				li.hidden = !on;
+				if (on) {
+					stepCount++;
+					if (li.dataset.kind === 'security') security = true;
+					if (li.dataset.kind === 'database') databases++;
+				}
+			});
+			// Say what it takes (database updates, a security release), not how many steps there are.
+			const needs: string[] = [];
+			// One Update Now! runs every database change in between, so say whether there is one, not how many.
+			if (databases) needs.push('a database update');
+			if (security) needs.push('a security release');
+			$('[data-steps-summary]').textContent = needs.length ? `Before you start: ${needs.join(' and ')}` : 'Before you start';
+			stepsBox.hidden = stepCount === 0;
+			upgradeBox.hidden = upToDate;
+			const firstChoice = select.options[1]?.value ?? '';
+			$('[data-old-version]').hidden = !(from && firstChoice && cmp(from, firstChoice) <= 0);
+			$('[data-upgrade-title]').textContent = from ? `Getting from ${from} to ${latest}` : `Getting to Leantime ${latest}`;
+
+			$$('.lt-wn-plugins li').forEach((li) => {
+				const needsV = li.dataset.needs;
+				li.querySelector<HTMLElement>('[data-too-old]')!.hidden = !(from && needsV && cmp(from, needsV) < 0);
+			});
+
+			$('[data-count-total]').textContent = String(total);
+			$('[data-missing-title]').textContent = !from
+				? `What's new since Leantime ${oldest}`
+				: upToDate
+					? `You're up to date`
+					: `New since Leantime ${from}`;
+			$('[data-lead]').textContent = upToDate
+				? `You have Leantime ${latest}, the latest version.`
+				: `${plural(total, 'improvement', 'improvements')}${from ? ` since ${from}` : ''}. The biggest:`;
+			$('#lt-wn-categories').hidden = total === 0;
+			updateAll();
+		}
+
+		sections.forEach((s) => {
+			s.open = false;
+			s.addEventListener('toggle', updateAll);
+		});
+		stepsBox.open = false;
+		allButton.hidden = false;
+		allButton.addEventListener('click', () => {
+			const open = allButton.textContent === 'Open all';
+			sections.forEach((s) => (s.open = open));
+			updateAll();
+		});
+		const openFromHash = () => {
+			const id = decodeURIComponent(location.hash.slice(1));
+			const target = id === 'ready-to-upgrade' ? stepsBox : sections.find((x) => x.id === id);
+			if (target) {
+				target.open = true;
+				target.scrollIntoView();
+			}
+		};
+		window.addEventListener('hashchange', openFromHash);
+
+		const fromParam = new URLSearchParams(location.search).get('from');
+		let from = valid(fromParam) ? fromParam! : '';
+		if (from) {
+			const m = minor(from);
+			const options = [...select.options].map((o) => o.value).filter(Boolean);
+			select.value = options.includes(m) ? m : cmp(m, options[0]) < 0 ? options[0] : cmp(m, latest) > 0 ? latest : '';
+		}
+		show(from);
+		openFromHash();
+
+		select.addEventListener('change', () => {
+			from = select.value;
+			show(from);
+			const url = new URL(location.href);
+			if (from) url.searchParams.set('from', from);
+			else url.searchParams.delete('from');
+			history.replaceState(null, '', url);
+		});
+	}
+</script>
+
+<style>
+	/* Type roles (COMPONENTS.md, mapped to the docs' 16px base): eyebrow 12/600 upper; stat 24/600;
+	   section title 18/700; item name 600; meta text 14 muted; labels 12/600 at one 20px height. */
+	.lt-wn {
+		margin-block-start: 1rem;
+	}
+	.lt-wn p {
+		margin: 0;
+	}
+	/* The docs' own rules for headings and "More detail" boxes (custom.css) don't apply here:
+	   these selectors are one class stronger. */
+	.lt-wn a {
+		color: var(--sl-color-text-accent);
+	}
+	.lt-wn h2.lt-wn-eyebrow,
+	.lt-wn h2.lt-wn-acc-title {
+		margin: 0;
+		padding: 0;
+		border: 0;
+	}
+	.lt-wn h2.lt-wn-eyebrow {
+		font-size: var(--lt-label-size);
+		line-height: 1.5;
+	}
+	.lt-wn h2.lt-wn-acc-title {
+		font-size: 1.125rem;
+		line-height: 1.4;
+	}
+	.lt-wn-eyebrow {
+		margin: 0;
+		font-size: var(--lt-label-size);
+		font-weight: 600;
+		letter-spacing: var(--lt-label-tracking);
+		text-transform: uppercase;
+		color: var(--sl-color-gray-2);
+	}
+	.lt-wn-meta-text {
+		font-size: var(--sl-text-sm);
+		color: var(--sl-color-gray-2);
+	}
+	.lt-wn-block {
+		display: block;
+	}
+
+	/* Version picker */
+	.lt-wn-pick {
+		display: flex;
+		flex-wrap: wrap;
+		align-items: center;
+		gap: 0.5rem;
+		margin-block-end: 1rem;
+	}
+	.lt-wn-pick > * {
+		margin: 0 !important;
+	}
+	.lt-wn-pick label {
+		font-weight: 600;
+		line-height: 1.5;
+	}
+	.lt-wn-pick select {
+		width: 16rem; /* field width md */
+		max-width: 100%;
+		padding: 0.3rem 0.6rem;
+		font: inherit;
+		font-weight: 600;
+		color: var(--sl-color-white);
+		background: var(--sl-color-black);
+		border: 1px solid var(--sl-color-gray-4);
+		border-radius: var(--lt-radius-small);
+	}
+	.lt-wn-pick select:focus-visible,
+	.lt-wn-info:focus-visible,
+	.lt-wn summary:focus-visible {
+		outline: 2px solid var(--sl-color-text-accent);
+		outline-offset: 2px;
+	}
+	.lt-wn-info {
+		display: inline-flex;
+		padding: 0.25rem;
+		color: var(--sl-color-gray-2);
+		background: none;
+		border: 0;
+		border-radius: 999px;
+		cursor: pointer;
+	}
+	.lt-wn-info:hover,
+	.lt-wn-info[aria-expanded='true'] {
+		color: var(--sl-color-text-accent);
+	}
+	.lt-wn-where {
+		flex-basis: 100%;
+		font-size: var(--sl-text-sm);
+		color: var(--sl-color-gray-2);
+	}
+
+	/* The result line, and the upgrade note: a card with the section tint (like "At a glance"). */
+	.lt-wn-result {
+		margin-block: 0.5rem 1rem;
+		font-size: var(--sl-text-h4);
+		font-weight: 700;
+		color: var(--sl-color-white);
+	}
+	.lt-wn-sec {
+		margin-block-end: 2rem;
+	}
+	.lt-wn-sec .lt-wn-section-title,
+	.lt-wn-upgrade .lt-wn-section-title {
+		margin-block-end: 0.25rem;
+	}
+	.lt-wn-lead {
+		margin-block-end: 0.5rem !important;
+		color: var(--sl-color-gray-2);
+	}
+	.lt-wn-easy {
+		margin: 0;
+		padding-inline-start: 1.25rem;
+	}
+	.lt-wn-easy li {
+		margin-block: 0.35rem;
+	}
+	.lt-wn-easy code {
+		white-space: nowrap;
+	}
+	.lt-wn-upgrade {
+		display: grid;
+		gap: 0.5rem;
+		margin-block-end: 2rem;
+		padding: 1.25rem;
+		border: 1px solid color-mix(in srgb, var(--lt-fill) 35%, var(--sl-color-gray-5));
+		border-radius: var(--lt-radius);
+		background: color-mix(in srgb, var(--lt-fill) 8%, var(--sl-color-bg));
+	}
+	.lt-wn h2.lt-wn-upgrade-title {
+		margin: 0;
+		padding: 0;
+		border: 0;
+		font-size: var(--sl-text-base);
+		font-weight: 700;
+		line-height: 1.5;
+		color: var(--sl-color-white);
+	}
+	.lt-wn-upgrade-links a {
+		font-weight: 600;
+	}
+	.lt-wn details.lt-wn-steps {
+		margin: 0;
+		padding: 0;
+		border: 0;
+		background: none;
+	}
+	.lt-wn .lt-wn-steps > summary {
+		width: fit-content;
+		font-weight: 600;
+		color: var(--sl-color-text-accent);
+		cursor: pointer;
+	}
+	.lt-wn .lt-wn-steps .lt-wn-acc-body {
+		padding-block: 0.25rem 0;
+	}
+	.lt-wn-short {
+		margin-block-start: 1.5rem;
+	}
+	.lt-wn-short .lt-wn-list {
+		margin-block-start: 0.5rem;
+	}
+
+	/* Lists of changes */
+	.lt-wn-list {
+		margin: 0;
+		padding-inline-start: 1.25rem;
+	}
+	.lt-wn :global(.lt-wn-item) {
+		margin-block: 0.5rem;
+	}
+	.lt-wn :global(.lt-wn-name) {
+		font-weight: 600;
+		color: var(--sl-color-white);
+	}
+	.lt-wn :global(.lt-wn-name a) {
+		color: var(--sl-color-text-accent);
+		text-decoration: none;
+	}
+	.lt-wn :global(.lt-wn-name a:hover),
+	.lt-wn :global(.lt-wn-name a:focus-visible) {
+		text-decoration: underline;
+	}
+
+	/* Labels: the docs' 20px labels. Read-only labels are a soft tint; a label that's a link is solid. */
+	.lt-wn :global(.lt-wn-labels) {
+		display: inline-flex;
+		flex-wrap: wrap;
+		gap: 0.25rem;
+		margin-inline-start: 0.35rem;
+		vertical-align: 0.1em;
+	}
+	.lt-wn :global(.lt-wn-label) {
+		display: inline-flex;
+		align-items: center;
+		min-height: var(--lt-badge-height);
+		padding: 0 0.5rem;
+		font-size: var(--lt-label-size);
+		font-weight: 600;
+		letter-spacing: var(--lt-label-tracking);
+		line-height: 1;
+		white-space: nowrap;
+		text-decoration: none;
+		border-radius: 999px;
+		color: var(--sl-color-gray-2);
+		background: color-mix(in srgb, var(--sl-color-gray-5) 45%, transparent);
+	}
+	.lt-wn :global(.lt-wn-label[data-tone='plugin']) {
+		color: var(--lt-section-ai);
+		background: color-mix(in srgb, var(--lt-fill-ai) 16%, transparent);
+	}
+	.lt-wn :global(.lt-wn-label[data-tone='warning']) {
+		color: var(--lt-yellow-text);
+		background: color-mix(in srgb, var(--lt-yellow) 18%, transparent);
+	}
+	.lt-wn :global(.lt-wn-label[data-tone='danger']) {
+		color: var(--lt-red-text);
+		background: color-mix(in srgb, var(--lt-red) 16%, transparent);
+	}
+	.lt-wn-steplist .lt-wn-labels {
+		display: flex;
+		margin: 0 0 0.25rem;
+	}
+
+	/* Accordions (<details>): the steps, each category, plugin updates. */
+	.lt-wn details.lt-wn-acc {
+		margin: 0;
+		padding: 0;
+		border: 0;
+		border-bottom: 1px solid var(--sl-color-gray-6);
+		border-radius: 0;
+		background: none;
+		scroll-margin-block-start: 5rem;
+	}
+	.lt-wn .lt-wn-acc > summary {
+		display: flex;
+		flex-wrap: wrap;
+		align-items: baseline;
+		gap: 0.25rem 0.75rem;
+		padding: 0.75rem 0;
+		list-style: none;
+		cursor: pointer;
+	}
+	.lt-wn .lt-wn-acc > summary::-webkit-details-marker {
+		display: none;
+	}
+	.lt-wn .lt-wn-acc > summary::after {
+		content: '';
+		width: 0.5rem;
+		height: 0.5rem;
+		margin-inline-start: auto;
+		align-self: center;
+		border-right: 2px solid var(--sl-color-gray-3);
+		border-bottom: 2px solid var(--sl-color-gray-3);
+		transform: rotate(-45deg);
+		transition: transform 0.15s;
+	}
+	.lt-wn .lt-wn-acc[open] > summary::after {
+		transform: rotate(45deg);
+	}
+	@media (prefers-reduced-motion: reduce) {
+		.lt-wn .lt-wn-acc > summary::after {
+			transition: none;
+		}
+	}
+	.lt-wn-acc-title {
+		margin: 0;
+		font-size: 1.125rem;
+		font-weight: 700;
+		line-height: 1.4;
+		color: var(--sl-color-white);
+	}
+	.lt-wn-acc-body {
+		padding-block-end: 1rem;
+	}
+	.lt-wn-acc-body > .lt-wn-meta-text {
+		margin-block-end: 0.5rem;
+	}
+	.lt-wn-steplist {
+		margin: 0;
+		padding-inline-start: 1.25rem;
+	}
+	.lt-wn-steplist li {
+		margin-block: 0.75rem;
+	}
+	.lt-wn-count {
+		font-size: var(--sl-text-sm);
+		font-weight: 400;
+		color: var(--sl-color-gray-3);
+	}
+
+	/* "All improvements" and "For your admin": section titles; "Open all" on the same line. */
+	.lt-wn-allhead {
+		display: flex;
+		align-items: baseline;
+		justify-content: space-between;
+		gap: 1rem;
+		margin-block: 2.5rem 0;
+		padding-block-end: 0.5rem;
+		border-bottom: 1px solid var(--sl-color-gray-5);
+		scroll-margin-block-start: 5rem;
+	}
+	.lt-wn h2.lt-wn-section-title {
+		margin: 0;
+		padding: 0;
+		border: 0;
+		font-size: var(--sl-text-h4);
+		font-weight: 700;
+		line-height: 1.3;
+		color: var(--sl-color-white);
+	}
+	.lt-wn h2.lt-wn-admin-title {
+		margin-block: 2.5rem 0;
+		padding-block-end: 0.5rem;
+		border-bottom: 1px solid var(--sl-color-gray-5);
+	}
+	.lt-wn-all {
+		padding: 0;
+		font: inherit;
+		font-size: var(--sl-text-sm);
+		color: var(--sl-color-text-accent);
+		background: none;
+		border: 0;
+		text-decoration: underline;
+		cursor: pointer;
+	}
+	.lt-wn-more {
+		margin-block-start: 1.5rem;
+	}
+	.lt-wn :global([hidden]) {
+		display: none !important;
+	}
+</style>
