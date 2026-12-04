@@ -43,6 +43,7 @@
 - [Use Leantime from your AI assistant](ai/use-leantime-from-your-ai-assistant.md)
 - [Things your AI assistant can do](ai/recipes.md)
     - [Turn your notes into to-dos](ai/meeting-notes-to-todos.md)
+    - [Turn a photo of your whiteboard or notebook into to-dos](ai/photo-to-todos.md)
     - [Get a standup report every morning](ai/standup-report.md)
     - [Get a weekly project summary](ai/weekly-summary.md)
     - [Hand to-dos to a coding agent](ai/coding-agent.md)

@@ -95,6 +95,7 @@ Use one tag per kind of meeting, like `launch-checkin` or `client-weekly`, rathe
 ## Related
 
 - [Things your AI assistant can do in Leantime](ai/recipes.md): more recipes
+- [Turn a photo of your whiteboard or notebook into to-dos](ai/photo-to-todos.md)
 - [Use Leantime from your AI assistant](ai/use-leantime-from-your-ai-assistant.md)
 - [Get a standup report every morning](ai/standup-report.md)
 - [To-dos](using-leantime/task-management.md)
