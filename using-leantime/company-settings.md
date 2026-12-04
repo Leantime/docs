@@ -8,7 +8,7 @@ Company Settings holds what applies to your whole Leantime: its language and nam
 
 Click **Company** at the top, then **Company Settings** under **Administration** in the left menu. You need the Administrator or Owner role.
 
-The other pages under **Company** are **All Timesheets**, **All Projects**, **All Clients** and [User Management](using-leantime/user-management.md) under **Management**, and **Leantime Apps** ([plugins](installation/using-plugins.md)) and [Integrations](using-leantime/integrations.md) under **Administration**. Some plugins add their own, like [Custom Fields](using-leantime/custom-fields.md), or an **Authentication Settings** tab here from [Advanced Authentication](plugins/advanced-authentication.md).
+The other pages under **Company** are **All Timesheets**, **All Projects**, **All Clients** and [User Management](using-leantime/user-management.md) under **Management**, and **Leantime Apps** ([plugins](installation/using-plugins.md)) and [Integrations](using-leantime/import-csv.md) (for imports) under **Administration**. Some plugins add their own, like [Custom Fields](using-leantime/custom-fields.md), or an **Authentication Settings** tab here from [Advanced Authentication](plugins/advanced-authentication.md).
 
 ## What can I set on the Details tab?
 

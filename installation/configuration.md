@@ -100,9 +100,7 @@ LEAN_LDAP_DN=CN=users,DC=example,DC=com
 
 Leantime supports real-time project notifications to team communication platforms including **Telegram**, **Discord**, **Slack**, **Mattermost**, and **Zulip**.
 
-These are managed per-project inside the Leantime web UI under **Projects → [Select Project] → Settings → Integrations**.
-
-**→ See the [Project Integrations User Manual](using-leantime/integrations.md)** for complete setup guides, webhook configuration, Telegram bot setup, and troubleshooting.
+Each project sets these up itself, under **Project Settings → Integrations**. See [Project integrations](using-leantime/integrations.md) for the steps. To let Leantime post to a chat server on your own network, see [If you host Leantime yourself](using-leantime/integrations.md#if-you-host-leantime-yourself).
 
 ---
 

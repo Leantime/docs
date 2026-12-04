@@ -1,190 +1,112 @@
-# Project Integrations (User Manual)
+# Send project updates to Slack, Discord and other chat tools
 
-<style>
-.sidebar-nav img {
-  display: none !important;
-}
-.heading-icon {
-  vertical-align: -4px;
-  margin-left: 8px;
-  display: inline-block;
-}
-</style>
+A project can post its updates, like new to-dos, status changes and comments, to a chat in Slack, Discord, Mattermost, Telegram or Zulip. Each project has its own settings, so each team can use its own channel. Microsoft Teams isn't one of the options.
 
-Leantime allows you to connect your projects directly with your team's favorite messaging and collaboration platforms. Once configured, Leantime will automatically broadcast real-time updates and activity notifications to your designated channels, groups, or topics.
+## Who can set this up?
 
-## Overview
+You need the **Company Manager** role or higher, and access to the project. **Administrators** and **Owners** can set it up in any project. It's under **Project Settings** at the bottom of the project's left menu. If you don't see **Project Settings**, ask an Administrator.
 
-Project integrations are configured on a **per-project** basis. This allows different teams or departments to route project notifications to their own dedicated communication channels (e.g., `#dev-alerts`, `#marketing-sprints`, or specific Telegram forum topics).
+## What gets posted?
 
-### Notification Triggers
+Once a project is connected, Leantime posts a message when someone:
 
-Whenever an action occurs within a connected project, Leantime automatically formats and dispatches an update to your active integrations. Notifications are sent for:
+- adds a to-do or changes one, like its status
+- adds or changes a milestone
+- writes a comment on a to-do, a milestone or the project, including project updates
+- adds or changes an idea
+- adds or changes a goal or a Blueprint item, or comments on one
+- changes the project's details
 
-- **To-Do / Task Updates**: Creation, status transitions (e.g., *In Progress*, *Done*), [milestone](using-leantime/roadmap-planning.md) assignments, and priority changes.
-- **Milestone Updates**: Milestone creation, date adjustments, and progress completion.
-- **Idea Management**: New ideas proposed and status changes across idea boards.
-- **Research & Strategy Updates**: Updates to business research and canvas boards.
-- **Comments**: New comments and discussions on tasks.
-- **File Attachments**: New documents or assets uploaded to project items.
+Each message names the project and links to the item in Leantime. In Slack, Discord, Mattermost and Zulip, it says who did what, like "Ada updated the To-Do: 'Fix the login page'". Slack, Discord and Mattermost also show a to-do's status. In Telegram, a message about a to-do shows its title, status, priority, who it's assigned to and its due date.
 
-### Accessing Project Integrations
+Files you upload aren't posted. There's no way to pick which kinds of changes get posted: the project posts all of them, including your own changes.
 
-To configure integrations for a project:
+## How do I connect a project to a chat tool?
 
-1. In the top navigation bar, select **Projects** and open the project you want to configure.
-2. Open the project settings by clicking the **Settings** / **Edit Project** option.
-3. Switch to the **Integrations** tab.
-4. Locate your messaging platform below and follow the platform-specific instructions.
+1. **Open the project** and click **Project Settings** at the bottom of the left menu.
+2. **Open the Integrations tab.** It has a section for each chat tool.
+3. **Fill in the section for your tool** (see the steps for each tool below) and click the **Save** under it.
 
-## 1. Telegram <img src="/_images/icons/telegram.svg" class="heading-icon" alt="Telegram" width="24" height="24" />
+Each section has its own **Save**, and you can connect more than one tool to the same project. There's no test button. To check that it works, add a to-do or a comment in the project and look in your chat.
 
-Leantime includes a native Telegram integration supporting direct chats, private/public groups, and **Telegram Forum Supergroups** with topic thread targeting.
+## How do I connect Slack?
 
-### Key Features
-- **Auto-Detection**: Leantime can automatically detect your `Chat ID` (and `Topic ID`) simply by sending a message to your bot.
-- **Forum Topics Support**: Send updates to a specific topic thread in Telegram supergroups.
-- **Rich Message Format**: Notifications display project name, task title, current status, priority level, assignee, due date, and a direct link to the Leantime item.
+1. **In Slack, create an incoming webhook.** Go to [api.slack.com/apps](https://api.slack.com/apps), click **Create New App**, choose **From scratch**, and pick your workspace. Open **Incoming Webhooks**, switch it on, add a new webhook and choose the channel. (Slack's help: [Sending messages using incoming webhooks](https://api.slack.com/messaging/webhooks).)
+2. **Copy the webhook URL.** It starts with `https://hooks.slack.com/services/`.
+3. **In Leantime,** paste it into **Webhook URL** in the **Slack** section and click **Save**.
 
-### Setup Instructions
+## How do I connect Discord?
 
-#### Step 1: Create a Telegram Bot
-1. Open Telegram and search for [@BotFather](https://t.me/BotFather).
-2. Start a chat and send `/newbot`.
-3. Follow the prompts to name your bot and choose a unique username ending in `bot` (e.g., `MyCompanyLeantimeBot`).
-4. Copy the **HTTP API Bot Token** provided by BotFather (looks like `123456789:ABCdefGhIJKlmNoPQRsTUVwxyZ`).
+1. **In Discord, open the server's settings,** then **Integrations → Webhooks**, and click **New Webhook**.
+2. **Choose the channel** the messages should go to.
+3. **Click Copy Webhook URL.** It starts with `https://discord.com/api/webhooks/`.
+4. **In Leantime,** paste it into the first box under **Webhook URL** in the **Discord** section and click **Save**.
 
-#### Step 2: Add the Bot to Your Chat or Group
-- **For Direct Messages**: Start a private chat with your bot and send `/start` or any greeting message.
-- **For Channels**: Telegram requires bots in channels to be added as an **Administrator** with **"Post Messages"** permission (bots cannot be added as regular channel members). Post a test message in the channel after adding the bot.
-- **For Groups / Supergroups**: Add the bot to your group. Because Telegram enables *Group Privacy Mode* by default, either promote the bot to **Administrator** or send a message that explicitly mentions the bot (e.g., `/test @YourBotUsername`) so Telegram captures the update.
-- **For Forum Supergroups (with Topics)**: Add the bot as an **Administrator** with permission to post in topics, and send a message inside the specific topic thread where you want project notifications to appear.
+To post to more than one Discord channel, make a webhook in each channel and paste them into the second and third boxes. That's up to three channels per project.
 
-#### Step 3: Connect in Leantime (Automatic Detection)
-1. Go to your project's **Integrations** tab in Leantime.
-2. Under **Telegram**, paste your **Bot Token** into the token field.
-3. Leave the **Chat ID** and **Topic ID** fields empty.
-4. Send a message to your bot in Telegram (e.g., "hello" or `/test @YourBotUsername`).
-5. In Leantime, click **Save**.
-6. Leantime will query the Telegram API, automatically detect the recent chat (and topic thread ID if applicable), and populate the fields for you!
+## How do I connect Mattermost?
 
-#### Step 4: Manual Configuration (Optional)
-If you prefer to enter details manually:
-- **Chat ID**: Enter your numeric Telegram Chat ID:
-  - **Direct Messages**: Your personal user ID (positive integer, e.g., `6722762348`).
-  - **Groups & Channels**: Group/channel IDs start with a minus sign, and channels/supergroups always start with **`-100`** (e.g., `-1001234567890`).
-  > **Important**: Do **not** enter the Bot's own user ID (the number preceding the colon `:` in your Bot Token) as the Chat ID. A bot cannot send messages to itself; doing so will cause Telegram to reject requests with `403 Forbidden: the bot can't send messages to the bot`.
-- **Topic ID**: If your group has Topics enabled and you want notifications posted to a specific thread, enter the numeric thread ID (can be retrieved from the topic's message link).
+1. **In Mattermost, open the main menu** and click **Integrations**, then **Incoming Webhooks**.
+2. **Click Add Incoming Webhook,** give it a title, choose the channel and save it.
+3. **Copy the webhook URL** Mattermost shows you.
+4. **In Leantime,** paste it into **Webhook URL** in the **Mattermost** section and click **Save**.
 
-## 2. Discord <img src="/_images/icons/discord.svg" class="heading-icon" alt="Discord" width="24" height="24" />
+If your Mattermost server is only reachable on your company's network, see [If you host Leantime yourself](#if-you-host-leantime-yourself).
 
-Broadcast project progress and status changes directly into Discord text channels using native Discord webhooks.
+## How do I connect Telegram?
 
-### Key Features
-- **Multiple Webhook Channels**: Leantime supports up to **3 separate Discord webhook URLs** per project (`Webhook URL 1`, `Webhook URL 2`, and `Webhook URL 3`). This allows broadcasting updates to multiple channels simultaneously (e.g., `#general-feed`, `#management`, and `#dev-team`).
-- **Rich Embed Cards**: Notifications are delivered as formatted Discord embeds with color bars, project titles, status tags, timestamps, and clickable links.
+You need a Telegram bot that posts the messages.
 
-### Setup Instructions
+1. **Create the bot.** In Telegram, open a chat with [@BotFather](https://t.me/BotFather), send `/newbot` and follow the steps. BotFather gives you a token, like `123456789:ABCdefGhIJKlmNoPQRsTUVwxyZ`.
+2. **Add the bot to the chat** where the messages should go:
+   - **A chat with just you:** open a chat with your bot and send it a message.
+   - **A group:** add the bot to the group, then send a command addressed to it, like `/start@YourBot` (with your bot's username). By default, a bot in a group only sees commands addressed to it, so a plain message or an @mention isn't enough. If you make the bot an admin of the group, any message works.
+   - **A channel:** add the bot as an admin that can post messages. For a channel, type the ID yourself (see below).
+   - **A group with Topics:** add the bot as an admin, then send a message in the topic you want.
+3. **In Leantime,** paste the token into **Bot key** in the **Telegram** section. Leave **Chat / Group ID** and **Topic ID** empty.
+4. **Click Save.** Leantime looks up the chat that last sent your bot a message and fills in **Chat / Group ID** (and **Topic ID** for a topic) for you. Do this soon after step 2: Telegram only keeps a bot's messages for a day.
 
-1. Open Discord and go to your server's settings (**Server Settings** → **Integrations** → **Webhooks**).
-2. Click **New Webhook**.
-3. Choose a name for the webhook (e.g., "Leantime Updates") and select the target channel.
-4. Click **Copy Webhook URL** (e.g., `https://discord.com/api/webhooks/1234567890/abcdef...`).
-5. In Leantime, navigate to **Projects** → [Your Project] → **Integrations** → **Discord**.
-6. Paste your webhook URL into **Webhook URL 1**. (You can optionally paste up to two additional webhook URLs into fields 2 and 3).
-7. Click **Save**.
+You can also type the IDs yourself, and for a channel you have to. A group or channel ID starts with a minus sign, and most start with `-100`, like `-1001234567890`. If you open the chat in [Telegram Web](https://web.telegram.org), you see its ID at the end of the address. A **Topic ID** is only for groups with Topics. Don't use the number at the start of the bot's token: that's the bot itself, and a bot can't send messages to itself.
 
-## 3. Slack <img src="/_images/icons/slack.svg" class="heading-icon" alt="Slack" width="24" height="24" />
+## How do I connect Zulip?
 
-Post real-time project updates to any public or private channel in your Slack workspace.
+1. **In Zulip, create a bot.** Open **Personal settings → Bots**, click **Add a new bot**, choose **Generic bot** and give it a name. (Zulip's help: [Add a bot or integration](https://zulip.com/help/add-a-bot-or-integration).)
+2. **Copy the bot's email address and API key** from the bot list.
+3. **In Leantime, fill in all five boxes** in the **Zulip** section:
+   - **Base URL:** your Zulip address, like `https://company.zulipchat.com`
+   - **Bot Email:** the bot's email address
+   - **Bot key:** the bot's API key
+   - **Stream:** the name of the Zulip channel (Zulip used to call channels "streams")
+   - **Topic:** the topic the messages go under, like `Project updates`
+4. **Click Save.** If a box is empty, Leantime doesn't save and shows "Zulip integration could not be saved. Please fill out all the fields".
 
-### Key Features
-- Clean Slack attachment format displaying project name, task headline, and updated status.
-- Direct link back to the task in your Leantime workspace.
+## How do I stop a project posting to a chat tool?
 
-### Setup Instructions
+- **Slack, Discord and Mattermost:** open **Project Settings → Integrations**, empty the **Webhook URL** box (for Discord, all the boxes you don't want) and click **Save**.
+- **Telegram and Zulip:** Leantime won't save these sections with empty boxes, so stop it on the chat side. In Telegram, remove the bot from the chat, or send `/revoke` to @BotFather to cancel the bot's token. In Zulip, deactivate the bot.
 
-1. Go to the [Slack App Directory](https://api.slack.com/apps) or search for **Incoming WebHooks** in your Slack workspace integrations.
-2. Click **Add to Slack** or **Create an App** with an *Incoming Webhook*.
-3. Choose the channel where project notifications should be posted.
-4. Copy the generated **Webhook URL** (e.g., `https://hooks.slack.com/services/T000/B000/XXXX`).
-5. In Leantime, navigate to **Projects** → [Your Project] → **Integrations** → **Slack**.
-6. Paste the URL into the **Webhook URL** field.
-7. Click **Save**.
+## Does muting a project stop its chat messages?
 
-## 4. Mattermost <img src="/_images/icons/mattermost.svg" class="heading-icon" alt="Mattermost" width="24" height="24" />
+No. Muting is personal. If you set a project to **Muted** under **My Profile → Notifications → Per-Project Notifications**, you stop getting your own notifications from it (except @mentions and to-dos you're a collaborator on): in the bell, by email, on your phone and through your personal webhook. The project still posts everything to its connected chats. To stop those posts, see [How do I stop a project posting to a chat tool?](#how-do-i-stop-a-project-posting-to-a-chat-tool)
 
-Connect Leantime with your self-hosted or cloud Mattermost instance.
+When people on the team have muted the project, the **Integrations** tab tells you how many, like "2 team member(s) have muted notifications for this project." See [Notifications](using-leantime/notifications.md) for how muting works.
 
-### Key Features
-- Formatted attachments with project identification and task statuses.
-- Supports self-hosted on-premises installations and private subnets.
+## Why aren't messages arriving?
 
-### Setup Instructions
+- **Nothing arrives at all.** Check that the address or token is complete and that you clicked the **Save** in the right section. Then add a to-do in the project to test it. Messages go out the moment something changes; there's no delay or daily batch.
+- **It worked before and stopped.** The webhook or bot may have been deleted, or the channel removed or renamed, in the chat tool. Make a new webhook or bot and save it again.
+- **Discord: only some channels get messages.** Leantime posts to the boxes in order and stops at the first one that doesn't work, so the channels after it get nothing. Remove or replace the broken address.
+- **Telegram: "Telegram integration could not be saved. Send your bot a message first, or provide a Chat ID directly".** Leantime couldn't find a chat that messaged your bot. Make sure the bot is in the chat, send a message (in a group, a command addressed to the bot, like `/start@YourBot`), and click **Save** again within a day. Or type the **Chat / Group ID** yourself, which you always have to do for a channel.
+- **Telegram: messages go to the General topic.** Fill in the **Topic ID** of the topic you want.
+- **Mattermost or Zulip on your company's network.** See [If you host Leantime yourself](#if-you-host-leantime-yourself). On Leantime Cloud, the chat server has to be reachable from the internet.
+- **Links in the messages open the wrong address,** like `localhost`. On your own server, set your public address in `LEAN_APP_URL` (see [Configuration](installation/configuration.md)).
 
-1. Log in to Mattermost and click your team name/menu in the top left.
-2. Navigate to **Integrations** → **Incoming Webhooks**.
-3. Click **Add Incoming Webhook**.
-4. Fill in the display title and select the target channel.
-5. Copy the generated **Webhook URL**.
-6. In Leantime, navigate to **Projects** → [Your Project] → **Integrations** → **Mattermost**.
-7. Paste the URL into the **Webhook URL** field.
-8. Click **Save**.
+## If you host Leantime yourself
 
-## 5. Zulip <img src="/_images/icons/zulip.svg" class="heading-icon" alt="Zulip" width="24" height="24" />
+To protect your network, Leantime doesn't send messages to private addresses, like `localhost`, `10.x.x.x`, `172.16.x.x` to `172.31.x.x` or `192.168.x.x`. Slack, Discord, Telegram and Zulip Cloud are on the internet, so they work as they are. If your Mattermost or Zulip server is only on your company's network, allow it with `LEAN_OUTBOUND_ALLOWED_HOSTS` in `config/.env` (or your Docker settings: with Docker Compose, run `docker compose up -d` afterwards; with `docker run`, start a new container with the setting, as for an [update](installation/docker.md#how-do-i-update-leantime-in-docker)). This needs Leantime 3.17 or later. List hostnames, IP addresses or ranges, separated by commas:
 
-Route notifications into Zulip streams and dedicated conversation topics.
+```
+LEAN_OUTBOUND_ALLOWED_HOSTS = 'mattermost.lan,192.168.1.0/24'
+```
 
-### Key Features
-- Target specific Zulip streams (channels) and topic threads to keep project conversations organized.
-- Uses Zulip bot authentication (Bot Email + Bot API Key).
-
-### Setup Instructions
-
-1. In your Zulip organization, open **Settings** (gear icon) → **Organization settings**.
-2. Navigate to **Bots** → **Add a new bot**.
-3. Choose **Generic bot**, give it a name (e.g., "Leantime Bot"), and submit.
-4. Download or copy the bot's credentials:
-   - **Bot Email**
-   - **Bot API Key**
-5. In Leantime, go to **Projects** → [Your Project] → **Integrations** → **Zulip**.
-6. Fill in the integration fields:
-   - **Base URL**: Your Zulip server URL (e.g., `https://yourteam.zulipchat.com` or `https://zulip.internal.domain`).
-   - **Bot Email**: The email address generated for the bot.
-   - **Bot Key**: The API key of the bot.
-   - **Stream**: The exact name of the Zulip stream where messages should go.
-   - **Topic**: The thread topic name (e.g., `Project Updates`).
-7. Click **Save**.
-
-## Project Mute & Notification Control
-
-If you or your team members prefer not to receive notifications for a specific project:
-
-- **Mute Project Notifications**: Individual users can mute notifications from specific projects through their user notification settings.
-- **Mute Indicators**: When users have muted a project, a notice (`Muted by X team members`) appears at the top of the project's Integrations tab to inform project administrators.
-
-## Troubleshooting & Best Practices
-
-### 1. Outbound Request / SSRF Security Guard
-Leantime includes an internal URL security guard (`OutboundUrlGuard`) to prevent Server-Side Request Forgery (SSRF). 
-- Public services (Telegram, Discord, Slack, Zulip Cloud) are supported out of the box.
-- If you are running self-hosted Mattermost or Zulip on a private local network (e.g., `192.168.x.x` or `10.x.x.x`), ensure your server network configuration and Leantime security environment allow outbound requests to the internal IP or hostname.
-
-### 2. Telegram: "Chat Not Found" or "Forbidden" Error
-- **"Chat not found" (400)**:
-  - Make sure you added the bot to the group or channel **before** configuring it in Leantime. A bot cannot message chats it is not a member of.
-  - If using a **Channel** or **Forum Supergroup**, confirm the bot is promoted to **Administrator** with **Post Messages** permission.
-  - Send at least one message (e.g., `/start`, `/test @YourBotUsername`, or a channel post) in the target chat or topic so Telegram registers an active update.
-- **"Forbidden: the bot can't send messages to the bot" (403)**:
-  - Verify you did not paste the bot's own user ID (the numbers before `:` in the Bot Token) into the **Telegram Chat ID** field. The Chat ID must be your personal user ID or your group/channel ID (`-100...`).
-
-### 3. Telegram Forum Topics
-- When using a supergroup with Topics enabled, ensure you provide the numeric `Topic ID`. If notifications are posting to the *General* topic instead of your desired thread, check that the Topic ID was properly detected or entered.
-
-### 4. Discord: Webhook Fails to Deliver
-- Verify the webhook URL was copied in full.
-- Ensure the Discord channel hasn't been deleted or had its webhook permissions revoked.
-- Discord rate limits excessive webhook calls; standard Leantime notifications comply with Discord rate limits, but avoid rapid bulk imports while webhooks are active.
-
-### 5. Webhook Links Point to Localhost
-- Make sure your `LEAN_APP_URL` environment variable is configured with your public domain (e.g., `https://leantime.yourdomain.com`). If `LEAN_APP_URL` is set to `localhost`, links inside webhook messages will direct users to `localhost`.
+Public addresses always work. The list only adds the private addresses you name; other private addresses stay blocked. When Leantime blocks an address, its log shows "SSRF guard: blocked private/reserved IP". When a chat tool refuses a message, the log shows "Messenger notification was not delivered", with the tool's name and the error code.
