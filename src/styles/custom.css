@@ -519,3 +519,72 @@
 .site-title img[src*='leantime-logo-white'] {
 	height: 1.85rem;
 }
+
+/* Small pills next to a link or in a table, on any page. They work in .md as well as .mdx.
+     <span class="lt-pill lt-pill-time">About 10 min</span>   how long it takes, with a clock
+     <span class="lt-pill">Finance</span>                     a plain tag: a theme, a requirement
+   They match the Time chip in the "At a glance" box, and the border takes the colour of the section
+   they sit in. The pill's text sits on the same baseline as the text around it. */
+.lt-pill {
+	display: inline-block;
+	box-sizing: border-box;
+	height: var(--lt-badge-height);
+	margin-inline-start: 0.3rem;
+	padding: 0 0.55rem;
+	border-radius: 999px;
+	border: 1px solid color-mix(in srgb, var(--lt-fill) 40%, transparent);
+	background: var(--sl-color-bg);
+	color: var(--sl-color-white);
+	font-size: var(--lt-label-size);
+	font-weight: 600;
+	line-height: calc(var(--lt-badge-height) - 2px);
+	white-space: nowrap;
+	vertical-align: baseline;
+}
+/* A group of pills after a link, for example in a table cell. They stay in line with the text, and
+   a pill that wraps starts flush with the line below:
+     [Recipe](/ai/x/) <span class="lt-pills"><span class="lt-pill">Finance</span></span> */
+.lt-pills .lt-pill {
+	margin-inline: 0 0.3rem;
+}
+.lt-pill-time::before {
+	content: '';
+	display: inline-block;
+	width: 0.8rem;
+	height: 0.8rem;
+	margin-inline-end: 0.3rem;
+	vertical-align: -0.15em;
+	background: var(--lt-accent);
+	-webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20Zm0 18a8 8 0 1 1 0-16 8 8 0 0 1 0 16Zm.5-13H11v6l5.2 3.2.8-1.3-4.5-2.7V7Z'/%3E%3C/svg%3E") center / contain no-repeat;
+	mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20Zm0 18a8 8 0 1 1 0-16 8 8 0 0 1 0 16Zm.5-13H11v6l5.2 3.2.8-1.3-4.5-2.7V7Z'/%3E%3C/svg%3E") center / contain no-repeat;
+}
+
+/* "On this page" (wide screens): each entry reads as one item. A thin line on its left marks the
+   entry and turns to the section's colour on the part you're reading; the lines of a wrapped entry sit
+   close together, with more room between entries. A heading with questions under it is a group name:
+   a little stronger, with its questions indented below. The phone dropdown keeps Starlight's style. */
+.right-sidebar starlight-toc a {
+	margin-block: 0.2rem;
+	padding-block: 0.25rem;
+	padding-inline: calc(0.75rem + 0.75rem * var(--depth)) 0.5rem;
+	border-inline-start: 2px solid var(--sl-color-gray-6);
+	border-radius: 0;
+	font-size: var(--sl-text-xs);
+	line-height: 1.3;
+	color: var(--sl-color-gray-3);
+}
+.right-sidebar starlight-toc a:hover {
+	border-inline-start-color: var(--sl-color-gray-4);
+	color: var(--sl-color-white);
+}
+.right-sidebar starlight-toc a[aria-current='true'] {
+	border-inline-start-color: var(--lt-accent);
+	color: var(--sl-color-white);
+}
+.right-sidebar starlight-toc li:has(> ul) > a {
+	font-weight: 600;
+	color: var(--sl-color-gray-2);
+}
+.right-sidebar starlight-toc li:has(> ul) > a[aria-current='true'] {
+	color: var(--sl-color-white);
+}
