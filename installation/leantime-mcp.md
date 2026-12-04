@@ -454,7 +454,7 @@ You work in the Leantime project "Support Backlog".
 4. If something is unclear, add a comment with your question and assign the task back to its creator.
 ```
 
-For a complete recipe where the agent picks up to-dos you tag for it, see [Hand to-dos to a coding agent](ai/coding-agent.md).
+For complete recipes where agents pick up to-dos you tag for them, see [Hand to-dos to a coding agent](ai/coding-agent.md) and [Give each AI agent its own to-do list](ai/agent-todo-lists.md).
 
 Leantime doesn't run the agent on a schedule. The agent runs when you (or your automation) start it. Use your agent platform's scheduler if you want a daily digest or a regular check.
 

@@ -46,6 +46,7 @@
     - [Get a standup report every morning](ai/standup-report.md)
     - [Get a weekly project summary](ai/weekly-summary.md)
     - [Hand to-dos to a coding agent](ai/coding-agent.md)
+    - [Give each AI agent its own to-do list](ai/agent-todo-lists.md)
     - [Turn emails into tasks](ai/emails-to-tasks.md)
     - [Set up a project for someone else](ai/project-for-someone-else.md)
     - [Turn timesheets into an invoice](ai/invoice-from-timesheets.md)

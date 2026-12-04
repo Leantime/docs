@@ -8,6 +8,8 @@ A coding agent like Claude Code can work through to-dos in Leantime. You tag the
 - **You need:** Claude Code, or another coding agent that supports MCP, connected to Leantime (see [Connect your assistant](ai/recipes.md#connect-your-assistant)); a Leantime project with to-dos; the code repository the work is in
 - **At the end:** to-dos worked on by the agent, each with its plan, its result and a pull request link in the comments, waiting for your review
 
+Running several agents, or one that isn't a coding agent, like Claude or ChatGPT in the chat or on a schedule? See [Give each AI agent its own to-do list](ai/agent-todo-lists.md).
+
 ## How the hand-off works
 
 Tags work like labels in an inbox: anyone on the project can add one, everyone sees them, and they don't change who the to-do belongs to.
