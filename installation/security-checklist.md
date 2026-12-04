@@ -146,6 +146,8 @@ Nothing that's needed to run it. This is what Leantime itself sends out. Plugins
   - Once a day, and when you enable a plugin, Leantime checks its license. When you disable a plugin, Leantime tells the marketplace. Both send the license key, your installation's ID, your Leantime version, your number of active users and a fingerprint of the plugin file.
   - Once a day, and when you click **Check for updates**, Leantime asks for newer versions. It sends the names of your marketplace plugins and your Leantime version.
   - When you open **Leantime Apps**, the list of plugins loads from the marketplace.
+- **Project integrations**, only if someone connects a project to Slack, Discord, Mattermost, Telegram or Zulip: each update goes to that service with the project's name, what changed and who changed it, the to-do's title and status, and a link. Telegram messages also show the priority, the assigned person and the due date. See [Project integrations](using-leantime/integrations.md).
+- **Personal webhooks**, only if someone adds one under **My Profile → Webhooks**: their notifications go to the address they entered (see [Notifications](using-leantime/notifications.md)).
 - **Phone notifications**, only if you turn them on: notifications for the mobile app go through Leantime's relay at `accounts.leantime.io` (see [Set up the mobile app](installation/mobile-app-setup.md#how-do-i-turn-on-phone-notifications)).
 - **Updating from the command line:** `php bin/leantime system:update` downloads the new release from GitHub.
 
@@ -156,7 +158,9 @@ LEAN_ALLOW_TELEMETRY = false     # the daily usage summary
 LEAN_NEWS_ENABLED = false        # Leantime news in the app
 ```
 
-Marketplace plugins can't be installed, updated or kept licensed without the marketplace.
+These two settings don't stop project integrations, personal webhooks or phone notifications. Those only send when someone sets them up, and you turn them off where they were set up.
+
+Installing and updating marketplace plugins needs a connection to `marketplace.leantime.io`. The daily license check doesn't: if Leantime can't reach the marketplace, it skips the check and the plugin stays on (see [When does Leantime check licenses?](installation/plugin-licenses.md#when-does-leantime-check-licenses)).
 
 ## Found a security issue?
 

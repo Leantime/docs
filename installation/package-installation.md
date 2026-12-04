@@ -31,7 +31,7 @@ On Debian and Ubuntu the web server user is `www-data`; on Red Hat, Rocky Linux 
 
 Leantime's `public/` folder is the only part people should reach from the web. Follow the steps for Apache or for Nginx.
 
-### Apache
+### Apache Installation Process
 
 1. Create a site configuration for Leantime:
 
@@ -68,7 +68,7 @@ sudo a2enmod rewrite
 sudo systemctl restart apache2
 ```
 
-### Nginx
+### Nginx Installation Process
 
 1. Create a site configuration for Leantime:
 
