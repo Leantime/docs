@@ -167,6 +167,8 @@
 		input.addEventListener('input', update);
 
 		input.addEventListener('keydown', (event) => {
+			// While a word is being composed (Japanese, Chinese, Korean keyboards), Enter, Esc and the arrows belong to the keyboard.
+			if (event.isComposing || event.keyCode === 229) return;
 			if (event.key === 'ArrowDown' || event.key === 'ArrowUp') {
 				if (panel.hidden || stale) return;
 				event.preventDefault();
