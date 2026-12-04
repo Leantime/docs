@@ -22,6 +22,7 @@
   - [Configuration](installation/configuration.md)
     - [Email](installation/email-configuration.md)
     - [Plugin](installation/plugin-installation.md)
+        - [Buy a plugin](installation/buy-plugins.md)
         - [Plugin Licenses & Updates](installation/plugin-licenses.md)
     - [Authentication](installation/authentication-configuration.md)
         - [Keycloak SSO](installation/keycloak-sso.md)
@@ -43,9 +44,11 @@
 - [Things your AI assistant can do](ai/recipes.md)
     - [Turn your notes into to-dos](ai/meeting-notes-to-todos.md)
     - [Get a standup report every morning](ai/standup-report.md)
+    - [Get a weekly project summary](ai/weekly-summary.md)
     - [Hand to-dos to a coding agent](ai/coding-agent.md)
     - [Turn emails into tasks](ai/emails-to-tasks.md)
     - [Set up a project for someone else](ai/project-for-someone-else.md)
+    - [Turn timesheets into an invoice](ai/invoice-from-timesheets.md)
 - [AI in Leantime Cloud (L.E.O.)](ai/leantime-cloud-ai.md)
 - [MCP server: connect your own assistant](installation/leantime-mcp.md)
 - [Working with AI assistants](ai/working-with-ai.md)
@@ -69,6 +72,7 @@
 **Using Leantime**
 
 - [My Work Dashboard](using-leantime/my-work-dashboard.md)
+- [Search](using-leantime/search.md)
 - [Leantime on your phone](using-leantime/mobile-app.md)
   - [Everyday tasks in the app](using-leantime/mobile-app-how-to.md)
 - [Billing on Leantime Cloud](using-leantime/cloud-billing.md)
@@ -78,15 +82,21 @@
 - [Strategies](using-leantime/strategies.md)
 - [Milestones](using-leantime/roadmap-planning.md)
 - [Sprints](using-leantime/sprints.md)
+- [Kanban swimlanes](using-leantime/swimlanes.md)
 - [Time tracking](using-leantime/timesheets.md)
 - [Clients](using-leantime/managing-clients.md)
 - [User Management](using-leantime/user-management.md)
 - [Notifications](using-leantime/notifications.md)
+- [Comments and @mentions](using-leantime/comments.md)
 - [Your account and settings](using-leantime/account-settings.md)
+- [Keyboard shortcuts](using-leantime/keyboard-shortcuts.md)
+- [Accessibility](using-leantime/accessibility.md)
 - [Custom Fields](using-leantime/custom-fields.md)
+- [Tags](using-leantime/tags.md)
 - [Goals](using-leantime/goals.md)
 - [Ideas](using-leantime/idea-management.md)
 - [Docs](using-leantime/docs.md)
+- [Files](using-leantime/files.md)
 - [Notes](using-leantime/notes.md)
 - [Whiteboards](using-leantime/whiteboards.md)
 - [Blueprints](using-leantime/blueprints.md)
@@ -112,6 +122,7 @@
 - [Phases of a project](knowledge-base/phasesofproject.md)
 - [Design thinking](knowledge-base/idea-development.md)
 - [Logic models](knowledge-base/logic-model.md)
+- [Time boxing](knowledge-base/timeboxing.md)
 
 **Everything Else**
 
@@ -122,6 +133,7 @@
     - [Whiteboards](plugins/whiteboards.md)
     - [Daily Intentions](plugins/daily-intentions.md)
     - [Advanced Authentication](plugins/advanced-authentication.md)
+    - [CalDAV Calendar Sync](plugins/caldav.md)
  - [Frequently Asked Questions (FAQ)](installation/frequently-asked-questions.md)
 
 **External Links**
