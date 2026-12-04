@@ -72,13 +72,15 @@
       "theme": "notify",
       "text": "What's due and what's coming up, once a day at your time, only when there's something: in Leantime, by email or on your phone.",
       "title": "Morning summary",
-      "highlight": true
+      "highlight": true,
+      "link": "/using-leantime/reminders/#whats-in-my-morning-summary"
     },
     {
       "since": "3.17.0",
       "theme": "notify",
       "text": "Choose how often a to-do with a due date shows up in your morning summary, and see what's coming up in one panel.",
-      "title": "Reminders on to-dos"
+      "title": "Reminders on to-dos",
+      "link": "/using-leantime/reminders/#how-do-i-choose-how-often-a-to-do-reminds-me"
     },
     {
       "since": "3.10.3",
@@ -112,7 +114,7 @@
       "since": "3.6.0",
       "theme": "tasks",
       "text": "Collapse swimlanes, group by due date, and add to-dos right on the board with the keyboard.",
-      "link": "/using-leantime/task-management/#how-do-i-use-swimlanes",
+      "link": "/using-leantime/swimlanes/",
       "title": "Faster Kanban boards"
     },
     {
@@ -191,7 +193,8 @@
       "since": "3.12.0",
       "theme": "tasks",
       "text": "Faster dropdowns, and new tags typed straight into the Tags field.",
-      "title": "Quicker fields"
+      "title": "Quicker fields",
+      "link": "/using-leantime/tags/"
     },
     {
       "since": "3.7.0",
@@ -300,7 +303,8 @@
       "text": "Two-way sync with Nextcloud and other calendar servers, and Leantime in Apple Calendar or Thunderbird.",
       "plugin": "CalDAV",
       "title": "Calendar sync",
-      "highlight": true
+      "highlight": true,
+      "link": "/plugins/caldav/"
     },
     {
       "since": "3.15.1",
@@ -391,7 +395,8 @@
       "theme": "app",
       "text": "Find to-dos, projects, docs, ideas, goals, comments, files and people in one place.",
       "title": "One search for everything",
-      "highlight": true
+      "highlight": true,
+      "link": "/using-leantime/search/"
     },
     {
       "since": "3.9.0",
