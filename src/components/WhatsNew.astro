@@ -14,7 +14,8 @@
  * updates the numbers, closes the categories, and keeps ?from= and #category in the address
  * (/whats-new/?from=3.9.2#security-and-privacy).
  *
- * Each release: add its items, steps and plugin rows to whats-new.json, and bump "latest".
+ * Each release: add its items, steps and plugin rows to whats-new.json, its date under "released",
+ * and bump "latest". The RSS feed (src/pages/whats-new/rss.xml.ts) is built from the same data.
  */
 import data from '../data/whats-new.json';
 import Card from './WhatsNewCard.astro';
@@ -108,7 +109,7 @@ const fmt = (s: string) => esc(s).replace(/`([^`]+)`/g, '<code>$1</code>');
 		</div>
 	</details>
 
-	<p class="lt-wn-meta-text lt-wn-more">Every detail is in the <a href="https://github.com/Leantime/leantime/releases">release notes on GitHub</a>.</p>
+	<p class="lt-wn-meta-text lt-wn-more">Every detail is in the <a href="https://github.com/Leantime/leantime/releases">release notes on GitHub</a>. To hear about each new release, follow the <a href="/whats-new/rss.xml">RSS feed</a> in a feed reader, Slack or Discord.</p>
 
 	<section class="lt-wn-upgrade" aria-labelledby="lt-wn-upgrade-title" data-upgrade>
 		<h2 class="lt-wn-section-title" id="lt-wn-upgrade-title" data-upgrade-title>Getting to Leantime {data.latest}</h2>
