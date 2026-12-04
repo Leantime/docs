@@ -5,7 +5,7 @@ If you plan on a whiteboard, in a notebook or on sticky notes, you don't have to
 **At a glance**
 
 - **Time:** a minute: take the photo, check the list, say yes
-- **You need:** an AI assistant connected to Leantime that accepts photos, like Claude on your phone (see [Connect your assistant](ai/recipes.md#connect-your-assistant))
+- **You need:** an AI assistant connected to Leantime that accepts photos, like Claude on your phone (see [Connect your assistant](ai/recipes.md#connect-your-assistant)). For reminders: Leantime Cloud, or Leantime 3.17 or later with the MCP Server plugin 2.1.0 or later
 - **At the end:** a to-do for each item on the board or page, with the dates and priorities it shows, and nothing created that you didn't check
 
 ## What to ask
@@ -48,7 +48,9 @@ Show me the list before you create anything.
 
 The assistant turns "due 15th" and "(Sat)" into dates, using the date at the top of the page, and asks about the ones it can't be sure of, like "before Jan". A shopping list can be one to-do with the items in its description, or one to-do per item: the assistant asks which you'd like.
 
-Leantime reminds you about a to-do with a due date in your morning summary: the day before it's due and on the morning it's due. To hear about it earlier, ask the assistant to "remind me more often". You then get a reminder every morning from three days before.
+If your morning summary is on, Leantime reminds you there about to-dos with a due date. Unless you've changed your reminder settings, that's the day before a to-do is due and the morning it's due. To hear about one earlier, ask the assistant to "remind me more often". You're then reminded every morning from the to-do's start date, or from three days before if it has none.
+
+Reminders from the assistant need Leantime Cloud, or Leantime 3.17 or later with the MCP Server plugin 2.1.0 or later. On an older version, the to-dos are still created, without the reminder.
 
 ## What you get
 
