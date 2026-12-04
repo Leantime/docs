@@ -69,7 +69,7 @@ Put places in `where`, not in `needs`: "a terminal" is where you work, Docker is
 
 For a time range, add `maxMinutes` (`minutes: 10` and `maxMinutes: 30` show "10–30 min").
 
-Pages converted from the old docs get their box from `scripts/page-metadata.json` (`glance`, the same fields), so a re-run of the migration keeps it. Override pages and new pages set `glance` in their own front matter.
+Every page sets `glance` in its own front matter.
 
 `needs`, `where` and `result` accept `code`, **bold** and [links](/path/). The box is also published as structured data and included in the page's Markdown copy.
 
@@ -89,7 +89,7 @@ Use these the same way everywhere. A page that needs Steps, Tabs or Cards is an 
 
 - **No more than three asides on a page.** If everything is highlighted, nothing is.
 - Give an aside a title only when it adds something: `:::caution[Using HTTPS?]`.
-- In plain `.md` pages you can also write `> **Note:** …`, `> **Tip:** …`, `> **Important:** …` or `> **Danger:** …`; the migration script turns these into asides.
+- Write asides as `:::note`, `:::tip`, `:::caution` or `:::danger`, in `.md` and `.mdx` pages alike. A quote like `> **Note:** …` stays a plain quote.
 
 Tab `syncKey`s in use, so that a reader's choice carries across pages:
 
@@ -145,7 +145,7 @@ Plugins are how Leantime is funded, and they solve real problems. Write about th
 
 Most people arrive from a search or an AI assistant, on the page that answers their question, not the home page. For every new or moved page:
 
-- **Write a description** (110-160 characters) and, when the title alone is vague, a **search title** of 65 characters or fewer that names Leantime and the task, like "Custom fields in Leantime: add your own fields to to-dos". Set them in `scripts/page-metadata.json` or the front matter.
+- **Write a description** (110-160 characters) and, when the title alone is vague, a **search title** of 65 characters or fewer that names Leantime and the task, like "Custom fields in Leantime: add your own fields to to-dos". Set them in the page's front matter.
 - **Link to it from at least two pages** that mention it: the overview or task page it belongs to, and a page that comes before or after it in the work. Mention a feature, link it the first time.
 - **Link out from it** to the next step and to the concept behind it (To-Dos ↔ Kanban, Logic Model ↔ What is a logic model?).
 - **Put it in the menu** (`astro.config.mjs`). The build stops on a Use Leantime page that isn't in a group.

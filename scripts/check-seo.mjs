@@ -45,7 +45,7 @@ const inbound = new Map([...pages.keys()].map((route) => [route, 0]));
 for (const [route, page] of pages) {
 	const description = front(page.front, 'description');
 	if (!description || description.endsWith('…')) {
-		warnings.push(`${page.rel}: no hand-written description (add one in scripts/page-metadata.json or the front matter)`);
+		warnings.push(`${page.rel}: no hand-written description (add one in the front matter)`);
 	} else if (description.length < 110 || description.length > 160) {
 		warnings.push(`${page.rel}: description is ${description.length} characters (aim for 110-160)`);
 	}

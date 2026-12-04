@@ -1,7 +1,0 @@
-name: docs
-php: '8.2'
-secured: true
-aliases: {  }
-services: {  }
-integrations:
-    forge: {  }
