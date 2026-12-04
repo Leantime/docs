@@ -27,10 +27,15 @@ COPY . .
 # builds from the files without the .git folder, and a shallow clone has only the latest commit.
 # Fetch it (commits and folder listings only, no file contents: a few MB) when it's missing; if that
 # fails, the build goes on and the pages show no date.
+#
+# The history is fetched up to the commit being built, so a build of an older commit or another
+# branch doesn't show dates for changes it doesn't contain. Coolify passes that commit as
+# SOURCE_COMMIT (Advanced > "Include source commit in build"); without it, the build uses master.
+ARG SOURCE_COMMIT=""
 RUN if [ ! -d .git ]; then \
 		{ git init -q \
 		&& git remote add origin https://github.com/Leantime/docs.git \
-		&& git fetch -q --filter=blob:none origin master \
+		&& git fetch -q --filter=blob:none origin "${SOURCE_COMMIT:-master}" \
 		&& git update-ref refs/heads/master FETCH_HEAD; } \
 		|| echo "Couldn't fetch the git history: pages will show no Last updated date."; \
 	elif [ -f .git/shallow ]; then \
