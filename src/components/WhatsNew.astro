@@ -234,6 +234,8 @@ const fmt = (s: string) => esc(s).replace(/`([^`]+)`/g, '<code>$1</code>');
 			if (security) needs.push('a security release');
 			$('[data-steps-summary]').textContent = needs.length ? `Before you start: ${needs.join(' and ')}` : 'Before you start';
 			stepsBox.hidden = stepCount === 0;
+			// The checklist is the part that depends on the reader's version, so show it once they pick one.
+			stepsBox.open = Boolean(from) && stepCount > 0;
 			upgradeBox.hidden = upToDate;
 			const firstChoice = select.options[1]?.value ?? '';
 			$('[data-old-version]').hidden = !(from && firstChoice && cmp(from, firstChoice) <= 0);

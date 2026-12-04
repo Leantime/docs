@@ -541,16 +541,11 @@
 	white-space: nowrap;
 	vertical-align: baseline;
 }
-/* A row of pills on its own line under a link, for example in a table cell:
+/* A group of pills after a link, for example in a table cell. They stay in line with the text, and
+   a pill that wraps starts flush with the line below:
      [Recipe](/ai/x/) <span class="lt-pills"><span class="lt-pill">Finance</span></span> */
-.lt-pills {
-	display: flex;
-	flex-wrap: wrap;
-	gap: 0.35rem;
-	margin-top: 0.4rem;
-}
 .lt-pills .lt-pill {
-	margin-inline-start: 0;
+	margin-inline: 0 0.3rem;
 }
 .lt-pill-time::before {
 	content: '';
