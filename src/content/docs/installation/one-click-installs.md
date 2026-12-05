@@ -51,6 +51,12 @@ Easypanel's Leantime template sets up Leantime with MySQL, but not the secret ke
 - **`LEAN_SESSION_PASSWORD`:** add it to the environment, with your own long random value.
 - **Volumes:** add mounts for `/var/www/html/userfiles`, `/var/www/html/public/userfiles` and `/var/www/html/app/Plugins`. Without them, uploaded files and plugins are gone after a redeploy.
 
+## What do I change on Weeny Cloud?
+
+Weeny Cloud installs Leantime and MySQL on one server. It sets the session secret, assigns a private HTTPS address and stores the database, uploads and plugins on persistent disk.
+
+[Deploy Leantime on Weeny Cloud](https://weeny.cloud/deploy/leantime). Open the HTTPS address and complete the Leantime installer to create your administrator account. To send invitations and password resets, set up [email](/installation/email-configuration/).
+
 ## What about Hostinger, Railway and other platforms?
 
 Hostinger offers Leantime on its VPS plans, and Railway has several Leantime templates made by its community. Their templates can change, so go through [What should I check after a one-click install?](#what-should-i-check-after-a-one-click-install) after you install, and ask the platform's support if a setting isn't there.
