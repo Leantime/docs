@@ -28,6 +28,15 @@ export const collections = {
 				plugin: z
 					.object({ name: z.string(), url: z.union([z.string().url(), z.string().regex(/^\/(?!\/)/)]).optional() })
 					.optional(),
+				/**
+				 * The picture shown when someone shares the page (Discord, Slack, LinkedIn…): an image in
+				 * public/_images, e.g. `/_images/plugins/leantime-strategy-overview.webp`. Without it the page
+				 * uses its first wide screenshot, or a card with its title (src/lib/preview-image.ts).
+				 */
+				previewImage: z
+					.string()
+					.regex(/^\/_images\/[^\s]+\.(?:webp|png|jpe?g)$/)
+					.optional(),
 				/** The Leantime version the page was last checked against, e.g. "3.14". */
 				checked: z.string().optional(),
 				/**

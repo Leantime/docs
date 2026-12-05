@@ -149,6 +149,7 @@ Most people arrive from a search or an AI assistant, on the page that answers th
 - **Link to it from at least two pages** that mention it: the overview or task page it belongs to, and a page that comes before or after it in the work. Mention a feature, link it the first time.
 - **Link out from it** to the next step and to the concept behind it (To-Dos ↔ Kanban, Logic Model ↔ What is a logic model?).
 - **Put it in the menu** (`astro.config.mjs`). The build stops on a Use Leantime page that isn't in a group.
+- **Check the picture people see when they share it** (Discord, Slack, LinkedIn). It's the page's first wide screenshot. A page without one gets a card with its title and section, made at build time (`src/lib/preview-card.ts`). To choose a different picture, set `previewImage: /_images/…` in the front matter.
 - **Moved a page?** Add the old path to `redirects` in `astro.config.mjs`.
 - **Added a page for a whole section** (like `src/content/docs/installation/index.md`, shown at `/installation/`)? Delete that section's line from the `map` at the top of `nginx.conf`. Until then, the section's address redirects to its first page (`/installation/` → Installation types), so the new page would never be seen on the live site. `npm run dev` and `npm run preview` don't use nginx, so they'd show the page anyway.
 
