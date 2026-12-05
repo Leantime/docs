@@ -14,7 +14,7 @@ glance:
 
 import { Steps, Tabs, TabItem } from '@astrojs/starlight/components';
 
-The official [`leantime/leantime`](https://hub.docker.com/r/leantime/leantime) image has everything Leantime needs: PHP, the web server and all the PHP extensions. You add a MySQL database, and Docker Compose can start that for you too.
+The official [`leantime/leantime`](https://hub.docker.com/r/leantime/leantime) image has everything Leantime needs: PHP, the web server and all the PHP extensions. It also runs Leantime's [scheduled jobs](/installation/scheduled-jobs-and-redis/), like sending notification emails, so you don't add a cron job. You add a MySQL database, and Docker Compose can start that for you too.
 
 ## Which way should I install?
 
