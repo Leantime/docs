@@ -9,12 +9,12 @@ import { sectionOf, type SectionKey } from '../../lib/sections';
 /**
  * /og/<page>.png: the link-preview card for each docs page that has no image of its own (no
  * `previewImage` front matter and no wide screenshot). src/routeData.ts points those pages'
- * og:image here. The home page keeps the site-wide public/og-image.png.
+ * og:image here. The home page keeps the site-wide public/og-image.png; drafts get no card.
  */
 export const getStaticPaths = (async () => {
 	const paths = [];
-	for (const entry of await getCollection('docs')) {
-		if (entry.id === '' || entry.id === 'index') continue;
+	// Not the home page, and not drafts: a card would publish a draft's title.
+	for (const entry of await getCollection('docs', (entry) => entry.id !== '' && entry.id !== 'index' && !entry.data.draft)) {
 		if (await pageImage(entry.body, entry.data.previewImage, entry.data.title)) continue;
 		paths.push({
 			params: { slug: entry.id },
