@@ -327,9 +327,29 @@ const fmt = (s: string) => esc(s).replace(/`([^`]+)`/g, '<code>$1</code>');
 		show(from);
 		openFromHash();
 
+		// Which version readers come from, so we can see which upgrades people look at most.
+		// Sent to whichever analytics the page has (like the page feedback in Footer.astro).
+		// Only the version and how it was chosen: nothing about the reader.
+		type Gtag = (...args: unknown[]) => void;
+		type PostHog = { capture?: (event: string, properties: Record<string, string>) => void };
+		const trackVersion = (version: string, how: 'picker' | 'link') => {
+			if (!version) return;
+			const analytics = window as unknown as { gtag?: Gtag; posthog?: PostHog };
+			const properties = { from_version: version, how };
+			if (typeof analytics.gtag === 'function') analytics.gtag('event', 'whats_new_version_selected', properties);
+			if (typeof analytics.posthog?.capture === 'function') analytics.posthog.capture('whats_new_version_selected', properties);
+		};
+		// A link with ?from=: wait for the page to finish loading, so the analytics scripts are ready.
+		if (select.value) {
+			const fromLink = select.value;
+			if (document.readyState === 'complete') trackVersion(fromLink, 'link');
+			else window.addEventListener('load', () => trackVersion(fromLink, 'link'), { once: true });
+		}
+
 		select.addEventListener('change', () => {
 			from = select.value;
 			show(from);
+			trackVersion(from, 'picker');
 			const url = new URL(location.href);
 			if (from) url.searchParams.set('from', from);
 			else url.searchParams.delete('from');
