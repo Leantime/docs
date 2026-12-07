@@ -43,6 +43,8 @@ For a wedding, list your own steps: the venue, the guest list, save-the-dates, t
 - **Reminders** in your [morning summary](/using-leantime/reminders/), from 3 days before each to-do is due.
 - **The party on your calendar**, at the time you gave.
 
+![Leantime's milestone Timeline for a birthday party: Invitations out, Food and drinks ordered, and Party day in February](/_images/ai/leantime-ai-party-milestones-timeline.webp)
+
 We tested this request: the assistant created the project, 3 milestones and 6 to-dos with due dates. It set the reminders on the to-dos it had just created, and the event landed at 7pm.
 
 ## Share the work
@@ -60,7 +62,17 @@ Sam is told about the project and about each to-do. They need a Leantime account
 Two places in Leantime work well for the look and feel of the party:
 
 - **The Ideas board, like a Pinterest board.** Add an idea for each thing you like: a table setting, a cake, a dress. Paste a picture into the idea and it shows on the idea's card on the **Wall** view. Move ideas to **Accepted** as you decide. See [Ideas](/using-leantime/idea-management/).
-- **A whiteboard as a vision board.** Add pictures with the image tool, and arrange them with notes and arrows. Whiteboards come with the [Whiteboards](/using-leantime/whiteboards/) plugin, which is on in Leantime Cloud.
+
+  ![The Ideas board's Wall view with three party ideas, each card showing its picture: a lemon cake, string lights and wildflowers](/_images/ai/leantime-ai-party-ideas-board.webp)
+
+- **A whiteboard as a vision board.** Paste pictures onto it, or add them with the image tool. Then move them around and add notes and arrows. See [Whiteboards](/using-leantime/whiteboards/).
+
+  ![A whiteboard called Party vision board with three pictures pasted onto it](/_images/ai/leantime-ai-party-vision-board.webp)
+
+  Whiteboards come with the Whiteboards plugin.
+  - **Leantime Cloud:** included. Nothing to set up.
+  - **Your own server:** buy it on the [Marketplace](https://marketplace.leantime.io/product/leantime-whiteboards/).
+  - **Without it:** use the Ideas board for pictures.
 
 ## Keep your recipes
 

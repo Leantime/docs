@@ -13,7 +13,7 @@ glance:
   level: "Beginner"
   needs:
     - "A calendar app on your phone or computer"
-    - "To add and change events from the app: the free CalDAV Calendar Sync plugin"
+    - "To add and change events from your calendar app, the **CalDAV Calendar Sync plugin**. Leantime Cloud: included. Your own server: free on the [Marketplace](https://marketplace.leantime.io/product/caldav-calendar-sync/). Without it: subscribe to the read-only link."
   where:
     - "Leantime, under **My Calendar**"
     - "Your calendar app's settings"

@@ -44,6 +44,8 @@ buy paint, tape and rollers 9 to 10am; tape and prep 10 to 11:30;
 first coat 11:30 to 1:30. Second coat Sunday 10am to noon.
 ```
 
+![Leantime's calendar for Saturday: buy paint at 9, tape and prep at 10, first coat at 11:30](/_images/ai/leantime-ai-home-project-steps-calendar.webp)
+
 **Give a time for each step.** If you only ask the assistant to "schedule them", it may put the steps in the wrong order in the current version.
 
 A few more things to ask:
