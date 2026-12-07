@@ -159,3 +159,4 @@ Everyone has a calendar and sees their own to-dos on it. Adding events and conne
 - [To-Dos](/using-leantime/task-management/)
 - [Milestones](/using-leantime/roadmap-planning/)
 - [Notifications](/using-leantime/notifications/)
+- [See your plans in your phone's calendar](/ai/plans-in-your-phone-calendar/): which way to connect, and what your AI assistant can put there

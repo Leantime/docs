@@ -1,0 +1,85 @@
+---
+title: "Run a home project, on your own or with a contractor"
+description: "Plan a renovation or home build in Leantime with Claude or ChatGPT: phases as milestones, steps on your calendar, and a project to share with your contractor."
+head:
+  - tag: title
+    content: "Plan a home renovation in Leantime with your AI assistant"
+plugin:
+  name: "MCP Server"
+  url: "https://marketplace.leantime.io/product/mcp-server/"
+checked: "3.17"
+glance:
+  minutes: 10
+  level: "Beginner"
+  needs:
+    - "An AI assistant connected to Leantime"
+    - "The **Company Manager** role or higher, to create the project and add people to it"
+    - "With a contractor: a Leantime account for them"
+  result: "A project for the work, with phases as milestones, to-dos, and the steps on your calendar"
+---
+
+A renovation, a new kitchen or a house build has phases, people and dates that depend on each other. Your AI assistant can set it all up in Leantime. If you do the work yourself, it puts the steps on your calendar. If you hire someone, you can share the project with them.
+
+## What to ask
+
+```
+I'm redoing our bathroom. Create a Leantime project "Bathroom" with
+three milestones: demolition by 10 January, plumbing and tiling by
+31 January, painting and fixtures by 14 February. Add to-dos under
+each: choose the tiles, order the vanity, book the plumber, buy
+paint, paint, fit the mirror and lights. Give each a due date.
+Show me the plan first.
+```
+
+You get a project with a milestone for each phase and the to-dos under them. The [Timeline](/using-leantime/roadmap-planning/) shows the phases and what's running late.
+
+## If you do it yourself
+
+Split a job into steps and put them on your calendar:
+
+```
+Add the steps for "Paint the bathroom" as subtasks, in this order,
+and put them on my calendar on Saturday the 12th:
+buy paint, tape and rollers 9 to 10am; tape and prep 10 to 11:30;
+first coat 11:30 to 1:30. Second coat Sunday 10am to noon.
+```
+
+**Give a time for each step.** If you only ask the assistant to "schedule them", it may put the steps in the wrong order in the current version.
+
+A few more things to ask:
+
+- "What do I need to buy for this weekend's jobs?"
+- "Log 3 hours on tiling." Your time adds up per project, so you see what the work took. See [Timesheets](/using-leantime/timesheets/).
+- Take a photo of your plan or shopping list and send it (see [Turn a photo of your whiteboard or notebook into to-dos](/ai/photo-to-todos/)).
+
+## If you work with a contractor
+
+Share the project with them, so you both see the same to-dos and dates:
+
+1. **Invite them to Leantime** under **Company → User Management**, or from the project's **Team** tab. The assistant can't invite people yet. See [How do I add someone to Leantime?](/using-leantime/user-management/#how-do-i-add-someone-to-leantime)
+2. **Choose what they can do.** **Commenter** lets them comment and upload photos of the work. **Editor** lets them also change to-dos and mark them done. You can make them an Editor on this project only (see [Can someone have a different role on one project?](/using-leantime/user-management/#can-someone-have-a-different-role-on-one-project)).
+3. **Ask the assistant to hand over the work:**
+
+   ```
+   Add Alex to the Bathroom project. Give Alex the plumbing and
+   tiling to-dos, and add me to each so I can follow along.
+   ```
+
+Alex is told about the project and about each to-do. Questions and photos go in comments on the to-do, so they stay with the work. Ask the assistant "What did Alex comment on this week?" to catch up.
+
+They see only the projects you add them to, as long as those projects are set to **Only the users I choose under 'Team'**. That's the default (see [Who can see a project?](/using-leantime/user-management/#who-can-see-a-project)).
+
+## Keep the details together
+
+- **Quotes, receipts and plans:** attach them to the to-do, or keep them in the project's **Files**. See [Files](/using-leantime/files/).
+- **Measurements and product links:** a Docs page for the project. See [Docs](/using-leantime/docs/).
+- **Floor plans and layouts:** draw them on a [whiteboard](/using-leantime/whiteboards/).
+
+The assistant can't add files, Docs pages or whiteboards yet. Do those in Leantime, or use an assistant that works in your browser (see [When the assistant has no tool for it](/ai/recipes/#when-the-assistant-has-no-tool-for-it)).
+
+## Related
+
+- [Things your AI assistant can do in Leantime](/ai/recipes/): more recipes
+- [Share home plans with your partner](/ai/share-with-your-partner/)
+- [See your plans in your phone's calendar](/ai/plans-in-your-phone-calendar/)
+- [Milestones and the Timeline](/using-leantime/roadmap-planning/)

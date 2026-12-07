@@ -95,3 +95,4 @@ Yes. With the [MCP server](/installation/leantime-mcp/), your assistant can read
 - [To-Dos](/using-leantime/task-management/)
 - [My Work dashboard](/using-leantime/my-work-dashboard/)
 - [Your account and settings](/using-leantime/account-settings/)
+- [Keep track of bills and money dates](/ai/bills-and-money-dates/): reminders before each bill, set by your AI assistant

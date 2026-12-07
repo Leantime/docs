@@ -111,6 +111,11 @@ const AI_RECIPES = [
 	'ai/project-for-someone-else|A project for a teammate',
 	'ai/goals-check-in|Goals and a weekly check-in',
 	'ai/invoice-from-timesheets|An invoice from timesheets',
+	'ai/plan-a-party|A party or a wedding',
+	'ai/bills-and-money-dates|Bills and money dates',
+	'ai/home-project|A home project',
+	'ai/share-with-your-partner|Home plans with your partner',
+	'ai/plans-in-your-phone-calendar|Plans in your phone calendar',
 ];
 const AI_PAGES = [
 	'ai|Overview',
