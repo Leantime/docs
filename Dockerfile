@@ -11,8 +11,9 @@
 FROM node:24-bookworm-slim AS build
 
 # git: each page's "Last updated" date comes from the git history.
+# fontconfig: sharp needs it to draw the text on the link-preview cards (src/lib/preview-card.ts).
 RUN apt-get update \
-	&& apt-get install -y --no-install-recommends git ca-certificates \
+	&& apt-get install -y --no-install-recommends git ca-certificates fontconfig \
 	&& rm -rf /var/lib/apt/lists/*
 
 WORKDIR /site
