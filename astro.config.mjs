@@ -101,6 +101,7 @@ const useLeantimeGroups = USE_LEANTIME_GROUPS.map(([label, pages]) => ({
 const AI_RECIPES_LABEL = 'What your AI assistant can do';
 const AI_RECIPES = [
 	'ai/recipes|All recipes',
+	'ai/assistant-on-a-schedule|On a schedule',
 	'ai/meeting-notes-to-todos|Notes to to-dos',
 	'ai/photo-to-todos|A photo of your list to to-dos',
 	'ai/standup-report|A standup report every morning',
