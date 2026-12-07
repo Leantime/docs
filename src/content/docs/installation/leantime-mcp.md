@@ -185,6 +185,8 @@ If you didn't just start connecting, or the address isn't your assistant's, clic
 
 Apps you connected by signing in are listed under **My Profile → Personal Access Tokens → Connected apps**, with when each was last active. Click **Disconnect** to remove one: it loses access right away. Changing your password also disconnects all of them.
 
+![Personal Access Tokens, with Claude under Connected apps, signing in via claude.ai, and its Disconnect button](/_images/installation/leantime-mcp-connected-apps.webp)
+
 ### Claude Code
 
 Run once in a terminal:

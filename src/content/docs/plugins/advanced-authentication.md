@@ -75,7 +75,12 @@ In AdvancedAuth 1.4.1 and earlier, switching a provider off only hides its butto
 1. Add the provider's variables to `config/.env` (or your container's environment variables) and restart Leantime (the container, or PHP on a package install) so it reads the new settings.
 2. Sign in as an Owner or Administrator and go to **Company Settings → Authentication Settings**.
 3. The provider's tile now shows a toggle instead of **(Not configured)**. Switch it on and click **Save Settings**.
+
+   ![Leantime's Authentication Settings: Available Providers, with Google and Microsoft switched on and the others Not configured](/_images/plugins/leantime-advanced-auth-providers.webp)
+
 4. Open the login page in a private window. A button for the provider appears below the login form.
+
+   ![The login page with Google and Microsoft buttons under Or login with](/_images/plugins/leantime-advanced-auth-login-buttons.webp)
 
 ## How users are matched
 
