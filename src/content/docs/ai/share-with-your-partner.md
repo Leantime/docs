@@ -13,8 +13,7 @@ glance:
   level: "Beginner"
   needs:
     - "An AI assistant connected to Leantime"
-    - "A Leantime account for your partner"
-    - "The **Company Manager** role or higher, to add your partner to a project"
+    - "The **Company Manager** role or higher, to create the project and invite your partner"
   result: "A shared project where you both see everything, and each of you is reminded about your own to-dos"
 ---
 
@@ -22,14 +21,17 @@ Running a home together means a lot of small jobs that are easy to drop: the den
 
 ## Set it up once
 
-1. **Give your partner a Leantime account.** Invite them under **Company → User Management**. The assistant can't invite people yet. See [How do I add someone to Leantime?](/using-leantime/user-management/#how-do-i-add-someone-to-leantime)
-2. **Ask the assistant to set up the shared project:**
+1. **Ask the assistant to create the shared project:**
 
    ```
-   Create a Leantime project "Home" and add Sam to it.
+   Create a Leantime project called "Home".
    ```
 
-Sam is told they were added. From then on, you both see every to-do in the project.
+2. **Invite your partner from the project's Team tab.** Open the project, then **Team**, and click **Create new user**. The project is already ticked in the form, so they join its team. They get an email to set their password. The assistant can't invite people yet. See [How do I add someone to a project?](/using-leantime/user-management/#how-do-i-add-someone-to-a-project)
+
+   Already in Leantime? Ask the assistant instead: "Add Sam to the Home project." Sam is told they were added.
+
+From then on, you both see every to-do in the project.
 
 ## Hand out the jobs
 

@@ -98,7 +98,7 @@ The assistant can't add ideas, whiteboards, Docs pages or pictures yet. Do those
 - **The party event is only on your calendar.** Each person's calendar shows their own events and their own to-dos. Your partner sees the to-dos they're given, not the party event.
 - **To change the party's time**, change the event in Leantime itself. In the current version, changing an event through the assistant turns it into an all-day event.
 - **The assistant made to-dos you don't want:** it can't delete them. Delete them in Leantime.
-- **The assistant asks for a client:** Leantime puts every project under a client. Pick any, or create one called "Personal" under **Company → Clients**.
+- **The assistant asks for a client:** Leantime puts every project under a client. Pick any one. To have a "Personal" client, ask an administrator to create it under **Company → All Clients** (see [Clients](/using-leantime/managing-clients/)).
 
 ## Related
 

@@ -58,7 +58,7 @@ A few more things to ask:
 
 Share the project with them, so you both see the same to-dos and dates:
 
-1. **Invite them to Leantime** under **Company → User Management**, or from the project's **Team** tab. The assistant can't invite people yet. See [How do I add someone to Leantime?](/using-leantime/user-management/#how-do-i-add-someone-to-leantime)
+1. **Invite them to Leantime** from the project's **Team** tab, with **Create new user**. Administrators can also use **Company → User Management**. The assistant can't invite people yet. See [How do I add someone to Leantime?](/using-leantime/user-management/#how-do-i-add-someone-to-leantime)
 2. **Choose what they can do.** **Commenter** lets them comment and upload photos of the work. **Editor** lets them also change to-dos and mark them done. You can make them an Editor on this project only (see [Can someone have a different role on one project?](/using-leantime/user-management/#can-someone-have-a-different-role-on-one-project)).
 3. **Ask the assistant to hand over the work:**
 
@@ -69,7 +69,7 @@ Share the project with them, so you both see the same to-dos and dates:
 
 Alex is told about the project and about each to-do. Questions and photos go in comments on the to-do, so they stay with the work. Ask the assistant "What did Alex comment on this week?" to catch up.
 
-They see only the projects you add them to, as long as those projects are set to **Only the users I choose under 'Team'**. That's the default (see [Who can see a project?](/using-leantime/user-management/#who-can-see-a-project)).
+**Check your other projects before you invite them.** They can open any project that's open to **Everyone in this organization**, or to everyone with their client, not only the ones you add them to. A project set to **Only the users I choose under 'Team'**, the default, stays closed to them. See [Who can see a project?](/using-leantime/user-management/#who-can-see-a-project)
 
 ## Keep the details together
 
