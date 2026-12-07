@@ -83,7 +83,6 @@ Other assistants can run on a schedule too. We haven't tested them with Leantime
 - **It says it can't reach Leantime:** add Leantime as a connector in your assistant's account, not only in Claude Code or on one computer.
 - **It says it sent a notification, but none came:** look in the chat. The answer is there.
 - **It explains something it can't know:** in one test it guessed why a to-do was in the list. If an explanation matters, ask how it knows.
-- **You want to change or stop it:** ask in the same chat, or open the card.
 
 ## Related
 
