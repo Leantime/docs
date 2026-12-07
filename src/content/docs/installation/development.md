@@ -87,4 +87,18 @@ You need PHP 8.2 or later with the extensions in [System Requirements](/installa
 4. Copy `config/sample.env` to `config/.env` and fill in your database settings (`LEAN_DB_HOST`, `LEAN_DB_USER`, `LEAN_DB_PASSWORD`, `LEAN_DB_DATABASE`).
 5. Open `http://<your local domain>/install` and follow the installer.
 
+## How do I run the scheduled jobs while developing?
+
+Neither setup runs Leantime's [scheduled jobs](/installation/scheduled-jobs-and-redis/) on its own. They only run every 5 minutes while you're signed in with Leantime open. To test emails, reminders or the morning summary, keep the scheduler running in a second terminal:
+
+```bash title="Terminal, in the leantime folder (Docker)"
+docker compose --file .dev/docker-compose.yaml exec leantime-dev php bin/leantime schedule:work
+```
+
+```bash title="Terminal, in the leantime folder (your own machine)"
+php bin/leantime schedule:work
+```
+
+Stop it with Ctrl+C.
+
 Ready to send a change back? See [Contributing](/development/contributing/). To build a plugin, see [Plugin Development](/development/plugin-development/).
