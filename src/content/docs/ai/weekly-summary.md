@@ -48,10 +48,10 @@ To read it yourself without posting it, leave out the last four lines of the req
 
 ## Every Friday, on a schedule
 
-> The request was tested with Leantime; a full scheduled run in Claude wasn't. Read the first few summaries it posts before you rely on it.
+> A scheduled run that reads Leantime was tested in Claude. Posting the summary on a schedule wasn't. Read the first few summaries it posts before you rely on it.
 
 1. **Add Leantime as a connector in Claude** (see [Add Leantime as a connector in Claude](/ai/recipes/#add-leantime-as-a-connector-in-claude)). A scheduled task runs in the cloud. It uses the connectors of your Claude account, not a Leantime connection you added in Claude Code on your computer.
-2. **Create a scheduled task** at [claude.ai/code/routines](https://claude.ai/code/routines), or with `/schedule` in Claude Code. Choose Friday afternoon, and give it instructions like these:
+2. **In a Claude chat, ask for it on a schedule.** Start with when, like "Every Friday at 3pm," then give it instructions like these (see [Have your AI assistant check in on a schedule](/ai/assistant-on-a-schedule/)). If you work in Claude Code, you can create it at [claude.ai/code/routines](https://claude.ai/code/routines) or with `/schedule` instead.
 
 ```
 Every Friday, write the weekly summary for the Leantime project
@@ -71,7 +71,7 @@ is blocked or overdue, red if a milestone will be missed, otherwise green.
 
 Good to know:
 
-- **Scheduled tasks** need a paid Claude plan, run at most once an hour, and are still a preview. See [Claude's documentation](https://code.claude.com/docs/en/routines).
+- **Scheduled tasks in Claude Code** need a paid Claude plan, run at most once an hour, and are still a preview. See [Claude's documentation](https://code.claude.com/docs/en/routines).
 - **It doesn't wait for your OK.** It posts the update on its own. Read the first few, and adjust the instructions if something is missing or too long.
 - **One task can cover several projects.** Name each one, and ask for one update per project.
 

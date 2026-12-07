@@ -75,7 +75,7 @@ Instead of asking each time, mark the emails that need a task, and let a schedul
 
 1. **Label the emails in Gmail,** for example with a label called `→ Leantime`. Do it by hand, or with a Gmail filter for addresses like your support address.
 2. **Connect Leantime and Gmail as connectors in Claude** (see [Add Leantime as a connector in Claude](/ai/recipes/#add-leantime-as-a-connector-in-claude)). A scheduled task runs in the cloud. It uses the connectors of your Claude account, not a Leantime connection you added in Claude Code on your computer.
-3. **Create a scheduled task** at [claude.ai/code/routines](https://claude.ai/code/routines), or with `/schedule` in Claude Code. Choose **Daily** and a time, and give it instructions like these:
+3. **In a Claude chat, ask for it on a schedule.** Start with when, like "Every morning at 8," then give it instructions like these (see [Have your AI assistant check in on a schedule](/ai/assistant-on-a-schedule/)). If you work in Claude Code, you can create it at [claude.ai/code/routines](https://claude.ai/code/routines) or with `/schedule` instead.
 
 ```
 Every morning, look in Gmail for conversations with the label "→ Leantime".
@@ -109,7 +109,7 @@ Good to know:
 - **The label holds only what's left to do.** The assistant takes the label off each conversation it handled, so the next run starts with only new ones.
 - **Fewer duplicates.** Each task records the Gmail thread it came from, and the assistant searches Leantime for that thread before it creates a task. So if a label stays on, or a customer's conversation is labelled again, it doesn't get a second task: a new reply becomes a comment on the existing task, and you can see how often a customer followed up. The search doesn't see archived to-dos or closed projects, though. If you archived a customer's task and they write again, they get a new task.
 - **It doesn't wait for your OK.** When you ask in a chat, the assistant shows you the list first. A scheduled task creates the tasks on its own and leaves you a summary, and you fix anything afterwards. It may still stop to ask before an action it isn't sure about. Check its results for the first few days.
-- **Scheduled tasks** need a paid Claude plan, run at most once an hour, and are still a preview. See [Claude's documentation](https://code.claude.com/docs/en/routines).
+- **Scheduled tasks in Claude Code** need a paid Claude plan, run at most once an hour, and are still a preview. See [Claude's documentation](https://code.claude.com/docs/en/routines).
 
 ## What makes the tasks useful?
 

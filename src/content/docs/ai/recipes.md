@@ -12,7 +12,7 @@ checked: "3.17"
 
 Once Leantime is connected to an AI assistant like Claude, you can hand it whole pieces of work, not just questions. Each page below is a complete recipe: what to ask, what you get, and what to check. Copy the request and adjust the project names and people to yours.
 
-For shorter examples of what to ask, see [Use Leantime from your AI assistant](/ai/use-leantime-from-your-ai-assistant/).
+For shorter examples of what to ask, see [Use Leantime from your AI assistant](/ai/use-leantime-from-your-ai-assistant/). To have a recipe run on its own every morning or week, see [Have your AI assistant check in on a schedule](/ai/assistant-on-a-schedule/).
 
 ## Pick an outcome
 
