@@ -55,3 +55,4 @@ Yes. A board called **Board** is made for you the first time you open Ideas. To 
 - [Design thinking](/knowledge-base/idea-development/): generating and testing ideas
 - [Milestones](/using-leantime/roadmap-planning/)
 - [Blueprints](/using-leantime/blueprints/): boards for thinking through a problem
+- [Plan a party or a wedding](/ai/plan-a-party/): an Ideas board as a Pinterest-style board of pictures
