@@ -58,7 +58,7 @@ For your own standup across all your projects, ask "Give me my standup: what I f
 > A scheduled run that reads Leantime was tested in Claude. Posting the standup on a schedule wasn't. Read the first few standups it writes before you rely on it.
 
 1. **Add Leantime as a connector in Claude** (see [Add Leantime as a connector in Claude](/ai/recipes/#add-leantime-as-a-connector-in-claude)). A scheduled task runs in the cloud. It uses the connectors of your Claude account, not a Leantime connection you added in Claude Code on your computer.
-2. **In a Claude chat, ask for it on a schedule.** Start with when, like "Every working day at 8:30," then give it instructions like these (see [Have your AI assistant check in on a schedule](/ai/assistant-on-a-schedule/)). If you work in Claude Code, you can create it at [claude.ai/code/routines](https://claude.ai/code/routines) or with `/schedule` instead.
+2. **In a Claude chat, ask for it on a schedule.** Start with when, like "Every working day at 9:00," the same time the instructions count from, then give it instructions like these (see [Have your AI assistant check in on a schedule](/ai/assistant-on-a-schedule/)). If you work in Claude Code, you can create it at [claude.ai/code/routines](https://claude.ai/code/routines) or with `/schedule` instead.
 
 ```
 Every working day, write the standup for the Leantime project
