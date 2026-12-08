@@ -433,8 +433,9 @@ These work on **your own** morning summary and reminders. They need Leantime Clo
 | Tool | What it does | Effect |
 |---|---|---|
 | `search` | Searches tasks, projects, goals, milestones, docs and more, like the search bar in Leantime | Reads |
-| `searchLeantimeDocumentation` | Searches Leantime's online documentation (self-hosted: needs `LEAN_JINA_KEY`, see [Settings for administrators](#settings-for-administrators)) | Reads |
 | `seedResourcesFromProjects` | Fills a program's resource plan from its projects (only with the Program Management plugin) | Adds |
+
+For questions about Leantime itself, point your assistant to these docs. [`docs.leantime.io/llms.txt`](https://docs.leantime.io/llms.txt) lists them in a form it can read.
 
 Whether a tool works also depends on your role and the project. For example, a Read Only user can use the "Reads" tools but not change tasks. Goals tools don't work in a project that has Goals switched off.
 
@@ -504,7 +505,6 @@ Self-hosted only. Set these in `config/.env`:
 | `LEAN_OAUTH_CUSTOM_SCHEMES` | empty | App addresses like `cursor` or `vscode` to allow for sign-in, comma separated. |
 | `LEAN_RATELIMIT_OAUTH_REGISTER` | `10` | How many new apps one IP address can register per hour. |
 | `LEAN_OAUTH_PRIVATE_KEY`, `LEAN_OAUTH_PUBLIC_KEY` | empty | The key pair that signs sign-in tokens. Leave empty: Leantime creates one and stores it encrypted in the database. |
-| `LEAN_JINA_KEY` | empty | API key for [Jina](https://jina.ai/) search. Needed by the `searchLeantimeDocumentation` tool, which searches Leantime's online documentation. Without it, that tool returns an error. The search queries are sent to Jina. |
 
 **Reverse proxies.** If Leantime runs behind nginx, Apache, Traefik, Cloudflare or a load balancer, make sure the `Authorization` header is passed through (see [Run Leantime behind a reverse proxy](/installation/reverse-proxy/)). Apache with PHP-FPM or FastCGI often drops it. Add this to your virtual host or `.htaccess`:
 
