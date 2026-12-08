@@ -1,6 +1,6 @@
 ---
 title: "Billing on Leantime Cloud"
-description: "Manage your Leantime Cloud plan: the free trial, changing plans and users, AI credits, invoices, failed payments, plan limits and cancelling."
+description: "Manage your Leantime Cloud plan: the free trial, plans and users, AI credits, invoices, failed payments, plan limits and cancelling."
 head:
   - tag: title
     content: "Leantime Cloud billing: plans, invoices, failed payments"
@@ -86,6 +86,20 @@ Your workspace's plan needs attention: a payment failed, or the workspace has mo
 Click **Cancel Subscription** under **Your Current Plan**. You keep your plan until the end of the period you've paid for. The Billing page shows **Cancels on** with the date. After that, the workspace becomes inactive (see [What happens to an inactive workspace?](#what-happens-to-an-inactive-workspace)).
 
 To delete the workspace and all its data instead, use **Delete Account** under **Danger Zone** at the bottom of the Billing page. It can't be undone.
+
+### What if I cancel partway through a month or year?
+
+Your plan keeps running until your next renewal date, and you can use everything until then. This works the same on a monthly or yearly plan. For example, if your plan renews on the 6th, you keep it until the 6th.
+
+You aren't charged again. The time left until the renewal date isn't refunded.
+
+## Is there a discount for nonprofits?
+
+Email [support@leantime.io](mailto:support@leantime.io) and tell us about your organization.
+
+## Can our data be hosted in a certain region?
+
+If your organization needs its Leantime Cloud data hosted in a certain region, email [support@leantime.io](mailto:support@leantime.io). Tell us the region and how many people will use Leantime.
 
 ## What happens to an inactive workspace?
 
