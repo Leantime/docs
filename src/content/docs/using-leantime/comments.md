@@ -50,7 +50,7 @@ You can edit and delete your own comments and replies. Company Managers, Adminis
 
 ## Can I turn a comment into a time entry?
 
-Yes, on a to-do in a project with time tracking on. You need to be able to log time: Editors and above can, Commenters can't. Open the **⋮** menu on the comment and choose **Add to Timesheet**. Leantime opens the to-do's **Time Tracking** tab with the comment as the entry's description. Add the hours and save (see [Timesheets](/using-leantime/timesheets/)).
+Yes, on a to-do in a project with time tracking on. You need to be able to log time. Editors and above can. Commenters can't. Open the **⋮** menu on the comment and choose **Add to Timesheet**. Leantime opens the to-do's **Time Tracking** tab with the comment as the entry's description. Add the hours and save (see [Timesheets](/using-leantime/timesheets/)).
 
 ## How do I see what changed on a to-do?
 
