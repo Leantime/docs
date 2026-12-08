@@ -18,7 +18,8 @@ const fromFrontMatter = {};
 for (const file of readdirSync(DIR).filter((f) => /\.mdx?$/.test(f))) {
 	const text = readFileSync(join(DIR, file), 'utf8');
 	const front = text.startsWith('---') ? text.split('---')[1] : '';
-	const keys = [...front.matchAll(/^ {2}- need: (\S+)/gm)].map((m) => m[1]);
+	// Quoted or not: need: photos, need: "photos" and need: 'photos' are the same value.
+	const keys = [...front.matchAll(/^ {2}- need: *(["']?)([\w-]+)\1 *$/gm)].map((m) => m[2]);
 	for (const key of keys) if (!TAGS[key]) throw new Error(`${file}: unknown need "${key}"`);
 	fromFrontMatter[file.replace(/\.mdx?$/, '')] = keys.map((k) => TAGS[k]).sort();
 }
