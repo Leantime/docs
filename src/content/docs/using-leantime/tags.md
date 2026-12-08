@@ -14,7 +14,7 @@ Tags are your own labels for to-dos, ideas and docs. Use them for anything that 
 **On a to-do:**
 
 1. Open the to-do. **Tags** is on the **Details** tab, under **Due Date**.
-2. Click the field and start typing. Leantime suggests tags already used in this project. Click one, or press **Enter** (or click **+**) to add what you typed as a new tag.
+2. Click the field and start typing. Leantime suggests tags already used in this project. Click one to add it. To add what you typed as a new tag, press **Enter** (or click **+**).
 3. Click **Save**.
 
 ![A to-do's Tags field in Leantime with two tags, and de typed in the box, suggesting the existing tag design](/_images/using-leantime/leantime-tags-field.webp)
@@ -42,7 +42,7 @@ The ones already used on to-dos, ideas and docs in the same project. Each projec
 
 ## How do I find everything with a tag?
 
-**To-dos in one project:** on the To-Dos page, click **Filter**, type the tag in **Search Term** and click **Search**. You get every to-do with that tag. The search term matches whole tags only, in any case: `payments` and `Payments` find the tag `payments`, `pay` doesn't. To-dos with the word in their title or description show up too.
+**To-dos in one project:** on the To-Dos page, click **Filter**, type the tag in **Search Term** and click **Search**. You get every to-do with that tag. The search term matches whole tags only, in any case. For example, `payments` and `Payments` find the tag `payments`, but `pay` doesn't. To-dos with the word in their title or description show up too.
 
 **Everything, in all your projects:** use the search box at the top of every page. It finds to-dos, ideas and docs by their tags as well as their text.
 

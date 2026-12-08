@@ -21,10 +21,10 @@ If you tried Leantime Cloud before setting up Leantime on your own server, this 
 5. **Choose why you're leaving,** and tick **I understand that this action cannot be undone and all my data will be permanently deleted.**
 6. **Click Delete My Account.**
 
-Leantime cancels your subscription, so you're not charged again, and deletes the workspace right away: all projects, to-dos, users, files and settings. You land on leantime.io.
+Leantime cancels your subscription, so you're not charged again. It deletes the workspace right away: all projects, to-dos, users, files and settings. You land on leantime.io.
 
 :::caution[Warning]
-Deleting can't be undone, and Leantime support can't bring a deleted workspace back. Leantime doesn't send out copies of workspace data, so save anything you want to keep before you delete.
+Deleting can't be undone. Leantime support can't bring a deleted workspace back. Leantime doesn't send out copies of workspace data. Save anything you want to keep before you delete.
 :::
 
 To keep a copy, save these before you delete:
@@ -33,7 +33,7 @@ To keep a copy, save these before you delete:
 - **Time:** open **Company → All Timesheets** and click **Export** to download a CSV file (see [How do I see everyone's time?](/using-leantime/timesheets/#how-do-i-see-everyones-time)).
 - **Blueprints:** on each board, open the **⋮** menu at the top right and click **Export**.
 - **Docs:** copy the text of each doc into another tool.
-- **Draft docs:** only the person who wrote a draft can open it, so ask each person to copy or publish their drafts first (see [Who can see a doc?](/using-leantime/docs/#who-can-see-a-doc)).
+- **Draft docs:** only the person who wrote a draft can open it. Ask each person to copy or publish their drafts first (see [Who can see a doc?](/using-leantime/docs/#who-can-see-a-doc)).
 
 There's no single export of the whole workspace.
 
@@ -42,30 +42,30 @@ There's no single export of the whole workspace.
 ## Why can't I find Billing or Delete Account?
 
 - **You're on accounts.leantime.io.** That site is only for signing up and finding your workspace. Open your workspace's own address, like `yourteam.leantime.io`, and sign in there.
-- **You aren't the workspace's Owner.** Only the Owner sees **Billing** in the menu, and only the Owner can delete the account. Administrators and other team members can't. Ask the person who started the workspace, or an administrator, who the Owner is.
+- **You aren't the workspace's Owner.** Only the Owner sees **Billing** in the menu and can delete the account. Administrators and other team members can't. Ask the person who started the workspace, or an administrator, who the Owner is.
 - **You're looking under your profile.** Deleting is under **Company → Billing**, not under **My Profile**. **My Profile** only changes your own name, password and settings.
 
 ## How do I delete my data?
 
-Delete the account as described above: that deletes all of the workspace's data.
+Delete the account as described above. That deletes all of the workspace's data.
 
-To remove only some of it and keep using Leantime, delete what you don't need, like a project (see [Should I close or delete a finished project?](/using-leantime/managing-projects/#should-i-close-or-delete-a-finished-project)), or a person (see [How do I deactivate or delete someone?](/using-leantime/user-management/#how-do-i-deactivate-or-delete-someone)).
+To remove only some of it and keep using Leantime, delete what you don't need. That could be a project (see [Should I close or delete a finished project?](/using-leantime/managing-projects/#should-i-close-or-delete-a-finished-project)) or a person (see [How do I deactivate or delete someone?](/using-leantime/user-management/#how-do-i-deactivate-or-delete-someone)).
 
 ## I'm on someone else's team. How do I leave?
 
-You can't delete a workspace that someone else owns, and you don't need to. Ask its Owner or an administrator to remove you. They delete you in **User Management**, which removes your account from that workspace (see [How do I deactivate or delete someone?](/using-leantime/user-management/#how-do-i-deactivate-or-delete-someone)).
+You can't delete a workspace that someone else owns. You don't need to. Ask its Owner or an administrator to remove you. They delete you in **User Management**. That removes your account from that workspace (see [How do I deactivate or delete someone?](/using-leantime/user-management/#how-do-i-deactivate-or-delete-someone)).
 
 ## Can I stop paying without deleting?
 
-Yes. On the same **Billing** page, click **Cancel Subscription**. You keep access until the end of the billing period you've paid for. Then Leantime moves the workspace to an archive, and deletes it permanently after another 180 days without a plan (see the [privacy policy](https://leantime.io/privacy/)). To remove it right away, delete the account as described above.
+Yes. On the same **Billing** page, click **Cancel Subscription**. You keep access until the end of the billing period you've paid for. Then Leantime moves the workspace to an archive. After another 180 days without a plan, it's deleted permanently (see the [privacy policy](https://leantime.io/privacy/)). To remove it right away, delete the account as described above.
 
 ## What if I can't sign in anymore?
 
-First try **Forgot password?** on your workspace's sign-in page. If that doesn't work, email [support@leantime.io](mailto:support@leantime.io) from the Owner's email address, with your workspace's address, like `yourteam.leantime.io`.
+First try **Forgot password?** on your workspace's sign-in page. If that doesn't work, email [support@leantime.io](mailto:support@leantime.io) from the Owner's email address. Include your workspace's address, like `yourteam.leantime.io`.
 
 ## How do I delete Leantime on my own server?
 
-Leantime on your own server isn't connected to a Cloud account, so there's nothing to delete with Leantime. Remove its database and files yourself, for example with `docker compose down -v` for the official Docker setup, which deletes the containers and all their data.
+Leantime on your own server isn't connected to a Cloud account, so there's nothing to delete with Leantime. Remove its database and files yourself. For example, with the official Docker setup, run `docker compose down -v`. It deletes the containers and all their data.
 
 ## Related
 

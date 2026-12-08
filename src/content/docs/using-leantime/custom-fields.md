@@ -13,7 +13,7 @@ Every team tracks something Leantime doesn't have a field for: a budget code, a 
 
 ![A to-do's Custom Fields tab in Leantime, with a Food type choice and an Estimated cost of 850, and the Save Fields button](/_images/plugins/leantime-custom-fields-todo.webp)
 
-Custom fields come with the [Custom Fields](/plugins/custom-fields/) plugin. On Leantime Cloud it's already on; on your own server, see [Custom Fields](/plugins/custom-fields/) to install it.
+Custom fields come with the [Custom Fields](/plugins/custom-fields/) plugin. It's already on in Leantime Cloud. On your own server, install it first (see [Custom Fields](/plugins/custom-fields/)).
 
 ## How do I add a custom field?
 
@@ -57,11 +57,11 @@ Click **Add Condition** for more than one. A field shows wherever any of its con
 1. **Open the to-do** and click the **Custom Fields** tab at the top.
 2. **Fill in the fields** and click **Save Fields**.
 
-Custom fields are on the to-do's **Custom Fields** tab only. They aren't on the form for a new to-do, so save the to-do first, and they don't show in the to-do lists or in exports. Filling them in needs the Editor role or higher in the project.
+Custom fields are on the to-do's **Custom Fields** tab only. They aren't on the form for a new to-do, so save the to-do first. They don't show in the to-do lists or in exports either. Filling them in needs the Editor role or higher in the project.
 
 ## What happens when I delete a field?
 
-Click **Delete Field** on the Custom Fields page. Leantime asks first, because deleting a field also deletes everything people entered in it, on every to-do.
+Click **Delete Field** on the Custom Fields page. Leantime asks first. Deleting a field also deletes everything people entered in it, on every to-do.
 
 When you copy a project, fields that show only in the original project also show in the copy.
 

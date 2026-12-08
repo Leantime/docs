@@ -16,7 +16,7 @@ Blueprints are boards for thinking a project through before and while you work o
 
    ![Leantime's Blueprints page: recent boards, and the list of templates with Lean Canvas outlined](/_images/using-leantime/leantime-blueprints-templates.webp)
 
-Blueprints you've already started move up to **Jump right back in**, so you can get back to them in one click.
+Blueprints you've already started move up to **Jump right back in**. From there, you can get back to them in one click.
 
 Some boards are wider than a laptop screen. Scroll them sideways to see the last columns.
 
@@ -44,7 +44,7 @@ If you don't know where to start, try the **Project Value Canvas**: it asks who 
 
    ![A SWOT Analysis board with one card in each box, and Add New under Strengths outlined](/_images/using-leantime/leantime-blueprints-swot-board.webp)
 
-2. **Give it a title** and fill in the rest. What you can fill in depends on the blueprint. A SWOT card has a description and supporting data. A Project Value Canvas card asks for your assumptions, the data behind them and your conclusion, and has a status such as **Draft**, **In review** or **Validated: Valid**.
+2. **Give it a title** and fill in the rest. What you can fill in depends on the blueprint. A SWOT card has a description and supporting data. A Project Value Canvas card asks for your assumptions, the data behind them and your conclusion. It also has a status such as **Draft**, **In review** or **Validated: Valid**.
 3. **Click Save.**
 
 After you save, the card can do more:
@@ -66,7 +66,7 @@ The Logic Model maps how your work leads to change: the **Inputs** you invest, t
 
 ![The Logic Model board's five columns: Inputs, Activities, Outputs, Outcomes and Impact](/_images/using-leantime/leantime-blueprints-logic-model.webp)
 
-In core Leantime, the Logic Model is a board like the others: you fill each column with cards. With the [Strategy Pro](/plugins/strategy-pro/) plugin, a strategy's Logic Model connects to the work: it can be built from your programs, milestones and [goals](/using-leantime/goals/), shows how strong each link between columns is, and can turn into milestones, to-dos and goals. See [Logic Model](/blueprints/logic-model/) for both.
+In core Leantime, the Logic Model is a board like the others: you fill each column with cards. With the [Strategy Pro](/plugins/strategy-pro/) plugin, a strategy's Logic Model connects to the work. It can be built from your programs, milestones and [goals](/using-leantime/goals/). It shows how strong each link between columns is. It can also turn into milestones, to-dos and goals. See [Logic Model](/blueprints/logic-model/) for both.
 
 ## What if something goes wrong?
 

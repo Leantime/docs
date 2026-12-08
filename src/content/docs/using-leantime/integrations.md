@@ -43,7 +43,7 @@ Files you upload aren't posted. There's no way to pick which kinds of changes ge
 2. **Open the Integrations tab.** It has a section for each chat tool.
 3. **Fill in the section for your tool** (see the steps for each tool below) and click the **Save** under it.
 
-Each section has its own **Save**, and you can connect more than one tool to the same project. There's no test button. To check that it works, add a to-do or a comment in the project and look in your chat.
+Each section has its own **Save**. You can connect more than one tool to the same project. There's no test button. To check that it works, add a to-do or a comment in the project and look in your chat.
 
 ## How do I connect Slack?
 
@@ -82,7 +82,7 @@ You need a Telegram bot that posts the messages.
 3. **In Leantime,** paste the token into **Bot key** in the **Telegram** section. Leave **Chat / Group ID** and **Topic ID** empty.
 4. **Click Save.** Leantime looks up the chat that last sent your bot a message and fills in **Chat / Group ID** (and **Topic ID** for a topic) for you. Do this soon after step 2: Telegram only keeps a bot's messages for a day.
 
-You can also type the IDs yourself, and for a channel you have to. A group or channel ID starts with a minus sign, and most start with `-100`, like `-1001234567890`. If you open the chat in [Telegram Web](https://web.telegram.org), you see its ID at the end of the address. A **Topic ID** is only for groups with Topics. Don't use the number at the start of the bot's token: that's the bot itself, and a bot can't send messages to itself.
+You can also type the IDs yourself. For a channel, you have to. A group or channel ID starts with a minus sign. Most start with `-100`, like `-1001234567890`. If you open the chat in [Telegram Web](https://web.telegram.org), you see its ID at the end of the address. A **Topic ID** is only for groups with Topics. Don't use the number at the start of the bot's token. That number is the bot itself, and a bot can't send messages to itself.
 
 ## How do I connect Zulip?
 
@@ -103,26 +103,26 @@ You can also type the IDs yourself, and for a channel you have to. A group or ch
 
 ## Does muting a project stop its chat messages?
 
-No. Muting is personal. If you set a project to **Muted** under **My Profile → Notifications → Per-Project Notifications**, you stop getting your own notifications from it (except @mentions and to-dos you're a collaborator on): in the bell, by email, on your phone and through your personal webhook. The project still posts everything to its connected chats. To stop those posts, see [How do I stop a project posting to a chat tool?](#how-do-i-stop-a-project-posting-to-a-chat-tool)
+No. Muting is personal. If you set a project to **Muted** under **My Profile → Notifications → Per-Project Notifications**, you stop getting your own notifications from it in the bell, by email, on your phone and through your personal webhook. You still get @mentions and to-dos you're a collaborator on. The project still posts everything to its connected chats. To stop those posts, see [How do I stop a project posting to a chat tool?](#how-do-i-stop-a-project-posting-to-a-chat-tool)
 
 When people on the team have muted the project, the **Integrations** tab tells you how many, like "2 team member(s) have muted notifications for this project." See [Notifications](/using-leantime/notifications/) for how muting works.
 
 ## Why aren't messages arriving?
 
-- **Nothing arrives at all.** Check that the address or token is complete and that you clicked the **Save** in the right section. Then add a to-do in the project to test it. Messages go out the moment something changes; there's no delay or daily batch.
-- **It worked before and stopped.** The webhook or bot may have been deleted, or the channel removed or renamed, in the chat tool. Make a new webhook or bot and save it again.
-- **Discord: only some channels get messages.** Leantime posts to the boxes in order and stops at the first one that doesn't work, so the channels after it get nothing. Remove or replace the broken address.
-- **Telegram: "Telegram integration could not be saved. Send your bot a message first, or provide a Chat ID directly".** Leantime couldn't find a chat that messaged your bot. Make sure the bot is in the chat, send a message (in a group, a command addressed to the bot, like `/start@YourBot`), and click **Save** again within a day. Or type the **Chat / Group ID** yourself, which you always have to do for a channel.
+- **Nothing arrives at all.** Check that the address or token is complete and that you clicked the **Save** in the right section. Then add a to-do in the project to test it. Messages go out the moment something changes. There's no delay or daily batch.
+- **It worked before and stopped.** In the chat tool, the webhook or bot may have been deleted. Or the channel may have been removed or renamed. Make a new webhook or bot and save it again.
+- **Discord: only some channels get messages.** Leantime posts to the boxes in order. It stops at the first one that doesn't work, so the channels after it get nothing. Remove or replace the broken address.
+- **Telegram: "Telegram integration could not be saved. Send your bot a message first, or provide a Chat ID directly".** Leantime couldn't find a chat that messaged your bot. Make sure the bot is in the chat, send a message (in a group, a command addressed to the bot, like `/start@YourBot`), and click **Save** again within a day. Or type the **Chat / Group ID** yourself. For a channel, you always have to.
 - **Telegram: messages go to the General topic.** Fill in the **Topic ID** of the topic you want.
 - **Mattermost or Zulip on your company's network.** See [If you host Leantime yourself](#if-you-host-leantime-yourself). On Leantime Cloud, the chat server has to be reachable from the internet.
 - **Links in the messages open the wrong address,** like `localhost`. On your own server, set your public address in `LEAN_APP_URL` (see [Configuration](/installation/configuration/)).
 
 ## If you host Leantime yourself
 
-To protect your network, Leantime doesn't send messages to private addresses, like `localhost`, `10.x.x.x`, `172.16.x.x` to `172.31.x.x` or `192.168.x.x`. Slack, Discord, Telegram and Zulip Cloud are on the internet, so they work as they are. If your Mattermost or Zulip server is only on your company's network, allow it with `LEAN_OUTBOUND_ALLOWED_HOSTS` in `config/.env` (or your Docker settings: with Docker Compose, run `docker compose up -d` afterwards; with `docker run`, start a new container with the setting, as for an [update](/installation/docker/#how-do-i-update-leantime-in-docker)). This needs Leantime 3.17 or later. List hostnames, IP addresses or ranges, separated by commas:
+To protect your network, Leantime doesn't send messages to private addresses, like `localhost`, `10.x.x.x`, `172.16.x.x` to `172.31.x.x` or `192.168.x.x`. Slack, Discord, Telegram and Zulip Cloud are on the internet, so they work as they are. If your Mattermost or Zulip server is only on your company's network, allow it with `LEAN_OUTBOUND_ALLOWED_HOSTS` in `config/.env` or your Docker settings. With Docker Compose, run `docker compose up -d` afterwards. With `docker run`, start a new container with the setting, as for an [update](/installation/docker/#how-do-i-update-leantime-in-docker). This needs Leantime 3.17 or later. List hostnames, IP addresses or ranges, separated by commas:
 
 ```
 LEAN_OUTBOUND_ALLOWED_HOSTS = 'mattermost.lan,192.168.1.0/24'
 ```
 
-Public addresses always work. The list only adds the private addresses you name; other private addresses stay blocked. When Leantime blocks an address, its log shows "SSRF guard: blocked private/reserved IP". When a chat tool refuses a message, the log shows "Messenger notification was not delivered", with the tool's name and the error code.
+Public addresses always work. The list only adds the private addresses you name. Other private addresses stay blocked. When Leantime blocks an address, its log shows "SSRF guard: blocked private/reserved IP". When a chat tool refuses a message, the log shows "Messenger notification was not delivered", with the tool's name and the error code.

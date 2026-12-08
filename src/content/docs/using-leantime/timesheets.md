@@ -6,7 +6,7 @@ head:
     content: "Time tracking in Leantime: timers and timesheets"
 ---
 
-Leantime records the time people spend on to-dos. You can run a timer while you work, log hours on the to-do afterwards, or fill in a week at a time. The hours add up per to-do, per person and per project, so you can compare them with what you planned, and bill for them if you work for clients.
+Leantime records the time people spend on to-dos. You can run a timer while you work, log hours on the to-do afterwards, or fill in a week at a time. The hours add up per to-do, per person and per project. You can compare them with what you planned, and bill for them if you work for clients.
 
 There are three ways to log time. They all end up in the same timesheets.
 
@@ -17,12 +17,12 @@ There are three ways to log time. They all end up in the same timesheets.
 
 ![Leantime time tracking: a to-do's menu on the Kanban board, with Start Work under Track Time outlined](/_images/using-leantime/leantime-time-tracking-start-work.webp)
 
-The timer shows at the top of the page, next to the menu, while it runs. When you're done, click it and choose **Stop Timer**, or choose **Stop Work** in the to-do's ⋮ menu. The time goes into your timesheet as **General, billable**.
+While the timer runs, it shows at the top of the page next to the menu. When you're done, click it and choose **Stop Timer**. Or choose **Stop Work** in the to-do's ⋮ menu. The time goes into your timesheet as **General, billable**.
 
 Good to know:
 
 - **One timer at a time.** While a timer runs, other to-dos show **Timer set on another To-Do**.
-- **Very short sessions aren't logged.** Leantime rounds the time to hundredths of an hour. If you stop the timer in under 54 seconds, nothing is saved; from 54 seconds on, it saves at least 0.02 hours.
+- **Very short sessions aren't logged.** Leantime rounds the time to hundredths of an hour. If you stop the timer in under 54 seconds, nothing is saved. From 54 seconds on, it saves at least 0.02 hours.
 - **Moving the to-do to a Done status stops its timer** and logs the time.
 - **On My Work,** the play button on a to-do in **My ToDos** starts and stops the same timer.
 
@@ -34,7 +34,7 @@ Good to know:
 
 ![A to-do's Time Tracking tab: the Track Time form, and a chart of 12 planned hours, 6 logged and 6 remaining](/_images/using-leantime/leantime-time-tracking-todo.webp)
 
-**Logged Hours**, next to it, shows the time logged on this to-do against its plan: **Planned Hours**, **Logged Hours** and **Hours Remaining**. If the to-do has subtasks, it also shows the totals including them. Set the plan on the **Details** tab, in **Planned Hours / Hours Left**.
+**Logged Hours** sits next to it. It shows the time logged on this to-do against its plan: **Planned Hours**, **Logged Hours** and **Hours Remaining**. If the to-do has subtasks, it also shows the totals including them. Set the plan on the **Details** tab, in **Planned Hours / Hours Left**.
 
 ## How do I fill in a week at a time?
 
@@ -48,7 +48,7 @@ Good to know:
 
 Each row is one to-do and one type of work. To change hours, type over them and click **Save**.
 
-**List View**, next to **Week View**, lists your entries one by one, with filters for dates and type. To change the date or description of an entry, or to delete it, click **Edit** next to its number. **Delete** is in the ⋮ menu of the window that opens.
+Next to **Week View** is **List View**. It lists your entries one by one, with filters for dates and type. To change the date or description of an entry, or to delete it, click **Edit** next to its number. **Delete** is in the ⋮ menu of the window that opens.
 
 ## What types of work are there?
 
@@ -75,7 +75,7 @@ The timer always logs **General, billable**. Change the type afterwards in **Lis
 
 ### How do I mark time as invoiced, approved or paid?
 
-Further along each row are three columns: **Invoiced**, **MGR Approval** and **Paid**. Tick the checkbox of each entry you've dealt with, or use **Select all** under the column at the bottom of the table, then click **Save**. Once saved, the checkbox is replaced by the date it was marked.
+Further along each row are three columns: **Invoiced**, **MGR Approval** and **Paid**. Tick the checkbox of each entry you've dealt with. Or use **Select all** under the column at the bottom of the table. Then click **Save**. Once saved, the checkbox is replaced by the date it was marked.
 
 To turn the billable time into an invoice with an AI assistant first, see [Turn timesheets into an invoice](/ai/invoice-from-timesheets/).
 
@@ -87,14 +87,14 @@ To turn the billable time into an invoice with an AI assistant first, see [Turn 
 
 ## Can I switch time tracking off for a project?
 
-Yes. In the project's **Project Settings**, open the **Modules** tab and switch off **Time tracking**. The timer and the **Time Tracking** tab disappear from that project's to-dos, and nobody can log new time on them. Time logged earlier stays in the timesheets and still counts in reports.
+Yes. In the project's **Project Settings**, open the **Modules** tab and switch off **Time tracking**. The timer and the **Time Tracking** tab disappear from that project's to-dos. Nobody can log new time on them. Time logged earlier stays in the timesheets and still counts in reports.
 
 ## Where else do the hours show up?
 
 - **[Reports](/using-leantime/reports/)** show the hours logged on a project, and per milestone.
 - In a [program](/using-leantime/programs/#how-do-i-plan-peoples-time-with-resources), the **Resources** page compares each person's booked hours with the time they've logged this week.
 
-With the Pomodoro plugin, you can also drop a to-do onto the Pomodoro timer on My Work: its play and pause buttons then start and stop this same timer (see [Can it log my time to a to-do?](/using-leantime/my-work-dashboard/#can-it-log-my-time-to-a-to-do)).
+With the Pomodoro plugin, you can also drop a to-do onto the Pomodoro timer on My Work. Its play and pause buttons then start and stop this same timer (see [Can it log my time to a to-do?](/using-leantime/my-work-dashboard/#can-it-log-my-time-to-a-to-do)).
 
 On your phone, the Leantime app tracks time too: **Start Work** on a to-do, the **Now** timer, or **Log Time** (see [Everyday tasks in the Leantime app](/using-leantime/mobile-app-how-to/#how-do-i-track-my-time)). It's the same timesheet.
 

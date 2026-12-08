@@ -9,13 +9,13 @@ plugin:
   url: "https://marketplace.leantime.io/product/leantime-whiteboards/"
 ---
 
-A whiteboard is a blank canvas inside a project, for anything that's easier to draw than to write: a floor plan, a process, an org chart, a rough screen layout. The Whiteboards plugin adds them to every project, and saves your drawing as you go.
+A whiteboard is a blank canvas inside a project, for anything that's easier to draw than to write: a floor plan, a process, an org chart, a rough screen layout. The Whiteboards plugin adds them to every project. It saves your drawing as you go.
 
-The drawing tools come from [Excalidraw](https://excalidraw.com), so if you've used it before, you already know how they work.
+The drawing tools come from [Excalidraw](https://excalidraw.com). If you've used it before, you already know how they work.
 
 ![A Leantime whiteboard: a pantry floor plan from Intake desk through Dry goods and Fresh produce to Checkout, with the Library button outlined](/_images/plugins/leantime-whiteboard-editor.webp)
 
-Whiteboards come with the [Whiteboards](/plugins/whiteboards/) plugin. On Leantime Cloud it's already on; on your own server, see [Whiteboards](/plugins/whiteboards/) to install it.
+Whiteboards come with the [Whiteboards](/plugins/whiteboards/) plugin. It's already on in Leantime Cloud. On your own server, install it first (see [Whiteboards](/plugins/whiteboards/)).
 
 ## How do I create a whiteboard?
 

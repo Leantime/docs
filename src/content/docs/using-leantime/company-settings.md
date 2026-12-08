@@ -14,7 +14,7 @@ Company Settings holds what applies to your whole Leantime: its language and nam
 
 Click **Company** at the top, then **Company Settings** under **Administration** in the left menu. You need the Administrator or Owner role.
 
-The other pages under **Company** are **All Timesheets**, **All Projects**, **All Clients** and [User Management](/using-leantime/user-management/) under **Management**, and **Leantime Apps** ([plugins](/installation/using-plugins/)) and [Integrations](/using-leantime/import-csv/) (for imports) under **Administration**. Some plugins add their own, like [Custom Fields](/using-leantime/custom-fields/), or an **Authentication Settings** tab here from [Advanced Authentication](/plugins/advanced-authentication/).
+**Company** has other pages too. Under **Management**: **All Timesheets**, **All Projects**, **All Clients** and [User Management](/using-leantime/user-management/). Under **Administration**: **Leantime Apps** ([plugins](/installation/using-plugins/)) and [Integrations](/using-leantime/import-csv/) (for imports). Some plugins add their own, like [Custom Fields](/using-leantime/custom-fields/). [Advanced Authentication](/plugins/advanced-authentication/) adds an **Authentication Settings** tab here.
 
 ## What can I set on the Details tab?
 
@@ -55,11 +55,11 @@ API keys let other tools work with your Leantime through its [API](/api/usage/).
 2. **Enter a Key Name**, so you'll know later what uses it.
 3. **Choose a Role.** You can give a key your own role or a lower one. Read Only is enough for tools that only read.
 4. **Under Project Access, tick the projects** the key can use.
-5. **Click Save**, then **copy the key** that appears. It starts with `lt_`, and this is the only time you see all of it.
+5. **Click Save**, then **copy the key** that appears. It starts with `lt_`. This is the only time you see all of it.
 
 ![The New API Key dialog: name, a Read Only role, Active status, and access to one project](/_images/using-leantime/leantime-api-key-new.webp)
 
-Each key shows on the tab with when it was created and last used. Its menu has **Edit Key**, to change its role, projects or **Status** (set **Deactivated** to pause it), and **Delete Key**.
+Each key shows on the tab with when it was created and last used. Its menu has **Edit Key** and **Delete Key**. **Edit Key** changes its role, projects or **Status** (set **Deactivated** to pause it).
 
 API keys belong to the company. To connect a tool as yourself, with your own access, use a personal access token under **My Profile → Personal Access Tokens** instead.
 
@@ -74,7 +74,7 @@ If **Help make Leantime better!** is on, your Leantime sends Leantime a usage su
 - **About the server:** the web server and PHP version, the operating system, the database, cache, session and queue drivers, and whether it runs in Docker.
 - **Plugins:** the names of the marketplace plugins you've installed, and how many other plugins you have.
 
-**Where it goes:** to `telemetry.leantime.io`, at most once a day, when Leantime's scheduled jobs run or someone opens the dashboard.
+**Where it goes:** to `telemetry.leantime.io`. It's sent at most once a day, when Leantime's scheduled jobs run or someone opens the dashboard.
 
 **How do I turn it off?** Switch off **Help make Leantime better!** and click **Save**. Leantime sends one last message saying you've opted out, then nothing more. On your own server, `LEAN_ALLOW_TELEMETRY=false` in your `.env` file stops it completely and hides the switch.
 

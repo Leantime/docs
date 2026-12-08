@@ -7,7 +7,7 @@ head:
 checked: "3.17"
 ---
 
-Every to-do has a **Discussion** where your team talks about the work, so the conversation stays with the work it's about. This page shows how to comment, reply, @mention someone and react, and how to see what changed on a to-do in its **History**.
+Every to-do has a **Discussion** where your team talks about the work. That way the conversation stays with the work it's about. This page shows how to comment, reply, @mention someone and react. It also shows how to see what changed on a to-do in its **History**.
 
 ![A to-do's discussion in Leantime: a comment that @mentions a teammate, with a thumbs-up reaction and a reply below it](/_images/using-leantime/leantime-todo-comments-mentions.webp)
 
@@ -30,7 +30,7 @@ To answer a comment, click **Reply** under it, write, and click **Reply**. Repli
 
 ## How do I @mention someone?
 
-Type **@** and the first letters of their name in a comment, then pick them from the list that opens. Their name shows as a link, like **@Ben Ortiz**.
+Type **@** and the first letters of their name in a comment. Then pick them from the list that opens. Their name shows as a link, like **@Ben Ortiz**.
 
 The person you mention gets "Ada mentioned you in a project" in the bell, under **Mentions**, and by email. @Mentions always reach them, even in a project they've muted. They're told once for each comment or to-do, however often you mention them in it.
 
@@ -38,25 +38,25 @@ The person you mention gets "Ada mentioned you in a project" in the bell, under 
 
 ## How do I react to a comment?
 
-Click the smiley next to **Reply** and pick 👍, ❤️, 🎉, 😄, 🤔 or 💯. The reaction shows under the comment with a count; hover over it to see who reacted. Click your reaction again to take it back.
+Click the smiley next to **Reply** and pick 👍, ❤️, 🎉, 😄, 🤔 or 💯. The reaction shows under the comment with a count. Hover over it to see who reacted. Click your reaction again to take it back.
 
-In Leantime 3.17, the smiley and the reactions don't show when you open a to-do from a link, such as from the bell or a notification email. Close the to-do and open it from its card on the board, and they're there.
+In Leantime 3.17, the smiley and the reactions don't show when you open a to-do from a link, such as from the bell or a notification email. Close the to-do and open it from its card on the board. Then they're there.
 
 ## How do I edit or delete a comment?
 
 Open the **⋮** menu on your comment and choose **Edit** or **Delete**. On a reply, **Edit** and **Delete** are next to **Reply**.
 
-You can edit and delete your own comments and replies. Company Managers, Administrators and Owners can also edit or delete other people's comments, though not their replies. Commenters can comment and reply too; Read Only users can only read (see [Roles](/using-leantime/user-management/#roles)).
+You can edit and delete your own comments and replies. Company Managers, Administrators and Owners can also edit or delete other people's comments. They can't edit or delete other people's replies. Commenters can comment and reply too. Read Only users can only read (see [Roles](/using-leantime/user-management/#roles)).
 
 ## Can I turn a comment into a time entry?
 
-Yes, on a to-do in a project with time tracking on, if you can log time: Editors and above (Commenters can't). Open the **⋮** menu on the comment and choose **Add to Timesheet**. Leantime opens the to-do's **Time Tracking** tab with the comment as the entry's description; add the hours and save (see [Timesheets](/using-leantime/timesheets/)).
+Yes, on a to-do in a project with time tracking on. You need to be able to log time: Editors and above can, Commenters can't. Open the **⋮** menu on the comment and choose **Add to Timesheet**. Leantime opens the to-do's **Time Tracking** tab with the comment as the entry's description. Add the hours and save (see [Timesheets](/using-leantime/timesheets/)).
 
 ## How do I see what changed on a to-do?
 
 Open the to-do's **History** tab. It lists who changed what and when, newest first: the headline, type, description, project, priority, due date, assignee, Work Start and Work End, planned hours and status.
 
-Comments aren't part of the History; they stay in the **Discussion**.
+Comments aren't part of the History. They stay in the **Discussion**.
 
 ## Related
 

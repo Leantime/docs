@@ -28,9 +28,9 @@ Only the Owner sees **Billing** in the menu. If you started the trial, you're th
 
 ## How does the free trial work?
 
-When your workspace can start a trial, the Billing page shows **You're eligible for a free trial!** Click **Start Free Trial**. It starts right away, and you don't need a card. The page then shows how many days are left and the date it ends.
+When your workspace can start a trial, the Billing page shows **You're eligible for a free trial!** Click **Start Free Trial**. It starts right away. You don't need a card. The page then shows how many days are left and the date it ends.
 
-During the trial you can use L.E.O. (Leantime's AI), the API, and the plugins Strategy Pro, Programs, Notes, Whiteboards, Pomodoro and Custom Fields, with no limit on to-dos.
+During the trial you can use L.E.O. (Leantime's AI), the API and the plugins Strategy Pro, Programs, Notes, Whiteboards, Pomodoro and Custom Fields. There's no limit on to-dos.
 
 To keep going after the trial, choose a plan (see [How do I choose or change my plan?](#how-do-i-choose-or-change-my-plan)). If the trial ends without one, see [What happens to an inactive workspace?](#what-happens-to-an-inactive-workspace)
 
@@ -39,15 +39,15 @@ To keep going after the trial, choose a plan (see [How do I choose or change my 
 1. On the Billing page, click **Change Plan**.
 2. **How big is your team?** Choose the number of users.
 3. **Choose your plan,** and **Monthly** or **Yearly**. Yearly billing costs less.
-4. Check the **Change Summary**, which shows your current plan next to the new one, and confirm. You enter or confirm your card on a secure Stripe page.
+4. Check the **Change Summary**. It shows your current plan next to the new one. Then confirm. You enter or confirm your card on a secure Stripe page.
 
 You pay for each user. To add more people than your plan has, raise the number of users with **Change Plan** first.
 
 ## What are AI credits?
 
-L.E.O. and Leantime's other AI features use AI credits (see [AI in Leantime Cloud](/ai/leantime-cloud-ai/)). Your plan includes a monthly amount, and **Usage Metrics** shows how many are left this month.
+L.E.O. and Leantime's other AI features use AI credits (see [AI in Leantime Cloud](/ai/leantime-cloud-ai/)). Your plan includes a monthly amount. **Usage Metrics** shows how many are left this month.
 
-To get more every month, click **Add AI Credit Subscription** (or **Add More Credits**) under **AI Credit Add-Ons**. To stop an add-on, remove it there; you're credited for the time you don't use.
+To get more every month, click **Add AI Credit Subscription** (or **Add More Credits**) under **AI Credit Add-Ons**. To stop an add-on, remove it there. You're credited for the time you don't use.
 
 ## How do I update my card or find an invoice?
 
@@ -61,9 +61,9 @@ Both are under **Billing Information** on the Billing page:
 Leantime shows a message to the Owner at the top of every page, with a **Pay now** button.
 
 - **Past Due:** "Your last payment failed." Your plan keeps working while the payment is tried again. Pay the invoice or update your card to keep it that way.
-- **Payment Failed:** "We could not collect your last payment and your plan is paused." The paid features switch off, and your team may not be able to work until it's fixed.
+- **Payment Failed:** "We could not collect your last payment and your plan is paused." The paid features switch off. Your team may not be able to work until it's fixed.
 
-To fix it, open the Billing page and click **Pay Now**, or **Update Payment Method** to use another card. Your data stays while the plan is paused.
+To fix it, open the Billing page and click **Pay Now**. To use another card, click **Update Payment Method**. Your data stays while the plan is paused.
 
 Leantime checks your plan's status about once an hour. If it still shows the old status after you've paid, sign out and sign in again.
 
@@ -73,17 +73,17 @@ Leantime checks your plan's status about once an hour. If it still shows the old
 
 The Owner can fix it in one of these ways:
 
-- **Pay for more users:** **Change Plan**, and raise the number of users.
+- **Pay for more users:** click **Change Plan** and raise the number of users.
 - **Remove people** who no longer need access, in **Company → User Management** (see [How do I deactivate or delete someone?](/using-leantime/user-management/#how-do-i-deactivate-or-delete-someone)).
 - **Choose a plan,** if the trial ended and you're over the free to-do limit.
 
 ## I'm on the team, and Leantime only shows Billing or an error
 
-Your workspace's plan needs attention: a payment failed, or the workspace has more users or to-dos than its plan allows. Only the Owner can fix that, so ask them; they can follow [What happens when a payment fails?](#what-happens-when-a-payment-fails) or [Why does Leantime say I've exceeded my plan's limits?](#why-does-leantime-say-ive-exceeded-my-plans-limits) If you can't reach the Owner, email [support@leantime.io](mailto:support@leantime.io) with your workspace's address, like `yourteam.leantime.io`.
+Your workspace's plan needs attention: a payment failed, or the workspace has more users or to-dos than its plan allows. Only the Owner can fix that, so ask them. They can follow [What happens when a payment fails?](#what-happens-when-a-payment-fails) or [Why does Leantime say I've exceeded my plan's limits?](#why-does-leantime-say-ive-exceeded-my-plans-limits) If you can't reach the Owner, email [support@leantime.io](mailto:support@leantime.io) with your workspace's address, like `yourteam.leantime.io`.
 
 ## How do I cancel?
 
-Click **Cancel Subscription** under **Your Current Plan**. You keep your plan until the end of the period you've paid for, and the Billing page shows **Cancels on** with the date. After that, the workspace becomes inactive (see [What happens to an inactive workspace?](#what-happens-to-an-inactive-workspace)).
+Click **Cancel Subscription** under **Your Current Plan**. You keep your plan until the end of the period you've paid for. The Billing page shows **Cancels on** with the date. After that, the workspace becomes inactive (see [What happens to an inactive workspace?](#what-happens-to-an-inactive-workspace)).
 
 To delete the workspace and all its data instead, use **Delete Account** under **Danger Zone** at the bottom of the Billing page. It can't be undone.
 

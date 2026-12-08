@@ -3,14 +3,14 @@ title: "Retrospectives"
 description: "Run a retrospective in Leantime at the end of a sprint, milestone or project: what went well, what didn't, and what to change."
 ---
 
-A retrospective is a short look back with the team, after a sprint, a milestone or an event: what worked, what didn't, and what to try next time. Leantime gives each project a Retrospective board to collect the answers and keep them for later.
+A retrospective is a short look back with the team after a sprint, a milestone or an event. It asks what worked, what didn't and what to try next time. Leantime gives each project a Retrospective board to collect the answers and keep them for later.
 
 ![A Leantime retrospective board: two cards each under Continue, Stop and Start, with Add New in Start outlined](/_images/using-leantime/leantime-retrospective-board.webp)
 
 ## How do I hold a retrospective in Leantime?
 
 1. **Open the project** and click **Retrospectives** in the left menu, under **Think**.
-2. **Start a board for this retrospective:** click the board name at the top, choose **Create New Board**, enter a title like "After the soft opening" and click **Create Board**. Each board needs its own title.
+2. **Start a board for this retrospective:** click the board name at the top and choose **Create New Board**. Enter a title like "After the soft opening" and click **Create Board**. Each board needs its own title.
 3. **Add cards to the three columns** with **Add New**:
    - **Continue - What went well?**
    - **Stop - What should we stop doing?**
@@ -18,7 +18,7 @@ A retrospective is a short look back with the team, after a sprint, a milestone 
 4. **Give each card a title**, and a description if it needs one. Click **Save & Close**.
 5. **Talk it through.** Each card has its own **Discussion** for comments.
 
-A board called **Board** is made for you the first time you open Retrospectives; rename it or use it for your first one.
+A board called **Board** is made for you the first time you open Retrospectives. Rename it or use it for your first one.
 
 Adding cards needs the Editor role or higher. Commenters can join the discussion.
 

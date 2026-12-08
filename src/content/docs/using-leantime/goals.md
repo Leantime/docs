@@ -9,7 +9,7 @@ checked: "3.14"
 
 A goal is a result you can measure: a number you want to reach, like "100 online orders a week by March". Milestones and to-dos are the work. A goal tells you whether that work is getting you where you want to go.
 
-Goals keep the reason for the work in view. Big results take time, and it's easy to lose track of why a to-do matters. When the number on a goal moves, you can see the work adding up.
+Goals keep the reason for the work in view. Big results take time. It's easy to lose track of why a to-do matters. When the number on a goal moves, you can see the work adding up.
 
 ## How do I create a goal in Leantime?
 
@@ -20,7 +20,7 @@ Goals keep the reason for the work in view. Big results take time, and it's easy
 
 3. **Name your goal:** the result you want, in a few words.
 4. **Fill in What are you tracking?:** the thing you count, like "Newsletter subscribers" or "Online orders per week".
-5. **Choose the Type:** **# Number**, **% Percent** or **$ Currency**. Then enter **Start**, where you are today, and **Goal**, where you want to be.
+5. **Choose the Type:** **# Number**, **% Percent** or **$ Currency**. Then enter where you are today in **Start** and where you want to be in **Goal**.
 6. **Optional: add dates.** Set a **Start Date** and **End Date** under **Details**.
 7. **Click Save.**
 
@@ -36,7 +36,7 @@ After you save, the goal opens on its **Progress** tab. Set **Now** to where you
 
 The bar shows how far you've come from **Start** toward **Goal**, and how much is still to go. For example, a goal that starts at 40 orders a week and aims for 100 is 30% done at 58.
 
-**Status** (**On Track**, **At Risk** or **Miss**) is yours to set, under **Details** or with the status button on the goal's card. It doesn't change by itself, so it says what the team thinks, not just what the number says.
+**Status** (**On Track**, **At Risk** or **Miss**) is yours to set. Set it under **Details** or with the status button on the goal's card. It doesn't change by itself. It says what the team thinks, not just what the number says.
 
 An AI assistant connected to Leantime can update the numbers and statuses for you and post a weekly check-in (see [Set goals and check in on them every week](/ai/goals-check-in/)).
 
@@ -44,7 +44,7 @@ An AI assistant connected to Leantime can update the numbers and statuses for yo
 
 A milestone is a group of to-dos with a due date: a step on the way to a goal (see [Milestones](/using-leantime/roadmap-planning/)). Linking milestones to a goal shows which work is meant to move its number.
 
-A goal can link to as many milestones as it needs, and one milestone can count toward several goals. Rebuilding the checkout, for example, can serve both "More orders from the new website" and "Faster checkout on phones".
+A goal can link to as many milestones as it needs. One milestone can count toward several goals. For example, rebuilding the checkout can serve both "More orders from the new website" and "Faster checkout on phones".
 
 1. **Open the goal** and go to the **Progress** tab.
 2. **Under Milestones, click the link button** ("Link one you already have"). To make a new milestone instead, click **+**, type its name and click **Save**.
@@ -55,7 +55,7 @@ A goal can link to as many milestones as it needs, and one milestone can count t
 
    ![The milestone list open under a goal's linked milestones](/_images/using-leantime/leantime-goal-link-milestone.webp)
 
-The goal now lists each linked milestone with its due date and progress, and a count of how many are not started, in progress or done. On the Goal Dashboard, each goal card shows its milestones too.
+The goal now lists each linked milestone with its due date and progress. It also counts how many are not started, in progress or done. On the Goal Dashboard, each goal card shows its milestones too.
 
 ![Two goal cards sharing one milestone, outlined on the second card](/_images/using-leantime/leantime-goals-shared-milestone.webp)
 
@@ -73,11 +73,11 @@ The **Goal Dashboard** (click **Goals** in the left menu) shows every goal in th
 
 ## Can I group goals?
 
-Yes. Goals sit on boards, and Leantime calls each board a **Big Rock**: a big priority with its own goals, like "Grow online sales" or "Q1". To add one, open a board by clicking its name on the Goal Dashboard, open the menu next to **Goals** at the top, and click **Create a new Big Rock**. On the Goal Dashboard, **All Goal Groups** lets you show one board at a time.
+Yes. Goals sit on boards. Leantime calls each board a **Big Rock**: a big priority with its own goals, like "Grow online sales" or "Q1". To add one, open a board by clicking its name on the Goal Dashboard. Then open the menu next to **Goals** at the top and click **Create a new Big Rock**. On the Goal Dashboard, **All Goal Groups** lets you show one board at a time.
 
 ## Can a project goal count toward a bigger goal?
 
-Yes, with the [Strategy Pro](/plugins/strategy-pro/) plugin. A project goal can report into a goal of your organization's [strategy](/using-leantime/strategies/), so the strategy's number moves as your projects make progress, and nobody has to add it up by hand.
+Yes, with the [Strategy Pro](/plugins/strategy-pro/) plugin. A project goal can report into a goal of your organization's [strategy](/using-leantime/strategies/). The strategy's number then moves as your projects make progress. Nobody has to add it up by hand.
 
 1. **Open the goal in the project.**
 2. **Under Which goal will this report into?, pick the strategy goal.** The list shows each goal by its metric.

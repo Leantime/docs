@@ -13,7 +13,7 @@ Search finds to-dos, projects, docs, ideas, goals, Blueprint cards, comments, fi
 
 ## How do I search?
 
-1. **Click the search box** at the top, or press **⌘K** (Mac), **Ctrl+K** (Windows and Linux) or **/**. The keys work when you're not typing in a field or in the editor; there, **Ctrl+K** adds a link instead.
+1. **Click the search box** at the top, or press **⌘K** (Mac), **Ctrl+K** (Windows and Linux) or **/**. The keys work when you're not typing in a field or in the editor. There, **Ctrl+K** adds a link instead.
 2. **Type at least two characters.** Results show as you type, grouped by type: To-Dos, Projects, Docs and so on.
 3. **Click a result to open it,** or use the arrow keys and press **Enter**.
 
@@ -21,7 +21,7 @@ To see everything, press **Enter** without choosing a result, or click **See all
 
 ## How does Leantime match my words?
 
-Every word you type has to match, so `checkout phones` finds "Test the checkout on phones" but not "Choose the checkout provider". Very common words like "the", "on" or "for" can be skipped, so `the roadmap` also finds "Roadmap review". Leantime uses up to five words.
+Every word you type has to match. For example, `checkout phones` finds "Test the checkout on phones" but not "Choose the checkout provider". Very common words like "the", "on" or "for" can be skipped. So `the roadmap` also finds "Roadmap review". Leantime uses up to five words.
 
 | Type | What Leantime looks in |
 | --- | --- |
@@ -44,7 +44,7 @@ On the results page:
   - **Only mine** keeps to-dos assigned to you or created by you, and the docs, ideas, cards, comments and files you wrote or uploaded. Projects and People results aren't limited by it.
 - **Reset filters** clears them.
 
-Each type shows its first results; click **Load more** under it for the rest.
+Each type shows its first results. Click **Load more** under it for the rest.
 
 ## Why can't I find something?
 

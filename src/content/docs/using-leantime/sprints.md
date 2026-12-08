@@ -7,7 +7,7 @@ head:
 checked: "3.15"
 ---
 
-A sprint is a fixed stretch of time, often two weeks, with the to-dos your team plans to finish in it. When it ends, you look at what got done and plan the next one. To-dos that aren't in a sprint wait in the **Backlog**.
+A sprint is a fixed stretch of time with the to-dos your team plans to finish in it. It's often two weeks long. When it ends, you look at what got done and plan the next one. To-dos that aren't in a sprint wait in the **Backlog**.
 
 Sprints are optional. Many teams work from one board without them. To decide whether they suit your team, see [Scrum](/knowledge-base/scrum/) and [Kanban](/knowledge-base/kanban/).
 
@@ -31,7 +31,7 @@ Click the name next to **To-Dos** at the top of the page. The menu has:
 
 ![The To-Dos sprint menu (outlined): Create Sprint, All To-Dos, Backlog, and the current sprint with its dates](/_images/using-leantime/leantime-sprint-menu.webp)
 
-Your choice applies to the Kanban, Table and List views, and Leantime keeps it while you move around. The number of to-dos in the view shows at the top right.
+Your choice applies to the Kanban, Table and List views. Leantime keeps it while you move around. The number of to-dos in the view shows at the top right.
 
 ## How do I put to-dos in a sprint?
 
@@ -52,7 +52,7 @@ To see the sprint on the board in other ways:
 
 Open **Reports** (under **Data Room** in the left menu) and click **Delivery Metrics**. **Sprint Burndown** shows how much work is left in the sprint each day, next to a straight line to zero at the end of the sprint. Pick the sprint above the chart, and switch between **Number of To-Dos**, **Effort** and **Hours**.
 
-- The chart grows one point a day. Leantime takes a snapshot of each project once a day, so a new sprint's chart stays empty until the first snapshot.
+- The chart grows one point a day. Leantime takes a snapshot of each project once a day. A new sprint's chart stays empty until the first snapshot.
 - The starting point is the first day's snapshot. Put the to-dos in the sprint before it starts, so the chart starts from the full amount.
 - **Effort** and **Hours** only show numbers when the to-dos have an effort, or hours remaining.
 - On a self-hosted server, the daily snapshot needs Leantime's [cron job](/installation/scheduled-jobs-and-redis/#how-do-i-run-the-scheduled-jobs).
@@ -62,7 +62,7 @@ Open **Reports** (under **Data Room** in the left menu) and click **Delivery Met
 Nothing changes on its own. To-dos that aren't done stay in the old sprint. To carry them over:
 
 1. [Create the next sprint](#how-do-i-create-a-sprint).
-2. Open the old sprint, click **Table**, and move each open to-do to the new sprint, or back to the backlog.
+2. Open the old sprint and click **Table**. Move each open to-do to the new sprint, or back to the backlog.
 
 Then look back with the team: what worked, and what to change next time. See [Retrospectives](/using-leantime/retrospectives/).
 

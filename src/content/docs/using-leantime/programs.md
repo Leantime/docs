@@ -17,7 +17,7 @@ Some screens say "Plan" where they mean a program, like **Plan Settings**. Plan 
 
 ![A program's Projects page in Leantime: two pantry projects in the New column, with Add Project outlined](/_images/plugins/leantime-program-projects.webp)
 
-Programs come with the [Programs](/plugins/programs/) plugin. On Leantime Cloud it's already on; on your own server, see [Programs](/plugins/programs/) to install it.
+Programs come with the [Programs](/plugins/programs/) plugin. It's already on in Leantime Cloud. On your own server, install it first (see [Programs](/plugins/programs/)).
 
 ## How do I create a program?
 
@@ -36,17 +36,17 @@ A program has its own menu: **Dashboard**, **Projects**, **Tasks**, **Timeline**
 ## How do I add projects to a program?
 
 - **A new project:** open **Projects** in the program's menu and click **Add Project**. The new project starts out in the program.
-- **A project you already have:** open the project, click **Project Settings**, choose the program under **Part of Plan or Strategy** (just **Part of Plan** if you don't use Strategy Pro), and click **Save**.
+- **A project you already have:** open the project and click **Project Settings**. Choose the program under **Part of Plan or Strategy**, then click **Save**. If you don't use Strategy Pro, the field is just **Part of Plan**.
 
 ![Project Settings with Part of Plan or Strategy outlined and set to the Community Pantries program](/_images/plugins/leantime-program-project-settings.webp)
 
-A project belongs to one program at a time. A program can itself sit under a [strategy](/using-leantime/strategies/): choose the strategy under **Part of Plan or Strategy** in **Plan Settings**.
+A project belongs to one program at a time. A program can itself sit under a [strategy](/using-leantime/strategies/). Choose the strategy under **Part of Plan or Strategy** in **Plan Settings**.
 
 ## How do I see all of the program's work?
 
 - **Dashboard:** a card for each project, with its progress, status and team.
 - **Projects:** the projects as a board, with a column for each project status.
-- **Tasks:** every to-do from every project in the program, as **Kanban**, **Table** or **List**. The Kanban columns group to-dos by stage (New, In Progress and Done), so projects with their own statuses still line up; each card shows its project and its own status.
+- **Tasks:** every to-do from every project in the program, as **Kanban**, **Table** or **List**. The Kanban columns group to-dos by stage (New, In Progress and Done), so projects with their own statuses still line up. Each card shows its project and its own status.
 - **Timeline:** every project and its milestones on one chart. Change the scale with **Timeframe**: day, week or month.
 
 ![A program's to-dos on one Kanban board, from both of its projects, with Tasks outlined in the menu](/_images/plugins/leantime-program-kanban-board.webp)
@@ -55,11 +55,11 @@ A project belongs to one program at a time. A program can itself sit under a [st
 
 ## Can projects in a program share sprints?
 
-Yes. A sprint created in the program shows up in each of its projects, so the whole program can work to the same schedule. Edit or delete it in the program; it can't be changed from inside a project.
+Yes. A sprint created in the program shows up in each of its projects, so the whole program can work to the same schedule. Edit or delete it in the program. It can't be changed from inside a project.
 
 ## How do program goals work?
 
-A program has its own **Goals**, like a project does (see [Goals](/using-leantime/goals/)). If the program is part of a [strategy](/using-leantime/strategies/), the program's goals and its projects' goals can report into the strategy's goals, so the strategy's numbers move as the work gets done.
+A program has its own **Goals**, like a project does (see [Goals](/using-leantime/goals/)). If the program is part of a [strategy](/using-leantime/strategies/), the program's goals and its projects' goals can report into the strategy's goals. Then the strategy's numbers move as the work gets done.
 
 ## How do I plan people's time with Resources?
 
@@ -76,18 +76,18 @@ A program has its own **Goals**, like a project does (see [Goals](/using-leantim
 
 ### Where do each person's hours come from?
 
-- **From their user:** the **Weekly hours** an administrator sets under **Company → User Management** (see [User Management](/using-leantime/user-management/)). Resources shows the number as plain text; to change it, change it on their user.
+- **From their user:** the **Weekly hours** an administrator sets under **Company → User Management** (see [User Management](/using-leantime/user-management/)). Resources shows the number as plain text. To change it, change it on their user.
 - **Typed on the People tab:** for people without weekly hours on their user, or who aren't Leantime users. New people start at 40.
 
 The **Employment type** on their user shows as a badge next to the hours: **FTE**, **PT**, **Contract** or **Volunteer**.
 
 ### Does it count hours across projects and programs?
 
-Yes. A person's hours are added up across all the projects in the program. If another program's Resources books them too, the People tab shows those hours as "8h elsewhere", and they count against the person's weekly hours as well. It doesn't say which program, so no one sees work on programs they can't open.
+Yes. A person's hours are added up across all the projects in the program. If another program's Resources books them too, the People tab shows those hours as "8h elsewhere". They count against the person's weekly hours as well. It doesn't say which program, so no one sees work on programs they can't open.
 
 When the total goes past their weekly hours, the People tab shows how far over they are, like "4h over capacity".
 
-Only hours booked on Resources count. Time estimates on to-dos, and projects that aren't in a program, don't.
+Only hours booked on Resources count. Time estimates on to-dos don't count. Neither do projects that aren't in a program.
 
 ## What's in the program Report?
 

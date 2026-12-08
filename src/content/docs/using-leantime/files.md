@@ -30,13 +30,13 @@ Your browser asks for permission to use the camera or your screen the first time
 
 ## How do I download or delete a file?
 
-Click the **⋮** on the file, then **Download** or **Delete**. Leantime asks you to confirm before it deletes a file, and deleting can't be undone.
+Click the **⋮** on the file, then **Download** or **Delete**. Leantime asks you to confirm before it deletes a file. Deleting can't be undone.
 
 ## How do I attach a file to a to-do?
 
-Open the to-do and go to its **Files** tab, which shows how many files it has, for example **Files (2)**. Upload the same way as on the Files page.
+Open the to-do and go to its **Files** tab. The tab shows how many files it has, for example **Files (2)**. Upload the same way as on the Files page.
 
-Files attached to a to-do stay with that to-do. They don't appear in the project's file library, and the library's files don't appear on the to-do.
+Files attached to a to-do stay with that to-do. They don't appear in the project's file library. The library's files don't appear on the to-do.
 
 ## Who can do what with files?
 
@@ -46,11 +46,11 @@ Files attached to a to-do stay with that to-do. They don't appear in the project
 | Commenter | Also upload them |
 | Editor and above | Also delete other people's files |
 
-Anyone can delete the files they uploaded themselves, whatever their role, even after it changes to Read Only. See [User Management](/using-leantime/user-management/) for the roles.
+Anyone can delete the files they uploaded themselves, whatever their role. That's true even after their role changes to Read Only. See [User Management](/using-leantime/user-management/) for the roles.
 
 ## Can I switch off the file library for a project?
 
-Yes. In **Project Settings → Modules**, switch off **Files**. That hides the project's file library for everyone; files attached to to-dos and images in text stay available (see [How do I switch features on or off for a project?](/using-leantime/managing-projects/#how-do-i-switch-features-on-or-off-for-a-project)).
+Yes. In **Project Settings → Modules**, switch off **Files**. That hides the project's file library for everyone. Files attached to to-dos and images in text stay available (see [How do I switch features on or off for a project?](/using-leantime/managing-projects/#how-do-i-switch-features-on-or-off-for-a-project)).
 
 ## Where are the files stored?
 
@@ -59,9 +59,9 @@ Yes. In **Project Settings → Modules**, switch off **Files**. That hides the p
 
 ## What if an upload fails?
 
-- **The file is too large.** On your own server, the limit comes from PHP's upload settings; the official Docker image accepts files up to 100 MB. See [I can't upload files](/installation/common-issues/#i-cant-upload-files) and, for Docker, [Uploads fail for large files](/installation/docker-troubleshooting/#uploads-fail-for-large-files).
+- **The file is too large.** On your own server, the limit comes from PHP's upload settings. The official Docker image accepts files up to 100 MB. See [I can't upload files](/installation/common-issues/#i-cant-upload-files) and, for Docker, [Uploads fail for large files](/installation/docker-troubleshooting/#uploads-fail-for-large-files).
 - **"File type … is not allowed":** the file is one of the types Leantime refuses (see above). Put it in a `.zip` file if you need to share it.
-- **Nothing happens on Webcam or Screen Capture:** allow the camera or screen sharing in your browser's site settings, and try again.
+- **Nothing happens on Webcam or Screen Capture:** allow the camera or screen sharing in your browser's site settings. Then try again.
 
 ## Related
 

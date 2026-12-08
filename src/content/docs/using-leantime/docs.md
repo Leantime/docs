@@ -17,7 +17,7 @@ Docs are the written pages of a project: checklists, meeting notes, how-tos, dec
    ![A document in Leantime Docs, the wiki: the contents list with a nested page, the checklist, and Details on the right](/_images/using-leantime/leantime-docs-wiki-page.webp)
 
 3. **Give it a title** at the top. The button left of the title picks an icon for it.
-4. **Write.** Leantime saves as you type: **Saving…** and then **Saved** appear under the title. **⌘E** / **Ctrl+E** starts and stops editing (see [Keyboard shortcuts](/using-leantime/keyboard-shortcuts/#what-are-the-shortcuts-in-docs)).
+4. **Write.** Leantime saves as you type. **Saving…** and then **Saved** appear under the title. **⌘E** / **Ctrl+E** starts and stops editing (see [Keyboard shortcuts](/using-leantime/keyboard-shortcuts/#what-are-the-shortcuts-in-docs)).
 
 New documents start as **Drafts**. When it's ready for the team, set **Status** to **Published** under **Details**.
 
@@ -40,9 +40,9 @@ The toolbar above the text has the everyday formatting: bold, italic, lists, lin
 ## How do I organize docs?
 
 - **Put a page under another one.** Under **Details**, choose the page it belongs to in **Parent**. The **Contents** list on the left shows pages nested under their parent.
-- **Connect a doc to a milestone.** Choose it under **Milestone**. The doc then shows the [milestone](/using-leantime/roadmap-planning/)'s due date and progress under its text, so a launch checklist sits right next to how the launch is going.
+- **Connect a doc to a milestone.** Choose it under **Milestone**. The doc then shows the [milestone](/using-leantime/roadmap-planning/)'s due date and progress under its text. A launch checklist sits right next to how the launch is going.
 - **Add [tags](/using-leantime/tags/)** under the title to label docs that belong together.
-- **Make more than one space.** A project starts with one space called **Default**. To add another, for example one per team or for "Processes" and "Meeting notes", click the space name next to **Docs** and choose **Create a new wiki**.
+- **Make more than one space.** A project starts with one space called **Default**. To add another, click the space name next to **Docs** and choose **Create a new wiki**. For example, make one per team, or one for "Processes" and one for "Meeting notes".
 
 ![The Docs space menu, with Create a new wiki outlined above the default space](/_images/using-leantime/leantime-docs-wiki-spaces.webp)
 
@@ -51,16 +51,16 @@ The toolbar above the text has the everyday formatting: bold, italic, lists, lin
 ![A doc's Details panel: Status set to Published (outlined), parent, milestone, author and last update](/_images/using-leantime/leantime-docs-wiki-details.webp)
 
 - **Published** docs are visible to everyone who can see the project.
-- **Drafts** are only visible to the person who wrote them, until they set **Status** to **Published**. Nobody else can open a draft, not even an Administrator or Owner, even with its link. To ask a teammate for feedback, publish the doc first, then share the link.
+- **Drafts** are only visible to the person who wrote them, until they set **Status** to **Published**. Nobody else can open a draft, even with its link. That includes Administrators and Owners. To ask a teammate for feedback, publish the doc first, then share the link.
 - Writing and changing docs needs the **Editor** role or higher in the project.
 
 For notes only you can see, use [Notes](/using-leantime/notes/) instead.
 
-Each doc also keeps an **Activity** list under **Details** (who created it, renamed it or changed the text) and has a **Discussion** at the bottom for comments.
+Each doc also keeps an **Activity** list under **Details** (who created it, renamed it or changed the text). It has a **Discussion** at the bottom for comments.
 
 ## Can I read docs on my phone?
 
-Yes, in the [Leantime mobile app](/using-leantime/mobile-app/). Open **You → Your Projects**, tap a project, then tap **Docs**. You see the published docs and your own drafts. The app is for reading: writing and changing docs stays in the browser. See [How do I read a project's docs?](/using-leantime/mobile-app-how-to/#how-do-i-read-a-projects-docs)
+Yes, in the [Leantime mobile app](/using-leantime/mobile-app/). Open **You → Your Projects**, tap a project, then tap **Docs**. You see the published docs and your own drafts. The app is for reading. Writing and changing docs stays in the browser. See [How do I read a project's docs?](/using-leantime/mobile-app-how-to/#how-do-i-read-a-projects-docs)
 
 ## What if something goes wrong?
 

@@ -11,7 +11,7 @@ Account Settings is where you change your own details: your name, email and phot
 
 ## How do I open my account settings?
 
-Click your profile picture (or your initials) at the top right, then **My Profile**. **Account Settings** opens. The same menu also goes straight to **Theme**, **Background** and **Settings**, and has **Sign Out**.
+Click your profile picture (or your initials) at the top right, then **My Profile**. **Account Settings** opens. The same menu also goes straight to **Theme**, **Background** and **Settings**. **Sign Out** is there too.
 
 ![Leantime's account menu under the profile picture: My Profile, Theme, Background, Settings, Support Leantime and Sign Out](/_images/using-leantime/leantime-account-menu.webp)
 
@@ -32,11 +32,11 @@ Open the **Profile information** tab.
 
 ![The Profile information tab: name, email and phone, the profile photo upload, and Employee Information](/_images/using-leantime/leantime-account-profile.webp)
 
-- **Name, email and phone:** change them and click **Save**. Your email is also what you sign in with, so use the new address the next time you sign in. Each email can belong to only one person in Leantime.
-- **Photo:** on the right, click **Select File** and choose a JPG, PNG, GIF or WebP picture. Move and zoom it until it fits the circle, then click **Save** under it.
+- **Name, email and phone:** change them and click **Save**. Your email is also what you sign in with. Use the new address the next time you sign in. Each email can belong to only one person in Leantime.
+- **Photo:** on the right, click **Select File** and choose a JPG, PNG, GIF or WebP picture. Move and zoom it until it fits the circle. Then click **Save** under it.
 - **Job title, job level and department** (under **Employee Information**) are set by an administrator in [User Management](/using-leantime/user-management/#how-do-i-change-someones-role-or-details).
 
-If your company signs you in with LDAP or single sign-on, your name, email and phone are grayed out. Change them in your company's sign-in system. If your email changes there, ask an administrator to change it in Leantime's [User Management](/using-leantime/user-management/#how-do-i-change-someones-role-or-details) before you next sign in. Leantime finds your account by email, so with the new address it refuses the sign-in or creates a second account.
+If your company signs you in with LDAP or single sign-on, your name, email and phone are grayed out. Change them in your company's sign-in system. If your email changes there, ask an administrator to change it in Leantime's [User Management](/using-leantime/user-management/#how-do-i-change-someones-role-or-details) before you next sign in. Leantime finds your account by email. With the new address, it refuses the sign-in or creates a second account.
 
 ## How do I change my password?
 
@@ -46,15 +46,15 @@ If your company signs you in with LDAP or single sign-on, your name, email and p
 
 A password needs at least 8 characters, with an uppercase letter, a lowercase letter, a number and a special character.
 
-In Leantime 3.16 and later, changing your password also disconnects the apps you connected by signing in, like an AI assistant connected with OAuth, so connect them again afterwards (see [Which apps are connected?](/installation/leantime-mcp/#which-apps-are-connected)). Personal access tokens you created yourself keep working.
+In Leantime 3.16 and later, changing your password also disconnects the apps you connected by signing in, like an AI assistant connected with OAuth. Connect them again afterwards (see [Which apps are connected?](/installation/leantime-mcp/#which-apps-are-connected)). Personal access tokens you created yourself keep working.
 
-Forgot your password? Click **Forgot password?** on the sign-in page, and Leantime emails you a link to set a new one.
+Forgot your password? Click **Forgot password?** on the sign-in page. Leantime emails you a link to set a new one.
 
 If your company signs you in with LDAP or single sign-on, you can't change your password here. Change it in your company's sign-in system.
 
 ## How do I turn on two-factor authentication?
 
-Two-factor authentication asks for a code from your phone each time you sign in, so a stolen password isn't enough to get in.
+Two-factor authentication asks for a code from your phone each time you sign in. That way, a stolen password isn't enough to get in.
 
 1. Install an authenticator app on your phone, like Google Authenticator, Microsoft Authenticator or 1Password.
 2. Open the **Security** tab and click **Manage two-factor authentication**.
@@ -67,7 +67,7 @@ To turn it off, open **Manage two-factor authentication** again and click **Remo
 
 ### What if I lose my phone?
 
-Leantime has no backup codes, and an administrator can't switch two-factor authentication off for you in User Management.
+Leantime has no backup codes. An administrator can't switch two-factor authentication off for you in User Management.
 
 - **Leantime Cloud:** email [support@leantime.io](mailto:support@leantime.io) from the address you sign in with.
 - **Your own server:** an administrator with access to the database can switch it off for you. Replace the email address with yours:
@@ -99,7 +99,7 @@ Open the **Theme** tab, choose and click **Save**:
 
 To change what's behind your pages, open the **Background** tab. Choose the **Color gradient** of your color scheme, or upload a picture (JPG, PNG, GIF or WebP).
 
-Each person picks their own look; it doesn't change what anyone else sees. For the choices that make Leantime easier to read, see [Accessibility](/using-leantime/accessibility/).
+Each person picks their own look. It doesn't change what anyone else sees. For the choices that make Leantime easier to read, see [Accessibility](/using-leantime/accessibility/).
 
 ## What if something goes wrong?
 
