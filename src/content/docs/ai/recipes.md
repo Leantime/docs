@@ -82,23 +82,19 @@ Apps you connected by signing in are listed under **My Profile → Personal Acce
 
 ## Which assistant can do what?
 
-Most recipes work with any assistant that can connect to Leantime. Some need more: photos, a schedule, files, or working in your browser. Here's what each assistant's own help pages say. We tested Claude with Leantime. The rest isn't tested with Leantime yet.
+Most recipes work with any assistant that can connect to Leantime. Some need more: photos, a schedule, files, or working in your browser. We tested Claude with Leantime. The others are from their own help pages and aren't tested with Leantime yet.
 
 | | Claude | ChatGPT | Gemini | Microsoft 365 Copilot |
 | --- | --- | --- | --- | --- |
-| **Connect Leantime** | Every plan | Business, Enterprise, Edu | Personal accounts, US | Your admin connects it |
+| **Connect Leantime** | Yes | Yes | Yes | Yes, your admin connects it |
 | **Photos** | Yes | Yes | Yes | Yes |
 | **Schedule, using Leantime** | Yes, tested | Not confirmed | Not confirmed | Not confirmed |
-| **Works in your browser** | Paid plans | Paid plans | Most countries | In Edge, if your admin allows it |
+| **Works in your browser** | Yes | Yes | Yes | Yes, in Edge |
 | **Files** (PDF, spreadsheet) | Yes | Documents and spreadsheets | Yes | Word, Excel, PowerPoint |
 
-- **Claude Free** can have one custom connector.
-- **ChatGPT Pro** can connect Leantime, but only to read.
-- **Gemini** needs you to be 18 or over.
+- **Not every plan has every feature.** What your plan includes, and in which countries, is on the assistant's own pages: [Claude](https://support.claude.com/en/articles/11175166-getting-started-with-custom-connectors-using-remote-mcp), [ChatGPT](https://help.openai.com/en/articles/12584461), [Gemini](https://support.google.com/gemini/answer/17209137), [Microsoft 365 Copilot](https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/set-up-custom-federated-connectors).
 - **Not confirmed** means the assistant can run on a schedule, but its help pages don't say a scheduled run can use a connector like Leantime.
-- **Coding agents**, like Claude Code, Codex, Cursor and VS Code, can all connect Leantime. Claude Code, Codex and Cursor can also run on a schedule.
-
-Checked in December 2026. These change often, so check the assistant's own pages: [Claude](https://support.claude.com/en/articles/11175166-getting-started-with-custom-connectors-using-remote-mcp), [ChatGPT](https://help.openai.com/en/articles/12584461), [Gemini](https://support.google.com/gemini/answer/17209137), [Microsoft 365 Copilot](https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/set-up-custom-federated-connectors), [Claude Code](https://code.claude.com/docs/en/mcp).
+- **Coding agents**, like Claude Code, Codex, Cursor and VS Code, can all connect Leantime too (see [MCP server: connect your own assistant](/installation/leantime-mcp/#step-3-connect-your-ai-assistant)).
 
 ## When the assistant has no tool for it
 
