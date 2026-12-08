@@ -22,7 +22,7 @@ A reverse proxy is the web server people actually reach: it holds your domain's 
 ## What does Leantime need from the proxy?
 
 - **Send requests to the right place.** The Docker container listens on port **8080**, not 80. A Leantime you installed yourself listens wherever your web server does.
-- **Pass on who asked and how.** The `Host` header, and the [forwarded headers](/ai/glossary/#servers-and-hosting) `X-Forwarded-For`, `X-Forwarded-Proto` and `X-Forwarded-Host`: the visitor's address, `https`, and the domain they typed. Caddy and Traefik do this on their own; nginx and Apache need a few lines.
+- **Pass on who asked and how.** The `Host` header, and the [forwarded headers](/ai/glossary/#servers-and-hosting) `X-Forwarded-For`, `X-Forwarded-Proto` and `X-Forwarded-Host`: the visitor's address, `https`, and the domain they typed. Caddy and Traefik do this on their own, but nginx and Apache need a few lines.
 - **Allow uploads of up to 100 MB,** the limit inside the Leantime container. nginx allows only 1 MB unless you raise it.
 - **Wait up to 300 seconds** for an answer, for long imports and reports.
 - **Keep the `Authorization` header.** The API, the [mobile app](/installation/mobile-app-setup/) and [AI assistants](/installation/leantime-mcp/) sign in with it. Proxies pass it on unless you remove it.
@@ -40,16 +40,16 @@ LEAN_SESSION_SECURE = true
 | Setting | Why |
 | --- | --- |
 | `LEAN_APP_URL` | The exact address people use, with `https://`. Leantime uses it for links in emails, and for its own pages and stylesheets. |
-| `LEAN_SESSION_SECURE` | Sends the login cookie over HTTPS only. Behind a proxy, Leantime doesn't turn this on by itself, so set it to `true` once the site is on HTTPS. Leave it out while you still use plain `http://`, or you can't log in. |
+| `LEAN_SESSION_SECURE` | Sends the login cookie over HTTPS only. Behind a proxy, Leantime doesn't turn this on by itself. Set it to `true` once the site is on HTTPS. Leave it out while you still use plain `http://`, or you can't log in. |
 | `LEAN_TRUSTED_PROXIES` | Usually not needed. See below. |
 
-Then apply them. **In Docker,** recreate the container with `docker compose up -d`, or remove and start it again if you use `docker run`: a plain restart keeps the old values (see [Docker](/installation/docker/#how-do-i-use-my-own-domain-with-https)). **If you installed Leantime yourself,** restart PHP-FPM or your web server.
+Then apply them. **In Docker,** recreate the container with `docker compose up -d`. If you use `docker run`, remove and start it again. A plain restart keeps the old values (see [Docker](/installation/docker/#how-do-i-use-my-own-domain-with-https)). **If you installed Leantime yourself,** restart PHP-FPM or your web server.
 
 ### Which proxies does Leantime trust?
 
 Leantime believes the forwarded headers only from proxies it trusts. Without `LEAN_TRUSTED_PROXIES`, that's any proxy on a private network: on the same server, in Docker, or on your LAN. That covers most setups. Set it only when a proxy with a public address is part of the chain, like Cloudflare (see [Cloudflare](#cloudflare)).
 
-When you set `LEAN_TRUSTED_PROXIES`, it replaces the private networks, and Leantime refuses every request that doesn't come through a proxy on the list, with `{"error":"Not a trusted proxy"}`. To keep trusting the private networks, start the list with the word `PRIVATE_SUBNETS`, then add the other addresses:
+When you set `LEAN_TRUSTED_PROXIES`, it replaces the private networks. Leantime then refuses every request that doesn't come through a proxy on the list, with `{"error":"Not a trusted proxy"}`. To keep trusting the private networks, start the list with the word `PRIVATE_SUBNETS`, then add the other addresses:
 
 ```ini
 LEAN_TRUSTED_PROXIES = 'PRIVATE_SUBNETS,173.245.48.0/20,103.21.244.0/22'
@@ -119,7 +119,7 @@ Apache adds `X-Forwarded-For` and `X-Forwarded-Host` by itself. Reload it with `
 
 ## Caddy
 
-Caddy gets and renews the certificate by itself, and passes all the headers Leantime needs. The whole `Caddyfile`:
+Caddy gets and renews the certificate by itself. It also passes all the headers Leantime needs. The whole `Caddyfile`:
 
 ```text
 projects.example.com {
@@ -171,9 +171,9 @@ volumes:
 
 Before you start it:
 
-- **Give Traefik and Leantime a network in common.** The example puts Traefik on `leantime-net`, the network in Leantime's official Compose file. If your Leantime service uses another network, use that name. If Leantime is on several networks, tell Traefik which one with the label `traefik.docker.network=<network>`, using the full name from `docker network ls`: Compose puts the project name in front, like `leantime_leantime-net`.
+- **Give Traefik and Leantime a network in common.** The example puts Traefik on `leantime-net`, the network in Leantime's official Compose file. If your Leantime service uses another network, use that name. If Leantime is on several networks, tell Traefik which one with the label `traefik.docker.network=<network>`. Use the full name from `docker network ls`: Compose puts the project name in front, like `leantime_leantime-net`.
 - **Remove the `ports` lines** from the Leantime service, so people can only reach it through Traefik.
-- **Keep the longer read timeout** from the example. By default, Traefik stops reading a request after 60 seconds, which cuts off a large upload on a slow connection.
+- **Keep the longer read timeout** from the example. By default, Traefik stops reading a request after 60 seconds. This cuts off a large upload on a slow connection.
 - **Use a current Traefik 3.** Older versions, like 3.3, can't talk to recent Docker versions and only log `Error response from daemon`.
 
 Good to know:
@@ -188,7 +188,7 @@ Cloudflare sits in front of your own proxy, or of Leantime itself.
 
 ### Set up HTTPS
 
-- **Set SSL/TLS to Full (strict)** and give your server a certificate, for example a free Cloudflare Origin Certificate. With **Flexible**, Cloudflare talks to your server over plain HTTP, and the redirect to HTTPS on your server sends the browser in a loop.
+- **Set SSL/TLS to Full (strict)** and give your server a certificate, for example a free Cloudflare Origin Certificate. With **Flexible**, Cloudflare talks to your server over plain HTTP. The redirect to HTTPS on your server then sends the browser in a loop.
 - **Set `LEAN_APP_URL` and `LEAN_SESSION_SECURE = true`** as described above.
 - **Uploads:** Cloudflare limits how big an upload can be. If large files fail to upload, check the limit for your Cloudflare plan.
 
@@ -235,7 +235,7 @@ LEAN_TRUSTED_PROXIES = 'PRIVATE_SUBNETS,173.245.48.0/20,103.21.244.0/22'
 
 ### Use Cloudflare Tunnel instead
 
-Cloudflare Tunnel (`cloudflared`) connects to Leantime from your own network, which Leantime trusts already. Point the tunnel at `http://localhost:8080` (or `http://leantime:8080` in Docker), and set `LEAN_APP_URL` and `LEAN_SESSION_SECURE = true`.
+Cloudflare Tunnel (`cloudflared`) connects to Leantime from your own network, which Leantime trusts already. Point the tunnel at `http://localhost:8080` (or `http://leantime:8080` in Docker). Set `LEAN_APP_URL` and `LEAN_SESSION_SECURE = true`.
 
 With a tunnel, your server needs no open ports for Leantime: close 80, 443 and 8080 in the firewall.
 
@@ -248,7 +248,7 @@ A sign-in wall, like Cloudflare Access, stops the mobile app and AI assistants. 
 
 ## What if my web server runs PHP itself?
 
-When you [installed Leantime yourself](/installation/package-installation/), nginx or Apache doesn't proxy to Leantime: it runs PHP directly. Set `LEAN_APP_URL` and `LEAN_SESSION_SECURE` the same way, and make sure the `Authorization` header reaches PHP, or the API, the mobile app and AI assistants can't sign in:
+When you [installed Leantime yourself](/installation/package-installation/), nginx or Apache doesn't proxy to Leantime: it runs PHP directly. Set `LEAN_APP_URL` and `LEAN_SESSION_SECURE` the same way. Also make sure the `Authorization` header reaches PHP, or the API, the mobile app and AI assistants can't sign in:
 
 - **nginx with PHP-FPM:** add `fastcgi_param HTTP_AUTHORIZATION $http_authorization;` to the PHP `location` block if the header goes missing.
 - **Apache with PHP-FPM:** add `SetEnvIf Authorization "(.*)" HTTP_AUTHORIZATION=$1`, or `CGIPassAuth On`, to the virtual host.

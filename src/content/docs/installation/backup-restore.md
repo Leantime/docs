@@ -81,7 +81,7 @@ tar -czvf leantime_files_$(date +%Y%m%d).tar.gz \
 chmod 600 leantime_files_*.tar.gz
 ```
 
-The archive holds `config/.env` with your passwords, and the database dump holds all your data. `chmod 600` makes the archive readable only by you; do the same for the `.sql` file.
+The archive holds `config/.env` with your passwords. The database dump holds all your data. `chmod 600` makes the archive readable only by you. Do the same for the `.sql` file.
 
 ### Docker
 
@@ -110,7 +110,7 @@ chmod 600 ./env_backup
 
 ## Automated Backup Script
 
-This script backs up a package installation with MySQL or MariaDB. Save it as `backup_leantime.sh`, and change `LEANTIME_DIR` to your Leantime folder:
+This script backs up a package installation with MySQL or MariaDB. Save it as `backup_leantime.sh`. Change `LEANTIME_DIR` to your Leantime folder:
 
 ```bash
 #!/bin/bash
@@ -134,7 +134,7 @@ tar -czf "$BACKUP_DIR/$DATE/files.tar.gz" config/.env userfiles/ public/userfile
 find "$BACKUP_DIR" -mindepth 1 -maxdepth 1 -type d -mtime +30 -exec rm -rf {} +
 ```
 
-Keep the database password out of the script. Put it in a `.my.cnf` file in the home folder of the user who runs the script, and make that file readable only by them (`chmod 600 ~/.my.cnf`):
+Keep the database password out of the script. Put it in a `.my.cnf` file in the home folder of the user who runs the script. Make that file readable only by them (`chmod 600 ~/.my.cnf`):
 
 ```ini
 [mysqldump]
@@ -212,7 +212,7 @@ This restores the Docker backup above: the database dump, the three copied folde
    docker compose exec -T leantime_db sh -c 'exec mysql -u"$MYSQL_USER" -p"$MYSQL_PASSWORD" "$MYSQL_DATABASE"' < leantime_backup_YYYYMMDD.sql
    ```
 
-5. **Copy the files back** and give them to the web server user. `docker compose create` makes the Leantime container and its volumes without starting it, if they don't exist yet. Files you copy in are owned by your own user, and Leantime can't change or delete them until the `chown` line runs:
+5. **Copy the files back** and give them to the web server user. If the Leantime container and its volumes don't exist yet, `docker compose create` makes them without starting the container. Files you copy in are owned by your own user. Leantime can't change or delete them until the `chown` line runs:
 
    ```bash
    docker compose create leantime
@@ -228,7 +228,7 @@ This restores the Docker backup above: the database dump, the three copied folde
    docker compose run --rm --no-deps --entrypoint php leantime bin/leantime db:migrate
    ```
 
-7. **Start Leantime** with a fresh container, which also picks up the settings from step 1 and starts with an empty cache:
+7. **Start Leantime** with a fresh container. It also picks up the settings from step 1 and starts with an empty cache:
 
    ```bash
    docker compose up -d --force-recreate leantime
@@ -253,7 +253,7 @@ sudo systemctl start apache2
 
 ## Moving to a new server
 
-To move Leantime to another server, follow [Move Leantime to a new server](/installation/move-server/). It uses the backup above and has the steps for Docker and package installations, and what to check afterwards. Two rules matter most:
+To move Leantime to another server, follow [Move Leantime to a new server](/installation/move-server/). It uses the backup above. It has the steps for Docker and package installations, and what to check afterwards. Two rules matter most:
 
 - **Install the same Leantime version** on the new server (see [installation options](/installation/installation-types/)). Move first, upgrade afterwards.
 - **Don't run the web installer** (`/install`) on the new server. It sets up a new, empty database. Restore your backup instead.

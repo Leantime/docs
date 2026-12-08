@@ -10,7 +10,7 @@ Leantime is open source, and contributions of every kind help: reporting a bug, 
 
 ## How can I help without writing code?
 
-- **Report a bug.** Open an [issue on GitHub](https://github.com/Leantime/leantime/issues). Say what you did, what you expected and what happened instead, and include your Leantime version, how you installed it, and any lines from `storage/logs/`.
+- **Report a bug.** Open an [issue on GitHub](https://github.com/Leantime/leantime/issues). Say what you did, what you expected and what happened instead. Include your Leantime version, how you installed it, and any lines from `storage/logs/`.
 - **Translate Leantime.** Translations are managed on [Crowdin](https://crowdin.com/project/leantime), not through pull requests, so they stay in sync.
 - **Improve the docs.** These pages live in the [Leantime/docs](https://github.com/Leantime/docs) repository. Every change goes through a pull request, so you can fix a typo or add a missing step right on GitHub.
 - **Help others** in the [community chat](https://discord.gg/4zMzJtAq9z). It's also the quickest place to ask questions while you get started.
@@ -21,7 +21,7 @@ Found a security issue? Don't report it in public. Follow the [security policy](
 
 1. **Set up Leantime for development** (see [Development setup](/installation/development/)).
 2. **Fork the repository** and create a branch from `master`: `feature/your-feature`, `fix/what-you-fixed` or `docs/what-you-documented`.
-3. **Make your change,** with tests for anything new. Code style is checked with Laravel Pint; `make fix-code-style` fixes most issues.
+3. **Make your change,** with tests for anything new. Code style is checked with Laravel Pint. `make fix-code-style` fixes most issues.
 4. **Check it** before you open the pull request:
 
 ```bash

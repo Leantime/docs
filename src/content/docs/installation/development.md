@@ -18,7 +18,7 @@ How to run Leantime from source to work on its code. To run Leantime for your te
 
 ## Development using Docker
 
-You need `git`, `docker` (with `docker compose`), `make`, `composer`, `npm`, and PHP 8.2 or later on your computer with the [PHP extensions Leantime needs](/installation/system-requirements/#which-php-extensions-does-leantime-need). `make run-dev` runs `composer install` on your computer before it starts the containers, and Composer checks that PHP and those extensions are there.
+You need `git`, `docker` (with `docker compose`), `make`, `composer`, `npm`, and PHP 8.2 or later on your computer with the [PHP extensions Leantime needs](/installation/system-requirements/#which-php-extensions-does-leantime-need). `make run-dev` runs `composer install` on your computer before it starts the containers. Composer checks that PHP and those extensions are there.
 
 1. Clone the repository and open its folder:
 

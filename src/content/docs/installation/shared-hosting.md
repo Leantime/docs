@@ -30,7 +30,7 @@ Before you start, check with your host that the plan has:
 3. **Create a user** with a strong password. Use the password generator.
 4. **Add the user to the database** with **ALL PRIVILEGES**.
 
-Write down the database name, the user name and the password. cPanel puts your account name in front of both names, for example `myaccount_leantime`: use the full names in step 5.
+Write down the database name, the user name and the password. cPanel puts your account name in front of both names, for example `myaccount_leantime`. Use the full names in step 5.
 
 ## Step 3: Upload Leantime
 
@@ -46,12 +46,12 @@ Leantime's folder has a `public` folder inside it. Only `public` should be reach
 1. Open **Domains** (or **Subdomains** on older cPanel versions) and create a subdomain of your own website, for example `projects.example.com`.
 2. Set its **document root** to `leantime/public`.
 
-If your host won't let you choose the document root, ask their support to point your new subdomain at the `leantime/public` folder in your hosting account. A [subfolder install](/installation/subfolder/) is the other option, but it needs changes to the web server's settings that only your host can make. Don't move the whole `leantime` folder into `public_html` to get around this: your settings and uploaded files would be reachable from the web.
+If your host won't let you choose the document root, ask their support to point your new subdomain at the `leantime/public` folder in your hosting account. A [subfolder install](/installation/subfolder/) is the other option. It needs changes to the web server's settings that only your host can make. Don't move the whole `leantime` folder into `public_html` to get around this. Your settings and uploaded files would then be reachable from the web.
 
 ## Step 5: Add your settings
 
 1. In **File Manager**, open `leantime/config`. Switch on **Show Hidden Files** in File Manager's **Settings**, so you can see files that start with a dot.
-2. **Copy** `sample.env` to a new file called `.env`, and open `.env` with **Edit**.
+2. **Copy** `sample.env` to a new file called `.env`. Open `.env` with **Edit**.
 3. **Fill in these lines:**
 
 ```
@@ -90,7 +90,7 @@ If the cron job's `php` is older than 8.2, ask your host for the path to PHP 8.2
 
 ## Step 8: Set up email
 
-Leantime sends invitations and notifications by email, so set this up before you invite your team. Many shared hosts limit outgoing email; see [Email configuration](/installation/email-configuration/#shared-hosting-notes) for what works.
+Leantime sends invitations and notifications by email, so set this up before you invite your team. Many shared hosts limit outgoing email. See [Email configuration](/installation/email-configuration/#shared-hosting-notes) for what works.
 
 ## What if something goes wrong?
 

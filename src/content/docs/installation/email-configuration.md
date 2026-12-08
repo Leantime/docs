@@ -119,9 +119,9 @@ This is the most common source of configuration issues. Use the following combin
 | **25** | `LEAN_EMAIL_SMTP_SECURE=''` | None | Unencrypted (not recommended, often blocked) |
 | **2525** | `LEAN_EMAIL_SMTP_SECURE='tls'` | STARTTLS | Alternative when 587 is blocked |
 
-Both STARTTLS and SSL encrypt the connection. They only differ in when the encryption starts, so use the pair your provider names.
+Both STARTTLS and SSL encrypt the connection. They only differ in when the encryption starts. Use the pair your provider names.
 
-**Common mistake:** Using port 465 with `tls`, or port 587 with `ssl`. These are not interchangeable—each port expects a specific security protocol.
+**Common mistake:** Using port 465 with `tls`, or port 587 with `ssl`. These are not interchangeable. Each port expects a specific security protocol.
 
 ## All Email Environment Variables
 
@@ -214,7 +214,7 @@ tail -f /var/www/html/storage/logs/leantime-$(date +%Y-%m-%d).log
 
 **Check:**
 1. Recipient's spam/junk folder
-2. Your domain's SPF and DKIM records. These are settings at your domain's DNS provider that prove your mail server may send email for your domain; your email provider tells you what to add.
+2. Your domain's SPF and DKIM records. These are settings at your domain's DNS provider that prove your mail server may send email for your domain. Your email provider tells you what to add.
 3. Whether the SMTP provider requires domain verification
 
 #### "Connection timed out"
@@ -262,13 +262,13 @@ On a package install, Leantime reads `config/.env` itself, so the shell doesn't 
 
 Many shared hosting providers restrict or block SMTP connections. Options include:
 
-1. **Use the host's built-in SMTP** — Check your hosting control panel (cPanel, Plesk) for email routing settings
-2. **Use an external SMTP service** — SendGrid, Mailgun, and Postmark offer free tiers that work around hosting restrictions
-3. **Fall back to PHP mail()** — Set `LEAN_EMAIL_USE_SMTP=false` (less reliable but may work)
+1. **Use the host's built-in SMTP**: check your hosting control panel (cPanel, Plesk) for email routing settings
+2. **Use an external SMTP service**: SendGrid, Mailgun, and Postmark offer free tiers that work around hosting restrictions
+3. **Fall back to PHP mail()**: set `LEAN_EMAIL_USE_SMTP=false`. It's less reliable but may work.
 
 ## Why do notification emails arrive late?
 
-Leantime puts notification emails in a queue, and its scheduled jobs send them every minute. Each person's **Email frequency** also collects changes into one email (see [Notifications](/using-leantime/notifications/)). If emails come late or not at all:
+Leantime puts notification emails in a queue. Its scheduled jobs send them every minute. Each person's **Email frequency** also collects changes into one email (see [Notifications](/using-leantime/notifications/)). If emails come late or not at all:
 
 - **Check that the scheduled jobs run.** Set up the cron job in [How do I run the scheduled jobs?](/installation/scheduled-jobs-and-redis/#how-do-i-run-the-scheduled-jobs). Without it, emails only go out while someone has Leantime open. The official Docker image runs the jobs for you.
 - **Check the queue with the scheduler:** `php ./bin/leantime schedule:list` shows `queue:emails` and when it runs next.

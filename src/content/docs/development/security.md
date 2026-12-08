@@ -6,9 +6,9 @@ head:
     content: "Report a security issue in Leantime"
 ---
 
-Report a security issue privately through [GitHub's advisory form](https://github.com/Leantime/leantime/security/advisories/new), with steps that reproduce it on the latest release. A small team of maintainers reviews every report alongside their development work, so the first reply can take about a month. Critical issues are handled first; everything else is fixed in regular releases.
+Report a security issue privately through [GitHub's advisory form](https://github.com/Leantime/leantime/security/advisories/new), with steps that reproduce it on the latest release. A small team of maintainers reviews every report alongside their development work. The first reply can take about a month. Critical issues are handled first. Everything else is fixed in regular releases.
 
-This page covers Leantime itself: the open source edition, and Leantime Cloud, meaning your workspace at `<name>.leantime.io` and the account and billing site at `accounts.leantime.io`. The leantime.io website is out of scope.
+This page covers Leantime itself: the open source edition and Leantime Cloud. Leantime Cloud means your workspace at `<name>.leantime.io` and the account and billing site at `accounts.leantime.io`. The leantime.io website is out of scope.
 
 ## How do I report a security issue in Leantime?
 
@@ -34,7 +34,7 @@ If you follow these rules, we won't take legal action against you for your repor
 2. **Triaged.** A maintainer tries to reproduce it on the latest release, checks it's in scope and not a duplicate, and rates it with the scale below. This first review can take about a month.
 3. **Queued by severity.** Our rating decides the order. Critical issues are worked on first.
 4. **Fixed and released.** The fix ships in a regular Leantime release.
-5. **Published.** After the fix, we wait at least two more releases before publishing the advisory, so people who host Leantime themselves have time to update. A fix in 3.14.2, for example, is published once 3.14.4 is out.
+5. **Published.** After the fix, we wait at least two more releases before publishing the advisory. This gives people who host Leantime themselves time to update. A fix in 3.14.2, for example, is published once 3.14.4 is out.
 6. **Credited.** The published advisory names you as the reporter, unless you'd rather not be named.
 
 If a report isn't a security issue, or is a duplicate, we close it with a short reason.
@@ -48,7 +48,7 @@ If a report isn't a security issue, or is a duplicate, we close it with a short 
 | High, Medium and Low issues | Fixed in regular releases, in order of severity. There's no fixed date, and lower levels can take several months. |
 | Publication | At least two releases after the fix. |
 
-Please don't send reminders in the first 30 days. They don't move a report up the queue; an accurate severity rating does. If you believe your report is Critical and you've had no reply after 30 days, add a comment to your advisory.
+Please don't send reminders in the first 30 days. They don't move a report up the queue. An accurate severity rating does. If you believe your report is Critical and you've had no reply after 30 days, add a comment to your advisory.
 
 ## How do I rate how serious it is?
 
@@ -57,7 +57,7 @@ Answer these four questions in your report. The answers decide the level, not th
 1. **Who can do it?** Anyone on the internet without an account, any signed-in user, a member of the same project, or only an Administrator or Owner.
 2. **What can they reach?** The whole server or every workspace, other projects or other people's data, their own project, or only their own account.
 3. **What can they do?** Run code on the server or take over accounts, read data they shouldn't see, change or delete it, show misleading content, or nothing beyond what their role already allows.
-4. **Does the victim have to do something?** For example, click a link you send them, open an export in a spreadsheet, or paste something in. This makes an attack harder, so it can lower the level, but it doesn't cap it: a link that takes over an Administrator's account is still serious.
+4. **Does the victim have to do something?** For example, click a link you send them, open an export in a spreadsheet, or paste something in. This makes an attack harder, so it can lower the level. It doesn't cap it, though: a link that takes over an Administrator's account is still serious.
 
 Then pick the level whose description fits what would really happen to a Leantime customer:
 
@@ -69,7 +69,7 @@ Then pick the level whose description fits what would really happen to a Leantim
 | **Low** | An annoyance that needs unlikely conditions. | An attack that only works under rare conditions and exposes very little, like a single field that isn't private. |
 | **Not a security issue** | Leantime is working as designed. | See the list below. |
 
-We rate every report with this scale ourselves, and our rating is the one that decides the queue. A higher rating on the report doesn't get it looked at sooner; a clear and accurate one does.
+We rate every report with this scale ourselves. Our rating is the one that decides the queue. A higher rating on the report doesn't get it looked at sooner. A clear and accurate one does.
 
 ## What isn't treated as a security issue?
 

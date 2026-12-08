@@ -14,7 +14,7 @@ glance:
 
 import { Steps, Tabs, TabItem } from '@astrojs/starlight/components';
 
-The official [`leantime/leantime`](https://hub.docker.com/r/leantime/leantime) image has everything Leantime needs: PHP, the web server and all the PHP extensions. It also runs Leantime's [scheduled jobs](/installation/scheduled-jobs-and-redis/), like sending notification emails, so you don't add a cron job. You add a MySQL database, and Docker Compose can start that for you too.
+The official [`leantime/leantime`](https://hub.docker.com/r/leantime/leantime) image has everything Leantime needs: PHP, the web server and all the PHP extensions. It also runs Leantime's [scheduled jobs](/installation/scheduled-jobs-and-redis/), like sending notification emails. You don't add a cron job. You add a MySQL database. Docker Compose can start that for you too.
 
 ## Which way should I install?
 
@@ -60,7 +60,7 @@ Pick one below. The update steps further down follow the same choice.
    docker compose up -d
    ```
 
-   The first start downloads the images and prepares the database, which can take a few minutes. Run `docker compose ps` to check: when both containers say `healthy` or `running`, you are ready.
+   The first start downloads the images and prepares the database. This can take a few minutes. Run `docker compose ps` to check. When both containers say `healthy` or `running`, you are ready.
 
 5. **Open the installer.** In your browser, go to `http://localhost:8080`, or `http://<your-server-address>:8080` on a server. Leantime opens its installer. Enter your email address, name and company name and click **Install**. Then set your password and click through the short welcome steps.
 
@@ -112,7 +112,7 @@ Pick one below. The update steps further down follow the same choice.
      --name leantime leantime/leantime:latest
    ```
 
-   Leantime listens on port **8080** inside the container. `-p 8080:8080` makes it reachable on port 8080 of your machine; use `-p 80:8080` to serve it on port 80 instead.
+   Leantime listens on port **8080** inside the container. `-p 8080:8080` makes it reachable on port 8080 of your machine. Use `-p 80:8080` to serve it on port 80 instead.
 
 4. **Open the installer.** In your browser, go to `http://localhost:8080`, or `http://<your-server-address>:8080` on a server. Enter your email address, name and company name and click **Install**. Then set your password and click through the short welcome steps.
 
@@ -145,7 +145,7 @@ The `-v` flag deletes the volumes, and with them all your data. `docker compose 
 
 ## How do I use my own domain with HTTPS?
 
-Put a reverse proxy (Nginx, Caddy, Traefik or your NAS's built-in one) in front of port 8080 to handle the certificate, then set these in `.env` (or with `-e` on `docker run`):
+Put a reverse proxy (Nginx, Caddy, Traefik or your NAS's built-in one) in front of port 8080 to handle the certificate. Then set these in `.env` (or with `-e` on `docker run`):
 
 ```ini title=".env"
 LEAN_APP_URL = 'https://projects.example.com'
@@ -154,7 +154,7 @@ LEAN_SESSION_SECURE = true
 
 `LEAN_SESSION_SECURE = true` sends the login cookie over HTTPS only. Leave it `false` while you use plain `http://`, or you won't be able to log in.
 
-A restart keeps the old settings, so recreate the container to apply them: with Compose, run `docker compose up -d` (it recreates the container when `.env` changes); with `docker run`, remove the container and start it again as in the update steps below.
+A restart keeps the old settings, so recreate the container to apply them. With Compose, run `docker compose up -d`. It recreates the container when `.env` changes. With `docker run`, remove the container and start it again as in the update steps below.
 
 ## How do I update Leantime in Docker?
 
@@ -194,7 +194,7 @@ With Compose, use `docker compose exec leantime php bin/leantime db:migrate`. Fo
 
 ## How do I install plugins in Docker?
 
-Install them from **My Apps** in Leantime as usual. They are saved in the `plugins` volume, so keep that volume mounted; without it, plugins disappear when the container is recreated. See [Install and configure plugins](/installation/plugin-installation/).
+Install them from **My Apps** in Leantime as usual. They are saved in the `plugins` volume, so keep that volume mounted. Without it, plugins disappear when the container is recreated. See [Install and configure plugins](/installation/plugin-installation/).
 
 ## What if something goes wrong?
 

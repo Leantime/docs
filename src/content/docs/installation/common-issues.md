@@ -29,10 +29,10 @@ Stuck? Paste the error line into your AI assistant together with this page's Mar
 - **Nginx:** add `try_files $uri $uri/ /index.php?$args;` to `location /`. See [Install from the release package](/installation/package-installation/).
 - **IIS:** install the IIS URL Rewrite module. Leantime ships the rules in `public/web.config`. Set `index.php` as the default document and give the IIS user write access to `storage/`, `bootstrap/cache/`, `userfiles/`, `public/userfiles/` and `app/Plugins/`.
 
-**It keeps redirecting to /install:** set `LEAN_APP_URL` with the protocol and, if you use one, the port. Then empty `storage/framework/cache/` and `storage/framework/sessions/`. If this is a **new install with no data yet**, also start again with an empty database.
+**It keeps redirecting to /install:** set `LEAN_APP_URL` with the protocol. Include the port if you use one. Then empty `storage/framework/cache/` and `storage/framework/sessions/`. If this is a **new install with no data yet**, also start again with an empty database.
 
 :::danger
-Never empty the database of a Leantime that's already in use. An existing install that suddenly redirects to `/install` usually has wrong database settings in `.env`; fix those instead, and back up before you change anything.
+Never empty the database of a Leantime that's already in use. An existing install that suddenly redirects to `/install` usually has wrong database settings in `.env`. Fix those instead. Back up before you change anything.
 :::
 
 **Note:** A log line like `Table 'leantime.zp_user' doesn't exist` before you've run the installer is expected. It means Leantime hasn't been installed yet.
@@ -51,7 +51,7 @@ The server runs PHP 7. Leantime needs PHP 8.2 or later. See [System requirements
 
 ### Folder 'vendor' cannot be found
 
-You downloaded the source code instead of the release package. Use the release package, `Leantime-vX.Y.Z.zip` (for example `Leantime-v3.14.0.zip`), from [GitHub releases](https://github.com/Leantime/leantime/releases), not the "Source code" download, or build the source as described in [Local development setup](/installation/development/).
+You downloaded the source code instead of the release package. Use the release package `Leantime-vX.Y.Z.zip` (for example `Leantime-v3.14.0.zip`) from [GitHub releases](https://github.com/Leantime/leantime/releases), not the "Source code" download. Or build the source as described in [Local development setup](/installation/development/).
 
 ### Leantime looks unstyled after installing
 
@@ -74,7 +74,7 @@ You enter the right email and password, and the login page comes back without an
 After a change, clear your browser's cookies for the site and try again.
 
 :::note
-Upgrading from Leantime 3.1 or earlier and logged out on every click? Those versions tied a login to the visitor's IP address, which broke behind some proxies and with IPv6. Current versions don't, so updating fixes it.
+Upgrading from Leantime 3.1 or earlier and logged out on every click? Those versions tied a login to the visitor's IP address. This broke logins behind some proxies and with IPv6. Current versions don't, so updating fixes it.
 :::
 
 ### I forgot the admin password and email doesn't work
@@ -85,17 +85,17 @@ You can create a new Owner account from the command line, or set a new password 
 
 ### The login works but stops after an update
 
-If a plugin isn't compatible with the new version, Leantime shows it as **Not compatible** in **My Apps** and turns it off, so it can't block logins. On versions before 3.12, disable plugins before a major upgrade. If you're already locked out, move the plugin folders out of `app/Plugins/`, log in, then reinstall the plugins from **My Apps**.
+If a plugin isn't compatible with the new version, Leantime shows it as **Not compatible** in **My Apps**. It also turns the plugin off, so it can't block logins. On versions before 3.12, disable plugins before a major upgrade. If you're already locked out, move the plugin folders out of `app/Plugins/`, log in, then reinstall the plugins from **My Apps**.
 
 ### mkdir(): No such file or directory after an update
 
-An old version removed cache folders, and running the update as root left the new ones owned by root. Create the missing folder, make `storage/` writable by the PHP user, and update to the latest version.
+An old version removed cache folders. Running the update as root then left the new ones owned by root. Create the missing folder, make `storage/` writable by the PHP user, and update to the latest version.
 
 ## Email, uploads and saving
 
 ### Emails aren't sent
 
-1. **Use lowercase values.** `LEAN_EMAIL_SMTP_SECURE` must be `tls` (with port 587) or `ssl` (with port 465). Uppercase `SSL` makes Leantime connect without encryption and wait until it times out, which can show as `Gateway Timeout` or `SMTP connect() failed`. If one port doesn't work, try the other.
+1. **Use lowercase values.** `LEAN_EMAIL_SMTP_SECURE` must be `tls` (with port 587) or `ssl` (with port 465). Uppercase `SSL` makes Leantime connect without encryption and wait until it times out. This can show as `Gateway Timeout` or `SMTP connect() failed`. If one port doesn't work, try the other.
 2. **Set `LEAN_APP_URL`.** Without it, Leantime doesn't send password reset and invitation emails, and the log says `the application URL is unknown`.
 3. **Set the sender.** `LEAN_EMAIL_RETURN` is the From address and must be one your mail provider lets you send from. `LEAN_EMAIL_FROM_NAME` sets the name people see.
 4. **Send a test email** from the Leantime folder:
@@ -111,7 +111,7 @@ See [Email and SMTP configuration](/installation/email-configuration/) for provi
 ### I can't upload files
 
 - The PHP user must be able to write to `userfiles/` and `public/userfiles/`.
-- Large files: raise `upload_max_filesize` and `post_max_size` in PHP and, on Nginx, `client_max_body_size`. If a reverse proxy sits in front, raise its limit too.
+- Large files: raise `upload_max_filesize` and `post_max_size` in PHP. On Nginx, also raise `client_max_body_size`. If a reverse proxy sits in front, raise its limit too.
 
 ### Saving or editing returns 404 (PUT, PATCH or DELETE)
 

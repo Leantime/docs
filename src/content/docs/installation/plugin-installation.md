@@ -41,7 +41,7 @@ docker run -d \
   leantime/leantime:latest
 ```
 
-The `www-data` user must have write access to the Plugins folder. The Leantime container runs as `www-data`, not as root, so it can't change who owns the files itself. If the folder belongs to another user, for example a volume made by an older image, fix it once as root:
+The `www-data` user must have write access to the Plugins folder. The Leantime container runs as `www-data`, not as root. It can't change who owns the files itself. If the folder belongs to another user (for example a volume made by an older image), fix it once as root:
 
 ```bash
 docker exec -u root <container_name> chown -R www-data:root /var/www/html/app/Plugins
@@ -120,7 +120,7 @@ Download or create your plugin package. Plugin packages are typically ZIP files 
 
 1. Connect to your server
 2. Navigate to `app/Plugins/`
-3. Upload the plugin folder (not the ZIP file—extract first)
+3. Upload the plugin folder, not the ZIP file. Extract it first.
 
 **Via Command Line:**
 
@@ -141,7 +141,7 @@ docker cp /path/to/PluginName <container_name>:/var/www/html/app/Plugins/
 docker exec -u root <container_name> chown -R www-data:root /var/www/html/app/Plugins/PluginName
 ```
 
-`docker cp` creates the files as root, and Leantime runs as `www-data`. Without the second command, Leantime can't update or remove the plugin.
+`docker cp` creates the files as root. Leantime runs as `www-data`. Without the second command, Leantime can't update or remove the plugin.
 
 **cPanel File Manager:**
 
@@ -202,7 +202,7 @@ Leantime needs `name`, `description`, `version`, `homepage` and `authors` to lis
 
 ## Plugin Bundles
 
-[Bundles](https://marketplace.leantime.io/product-category/plugins/bundles/) get you several plugins for one team size in one purchase. You still receive a separate license key for each plugin, and you [install each plugin](#step-3-enter-the-key-and-install) with its own key.
+[Bundles](https://marketplace.leantime.io/product-category/plugins/bundles/) get you several plugins for one team size in one purchase. You still receive a separate license key for each plugin. You [install each plugin](#step-3-enter-the-key-and-install) with its own key.
 
 ---
 
@@ -210,10 +210,10 @@ Leantime needs `name`, `description`, `version`, `homepage` and `authors` to lis
 
 ### Marketplace Plugins
 
-1. Go to **Company → Leantime Apps → My Apps**. Leantime checks for updates once a day; click **Check for updates** to check now.
+1. Go to **Company → Leantime Apps → My Apps**. Leantime checks for updates once a day. Click **Check for updates** to check now.
 2. A plugin with an update shows the new version, for example "v1.4.0 available". Click **Update**.
 
-Leantime uses the license key the plugin was installed with, and puts the previous version back if the new one doesn't load. To install minor and patch updates without clicking, turn on **Update plugins automatically**. See [How do plugin updates work?](/installation/plugin-licenses/#how-do-plugin-updates-work)
+Leantime uses the license key the plugin was installed with. It puts the previous version back if the new one doesn't load. To install minor and patch updates without clicking, turn on **Update plugins automatically**. See [How do plugin updates work?](/installation/plugin-licenses/#how-do-plugin-updates-work)
 
 ### Manual Updates
 
@@ -243,7 +243,7 @@ Disabling keeps the plugin's data. Click **Enable** to get it back.
 3. (Optional) Delete the plugin's folder from `app/Plugins/`.
 
 :::note
-**Remove** runs the plugin's uninstall step, and some plugins delete their data there. Custom Fields, for example, deletes all your fields and their values. If you might want the data back, disable the plugin instead of removing it.
+**Remove** runs the plugin's uninstall step. Some plugins delete their data there. Custom Fields, for example, deletes all your fields and their values. If you might want the data back, disable the plugin instead of removing it.
 :::
 
 ---
@@ -295,10 +295,10 @@ sudo -u www-data php ./bin/leantime cache:clearAll
 
 ### Plugin Doesn't Load on Network Storage (Azure Files, SMB)
 
-Marketplace plugins are a single `.phar` file, and PHP runs the plugin from inside it. On some network file shares, such as Azure Files mounted over SMB, PHP can't read `.phar` files reliably. The plugin then shows as installed and enabled but doesn't appear anywhere in Leantime.
+Marketplace plugins are a single `.phar` file. PHP runs the plugin from inside it. On some network file shares, such as Azure Files mounted over SMB, PHP can't read `.phar` files reliably. The plugin then shows as installed and enabled but doesn't appear anywhere in Leantime.
 
 1. **Clear PHP's cache.** Restart PHP-FPM or your web server. On Azure App Service, restart the app. This clears OPcache, which can hold on to a copy of the plugin that didn't load.
-2. **Keep the plugin on the server's own disk.** Unzip the plugin download into `app/Plugins/<PluginName>/` on local storage rather than the network share, so the folder holds `<PluginName>.phar` and `<PluginName>.phar.pubkey`. See [Manual Plugin Installation](/installation/plugin-installation/#manual-plugin-installation).
+2. **Keep the plugin on the server's own disk.** Unzip the plugin download into `app/Plugins/<PluginName>/` on local storage rather than the network share. The folder then holds `<PluginName>.phar` and `<PluginName>.phar.pubkey`. See [Manual Plugin Installation](/installation/plugin-installation/#manual-plugin-installation).
 3. **Clear Leantime's cache** as the web server user:
 
 ```bash
@@ -357,7 +357,7 @@ This indicates the Plugins folder is not properly mounted as a volume. Without a
 ### License Key Not Recognized
 
 - Enter the key exactly as received, with no spaces before or after it.
-- Use the key for this plugin. A bundle gives you a separate key for each plugin, and each one only installs its own plugin.
+- Use the key for this plugin. A bundle gives you a separate key for each plugin. Each key only installs its own plugin.
 - Count your active users. If you have more than your license allows, the marketplace refuses the install. See [What counts as a user?](/installation/plugin-licenses/#what-counts-as-a-user-for-a-plugin-license)
 - Check the plugin's **Compatibility** tab supports your Leantime version.
 - Make sure your server can reach `https://marketplace.leantime.io` (check firewall and proxy settings).
@@ -388,7 +388,7 @@ If plugins fail after you upgraded Leantime, the database update probably didn't
 1. Open Leantime in your browser. If it shows **Update Database**, click **Update Now!**
 2. Or run the update from the server, as the web server user so new files don't belong to root: `sudo -u www-data php ./bin/leantime db:migrate` (in Docker: `docker compose exec leantime php bin/leantime db:migrate`)
 
-Don't add columns to the database by hand. The update adds them, and changes made by hand can make it fail.
+Don't add columns to the database by hand. The update adds them. Changes made by hand can make it fail.
 
 ### Sign-in provider or SAML problems
 

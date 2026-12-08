@@ -5,7 +5,7 @@ description: "Events and filters Leantime dispatches, with their names, argument
 
 Leantime lets plugins react to what happens in the app and change data on its way through, without editing core code. There are two kinds of hooks:
 
-- **Events** tell you that something happened, for example a to-do was created. Your listener runs; its return value is ignored.
+- **Events** tell you that something happened, for example a to-do was created. Your listener runs. Its return value is ignored.
 - **Filters** pass a value through your listener before Leantime uses it, for example the list of menu items. Your listener must return the value, changed or not.
 
 This page covers Leantime 3.17. Register listeners in your plugin's `register.php` (see [Plugin development](/development/plugin-development/)).
@@ -14,7 +14,7 @@ This page covers Leantime 3.17. Register listeners in your plugin's `register.ph
 
 Use the **class-based events and filters** first. Each one is a PHP class in `app/Domain/{Domain}/Events/`, with typed properties and a docblock that says when it fires. Their names don't change when core code moves.
 
-Use **string hooks** for everything else. Their names are built from the class and method that fires them (see [How are string hook names built?](#how-are-string-hook-names-built)), so they change when core code is moved or renamed. Core is moving them to classes over time.
+Use **string hooks** for everything else. Their names are built from the class and method that fires them (see [How are string hook names built?](#how-are-string-hook-names-built)). They change when core code is moved or renamed. Core is moving them to classes over time.
 
 ## How do I listen to a class-based event?
 

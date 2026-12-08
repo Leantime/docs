@@ -26,9 +26,9 @@ On Leantime Cloud there's nothing to set up: the app and its notifications work 
 
 When the app says **Mobile sign-in isn't set up on** your server, it reached your server, but the server isn't ready for phones yet. If you're the administrator:
 
-1. **Check your Leantime version.** Click the **?** (help) icon at the top right of Leantime; the version is at the bottom, under **System**. The app needs 3.9.5 or later. If yours is older, [update Leantime](/installation/upgrade-guide/) first.
+1. **Check your Leantime version.** Click the **?** (help) icon at the top right of Leantime. The version is at the bottom, under **System**. The app needs 3.9.5 or later. If yours is older, [update Leantime](/installation/upgrade-guide/) first.
 2. **Install and enable the Advanced Authentication plugin** with its license key. The steps are in [How do I install Advanced Authentication on my own server?](/plugins/advanced-authentication/#how-do-i-install-it-on-my-own-server) For the app, you don't need to set up any sign-in providers: people can sign in with their Leantime email and password. If the plugin is already installed, check that it's enabled and its license is current.
-3. **Check that it worked.** In the app, choose **Your own server** (or tap **Use a different server** if the message is still showing), enter the same address and tap **Continue**. When the sign-in screen appears, mobile sign-in is set up.
+3. **Check that it worked.** In the app, choose **Your own server**, or tap **Use a different server** if the message is still showing. Enter the same address and tap **Continue**. When the sign-in screen appears, mobile sign-in is set up.
 
 Still not working? Find the app's message in [What does the app's error message mean?](/using-leantime/mobile-app/#what-does-the-apps-error-message-mean) The rest of this page has the details, such as company logins and phone notifications.
 
@@ -39,11 +39,11 @@ Still not working? Find the app's message in [What does the app's error message 
 | **Leantime 3.9.5 or later** | Signing in | Older versions can't answer the app. |
 | **Leantime 3.10.2 or later** | Signing in with a company login (SSO) | |
 | **Leantime 3.16.0 or later** | Phone notifications | Earlier versions push every change in a project to everyone on it. |
-| **The [Advanced Authentication](/plugins/advanced-authentication/) plugin, enabled, with a valid license** | Everything in the app | It signs the app in with its own token, so the app never stores anyone's password, and access can be revoked without changing it. The relay for phone notifications checks the same license. See [installing a plugin](/installation/plugin-installation/). |
+| **The [Advanced Authentication](/plugins/advanced-authentication/) plugin, enabled, with a valid license** | Everything in the app | It signs the app in with its own token, so the app never stores anyone's password. Access can be revoked without changing the password. The relay for phone notifications checks the same license. See [installing a plugin](/installation/plugin-installation/). |
 | **HTTPS with a certificate from a public authority,** such as Let's Encrypt, at an address phones can reach | Signing in | Phones don't accept self-signed certificates. A certificate from your own authority works only once it's installed and trusted on each phone. |
 | **Outgoing HTTPS to `accounts.leantime.io`** | Phone notifications | Your server sends notifications through Leantime's relay (see below). |
 
-To check your version, click the **?** (help) icon at the top right of Leantime; the version is at the bottom, under **System**.
+To check your version, click the **?** (help) icon at the top right of Leantime. The version is at the bottom, under **System**.
 
 ## How does my team sign in?
 
@@ -54,11 +54,11 @@ They can sign in with their Leantime email and password, or with a company login
 - **Sign in with SSO** shows when your server uses Leantime's built-in OpenID Connect login (see [Authentication](/installation/authentication-configuration/)), for example with Keycloak, Okta, Microsoft Entra ID or Authentik.
 - **A button per provider** shows for each provider you've set up in Advanced Authentication 1.4.0 or later, such as Google, Microsoft or GitHub.
 
-There's nothing extra to register with your login provider: the app uses the same callback address as the browser. Leantime's two-factor codes work in the app too, after the company login; this needs Leantime 3.13.0 and app version 1.1.0 or later. SAML 2.0 logins don't work in the app yet.
+There's nothing extra to register with your login provider: the app uses the same callback address as the browser. Leantime's two-factor codes work in the app too, after the company login. This needs Leantime 3.13.0 and app version 1.1.0 or later. SAML 2.0 logins don't work in the app yet.
 
 **Leantime in a folder?** If Leantime runs in a folder, like `https://example.com/leantime`, **Sign in with SSO** needs Leantime 3.15.1 or later, and `LEAN_APP_URL` must include the folder (see [Subfolder installation](/installation/subfolder/)). On older versions the button opens the address without the folder and fails. Advanced Authentication's provider buttons include the folder, so use those instead.
 
-**Something in front of Leantime?** A [reverse proxy](/installation/reverse-proxy/), a sign-in wall like Cloudflare Access, or a firewall must let the app through to Leantime: everything under `/advancedAuth/`, `/api/`, `/oidc/` and `/status`, with the `Authorization` header passed on to PHP. When the app can't sign in, it says why; each message and its fix is in [What does the app's error message mean?](/using-leantime/mobile-app/#what-does-the-apps-error-message-mean)
+**Something in front of Leantime?** A [reverse proxy](/installation/reverse-proxy/), a sign-in wall like Cloudflare Access, or a firewall must let the app through to Leantime: everything under `/advancedAuth/`, `/api/`, `/oidc/` and `/status`, with the `Authorization` header passed on to PHP. When the app can't sign in, it says why. Each message and its fix is in [What does the app's error message mean?](/using-leantime/mobile-app/#what-does-the-apps-error-message-mean)
 
 ## How do I turn on phone notifications?
 
@@ -72,13 +72,13 @@ The app can tell people on their phones when someone assigns them a to-do, menti
 4. **Under What phone notifications show,** choose **Everything**, **Names only** or **Nothing** (see the next section).
 5. **Click Save.**
 
-If the section is grayed out, Advanced Authentication isn't enabled. Enable it first; the section links to the plugin in the marketplace. (Before Leantime 3.16.0, the section isn't grayed out, and without Advanced Authentication you can turn the switch on but nothing is sent.)
+If the section is grayed out, Advanced Authentication isn't enabled. Enable it first. The section links to the plugin in the marketplace. (Before Leantime 3.16.0, the section isn't grayed out, and without Advanced Authentication you can turn the switch on but nothing is sent.)
 
-Then each person turns notifications on for their phone, in the app: **You → Settings → Notification settings → Phone notifications**. It needs the latest version of the app. What they get follows their [notification settings](/using-leantime/notifications/): projects they've muted and kinds of changes they've switched off stay quiet on the phone too, except @mentions and changes to to-dos they're a collaborator on.
+Then each person turns notifications on for their phone, in the app: **You → Settings → Notification settings → Phone notifications**. It needs the latest version of the app. What they get follows their [notification settings](/using-leantime/notifications/). Projects they've muted and kinds of changes they've switched off stay quiet on the phone too. The exceptions are @mentions and changes to to-dos they're a collaborator on.
 
 ## What leaves my server?
 
-Your server can't send to phones directly, because a phone's notification address belongs to the Leantime app. So your server sends each notification to Leantime's relay at `accounts.leantime.io`, which passes it to Google's Firebase Cloud Messaging. Firebase delivers it to Android phones, and hands it to Apple to deliver to iPhones. The relay stores nothing: no users, no devices, no content.
+Your server can't send to phones directly, because a phone's notification address belongs to the Leantime app. So your server sends each notification to Leantime's relay at `accounts.leantime.io`. The relay passes it to Google's Firebase Cloud Messaging. Firebase delivers it to Android phones, and hands it to Apple to deliver to iPhones. The relay stores nothing: no users, no devices, no content.
 
 You choose how much each notification carries:
 
@@ -88,11 +88,11 @@ You choose how much each notification carries:
 | **Names only** | Who did what and the to-do's name, but no comment text | **Pantry open** · Ben commented · Open the Eastside pantry |
 | **Nothing** | Only "New activity in Leantime. Open the app to see it." | **Leantime** · New activity in Leantime. Open the app to see it. |
 
-With **Nothing**, to-do names, comments and people's names stay on your server. Tapping the notification still opens the right place in the app, which loads the details from your server.
+With **Nothing**, to-do names, comments and people's names stay on your server. Tapping the notification still opens the right place in the app. The app loads the details from your server.
 
 > **On Leantime 3.15,** this setting is called **What the relay receives**, with two choices: **Full message** (like Everything) and **Content-free** (like Nothing). **Names only** needs 3.16.0 or later.
 
-If your team works with health, legal or other sensitive information, choose **Nothing**. Everything else passes through Leantime and Google, and through Apple for iPhones, and can show on the phone's lock screen. **Names only** isn't enough there: the to-do's name is often the sensitive part.
+If your team works with health, legal or other sensitive information, choose **Nothing**. Everything else passes through Leantime and Google, and through Apple for iPhones. It can also show on the phone's lock screen. **Names only** isn't enough there: the to-do's name is often the sensitive part.
 
 ## How do I turn phone notifications off?
 

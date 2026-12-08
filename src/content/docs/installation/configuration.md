@@ -156,7 +156,7 @@ Set `LEAN_APP_URL` too, so links in emails work. What each job does, what happen
 
 Set the domain's **Document root** to Leantime's `public` folder.
 
-Leantime sends every address that isn't a real file to `public/index.php`. When Apache serves Leantime (nginx in front of it as a proxy), Apache reads this rule from Leantime's `public/.htaccess`, so there's nothing to add. When nginx serves Leantime on its own, add this to **Additional nginx directives** under **Apache & nginx Settings**:
+Leantime sends every address that isn't a real file to `public/index.php`. When Apache serves Leantime (nginx in front of it as a proxy), Apache reads this rule from Leantime's `public/.htaccess`. There's nothing to add. When nginx serves Leantime on its own, add this to **Additional nginx directives** under **Apache & nginx Settings**:
 
 ```nginx
 # Send http:// requests to https://
@@ -185,14 +185,14 @@ Unless you turn it off, Leantime sends a short usage summary to `telemetry.leant
 - **Plugins:** the names of the marketplace plugins that are switched on, and how many other plugins you have.
 
 **How do I turn it off?**
-- In Leantime: an Administrator or Owner switches off **Help make Leantime better!** in **Company Settings** and clicks **Save**. Leantime sends one last message with the installation's ID, the Leantime version and the fact that you opted out, then nothing more.
-- For the whole server: add this to `config/.env`. Leantime then sends nothing at all, not even the opt-out message, and hides the switch in Company Settings.
+- In Leantime: an Administrator or Owner switches off **Help make Leantime better!** in **Company Settings** and clicks **Save**. Leantime sends one last message with the installation's ID, the Leantime version and the fact that you opted out. Then it sends nothing more.
+- For the whole server: add this to `config/.env`. Leantime then sends nothing at all, not even the opt-out message. It also hides the switch in Company Settings.
 
 ```env
 LEAN_ALLOW_TELEMETRY=false
 ```
 
-Turning it off stops the summaries. Your installation keeps its ID; the same ID goes to the marketplace if you use marketplace plugins (see [What does Leantime send to the internet?](/installation/security-checklist/#what-does-leantime-send-to-the-internet)). More about the switch: [Telemetry in Company Settings](/using-leantime/company-settings/#telemetry).
+Turning it off stops the summaries. Your installation keeps its ID. The same ID goes to the marketplace if you use marketplace plugins (see [What does Leantime send to the internet?](/installation/security-checklist/#what-does-leantime-send-to-the-internet)). More about the switch: [Telemetry in Company Settings](/using-leantime/company-settings/#telemetry).
 
 ---
 
@@ -206,7 +206,7 @@ LEAN_SESSION_EXPIRATION=480                   # Minutes without activity before 
 LEAN_SESSION_SECURE=true                      # Require HTTPS for session cookies
 ```
 
-**Important:** Set `LEAN_SESSION_SECURE=true` when running over HTTPS, `false` only for local development over HTTP. For what to check before people use your server, see [Secure your Leantime server](/installation/security-checklist/).
+**Important:** Set `LEAN_SESSION_SECURE=true` when running over HTTPS. Set it to `false` only for local development over HTTP. For what to check before people use your server, see [Secure your Leantime server](/installation/security-checklist/).
 
 ---
 
@@ -220,7 +220,7 @@ LEAN_DEBUG=1
 
 Logs are written to `storage/logs/leantime-YYYY-MM-DD.log`. Leantime keeps the last 5 days of logs.
 
-**Warning:** Do not enable debug mode in production as it may expose sensitive information.
+**Warning:** Do not enable debug mode in production. It may expose sensitive information.
 
 ---
 
