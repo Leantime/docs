@@ -63,3 +63,4 @@ Comments aren't part of the History. They stay in the **Discussion**.
 - [Notifications](/using-leantime/notifications/)
 - [To-Dos](/using-leantime/task-management/)
 - [User Management](/using-leantime/user-management/)
+- [Draft the reply when a to-do is done](/ai/draft-reply/): your AI assistant turns a finished to-do and its comments into a reply

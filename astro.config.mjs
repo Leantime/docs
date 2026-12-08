@@ -109,6 +109,7 @@ const AI_RECIPES = [
 	'ai/coding-agent|To-dos for a coding agent',
 	'ai/agent-todo-lists|A to-do list for each agent',
 	'ai/emails-to-tasks|Emails to tasks',
+	'ai/draft-reply|A reply when a to-do is done',
 	'ai/project-for-someone-else|A project for a teammate',
 	'ai/goals-check-in|Goals and a weekly check-in',
 	'ai/invoice-from-timesheets|An invoice from timesheets',
