@@ -437,8 +437,6 @@ These work on **your own** morning summary and reminders. They need Leantime Clo
 
 For questions about Leantime itself, point your assistant to these docs. [`docs.leantime.io/llms.txt`](https://docs.leantime.io/llms.txt) lists them in a form it can read.
 
-Your assistant may also list `searchLeantimeDocumentation`. It doesn't find these docs, so don't use it. The next release of the MCP Server plugin removes it.
-
 Whether a tool works also depends on your role and the project. For example, a Read Only user can use the "Reads" tools but not change tasks. Goals tools don't work in a project that has Goals switched off.
 
 ## Getting good results
