@@ -1,6 +1,6 @@
 ---
 title: "Billing on Leantime Cloud"
-description: "Manage your Leantime Cloud plan: the free trial, plans and users, AI credits, invoices, failed payments, plan limits, cancelling and refunds."
+description: "Manage your Leantime Cloud plan: the free trial, plans and users, AI credits, invoices, failed payments, plan limits and cancelling."
 head:
   - tag: title
     content: "Leantime Cloud billing: plans, invoices, failed payments"
@@ -87,14 +87,14 @@ Click **Cancel Subscription** under **Your Current Plan**. You keep your plan un
 
 To delete the workspace and all its data instead, use **Delete Account** under **Danger Zone** at the bottom of the Billing page. It can't be undone.
 
-## Can I get a refund?
+### What if I cancel partway through a month or year?
 
-No. We don't offer refunds. When you cancel, you keep your plan until the end of the period you've paid for:
+Your plan keeps running to the end of the period you've paid for, and you can use everything until then:
 
-- **On a monthly plan,** until the end of the month you've paid for.
+- **On a monthly plan,** until the end of the month.
 - **On a yearly plan,** until your renewal date.
 
-See [How do I cancel?](#how-do-i-cancel)
+You aren't charged again. The time left in the period isn't refunded.
 
 ## Is there a discount for nonprofits?
 

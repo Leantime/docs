@@ -1,6 +1,6 @@
 ---
 title: "Buy a plugin from the Leantime Marketplace"
-description: "Buy a Leantime plugin or bundle: user tiers, bundle keys, the yearly updates plan, refunds, trying plugins on Cloud first, upgrades and lost keys."
+description: "Buy a Leantime plugin or bundle: user tiers, bundle keys, the yearly updates plan, cancelling, trying plugins on Cloud first, upgrades and lost keys."
 head:
   - tag: title
     content: "Buy Leantime plugins: licenses, bundles and renewals"
@@ -52,11 +52,9 @@ What renews every year is the **updates and support plan**:
 
 The plan renews automatically. You can cancel the renewal in your marketplace account at any time, even right after you buy. Cancelling doesn't take away your license.
 
-## Can I get a refund?
+### What happens if I cancel the renewal?
 
-No. We don't offer refunds for plugins, bundles or the updates and support plan.
-
-If you don't want the plan to renew, cancel the renewal in your marketplace account before the renewal date. Your updates and support continue until the plan ends. Your license keeps working after that.
+Your updates and support keep running until the end of the year you've paid for. After that, the plugin keeps working on the Leantime versions it supports. Cancel any time before the renewal date, and you won't be charged again. Payments already made aren't refunded.
 
 ## Can I try a plugin before I buy it?
 
@@ -77,6 +75,10 @@ This is what each plugin adds to Leantime on your own server:
 | [Advanced Authentication](/plugins/advanced-authentication/) | Sign-in with Google, Microsoft, SAML and more, and the mobile app on your own server | No. Cloud has its own sign-in. |
 
 Everything else is in the free open source edition (see [Which edition is right for me?](/getting-started/features/#which-edition-is-right-for-me)).
+
+## What license are the plugins under?
+
+Paid plugins are under the Leantime Enterprise License. Leantime itself is open source under the [AGPLv3](https://github.com/Leantime/leantime/blob/master/LICENSE). For the plugin license text, email [support@leantime.io](mailto:support@leantime.io).
 
 ## Is there a discount for nonprofits?
 
