@@ -68,13 +68,13 @@ volumes:
 ```
 
 - **`<database password>`** appears twice. Use the same password in both places.
-- **`<long random value>`** is Leantime's secret key. Make one with `openssl rand -base64 32`, or any password generator, at least 32 characters long.
+- **`<long random value>`** is Leantime's secret key. Make one with `openssl rand -base64 32` or any password generator. It must be at least 32 characters long.
 - **`<server address>`** is the address you open Leantime at, like `192.168.1.20`. Once you put Leantime behind HTTPS, change `LEAN_APP_URL` to the `https://` address (see [Run Leantime behind a reverse proxy](/installation/reverse-proxy/)).
 - **`3.17.0`** is the Leantime version. Check the [releases](https://github.com/Leantime/leantime/releases) for the newest one.
 - **`America/New_York`** is the default time zone, as a [tz database name](https://en.wikipedia.org/wiki/List_of_tz_database_time_zones).
 - **Port 8080 already in use?** Change the first number, for example `"8090:8080"`, and use that port in `LEAN_APP_URL`.
 
-Once Leantime is running, open `http://<server address>:8080`. Enter your email address, name and company name and click **Install**, then set your password and click through the welcome steps.
+Once Leantime is running, open `http://<server address>:8080`. Enter your email address, name and company name and click **Install**. Then set your password and click through the welcome steps.
 
 ## How do I install Leantime with Portainer?
 
@@ -94,7 +94,7 @@ TrueNAS 24.10 and later run apps with Docker. Leantime isn't in the TrueNAS app 
 3. Name the app `leantime`, and paste the [Compose file](#which-compose-file-do-i-use) with your values into **Custom Config**.
 4. Click **Save**. When the app shows **Running**, open Leantime and run the installer.
 
-The volumes in the Compose file live in TrueNAS's apps dataset. To keep the files on a dataset of your own instead, replace each volume with a path, like `/mnt/tank/leantime/userfiles:/var/www/html/userfiles`, and let user 1000 write to those folders (see [File permissions on volumes](/installation/docker-troubleshooting/)).
+The volumes in the Compose file live in TrueNAS's apps dataset. To keep the files on a dataset of your own instead, replace each volume with a path, like `/mnt/tank/leantime/userfiles:/var/www/html/userfiles`. Then let user 1000 write to those folders (see [File permissions on volumes](/installation/docker-troubleshooting/)).
 
 **To update:** edit the app, change the version in the Compose file, and save.
 
@@ -111,19 +111,19 @@ Unraid's **Apps** tab (Community Applications) has a Leantime template. A commun
    | `LEAN_DB_HOST`, `LEAN_DB_USER`, `LEAN_DB_PASSWORD`, `LEAN_DB_DATABASE` | Your MariaDB server's address, and the user, password and database you created |
    | `LEAN_APP_URL` | The address you open Leantime at, like `http://192.168.1.20:8080` |
    | `LEAN_SESSION_PASSWORD` | Your own long random value. The template's default is a public sample value. |
-   | `LEAN_TRUSTED_PROXIES` | Clear it. The template's default trusts every visitor, so anyone could fake their address and get around the sign-in limits. Empty, Leantime trusts proxies on your own network. |
+   | `LEAN_TRUSTED_PROXIES` | Clear it. The template's default trusts every visitor. Anyone could then fake their address and get around the sign-in limits. When it's empty, Leantime trusts proxies on your own network. |
    | `LEAN_DEFAULT_TIMEZONE` | Your time zone |
 
 4. Open Leantime and run the installer.
 
-If uploads fail, the folders under `appdata` probably belong to root. Leantime's image runs as user 1000, so give it those folders, for example `chown -R 1000:0 /mnt/user/appdata/leantime` (see [Docker troubleshooting](/installation/docker-troubleshooting/)).
+If uploads fail, the folders under `appdata` probably belong to root. Leantime's image runs as user 1000, so give it those folders. For example, run `chown -R 1000:0 /mnt/user/appdata/leantime` (see [Docker troubleshooting](/installation/docker-troubleshooting/)).
 
 ## Can I run Leantime on a Raspberry Pi?
 
 Yes. The official image runs on ARM (arm64 and 32-bit arm), so a Raspberry Pi uses the normal [Docker based installation](/installation/docker/). You don't need to build the image yourself.
 
 - **Use a 64-bit OS** (Raspberry Pi OS 64-bit or Ubuntu Server for arm64) if you can. The official `mysql:8.4` and `mariadb` images are available for arm64 but not for 32-bit arm.
-- **On a 32-bit OS**, install MariaDB 10.6 or later on the Pi itself (`sudo apt install mariadb-server`) and point Leantime at it. Create the database user for `'%'` (or the container's IP) rather than `'localhost'`, and remove `bind-address = 127.0.0.1` from the MariaDB config (usually `/etc/mysql/mariadb.conf.d/50-server.cnf`) so the container can connect, then restart MariaDB: `sudo systemctl restart mariadb`. Then set `LEAN_DB_HOST` to the Pi's IP address, or add `--add-host=host.docker.internal:host-gateway` and use `host.docker.internal`.
+- **On a 32-bit OS**, install MariaDB 10.6 or later on the Pi itself (`sudo apt install mariadb-server`) and point Leantime at it. Create the database user for `'%'` (or the container's IP) rather than `'localhost'`. Remove `bind-address = 127.0.0.1` from the MariaDB config (usually `/etc/mysql/mariadb.conf.d/50-server.cnf`) so the container can connect. Restart MariaDB: `sudo systemctl restart mariadb`. Then set `LEAN_DB_HOST` to the Pi's IP address, or add `--add-host=host.docker.internal:host-gateway` and use `host.docker.internal`.
 
 Thanks to @lamping7 for the original Raspberry Pi guide.
 

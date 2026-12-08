@@ -20,6 +20,6 @@ The official Docker image runs Leantime's [scheduled jobs](/installation/schedul
 
 ## Can someone install Leantime for me?
 
-Yes. If you'd rather not install Leantime yourself, the Leantime team can install it on your server, or install it and keep it maintained and up to date. These are paid services; see the [Leantime Marketplace](https://marketplace.leantime.io/) for the installation and support plans.
+Yes. If you'd rather not install Leantime yourself, the Leantime team can install it on your server, or install it and keep it maintained and up to date. These are paid services. See the [Leantime Marketplace](https://marketplace.leantime.io/) for the installation and support plans.
 
 To do it yourself with help from other users, ask in the [community chat](https://discord.gg/4zMzJtAq9z).

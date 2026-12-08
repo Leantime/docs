@@ -32,7 +32,7 @@ When you host Leantime yourself, keeping it safe is up to you. Go through this c
 
 ## Why do I need my own `LEAN_SESSION_PASSWORD`?
 
-Despite its name, `LEAN_SESSION_PASSWORD` is Leantime's secret key. Leantime uses it to encrypt stored secrets, like the passwords of connected CalDAV calendars, and to build everyone's private calendar (iCal) links. The sample `.env` files and Leantime's built-in default all use the same public value, so anyone could know it.
+Despite its name, `LEAN_SESSION_PASSWORD` is Leantime's secret key. Leantime uses it to encrypt stored secrets, like the passwords of connected CalDAV calendars. It also uses it to build everyone's private calendar (iCal) links. The sample `.env` files and Leantime's built-in default all use the same public value. Anyone could know it.
 
 1. Make a random value:
 
@@ -50,18 +50,18 @@ Despite its name, `LEAN_SESSION_PASSWORD` is Leantime's secret key. Leantime use
 
 Set it before you install, if you can. If you change it on a server that's already in use:
 
-- Everyone's calendar (iCal) links change, so people have to copy their new link from the Calendar and update their calendar apps.
-- Calendars connected through the CalDAV plugin have to be connected again, because their saved passwords can't be read anymore.
+- Everyone's calendar (iCal) links change. People have to copy their new link from the Calendar and update their calendar apps.
+- Calendars connected through the CalDAV plugin have to be connected again. Their saved passwords can't be read anymore.
 
-Keep the value safe, and include it in your backups (see [What should my backups include?](#what-should-my-backups-include)).
+Keep the value safe. Include it in your backups (see [What should my backups include?](#what-should-my-backups-include)).
 
-**Docker secrets.** The official Docker image can read secrets from files instead of the environment. Set `LEAN_SESSION_PASSWORD_FILE`, `LEAN_DB_PASSWORD_FILE`, `LEAN_EMAIL_SMTP_PASSWORD_FILE`, `LEAN_S3_SECRET_FILE` or `LEAN_REDIS_PASSWORD_FILE` to the path of a mounted secret, and the image reads the value from that file when it starts.
+**Docker secrets.** The official Docker image can read secrets from files instead of the environment. Set `LEAN_SESSION_PASSWORD_FILE`, `LEAN_DB_PASSWORD_FILE`, `LEAN_EMAIL_SMTP_PASSWORD_FILE`, `LEAN_S3_SECRET_FILE` or `LEAN_REDIS_PASSWORD_FILE` to the path of a mounted secret. The image reads the value from that file when it starts.
 
 ## How do I protect the database?
 
 - **Replace the sample passwords.** The Docker `sample.env` sets `changeme123` for `MYSQL_ROOT_PASSWORD`, `MYSQL_PASSWORD` and `LEAN_DB_PASSWORD`. Those values are public. Replace them before the first start, as [Install Leantime with Docker](/installation/docker/) describes.
 - **Give Leantime its own database user,** with full rights on Leantime's database and nothing else. Don't use the `root` user.
-- **Keep the database off the internet.** Only Leantime needs to reach it. The official `docker-compose.yml` doesn't publish the database port, so keep it that way. On your own server, let MySQL listen only on `127.0.0.1` or a private network, or block port 3306 (5432 for PostgreSQL) in your firewall.
+- **Keep the database off the internet.** Only Leantime needs to reach it. The official `docker-compose.yml` doesn't publish the database port. Keep it that way. On your own server, let MySQL listen only on `127.0.0.1` or a private network, or block port 3306 (5432 for PostgreSQL) in your firewall.
 
 ## How do I set up HTTPS?
 
@@ -74,7 +74,7 @@ LEAN_SESSION_SECURE = true
 
 - `LEAN_APP_URL` is the address Leantime puts in links, like the ones in password-reset and invitation emails. Set it to the address people really use.
 - `LEAN_SESSION_SECURE = true` sends the sign-in cookie over HTTPS only.
-- **Behind a proxy or CDN on a public address,** like Cloudflare, add its address ranges to `LEAN_TRUSTED_PROXIES`. Otherwise Leantime sees every request as coming from the proxy. Then everyone shares one limit on sign-in attempts, and Leantime may not notice that the site is on HTTPS. Keep `PRIVATE_SUBNETS` at the start of the list, so a proxy on your own server or in Docker stays trusted. Without it, Leantime refuses every request that comes through that proxy:
+- **Behind a proxy or CDN on a public address,** like Cloudflare, add its address ranges to `LEAN_TRUSTED_PROXIES`. Otherwise Leantime sees every request as coming from the proxy. Then everyone shares one limit on sign-in attempts. Leantime may also not notice that the site is on HTTPS. Keep `PRIVATE_SUBNETS` at the start of the list, so a proxy on your own server or in Docker stays trusted. Without it, Leantime refuses every request that comes through that proxy:
 
   ```ini
   LEAN_TRUSTED_PROXIES = 'PRIVATE_SUBNETS,173.245.48.0/20,103.21.244.0/22'
@@ -89,13 +89,13 @@ Only the `public` folder. Your settings (`config/.env`), uploaded files (`userfi
 - **Your own server:** point the web server's document root at `leantime/public`, never at the `leantime` folder (see [Package based Installation](/installation/package-installation/) and [Shared hosting (cPanel)](/installation/shared-hosting/)).
 - **Docker:** the image is set up this way already. Its web server and PHP run as the unprivileged `www-data` user, not as root.
 
-While it runs, Leantime writes to `storage/`, `bootstrap/cache/`, `userfiles/` and `public/userfiles/`, and to `app/Plugins/` when you install or update plugins. Database backups and the [command line updater](/installation/upgrade-guide/) also write to the Leantime folder, so run them as the user that owns it. Make `config/.env` readable only by that user and the server's administrators, for example:
+While it runs, Leantime writes to `storage/`, `bootstrap/cache/`, `userfiles/` and `public/userfiles/`. It also writes to `app/Plugins/` when you install or update plugins. Database backups and the [command line updater](/installation/upgrade-guide/) also write to the Leantime folder. Run them as the user that owns it. Make `config/.env` readable only by that user and the server's administrators, for example:
 
 ```sh
 chmod 640 config/.env
 ```
 
-Once Leantime is installed, its installer (`/install`) only sends visitors on to Leantime, so you don't need to block it.
+Once Leantime is installed, its installer (`/install`) only sends visitors on to Leantime. You don't need to block it.
 
 ## Why should debug mode stay off?
 
@@ -109,7 +109,7 @@ LEAN_DEBUG = 0
 
 `LEAN_SESSION_EXPIRATION` is the number of **minutes** without activity before someone is signed out. The default is 480 (8 hours).
 
-The Docker `sample.env` sets `28800` and calls it seconds, but Leantime reads minutes, so 28800 keeps people signed in for 20 days. For 8 hours, set:
+The Docker `sample.env` sets `28800` and calls it seconds. Leantime reads minutes, so 28800 keeps people signed in for 20 days. For 8 hours, set:
 
 ```ini
 LEAN_SESSION_EXPIRATION = 480
@@ -117,28 +117,28 @@ LEAN_SESSION_EXPIRATION = 480
 
 ## How do I protect sign-ins?
 
-- **Turn on two-factor authentication** for every Administrator and Owner, and ask everyone else to do the same. Each person turns it on in their own account settings. Leantime can't make it mandatory, and has no backup codes (see [What about two-factor authentication?](/using-leantime/user-management/#what-about-two-factor-authentication)).
+- **Turn on two-factor authentication** for every Administrator and Owner. Ask everyone else to do the same. Each person turns it on in their own account settings. Leantime can't make it mandatory. It has no backup codes (see [What about two-factor authentication?](/using-leantime/user-management/#what-about-two-factor-authentication)).
 - **Keep the sign-in limits on.** By default, Leantime allows 20 sign-in attempts per minute from one address, 5 password-reset requests per 10 minutes, and 5 two-factor codes per 5 minutes. The settings are the `LEAN_RATELIMIT_*` lines in `config/sample.env`. Raise them only if a whole office shares one address and people get locked out.
-- **With a sign-in provider (SSO),** keep the provider's checks on: `LEAN_OIDC_REQUIRE_VERIFIED_EMAIL` stays `true` and `LEAN_OIDC_SKIP_TLS_VERIFY` stays `false`, and the same goes for `LEAN_EMAIL_SMTP_SSLNOVERIFY` for your mail server. If everyone signs in through the provider, `LEAN_DISABLE_LOGIN_FORM = true` hides the password form. Keep a way back in if the provider fails, for example by setting it to `false` again. See [Authentication](/installation/authentication-configuration/).
+- **With a sign-in provider (SSO),** keep the provider's checks on: `LEAN_OIDC_REQUIRE_VERIFIED_EMAIL` stays `true` and `LEAN_OIDC_SKIP_TLS_VERIFY` stays `false`. The same goes for `LEAN_EMAIL_SMTP_SSLNOVERIFY` for your mail server. If everyone signs in through the provider, `LEAN_DISABLE_LOGIN_FORM = true` hides the password form. Keep a way back in if the provider fails, for example by setting it to `false` again. See [Authentication](/installation/authentication-configuration/).
 
-Two protections are on by default; leave them that way. `LEAN_CSRF_ORIGIN_CHECK` refuses changes sent from other websites, and `LEAN_PERMISSIONS_ENFORCE` makes Leantime refuse actions a person's role doesn't allow.
+Two protections are on by default. Leave them that way. `LEAN_CSRF_ORIGIN_CHECK` refuses changes sent from other websites. `LEAN_PERMISSIONS_ENFORCE` makes Leantime refuse actions a person's role doesn't allow.
 
 ## How do I keep access tidy?
 
-- **Deactivate people who leave,** right away. They can't sign in anymore, and their work stays (see [How do I deactivate or delete someone?](/using-leantime/user-management/#how-do-i-deactivate-or-delete-someone)).
+- **Deactivate people who leave,** right away. They can't sign in anymore. Their work stays (see [How do I deactivate or delete someone?](/using-leantime/user-management/#how-do-i-deactivate-or-delete-someone)).
 - **Keep few Administrators and Owners.** Check the roles in User Management now and then.
-- **API keys:** give each tool its own key, with the lowest role and only the projects it needs, and delete keys nobody uses. The API Keys tab shows when each key was last used (see [How do I keep keys and tokens safe?](/api/usage/#how-do-i-keep-keys-and-tokens-safe)).
+- **API keys:** give each tool its own key, with the lowest role and only the projects it needs. Delete keys nobody uses. The API Keys tab shows when each key was last used (see [How do I keep keys and tokens safe?](/api/usage/#how-do-i-keep-keys-and-tokens-safe)).
 
 ## What about plugins?
 
-A plugin runs inside Leantime, with access to all of its data. Install plugins from the [Leantime marketplace](https://marketplace.leantime.io) or from developers you trust, and disable the ones you don't use. Leantime skips plugins that don't support your version, and turns off plugins that keep crashing (see [Plugin licenses and updates](/installation/plugin-licenses/#what-happens-when-a-plugin-crashes)).
+A plugin runs inside Leantime, with access to all of its data. Install plugins from the [Leantime marketplace](https://marketplace.leantime.io) or from developers you trust. Disable the ones you don't use. Leantime skips plugins that don't support your version. It turns off plugins that keep crashing (see [Plugin licenses and updates](/installation/plugin-licenses/#what-happens-when-a-plugin-crashes)).
 
 ## How do I stay up to date?
 
-Security fixes ship in regular releases, and only the latest release line gets them. The advisory that describes a fix is published two releases later, so people have time to update first. Waiting for the advisory means waiting too long.
+Security fixes ship in regular releases. Only the latest release line gets them. The advisory that describes a fix is published at least two releases later. That gives people time to update first (see [Report a security issue](/development/security/)). Waiting for the advisory means waiting too long.
 
 - **Get notified:** on [Leantime's GitHub page](https://github.com/Leantime/leantime), click **Watch** → **Custom** → **Releases**.
-- **Update** as described in [Upgrade Leantime](/installation/upgrade-guide/), and keep PHP, your database and the server's operating system up to date too.
+- **Update** as described in [Upgrade Leantime](/installation/upgrade-guide/). Keep PHP, your database and the server's operating system up to date too.
 - **Published advisories** are listed on [Leantime's security page on GitHub](https://github.com/Leantime/leantime/security/advisories).
 
 ## What should my backups include?
@@ -147,13 +147,13 @@ Security fixes ship in regular releases, and only the latest release line gets t
 - The uploaded files (`userfiles` and `public/userfiles`).
 - Your settings, with `LEAN_SESSION_PASSWORD`: `config/.env` on your own server. With Docker, that's the `.env` file next to `docker-compose.yml`, the `-e` values of your `docker run` command, or the secret files you mount.
 
-Without the same `LEAN_SESSION_PASSWORD`, a restored server builds different calendar links and can't read encrypted secrets. Backups hold all your data, so keep them somewhere safe, away from the server. See [Backup and restore](/installation/backup-restore/).
+Without the same `LEAN_SESSION_PASSWORD`, a restored server builds different calendar links and can't read encrypted secrets. Backups hold all your data. Keep them somewhere safe, away from the server. See [Backup and restore](/installation/backup-restore/).
 
 ## What does Leantime send to the internet?
 
 Nothing that's needed to run it. This is what Leantime itself sends out. Plugins can add their own connections, for example to sync calendars.
 
-- **Email:** invitations, password resets and notification emails go to the mail server you set up (see [Email configuration](/installation/email-configuration/)), or to the server's own mail system. Each email carries the recipient's address, a subject and the message, which can include project and to-do names and the text of comments.
+- **Email:** invitations, password resets and notification emails go to the mail server you set up (see [Email configuration](/installation/email-configuration/)), or to the server's own mail system. Each email carries the recipient's address, a subject and the message. The message can include project and to-do names and the text of comments.
 - **The daily usage summary** goes to `telemetry.leantime.io`: counts and version information, no names or content. See [Telemetry](/installation/configuration/#telemetry) for what's in it.
 - **Leantime news:** Leantime loads its news from `leantime.io` to show it in the app.
 - **Marketplace plugins** talk to `marketplace.leantime.io`:

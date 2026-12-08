@@ -7,7 +7,7 @@ A plugin adds pages, menu items and event listeners to Leantime without changing
 
 ## What does a plugin look like?
 
-A plugin is one folder in `app/Plugins/`. The folder name is the plugin's ID, and it's part of every class name in the plugin.
+A plugin is one folder in `app/Plugins/`. The folder name is the plugin's ID. It's part of every class name in the plugin.
 
 ```
 app/Plugins/HelloWorld/
@@ -53,7 +53,7 @@ Three rules make this work:
 }
 ```
 
-- **`name`, `description`, `version`, `homepage` and `authors` are all needed.** Leantime reads them to list the plugin. If one is missing, the plugin doesn't appear under **Downloaded Plugins**, and `storage/logs/` shows "Can't create plugin from composer".
+- **`name`, `description`, `version`, `homepage` and `authors` are all needed.** Leantime reads them to list the plugin. If one is missing, the plugin doesn't appear under **Downloaded Plugins**. `storage/logs/` then shows "Can't create plugin from composer".
 - **`extra.leantime.requires`** lists the Leantime versions the plugin supports, as a [Composer version constraint](https://getcomposer.org/doc/articles/versions.md). On any other version, Leantime doesn't load the plugin, shows it as **Not compatible** in **My Apps**, and won't enable it. A plugin that leaves it out counts as `>=3.0 <4.0`.
 - **`name`** is also the name the command-line tools use, for example `php bin/leantime plugin:enable "acme/helloworld"`.
 
@@ -86,7 +86,7 @@ class HelloWorld
 }
 ```
 
-Both methods are optional; the class isn't. Put the plugin's business logic in services like this one, and keep controllers thin.
+Both methods are optional. The class isn't. Put the plugin's business logic in services like this one, and keep controllers thin.
 
 ## Step 3: Write register.php
 
@@ -127,7 +127,7 @@ helloworld.headline = "Hello World"
 helloworld.text = "Hello from your first Leantime plugin!"
 ```
 
-Add a file per language, named like the core ones (`de-DE.ini`, `fr-FR.ini`). English loads first, and the person's own language overrides it.
+Add a file per language, named like the core ones (`de-DE.ini`, `fr-FR.ini`). English loads first. The person's own language overrides it.
 
 ## Step 5: Add the controller
 
@@ -238,7 +238,7 @@ See [Event hooks and filters](/technical/hooks/) for the list of events and filt
 | --- | --- |
 | `registerMiddleware([MyMiddleware::class])` | Adds HTTP middleware that runs after core's middleware. CalDAV uses it to create its tables on the first request. |
 | `registerModule([...])` | Lets admins switch the plugin on or off per project, on the **Modules** tab of **Project Settings**. Its menu items and `/{plugin}/…` pages follow the switch. |
-| `addCss([...])`, `addHeaderJs([...])`, `addFooterJs([...])` | Adds CSS or JavaScript to every page. The files must be built into the plugin's `dist/` folder with a `mix-manifest.json`; Leantime looks them up there. |
+| `addCss([...])`, `addHeaderJs([...])`, `addFooterJs([...])` | Adds CSS or JavaScript to every page. The files must be built into the plugin's `dist/` folder with a `mix-manifest.json`. Leantime looks them up there. |
 
 ## Something doesn't work
 

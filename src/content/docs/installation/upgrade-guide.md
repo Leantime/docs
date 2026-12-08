@@ -39,7 +39,7 @@ You don't have to upgrade one version at a time. Leantime runs every database ch
 
 Many new versions change the database: they add tables or columns, or move data into a new shape. Leantime does this in its database update, which runs after you replace the files.
 
-- Until the update runs, Leantime shows the **Update Database** page instead of any other page, and scheduled jobs wait. Run the update straight after you replace the files.
+- Until the update runs, Leantime shows the **Update Database** page instead of any other page. Scheduled jobs wait until then too. Run the update straight after you replace the files.
 - You start it with **Update Now!** in the browser, or `php bin/leantime db:migrate` in the terminal. Both do the same thing.
 - It can take a few minutes on a large database. Don't stop it or close the server while it runs.
 - It can't be undone. To go back, you restore the backup you made before the upgrade.
@@ -73,7 +73,7 @@ docker compose exec leantime php bin/leantime db:migrate
 ```
 
 :::tip
-Set `LEAN_VERSION` to a version number instead of using `latest`. Then you choose when to upgrade, and moving back to the old version is one change in `.env`.
+Set `LEAN_VERSION` to a version number instead of using `latest`. Then you choose when to upgrade. Moving back to the old version is one change in `.env`.
 :::
 
 If you started Leantime with `docker run`, stop and remove the container, then run the same `docker run` command with the new image tag. Keep the same volumes and environment settings.
@@ -91,7 +91,7 @@ sudo -u www-data php bin/leantime system:update
 
 The updater:
 
-1. Checks GitHub for the latest version. It always installs the latest release; you can't choose a version.
+1. Checks GitHub for the latest version. It always installs the latest release. You can't choose a version.
 2. Lists your enabled plugins that don't support the new version, and asks if you want to continue.
 3. Backs up the database with `mysqldump` to the folder in `LEAN_DB_BACKUP_PATH` (`backupdb/` in the sample configuration).
 4. Downloads the release, turns your plugins off and copies the new files over the old ones.
@@ -104,7 +104,7 @@ The updater doesn't update the database. When it's done, open Leantime and selec
 sudo -u www-data php bin/leantime db:migrate
 ```
 
-The updater needs the PHP `zip` extension. If the backup step shows an error, the updater continues without a backup, so make your own backup first.
+The updater needs the PHP `zip` extension. If the backup step shows an error, the updater continues without a backup. Make your own backup first.
 
 ## How do I upgrade by hand?
 
@@ -117,7 +117,7 @@ Use these steps if you can't use Docker or the updater, for example on shared ho
    unzip Leantime-v3.17.0.zip -d /var/www/leantime-new
    ```
 
-3. Stop changes to your data while you copy it. Stop the web server, and pause the [cron job](/installation/configuration/#cron-jobs) that runs Leantime's scheduled jobs. Otherwise a file someone uploads now stays behind in the old folder. On shared hosting, where you can't stop the web server, upgrade when nobody is using Leantime.
+3. Stop changes to your data while you copy it. Stop the web server, and pause the [cron job](/installation/configuration/#cron-jobs) that runs Leantime's scheduled jobs. Otherwise a file someone uploads now stays behind in the old folder. You can't stop the web server on shared hosting. There, upgrade when nobody is using Leantime.
 4. Copy these from your current Leantime folder into the new one:
    - `config/.env` (or `config/configuration.php` on old installs)
    - `userfiles/`
@@ -143,7 +143,7 @@ Use these steps if you can't use Docker or the updater, for example on shared ho
 
 On shared hosting, do the same with your control panel's **File Manager** or FTP: upload the new files into a new folder, copy the items from step 4 into it, then rename the folders. See [Shared hosting](/installation/shared-hosting/).
 
-Installed from git? After you pull the new version, run `composer install`, because new versions can add dependencies.
+Installed from git? After you pull the new version, run `composer install`. New versions can add dependencies.
 
 ## What changed between versions?
 
@@ -152,16 +152,16 @@ The notes below are the changes that affect an upgrade. Changes for plugin devel
 ### 3.17
 
 - **The database changes.** Open Leantime and click **Update Now!**, or run `php bin/leantime db:migrate`.
-- **Morning summaries start for everyone.** Each person gets one message a day, at 08:00 in their time zone, when something they own is coming up: due to-dos, milestones ending and, for project managers, projects ending. People change the time or turn it off under **My Profile → Notifications**, and administrators can turn it off for everyone in **Company Settings**. It's sent by Leantime's [scheduled jobs](/installation/scheduled-jobs-and-redis/), so it needs the cron job on your own server.
+- **Morning summaries start for everyone.** Each person gets one message a day, at 08:00 in their time zone, when something they own is coming up: due to-dos, milestones ending and, for project managers, projects ending. People change the time or turn it off under **My Profile → Notifications**. Administrators can turn it off for everyone in **Company Settings**. It's sent by Leantime's [scheduled jobs](/installation/scheduled-jobs-and-redis/), so it needs the cron job on your own server.
 - **Calendar servers on your own network.** Leantime only connects to public addresses. To let it reach a calendar server, iCal feed or webhook on your network, list it in `LEAN_OUTBOUND_ALLOWED_HOSTS`, for example `'nextcloud.lan,192.168.1.0/24'`.
 - **CalDAV Calendar Sync:** update the plugin to 1.1.0. People who use two-factor authentication or single sign-on connect calendar apps with an app password.
 - **MCP Server:** the reminder tools need plugin 2.1.0 or later.
-- **Access:** to-dos can only be assigned to people who can see the project, and a changed role takes effect on the person's next click instead of their next sign-in.
+- **Access:** to-dos can only be assigned to people who can see the project. A changed role takes effect on the person's next click instead of their next sign-in.
 
 ### 3.16
 
 - **The database changes.** Open Leantime and click **Update Now!**, or run `php bin/leantime db:migrate`. The command line updater doesn't run this update.
-- **AI assistants can sign in.** Claude, ChatGPT and other apps connect to Leantime's MCP server by signing in, with no API key. It's on by default; set `LEAN_OAUTH_ENABLED=false` to switch it off (see [MCP server](/installation/leantime-mcp/)).
+- **AI assistants can sign in.** Claude, ChatGPT and other apps connect to Leantime's MCP server by signing in, with no API key. It's on by default. Set `LEAN_OAUTH_ENABLED=false` to switch it off (see [MCP server](/installation/leantime-mcp/)).
 - **Update Advanced Authentication to 1.5.0** if you use it. Then signing in with a provider also works when an AI assistant connects, and the mobile app can tell whether your server sends phone notifications.
 - **Phone notifications** have a new setting in **Company Settings**: what they show on lock screens. It starts at **Everything** (see [Notifications](/using-leantime/notifications/#how-do-administrators-set-the-defaults)).
 
@@ -187,8 +187,8 @@ The notes below are the changes that affect an upgrade. Changes for plugin devel
 ### 3.12
 
 - **Database update.** Merges duplicate plugin rows that older plugin updates left behind.
-- Leantime checks which versions each plugin supports, and skips plugins that don't support yours. It doesn't check plugins set in `LEAN_PLUGINS`, and it assumes plugins that don't say which versions they support work with every 3.x version.
-- A plugin that causes 5 errors in 10 minutes is turned off, and admins get a notification. Its license stays active.
+- Leantime checks which versions each plugin supports. It skips plugins that don't support yours. It doesn't check plugins set in `LEAN_PLUGINS`. It assumes plugins that don't say which versions they support work with every 3.x version.
+- A plugin that causes 5 errors in 10 minutes is turned off. Admins get a notification. Its license stays active.
 
 ### 3.11
 
@@ -198,7 +198,7 @@ The notes below are the changes that affect an upgrade. Changes for plugin devel
 
 - **3.10.0:** Database update.
 - **3.10.1:** Database update. The server always runs in UTC. `LEAN_DEFAULT_TIMEZONE` is now only the default for users who haven't chosen a timezone. Times saved before this release in another timezone aren't converted and can show shifted.
-- **3.10.2 (security release):** Everyone is signed out once, and password reset links sent before the upgrade stop working.
+- **3.10.2 (security release):** Everyone is signed out once. Password reset links sent before the upgrade stop working.
   - Set `LEAN_APP_URL` to your public address. If a reverse proxy changes the host name, forms are refused without it.
   - Leantime now only trusts proxies on private networks. If your proxy or CDN connects from a public address, add it to `LEAN_TRUSTED_PROXIES`.
   - OpenID Connect sign-ins need a verified email address. For providers that don't verify email, set `LEAN_OIDC_REQUIRE_VERIFIED_EMAIL=false`.
@@ -210,7 +210,7 @@ The notes below are the changes that affect an upgrade. Changes for plugin devel
 
 ### 3.7
 
-- The text editor changed. Your content stays the same, but custom extensions for the old editor (TinyMCE) don't work any more.
+- The text editor changed. Your content stays the same. Custom extensions for the old editor (TinyMCE) don't work any more.
 
 ### 3.6
 
@@ -230,7 +230,7 @@ The notes below are the changes that affect an upgrade. Changes for plugin devel
 
 ## What if something goes wrong?
 
-**First, look at the log.** It's in `storage/logs/` in the Leantime folder. In Docker, the `logs` volume holds it, or run `docker compose logs leantime`.
+**First, look at the log.** It's in `storage/logs/` in the Leantime folder. In Docker, the `logs` volume holds it. You can also run `docker compose logs leantime`.
 
 **The Update Database page shows "There was a problem updating your database".** Run `php bin/leantime db:migrate` in the Leantime folder (in Docker: `docker compose exec leantime php bin/leantime db:migrate`). It shows the step that failed. In Docker, see also [The update gets stuck on "Update Database"](/installation/docker-troubleshooting/#the-update-gets-stuck-on-update-database).
 
@@ -251,7 +251,7 @@ On package installs, also check that the server runs PHP 8.2 or later.
 **Still stuck?** Ask the [Leantime community on Discord](https://discord.gg/4zMzJtAq9z). The Leantime team also offers [paid services](https://marketplace.leantime.io/product-category/services/), such as installation and managed hosting.
 
 :::caution[Warning]
-Only use `db:migrate` for database updates. The `migrate:` commands that Leantime's command line also lists come from Laravel, and `migrate:fresh` deletes every table.
+Only use `db:migrate` for database updates. The `migrate:` commands that Leantime's command line also lists come from Laravel. `migrate:fresh` deletes every table.
 :::
 
 ## How do I go back to the old version?

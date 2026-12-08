@@ -19,7 +19,7 @@ glance:
   result: "An **OIDC Login** button on Leantime's login page that signs people in with Keycloak. People who sign in for the first time get a Leantime account automatically, if you allow it."
 ---
 
-Your team can sign in to Leantime with their Keycloak accounts, using the OpenID Connect (OIDC) support built into Leantime. No plugin is needed for the web app. This guide gives every step for doing it by hand, and the prompts to use if an AI assistant is helping you.
+Your team can sign in to Leantime with their Keycloak accounts, using the OpenID Connect (OIDC) support built into Leantime. No plugin is needed for the web app. This guide gives every step for doing it by hand. It also gives the prompts to use if an AI assistant is helping you.
 
 :::note
 Checked with Leantime 3.14 and Keycloak 26.8. The errors you're most likely to see, and their fixes, are in [What can go wrong?](/installation/keycloak-sso/#what-can-go-wrong)
@@ -35,11 +35,11 @@ Three addresses matter. Write yours down before you start:
 | Your Keycloak realm's address (the **issuer**) | `https://auth.example.com/realms/leantime` | `LEAN_OIDC_PROVIDER_URL` in Leantime |
 | Leantime's callback address | `https://projects.example.com/oidc/callback` | **Valid redirect URIs** in Keycloak |
 
-When someone clicks the login button, Leantime sends them to Keycloak. They sign in there, and Keycloak sends them back to the callback address with a one-time code. Leantime swaps the code for a signed token that says who they are, and logs them in by their email address.
+When someone clicks the login button, Leantime sends them to Keycloak. They sign in there. Keycloak sends them back to the callback address with a one-time code. Leantime swaps the code for a signed token that says who they are. Then it logs them in by their email address.
 
 ## Step 1: Create a realm in Keycloak
 
-A realm is a separate set of users and apps. You can use an existing one; skip to step 2.
+A realm is a separate set of users and apps. You can use an existing one. If you do, skip to step 2.
 
 1. Open the Keycloak admin console (`https://auth.example.com/admin/`) and sign in.
 2. Click **Manage realms**, then **Create realm**.
@@ -87,14 +87,14 @@ LEAN_OIDC_DEFAULT_ROLE = 20
 - `LEAN_OIDC_PROVIDER_URL` must be **exactly** the issuer: the realm address, with no `/.well-known/...` on the end. A trailing slash doesn't matter: Leantime removes it before comparing.
 - `LEAN_OIDC_CREATE_USER = true` creates a Leantime account the first time someone signs in. With `false`, only people who already have a Leantime account with the same email can sign in.
 - `LEAN_OIDC_DEFAULT_ROLE` is the role for new accounts: 5 Read Only, 10 Commenter, 20 Editor, 30 Company Manager, 40 Administrator.
-- Leantime reads the email, first name and last name from Keycloak's standard `email`, `given_name` and `family_name` claims, so no mapping is needed.
+- Leantime reads the email, first name and last name from Keycloak's standard `email`, `given_name` and `family_name` claims. No mapping is needed.
 
-Then apply the settings. In Docker, run `docker compose up -d`; a restart alone keeps the old settings. On a server, reload PHP-FPM or your web server.
+Then apply the settings. In Docker, run `docker compose up -d`. A restart alone keeps the old settings. On a server, reload PHP-FPM or your web server.
 
 ## Step 5: Test it
 
 1. Open Leantime's login page in a private browser window. Below the login form you'll see **OIDC Login**.
-2. Click it, sign in with a Keycloak user, and you land on the Leantime dashboard.
+2. Click it and sign in with a Keycloak user. You land on the Leantime dashboard.
 3. As an administrator, open **Company → User Management** in Leantime: the new person is there with the default role. Change their role or add them to projects as usual.
 
 ## What can go wrong?
@@ -119,11 +119,11 @@ The callback address in Keycloak's **Valid redirect URIs** doesn't match Leantim
 
 ### Testing on one machine
 
-When Leantime runs in Docker and Keycloak runs on the same computer, the browser reaches Keycloak at `http://localhost:8180`, but the Leantime container can't: inside the container, `localhost` is the container itself. In production, with public addresses, this doesn't happen. For a local test:
+When Leantime runs in Docker and Keycloak runs on the same computer, the browser reaches Keycloak at `http://localhost:8180`. The Leantime container can't: inside the container, `localhost` is the container itself. In production, with public addresses, this doesn't happen. For a local test:
 
 - Start Keycloak with `KC_HOSTNAME=http://localhost:8180` and `KC_HOSTNAME_BACKCHANNEL_DYNAMIC=true`.
 - Put both containers on one Docker network.
-- In Leantime, set the issuer as the provider, and tell Leantime where to fetch Keycloak's settings from inside Docker:
+- In Leantime, set the issuer as the provider. Then tell Leantime where to fetch Keycloak's settings from inside Docker:
 
   ```ini
   LEAN_OIDC_PROVIDER_URL = 'http://localhost:8180/realms/leantime'
@@ -132,7 +132,7 @@ When Leantime runs in Docker and Keycloak runs on the same computer, the browser
 
 ## Does this work with the Leantime mobile app?
 
-Yes, with the same Keycloak client; there's nothing extra to set up in Keycloak. Signing in to the mobile app through single sign-on also needs the [Advanced Authentication](https://marketplace.leantime.io/product/advanced-auth/) plugin enabled on your Leantime server.
+Yes, with the same Keycloak client. There's nothing extra to set up in Keycloak. Signing in to the mobile app through single sign-on also needs the [Advanced Authentication](https://marketplace.leantime.io/product/advanced-auth/) plugin enabled on your Leantime server.
 
 ## Using an AI assistant for this
 
@@ -157,7 +157,7 @@ I'll put it into .env myself.
 
 **3. When something fails, give it the exact error.** Copy the message from Leantime's login page or the last lines of `docker compose logs leantime`, and ask what it means according to the guide.
 
-**What not to paste into an AI chat:** the client secret, your `.env` file with passwords, admin passwords, or tokens. Replace them with `<client secret>` and so on; the assistant doesn't need them to help.
+**What not to paste into an AI chat:** the client secret, your `.env` file with passwords, admin passwords, or tokens. Replace them with `<client secret>` and so on. The assistant doesn't need them to help.
 
 ## Related
 

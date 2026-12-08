@@ -94,9 +94,9 @@ LEAN_OIDC_CLIENT_ID=your-client-id
 LEAN_OIDC_CLIENT_SECRET=your-client-secret
 ```
 
-**Authentik setup:** In the OAuth2/OpenID provider, select an RSA certificate as the **Signing Key** and leave the **Encryption Key** empty. Without a signing key, Authentik signs with HS256, which Leantime rejects. With an encryption key, tokens are encrypted, and login fails with errors like "Undefined array key kid" or "JWT could not be decoded".
+**Authentik setup:** In the OAuth2/OpenID provider, select an RSA certificate as the **Signing Key** and leave the **Encryption Key** empty. Without a signing key, Authentik signs with HS256. Leantime rejects HS256. With an encryption key, tokens are encrypted. Login then fails with errors like "Undefined array key kid" or "JWT could not be decoded".
 
-**Authentik 2025.10 and later:** The default `email` scope mapping reports every email as unverified (`email_verified: false`), so Leantime refuses the login. Replace it on the provider with a custom mapping that returns `email_verified` (see Authentik's [verify email address](https://docs.goauthentik.io/add-secure-apps/providers/oauth2/verify-email-address/) guide), or set `LEAN_OIDC_REQUIRE_VERIFIED_EMAIL=false` if every Authentik address is trusted.
+**Authentik 2025.10 and later:** The default `email` scope mapping reports every email as unverified (`email_verified: false`). Leantime then refuses the login. Replace it on the provider with a custom mapping that returns `email_verified` (see Authentik's [verify email address](https://docs.goauthentik.io/add-secure-apps/providers/oauth2/verify-email-address/) guide), or set `LEAN_OIDC_REQUIRE_VERIFIED_EMAIL=false` if every Authentik address is trusted.
 
 #### Google / Google Workspace
 
@@ -116,7 +116,7 @@ LEAN_OIDC_JWKS_URL_OVERRIDE=https://www.googleapis.com/oauth2/v1/certs
 
 #### GitHub
 
-GitHub sign-in is plain OAuth 2.0, not OpenID Connect, so it needs the URL overrides below. Leantime never contacts `LEAN_OIDC_PROVIDER_URL` for GitHub, but it has to be set.
+GitHub sign-in is plain OAuth 2.0, not OpenID Connect. It needs the URL overrides below. Leantime never contacts `LEAN_OIDC_PROVIDER_URL` for GitHub, but it has to be set.
 
 ```env
 LEAN_OIDC_ENABLE=true
@@ -131,7 +131,7 @@ LEAN_OIDC_CLIENT_ID=your-github-client-id
 LEAN_OIDC_CLIENT_SECRET=your-github-client-secret
 ```
 
-> **Warning: don't use this for sign-in in production.** `0.email` is simply the first address GitHub lists for the user. It can be an address they added but never verified, and core OIDC only checks a top-level `email_verified` claim, which GitHub doesn't send. Because users are matched by email, someone could add an existing colleague's address to their GitHub account and sign in as that colleague. Use the [AdvancedAuth plugin's GitHub provider](/plugins/advanced-authentication/) instead: it only uses the primary, verified address.
+> **Warning: don't use this for sign-in in production.** `0.email` is simply the first address GitHub lists for the user. It can be an address they added but never verified. Core OIDC only checks a top-level `email_verified` claim, and GitHub doesn't send one. Because users are matched by email, someone could add an existing colleague's address to their GitHub account and sign in as that colleague. Use the [AdvancedAuth plugin's GitHub provider](/plugins/advanced-authentication/) instead: it only uses the primary, verified address.
 
 #### Azure AD / Entra ID
 
@@ -197,7 +197,7 @@ LEAN_OIDC_SKIP_TLS_VERIFY=false                # Never enable in production
    ```
    If the provider is only reachable by an internal hostname, fix the container's networking or set the `*_URL_OVERRIDE` variables.
 2. Check that `LEAN_APP_URL` matches your actual domain (including https).
-3. If `LEAN_SESSION_SECURE=true` is set but users reach Leantime over plain HTTP, the browser never sends the session cookie back and every request starts a new login. Serve Leantime over HTTPS (and keep `LEAN_SESSION_SECURE=true`), or set it to `false` only if you really run plain HTTP. It is not detected automatically: when unset, cookies are sent without the Secure flag.
+3. If `LEAN_SESSION_SECURE=true` is set but users reach Leantime over plain HTTP, the browser never sends the session cookie back. Every request then starts a new login. Serve Leantime over HTTPS (and keep `LEAN_SESSION_SECURE=true`), or set it to `false` only if you really run plain HTTP. It is not detected automatically: when unset, cookies are sent without the Secure flag.
 
 #### "User not found"
 
@@ -205,7 +205,7 @@ The person has no Leantime account with that email and `LEAN_OIDC_CREATE_USER` i
 
 #### New Users Can't See Any Projects
 
-Accounts created on first login aren't added to any projects or client. Add them to projects, or assign a client, in user management.
+Accounts created on first login aren't added to any projects or client. In user management, add them to projects or assign a client.
 
 #### Logging Out of Leantime Doesn't Log Out of the Provider
 
@@ -261,17 +261,17 @@ LEAN_LDAP_LDAP_DOMAIN='example.com'
 
 **LDAPS:** Setting `LEAN_LDAP_PORT=636` with `LEAN_LDAP_HOST` does **not** turn on TLS. Use `LEAN_LDAP_URI='ldaps://host:636'`. The Leantime server must also trust the directory's certificate (its CA must be in the system trust store, or set `TLS_CACERT` in `ldap.conf`).
 
-**How users sign in:** With `AD`, users can type `username` or `username@domain`. With `OL`, Leantime binds as `{username attribute}={what they typed},{LEAN_LDAP_DN}`, and `LEAN_LDAP_LDAP_DOMAIN` is not used.
+**How users sign in:** With `AD`, users can type `username` or `username@domain`. With `OL`, Leantime binds as `{username attribute}={what they typed},{LEAN_LDAP_DN}` and doesn't use `LEAN_LDAP_LDAP_DOMAIN`.
 
 ### Field Mapping
 
-Configure how Leantime maps LDAP attributes to user fields. Write the JSON on **one line, in single quotes**. Multi-line or escaped JSON is a common reason for the "Ldap Keys failed to parse" error, and Leantime then silently uses the defaults.
+Configure how Leantime maps LDAP attributes to user fields. Write the JSON on **one line, in single quotes**. Multi-line or escaped JSON is a common reason for the "Ldap Keys failed to parse" error. Leantime then silently uses the defaults.
 
 ```env
 LEAN_LDAP_KEYS='{"username":"uid","groups":"memberof","email":"mail","firstname":"givenname","lastname":"sn","phone":"telephonenumber","jobTitle":"title","jobLevel":"level","department":"department"}'
 ```
 
-- **Capitals don't matter in attribute names.** `memberOf` and `memberof` both work; Leantime compares them in lowercase.
+- **Capitals don't matter in attribute names.** `memberOf` and `memberof` both work. Leantime compares them in lowercase.
 - **Keys you leave out use the defaults:** `uid` for username, `memberof` for groups, `mail` for email, `displayname` for first name, no last name, `telephonenumber` for phone, `title`, `level` and `department`. List every key your directory names differently.
 - **The Leantime setting wins.** If the `companysettings.ldap.ldapKeys` setting exists in the database, it is used instead of `LEAN_LDAP_KEYS`.
 
@@ -288,7 +288,7 @@ LEAN_LDAP_KEYS='{"username":"uid","groups":"memberof","email":"mail","firstname"
 
 ### Group Role Assignment
 
-Map LDAP groups to Leantime roles. Each `ldapRole` is matched as text inside the user's group DNs (`memberof` values), so use a distinctive part of the DN, for example `CN=Leantime-Admins`. Capitals don't matter.
+Map LDAP groups to Leantime roles. Each `ldapRole` is matched as text inside the user's group DNs (`memberof` values). Use a distinctive part of the DN, for example `CN=Leantime-Admins`. Capitals don't matter.
 
 ```env
 LEAN_LDAP_GROUP_ASSIGNMENT='{"30":{"ltRole":"manager","ldapRole":"CN=Leantime-Managers"},"40":{"ltRole":"admin","ldapRole":"CN=Leantime-Admins"},"50":{"ltRole":"owner","ldapRole":"CN=Leantime-Owners"}}'
@@ -332,7 +332,7 @@ Turn on `LEAN_DEBUG=1` first: LDAP connection and bind errors are only written t
 
 #### Users Get "Wrong Username or Password"
 
-If the LDAP bind fails, Leantime quietly falls back to its own user database, so the user sees the normal login error. Check:
+If the LDAP bind fails, Leantime quietly falls back to its own user database. The user then sees the normal login error. Check:
 1. The PHP `ldap` extension is installed (the log says "Can't use ldap. Extension not installed" if not).
 2. The server is reachable from the Leantime server: `telnet ldap.example.com 389` (or 636 for LDAPS).
 3. `LEAN_LDAP_DN` and the `username` attribute match what users type.
@@ -360,7 +360,7 @@ The JSON isn't valid, so Leantime uses its defaults. Write it on one line in sin
 
 The session cookie isn't being kept:
 - If `LEAN_SESSION_SECURE=true` is set but you serve plain HTTP, the browser drops the cookie. Use HTTPS, or set `LEAN_SESSION_SECURE=false` for an intentional HTTP-only install. On HTTPS, set it to `true`: it isn't detected automatically.
-- Check the session cookie in the browser's developer tools (Application → Cookies). It belongs only to the exact host you opened (for example `pm.example.com`, not `www.pm.example.com`). If `LEAN_APP_URL` points to a different host than the one users type, Leantime's redirects move them to that host and the cookie from the first one is lost. Make `LEAN_APP_URL` the address people actually use.
+- Check the session cookie in the browser's developer tools (Application → Cookies). It belongs only to the exact host you opened (for example `pm.example.com`, not `www.pm.example.com`). If `LEAN_APP_URL` points to a different host than the one users type, Leantime's redirects move them to that host. The cookie from the first host is then lost. Make `LEAN_APP_URL` the address people actually use.
 
 ### There's No Password Field on the Login Page
 

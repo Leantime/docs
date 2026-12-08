@@ -8,14 +8,14 @@ head:
 
 Plugins add features to Leantime. Each one does one job, like planning a strategy above your projects, sketching on a whiteboard, or repeating a to-do every week. Pick the ones your team needs.
 
-- **In Leantime Cloud,** the marketplace plugins are already switched on, except Advanced Authentication, which is for self-hosted servers.
-- **On your own server,** buy a plugin on the [Leantime Marketplace](https://marketplace.leantime.io/) and install it with its license key: see [Buy a plugin](/installation/buy-plugins/), [Installing plugins](/installation/plugin-installation/) and [Plugin licenses and updates](/installation/plugin-licenses/).
+- **In Leantime Cloud,** the marketplace plugins are already switched on. The exception is Advanced Authentication, which is for self-hosted servers.
+- **On your own server,** buy a plugin on the [Leantime Marketplace](https://marketplace.leantime.io/) and install it with its license key. See [Buy a plugin](/installation/buy-plugins/), [Installing plugins](/installation/plugin-installation/) and [Plugin licenses and updates](/installation/plugin-licenses/).
 
 ## Which plugin do I need?
 
 ### Plan above your projects
 
-- **[Strategy Pro](/plugins/strategy-pro/):** set out what your organization is working toward, with focus areas and measurable goals, and see which programs and projects serve them. [How to use strategies](/using-leantime/strategies/).
+- **[Strategy Pro](/plugins/strategy-pro/):** set out what your organization is working toward, with focus areas and measurable goals. See which programs and projects serve them. [How to use strategies](/using-leantime/strategies/).
 - **[Programs](/plugins/programs/):** group related projects into a program, and see their to-dos, milestones and people in one place. [How to use programs](/using-leantime/programs/).
 
 ### Think it through and take notes
@@ -35,7 +35,7 @@ Plugins add features to Leantime. Each one does one job, like planning a strateg
 
 ### Sign in and connect other tools
 
-- **[Advanced Authentication](/plugins/advanced-authentication/):** sign in with Google, Microsoft, GitHub, Okta and more, and use the [Leantime Mobile](https://leantime.io/mobile) app, including phone notifications (see [Set up the mobile app](/installation/mobile-app-setup/) and [Leantime on your phone](/using-leantime/mobile-app/)). Self-hosted only.
+- **[Advanced Authentication](/plugins/advanced-authentication/):** sign in with Google, Microsoft, GitHub, Okta and more. Use the [Leantime Mobile](https://leantime.io/mobile) app, including phone notifications (see [Set up the mobile app](/installation/mobile-app-setup/) and [Leantime on your phone](/using-leantime/mobile-app/)). Self-hosted only.
 - **[MCP Server](/installation/leantime-mcp/):** let AI assistants like Claude work with your Leantime projects.
 - **[CalDAV Calendar Sync](/plugins/caldav/):** sync your Leantime calendar both ways with Apple Calendar, Thunderbird, Android and calendar servers like Nextcloud. Free.
 

@@ -20,7 +20,7 @@ glance:
   result: "An AI assistant that lists your Leantime projects and can find and update to-dos, log time and more, with your permissions."
 ---
 
-The MCP Server lets AI assistants such as Claude, ChatGPT, Cursor, VS Code Copilot, Windsurf and Codex work directly in your Leantime. Instead of copying task lists into a chat, you ask the assistant, and it reads and updates Leantime for you:
+The MCP Server lets AI assistants such as Claude, ChatGPT, Cursor, VS Code Copilot, Windsurf and Codex work directly in your Leantime. Instead of copying task lists into a chat, you ask the assistant. It reads and updates Leantime for you:
 
 - "What's due for me this week, and what's overdue?"
 - "Create these five tasks in the Website project and put them in the Launch milestone."
@@ -62,7 +62,7 @@ Your AI assistant connects to that address in one of two ways:
 
 Either way, Leantime works out which user is connecting and runs each request as that user. Nothing is installed on your computer apart from the assistant itself.
 
-When you ask a question, the assistant decides which Leantime tools to call (for example `findTasks`, then `editTask`), shows you what it is doing, and answers from the results.
+When you ask a question, the assistant decides which Leantime tools to call (for example `findTasks`, then `editTask`). It shows you what it is doing and answers from the results.
 
 ## Before you start
 
@@ -73,14 +73,14 @@ You need:
 | Leantime version | Always current | **3.13 or later** (MCP Server plugin 2.x). Signing in from Claude and ChatGPT needs **3.16 or later**. |
 | MCP Server plugin | Included, nothing to install | Install from the [Marketplace](https://marketplace.leantime.io/product/mcp-server/) |
 | HTTPS | Included | Required for Claude and ChatGPT, and strongly recommended for everything else. |
-| Reachable from the internet | Included | Needed for Claude and ChatGPT: they connect from their own servers, not from your computer. Claude also needs the standard HTTPS port: an address with a port, like `https://pm.example.com:8443`, doesn't connect. |
+| Reachable from the internet | Included | Needed for Claude and ChatGPT: they connect from their own servers, not from your computer. Claude also needs the standard HTTPS port. An address with a port, like `https://pm.example.com:8443`, doesn't connect. |
 
 And an AI assistant that can connect to a remote MCP server:
 
 | Assistant | How it connects | Notes |
 |---|---|---|
 | Claude (claude.ai, Claude Desktop, phone apps) | Sign in | Add it once on the web or in Claude Desktop, and it works in the phone apps too |
-| ChatGPT | Sign in | Depends on your ChatGPT plan; on work plans, an admin may have to allow it |
+| ChatGPT | Sign in | Depends on your ChatGPT plan. On work plans, an admin may have to allow it |
 | Claude Code | Sign in or token | Built in |
 | Cursor | Token | Built in |
 | VS Code (GitHub Copilot agent mode) | Token | Built in |
@@ -109,7 +109,7 @@ The MCP server accepts two kinds of credentials. Use a **Personal Access Token**
 
 ### Personal Access Token (recommended)
 
-A personal token acts as **you**: "my tasks", "log time for me" and "assign it to me" all mean your account, and the assistant sees exactly the projects you can see.
+A personal token acts as **you**: "my tasks", "log time for me" and "assign it to me" all mean your account. The assistant sees exactly the projects you can see.
 
 1. Click your avatar and open **My Profile**.
 2. Open the **Personal Access Tokens** tab.
@@ -143,7 +143,7 @@ In every example, replace `https://your-leantime-url` with your Leantime address
 
 ### Claude (claude.ai, Claude Desktop and the phone apps)
 
-> These steps follow Claude's help pages from November 2026, and Claude's menus can change. The Leantime side (signing in, **Allow access**, **Connected apps**) was tested.
+> These steps follow Claude's help pages from November 2026. Claude's menus can change. The Leantime side (signing in, **Allow access**, **Connected apps**) was tested.
 
 1. In Claude on the web, open **Customize → Connectors**, click **+ Add** and choose **Add custom connector**.
 2. Name it "Leantime", enter `https://your-leantime-url/mcp`, and click **Continue**.
@@ -194,7 +194,7 @@ Run once in a terminal:
 claude mcp add --transport http leantime https://your-leantime-url/mcp
 ```
 
-Then type `/mcp` inside Claude Code, choose **leantime** and **Authenticate**, and sign in to Leantime in the browser (Leantime warns that it hasn't verified the app: see [Why does Leantime say it hasn't verified the app?](#why-does-leantime-say-it-hasnt-verified-the-app)). To use a token instead, add `--header "Authorization: Bearer YOUR_TOKEN"` to the command.
+Then type `/mcp` inside Claude Code, choose **leantime** and **Authenticate**, and sign in to Leantime in the browser. Leantime warns that it hasn't verified the app: see [Why does Leantime say it hasn't verified the app?](#why-does-leantime-say-it-hasnt-verified-the-app) To use a token instead, add `--header "Authorization: Bearer YOUR_TOKEN"` to the command.
 
 Add `--scope user` to use Leantime in every project, not just the current folder. Check it with `claude mcp list`.
 
@@ -436,25 +436,27 @@ These work on **your own** morning summary and reminders. They need Leantime Clo
 | `searchLeantimeDocumentation` | Searches Leantime's online documentation (self-hosted: needs `LEAN_JINA_KEY`, see [Settings for administrators](#settings-for-administrators)) | Reads |
 | `seedResourcesFromProjects` | Fills a program's resource plan from its projects (only with the Program Management plugin) | Adds |
 
-Whether a tool works also depends on your role and the project. For example, a Read Only user can use the "Reads" tools but not change tasks, and Goals tools don't work in a project that has Goals switched off.
+Whether a tool works also depends on your role and the project. For example, a Read Only user can use the "Reads" tools but not change tasks. Goals tools don't work in a project that has Goals switched off.
 
 ## Getting good results
 
 The assistant works best when you are specific about **which project** and **what you want back**.
 
-**Name the project, or ask the assistant to find it first.** "Create a task in the Website Redesign project" works better than "create a task", because the assistant otherwise has to guess.
+**Name the project, or ask the assistant to find it first.** "Create a task in the Website Redesign project" works better than "create a task". Otherwise the assistant has to guess.
 
 **Use task numbers when you have them.** "Mark #123 as done" is faster and safer than "mark the budget task as done".
 
-**Ask for a plan before big changes.** For anything that changes many tasks, say "show me what you'd change first". Most assistants ask for approval before each change; keep that switched on until you trust the setup.
+**Ask for a plan before big changes.** For anything that changes many tasks, say "show me what you'd change first". Most assistants ask for approval before each change. Keep that switched on until you trust the setup.
 
-**Use the bulk tools for big jobs.** "Create these 20 tasks" uses one `bulkAddTasks` call instead of 20 separate calls, which is faster and stays under the rate limit.
+**Use the bulk tools for big jobs.** "Create these 20 tasks" uses one `bulkAddTasks` call instead of 20 separate calls. One call is faster and stays under the rate limit.
 
 **Status names are per project.** Each project can have its own statuses. If "move to In Review" doesn't work, ask "what statuses does this project have?" first.
 
 ### What to ask
 
-For examples and routines, like updating to-dos by telling the assistant what you did, turning meeting notes into assigned to-dos, or starting a new project in one message, see [Use Leantime from your AI assistant](/ai/use-leantime-from-your-ai-assistant/). For complete recipes, like turning meeting notes into to-dos, a standup report every morning or handing to-dos to a coding agent, see [Things your AI assistant can do in Leantime](/ai/recipes/).
+For examples and routines, see [Use Leantime from your AI assistant](/ai/use-leantime-from-your-ai-assistant/). They include updating to-dos by telling the assistant what you did, turning meeting notes into assigned to-dos, and starting a new project in one message.
+
+For complete recipes, see [Things your AI assistant can do in Leantime](/ai/recipes/). They include turning meeting notes into to-dos, a standup report every morning and handing to-dos to a coding agent.
 
 ## Running an AI agent as a team member
 
@@ -482,8 +484,8 @@ Leantime doesn't run the agent on a schedule. The agent runs when you (or your a
 ## Security and privacy
 
 - **Same permissions as the app.** Every request runs as the user who signed in or owns the token, with that user's role and project access. Tools are built to return only the projects, tasks and entries that user can access. If you find a tool returning something the user can't open in Leantime, please [report it](https://github.com/Leantime/leantime/security/policy) privately.
-- **Tokens are full-access keys.** A token can do everything its user can. There are no read-only tokens yet. Treat tokens like passwords, never paste them into a chat or commit them to a repository, and use a separate, limited user (see above) for agents.
-- **Apps you sign in to act as you.** When Claude or ChatGPT connects, Leantime shows the app's name and asks you to allow access. Only allow it if you just started connecting from that app. Its access renews itself every hour, and ends when you click **Disconnect**, change your password, or your account is deactivated.
+- **Tokens are full-access keys.** A token can do everything its user can. There are no read-only tokens yet. Treat tokens like passwords. Never paste them into a chat or commit them to a repository. Use a separate, limited user (see above) for agents.
+- **Apps you sign in to act as you.** When Claude or ChatGPT connects, Leantime shows the app's name and asks you to allow access. Only allow it if you just started connecting from that app. Its access renews itself every hour. It ends when you click **Disconnect**, change your password, or your account is deactivated.
 - **Keep approvals on.** Most assistants ask before running a tool that changes data. Leantime marks its tools as read-only, adding data, or changing data, so your assistant can tell them apart. `deleteEvent` is the only tool that deletes.
 - **Data goes to your AI provider.** The results of every tool call (task titles, descriptions, comments, time entries) become part of the conversation with the AI provider you use.
 - **Use HTTPS.** The token is sent with every request.
@@ -497,7 +499,7 @@ Self-hosted only. Set these in `config/.env`:
 | Variable | Default | What it does |
 |---|---|---|
 | `LEAN_RATELIMIT_MCP` | `300` | MCP requests per minute, per user and IP. |
-| `LEAN_OAUTH_ENABLED` | `true` | Lets Claude, ChatGPT and other apps connect by signing in. Set to `false` to switch sign-in off; tokens keep working. |
+| `LEAN_OAUTH_ENABLED` | `true` | Lets Claude, ChatGPT and other apps connect by signing in. Set to `false` to switch sign-in off. Tokens keep working. |
 | `LEAN_OAUTH_REDIRECT_DOMAINS` | empty | Extra web addresses that apps may return to after sign-in, comma separated. Claude, ChatGPT and your own computer (`localhost`) are always allowed. |
 | `LEAN_OAUTH_CUSTOM_SCHEMES` | empty | App addresses like `cursor` or `vscode` to allow for sign-in, comma separated. |
 | `LEAN_RATELIMIT_OAUTH_REGISTER` | `10` | How many new apps one IP address can register per hour. |
@@ -510,9 +512,9 @@ Self-hosted only. Set these in `config/.env`:
 SetEnvIf Authorization "(.*)" HTTP_AUTHORIZATION=$1
 ```
 
-Also make sure the proxy doesn't buffer or time out short requests to `/mcp`, that requests to `/.well-known/oauth-…` and `/oauth/…` reach Leantime, and that `LEAN_APP_URL` is set to the public address.
+Also make sure the proxy doesn't buffer or time out short requests to `/mcp`. Requests to `/.well-known/oauth-…` and `/oauth/…` must reach Leantime. `LEAN_APP_URL` must be set to the public address.
 
-**Sign-in keys.** `php bin/leantime oauth:keys` shows the key Leantime signs sign-in tokens with. `--rotate` replaces it, which disconnects every connected app. `--export` prints the key as `LEAN_OAUTH_*` lines, for example to use the same key on several servers.
+**Sign-in keys.** `php bin/leantime oauth:keys` shows the key Leantime signs sign-in tokens with. `--rotate` replaces it. This disconnects every connected app. `--export` prints the key as `LEAN_OAUTH_*` lines, for example to use the same key on several servers.
 
 **Updates.** After updating Leantime, finish the database update in the browser before using MCP again.
 
@@ -578,7 +580,7 @@ No. The only tool that deletes anything is `deleteEvent`, for calendar events. T
 Yes. The npm bridge is deprecated. Replace it with one of the configurations in Step 3. Your existing token keeps working. Then remove the old package with `npm uninstall -g leantime-mcp`.
 
 **Is there an MCP server that works without the plugin?**
-There is a community project, [daniel-eder/leantime-mcp](https://github.com/daniel-eder/leantime-mcp), that uses Leantime's [JSON-RPC API](/api/usage/) with an API key. It isn't maintained by the Leantime team.
+[daniel-eder/leantime-mcp](https://github.com/daniel-eder/leantime-mcp) is a community project that uses Leantime's [JSON-RPC API](/api/usage/) with an API key. It isn't maintained by the Leantime team.
 
 ## Resources
 

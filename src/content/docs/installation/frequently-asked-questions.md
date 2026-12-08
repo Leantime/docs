@@ -41,7 +41,7 @@ For every step, see [Install Leantime with Docker](/installation/docker/).
 
 ### Why does my Docker container show "unhealthy" status?
 
-Usually because something still expects the old port. Since Leantime 3.4 the container listens on port 8080, so port mappings, reverse proxies and any health check you added yourself must use 8080 (for example `http://localhost:8080/health`). Old volumes owned by root can also stop the container from starting. See [Docker troubleshooting](/installation/docker-troubleshooting/#the-container-is-unhealthy-or-nginx-keeps-restarting).
+Usually because something still expects the old port. Since Leantime 3.4 the container listens on port 8080. Port mappings, reverse proxies and any health check you added yourself must use 8080 (for example `http://localhost:8080/health`). Old volumes owned by root can also stop the container from starting. See [Docker troubleshooting](/installation/docker-troubleshooting/#the-container-is-unhealthy-or-nginx-keeps-restarting).
 
 ### What installation methods does Leantime officially support?
 
@@ -51,11 +51,11 @@ Leantime officially supports:
 
 Want the Leantime team to install it for you? See [Can someone install Leantime for me?](/installation/installation-types/#can-someone-install-leantime-for-me)
 
-**Note:** Cloudron, Elestio, Turnkey, Coolify and other platforms that install Leantime from their own templates are not officially supported: support comes from each platform. See [One-click installs](/installation/one-click-installs/) for what to check after installing from one.
+**Note:** Cloudron, Elestio, Turnkey, Coolify and other platforms that install Leantime from their own templates are not officially supported. Support comes from each platform. See [One-click installs](/installation/one-click-installs/) for what to check after installing from one.
 
 ### How do I set the correct file permissions?
 
-The Leantime container runs as the user `www-data` (user number 1000), not as root, so a normal `docker exec` can't change who owns the files. Run the fix as root, from the folder with your `docker-compose.yml`:
+The Leantime container runs as the user `www-data` (user number 1000), not as root. A normal `docker exec` can't change who owns the files, so run the fix as root, from the folder with your `docker-compose.yml`:
 
 ```bash
 docker compose exec -u root leantime sh -c 'cd /var/www/html && \
@@ -93,7 +93,7 @@ See [Email & SMTP Configuration](/installation/email-configuration/) for more pr
 
 1. **Port and security don't match:** use port 587 with `LEAN_EMAIL_SMTP_SECURE='tls'` (this is STARTTLS), or port 465 with `'ssl'`. For port 25, leave the value empty (`''`).
 2. **Uppercase or other values:** write `tls` and `ssl` in lowercase. Leantime ignores any other value, including `TLS`, `SSL` and `STARTTLS`. With `SSL` on port 465, the connection hangs until it times out.
-3. **Encryption you didn't expect:** `LEAN_EMAIL_SMTP_AUTO_TLS=true` (the default) switches to an encrypted connection whenever the mail server offers it, even with an empty `LEAN_EMAIL_SMTP_SECURE`. If that encrypted connection fails, fix the mail server's certificate or use port 587 with `'tls'`. Setting `LEAN_EMAIL_SMTP_AUTO_TLS=false` sends your password and emails unencrypted, so only do it for a relay on your own network that you trust.
+3. **Encryption you didn't expect:** `LEAN_EMAIL_SMTP_AUTO_TLS=true` (the default) switches to an encrypted connection whenever the mail server offers it, even with an empty `LEAN_EMAIL_SMTP_SECURE`. If that encrypted connection fails, fix the mail server's certificate or use port 587 with `'tls'`. Setting `LEAN_EMAIL_SMTP_AUTO_TLS=false` sends your password and emails unencrypted. Only do it for a relay on your own network that you trust.
 4. **Missing authentication:** set `LEAN_EMAIL_SMTP_AUTH=true` if your server requires it.
 5. **Firewall blocking:** make sure the SMTP port is open in your firewall.
 
@@ -123,7 +123,7 @@ LEAN_EMAIL_SMTP_PASSWORD='your-app-password'
 ### How do I test if SMTP is working?
 
 1. Send a test email. In the Leantime folder, run `php bin/leantime email:testemail --address="you@example.com"`. On Docker, run `docker compose exec leantime php bin/leantime email:testemail --address="you@example.com"`.
-2. If it doesn't arrive, set `LEAN_DEBUG=1` (on Docker, then run `docker compose up -d`), send it again, and read the log (see [Where are the log files?](#where-are-the-log-files)). The conversation with the mail server is written there. Set `LEAN_DEBUG` back to `0` afterwards (on Docker, run `docker compose up -d` again).
+2. If it doesn't arrive, set `LEAN_DEBUG=1` (on Docker, then run `docker compose up -d`). Send it again and read the log (see [Where are the log files?](#where-are-the-log-files)). The conversation with the mail server is written there. Set `LEAN_DEBUG` back to `0` afterwards (on Docker, run `docker compose up -d` again).
 
 ---
 
@@ -169,11 +169,11 @@ Yes. Built into Leantime:
 - **OpenID Connect (OIDC):** works with Keycloak, Authentik, Google Workspace, Microsoft Entra ID and other OIDC providers
 - **LDAP:** OpenLDAP and Active Directory
 
-The [Advanced Authentication](/plugins/advanced-authentication/) plugin, from the Leantime Marketplace, adds ready-made sign-in buttons (Google, Microsoft, GitHub, Okta and more), SAML 2.0, and sign-in from the Leantime mobile app. It's for self-hosted Leantime; Leantime Cloud has its own sign-in. See [Authentication](/installation/authentication-configuration/).
+The [Advanced Authentication](/plugins/advanced-authentication/) plugin, from the Leantime Marketplace, adds ready-made sign-in buttons (Google, Microsoft, GitHub, Okta and more), SAML 2.0, and sign-in from the Leantime mobile app. It's for self-hosted Leantime. Leantime Cloud has its own sign-in. See [Authentication](/installation/authentication-configuration/).
 
 ### How do I configure LDAP?
 
-Set `LEAN_LDAP_USE_LDAP=true` in `config/.env`, then add your directory server, the place in the directory where your users are, and which directory fields hold the username, email and name (`LEAN_LDAP_KEYS`). Every setting, an Active Directory example and how to give roles by LDAP group are in [LDAP Configuration](/installation/authentication-configuration/#ldap-configuration).
+Set `LEAN_LDAP_USE_LDAP=true` in `config/.env`. Then add your directory server, the place in the directory where your users are, and which directory fields hold the username, email and name (`LEAN_LDAP_KEYS`). Every setting, an Active Directory example and how to give roles by LDAP group are in [LDAP Configuration](/installation/authentication-configuration/#ldap-configuration).
 
 ### Why isn't LDAP authentication working?
 
@@ -198,7 +198,7 @@ These four lines connect Leantime to your provider. Also add `https://your-leant
 
 ### Can I disable local login and only use SSO?
 
-Yes. Set `LEAN_DISABLE_LOGIN_FORM=true` in `config/.env` (or your Docker settings) to hide the email and password form on the sign-in page. This only hides the form: accounts keep their passwords. Make sure signing in with your provider works first, and keep a way back in: if the provider is down, set it to `false` again (on Docker, then run `docker compose up -d`). With the [Advanced Authentication](/plugins/advanced-authentication/#authentication-settings) plugin, you can also switch on **Hide Login Form** under **Company Settings → Authentication Settings**. That setting hides the form even when `LEAN_DISABLE_LOGIN_FORM` is `false`; to turn it off from the server, see [Authentication Settings](/plugins/advanced-authentication/#authentication-settings).
+Yes. Set `LEAN_DISABLE_LOGIN_FORM=true` in `config/.env` (or your Docker settings) to hide the email and password form on the sign-in page. This only hides the form: accounts keep their passwords. Make sure signing in with your provider works first. Keep a way back in: if the provider is down, set it to `false` again (on Docker, then run `docker compose up -d`). With the [Advanced Authentication](/plugins/advanced-authentication/#authentication-settings) plugin, you can also switch on **Hide Login Form** under **Company Settings → Authentication Settings**. That setting hides the form even when `LEAN_DISABLE_LOGIN_FORM` is `false`. To turn it off from the server, see [Authentication Settings](/plugins/advanced-authentication/#authentication-settings).
 
 See [Authentication](/installation/authentication-configuration/).
 
@@ -218,7 +218,7 @@ Subtasks show on the Kanban board with a subtask marker.
 - **Milestones:** Groups of to-dos with a date range, displayed on the Timeline/Gantt chart
 - **Goals:** OKR-style objectives with measurable metrics (start value, current value, target value)
 
-Goals track outcomes; [milestones](/using-leantime/roadmap-planning/) track delivery timelines.
+Goals track outcomes, while [milestones](/using-leantime/roadmap-planning/) track delivery timelines.
 
 ### How do I see to-dos on a Gantt chart?
 
@@ -291,11 +291,11 @@ Each person can subscribe to their Leantime calendar from Google Calendar, Outlo
 
 ### Does Leantime support Google Calendar or Outlook sync?
 
-The iCal export is one-way: Leantime → your calendar app (see [Calendars](/using-leantime/calendars/)). For two-way sync, use the free [CalDAV Calendar Sync](/plugins/caldav/) plugin, with Apple Calendar, Thunderbird, DAVx5 or a CalDAV server like Nextcloud. The plugin doesn't connect to Google Calendar or Outlook; use the one-way iCal subscription with them.
+The iCal export is one-way: Leantime → your calendar app (see [Calendars](/using-leantime/calendars/)). For two-way sync, use the free [CalDAV Calendar Sync](/plugins/caldav/) plugin with Apple Calendar, Thunderbird, DAVx5 or a CalDAV server like Nextcloud. The plugin doesn't connect to Google Calendar or Outlook. Use the one-way iCal subscription with them.
 
 ### Can I schedule to-dos on my calendar?
 
-Yes. Open the to-do and, under **Schedule**, set **Work Start** and **Work End**. A date alone plans the day; a time blocks out the hours (time-boxing). This is when you plan to work on it, separate from the due date. See [What do planned and time-boxed mean?](/using-leantime/task-management/#what-do-planned-and-time-boxed-mean)
+Yes. Open the to-do. Under **Schedule**, set **Work Start** and **Work End**. A date alone plans the day. A time blocks out the hours (time-boxing). This is when you plan to work on it, separate from the due date. See [What do planned and time-boxed mean?](/using-leantime/task-management/#what-do-planned-and-time-boxed-mean)
 
 ---
 
@@ -308,13 +308,13 @@ Plugins are located in `/var/www/html/app/Plugins/` (or the corresponding Docker
 ### How do I install a plugin?
 
 - **From the marketplace:** go to **Company → Leantime Apps**, open the plugin, enter its license key and click **Install**. Then open **My Apps** and click **Enable**.
-- **By hand:** put the plugin folder in `app/Plugins/`. Then go to **Company → Leantime Apps → My Apps**, click **Activate** next to it under **Downloaded Plugins**, and then **Enable**.
+- **By hand:** put the plugin folder in `app/Plugins/`. Then go to **Company → Leantime Apps → My Apps**. Click **Activate** next to it under **Downloaded Plugins**, and then **Enable**.
 
 See [Plugin Installation](/installation/plugin-installation/), which also covers Docker.
 
 ### What plugins are available?
 
-Plugins come from the [Leantime Marketplace](https://marketplace.leantime.io/), each with its own license. In Leantime Cloud, they're already switched on, except Advanced Authentication, which is for self-hosted servers. See [Plugins](/installation/using-plugins/) for what each one does.
+Plugins come from the [Leantime Marketplace](https://marketplace.leantime.io/), each with its own license. In Leantime Cloud, they're already switched on. The exception is Advanced Authentication, which is for self-hosted servers. See [Plugins](/installation/using-plugins/) for what each one does.
 
 ### How do I customize the theme colors?
 
@@ -361,14 +361,14 @@ Yes, if you made a backup. Put the old files back and restore the database backu
 
 ### Where are the log files?
 
-- **Package installation:** in the `storage/logs/` folder inside the Leantime folder, in `leantime.log` or a dated file such as `leantime-2026-11-12.log`. Leantime keeps the dated files for 5 days.
+- **Package installation:** in the `storage/logs/` folder inside the Leantime folder. The log is `leantime.log` or a dated file such as `leantime-2026-11-12.log`. Leantime keeps the dated files for 5 days.
 - **Docker:** run `docker compose logs leantime`, or read Leantime's own log with `docker compose exec leantime sh -c 'tail -n 50 storage/logs/leantime*.log'`.
 
 ### How do I enable debug mode?
 
 Set `LEAN_DEBUG=true` in your `.env` file. This provides more detailed error messages and logging.
 
-**Warning:** Disable debug mode in production as it exposes sensitive information.
+**Warning:** Disable debug mode in production. It exposes sensitive information.
 
 ### Why do I get a blank page after changing settings?
 
@@ -387,7 +387,7 @@ Set `LEAN_APP_URL` to the exact address people open, and make sure the proxy pas
 
 **If email works,** click **Forgot password** on the sign-in page. Leantime emails a link to set a new password.
 
-**If email doesn't work,** you have two ways back in, both from the server. Run the commands in the Leantime folder (see [Using the Leantime CLI](/development/commandline/)); on Docker, put `docker compose exec leantime` in front of each `php` command.
+**If email doesn't work,** you have two ways back in, both from the server. Run the commands in the Leantime folder (see [Using the Leantime CLI](/development/commandline/)). On Docker, put `docker compose exec leantime` in front of each `php` command.
 
 **Option 1: create a new Owner account.** Sign in with it, and you're back in charge of the workspace:
 
@@ -395,7 +395,7 @@ Set `LEAN_APP_URL` to the exact address people open, and make sure the proxy pas
 php bin/leantime user:add --email=you@example.com --password='a-long-new-password' --role=owner
 ```
 
-The roles are `readonly`, `commenter`, `editor`, `manager`, `admin` and `owner`. Administrators can't set another person's password, so this doesn't unlock the old account; use option 2 for that, or [set up email](/installation/email-configuration/) and use **Forgot password**.
+The roles are `readonly`, `commenter`, `editor`, `manager`, `admin` and `owner`. Administrators can't set another person's password, so this doesn't unlock the old account. For that, use option 2, or [set up email](/installation/email-configuration/) and use **Forgot password**.
 
 **Option 2: set a new password in the database.**
 
@@ -428,7 +428,7 @@ See [Use the Leantime API](/api/usage/).
 
 ### Can regular users create API keys?
 
-Not API keys: those are for Administrators and Owners, in [Company Settings](/using-leantime/company-settings/#how-do-i-create-an-api-key). But every user can create a personal access token under **My Profile → Personal Access Tokens**. A token works like a key, and acts as that person, with their own role and projects. See [Which key should I use?](/api/usage/#which-key-should-i-use)
+Not API keys: those are for Administrators and Owners, in [Company Settings](/using-leantime/company-settings/#how-do-i-create-an-api-key). But every user can create a personal access token under **My Profile → Personal Access Tokens**. A token works like a key. It acts as that person, with their own role and projects. See [Which key should I use?](/api/usage/#which-key-should-i-use)
 
 ### Does Leantime have webhooks?
 
@@ -440,7 +440,7 @@ Project messages go out right away. On your own server, personal webhooks are se
 
 ### Is there an MCP (Model Context Protocol) server?
 
-Yes. The MCP Server plugin lets AI assistants like Claude and ChatGPT work in your Leantime. It's included in Leantime Cloud; on your own server, install it from the Leantime Marketplace. Claude and ChatGPT connect by signing in (Leantime 3.16 or later). Other assistants use a personal access token. See [Leantime MCP Server](/installation/leantime-mcp/).
+Yes. The MCP Server plugin lets AI assistants like Claude and ChatGPT work in your Leantime. It's already on in Leantime Cloud. On your own server, install it from the Leantime Marketplace. Claude and ChatGPT connect by signing in (Leantime 3.16 or later). Other assistants use a personal access token. See [Leantime MCP Server](/installation/leantime-mcp/).
 
 ---
 

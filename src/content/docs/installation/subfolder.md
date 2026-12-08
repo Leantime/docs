@@ -5,7 +5,7 @@ description: "Run Leantime under a path such as yourcompany.com/leantime instead
 
 We recommend running Leantime on its own domain or subdomain (for example `leantime.yourcompany.com`). You can also run it in a subfolder of an existing website (for example `yourcompany.com/leantime`).
 
-Install Leantime as in the [package installation](/installation/package-installation/), with one change: put it in a folder **outside** your website's document root. If your website's document root is `/var/www/html`, use `/var/www/leantime`, not `/var/www/html/leantime`. Then only Leantime's `public/` folder can be reached from the web, and `config/` (your `.env` with passwords) and `userfiles/` (uploaded files) stay private.
+Install Leantime as in the [package installation](/installation/package-installation/), with one change: put it in a folder **outside** your website's document root. If your website's document root is `/var/www/html`, use `/var/www/leantime`, not `/var/www/html/leantime`. Then only Leantime's `public/` folder can be reached from the web. `config/` (your `.env` with passwords) and `userfiles/` (uploaded files) stay private.
 
 The examples below use `/var/www/leantime` and the subfolder `/leantime`. Replace both with yours.
 
@@ -72,9 +72,9 @@ You need Apache 2.4 with `mod_rewrite` (`sudo a2enmod rewrite`).
    }
    ```
 
-   - The trailing slashes in `/leantime/` and `public/` keep your website's own pages that start with the same letters, like `/leantime.php` or `/leantime-news`, out of Leantime. The first block sends `/leantime` to `/leantime/`.
-   - `^~` stops your website's own regex blocks, such as `location ~ \.php$`, from handling Leantime's files. That also skips your site's own `.ht` rule, so the block repeats it to keep `.htaccess` private.
-   - `try_files $uri @leantime` in the PHP block sends `.php` addresses that don't exist, like old `download.php` attachment links, to Leantime, which still handles them.
+   - The trailing slashes in `/leantime/` and `public/` keep your website's own pages out of Leantime when they start with the same letters, like `/leantime.php` or `/leantime-news`. The first block sends `/leantime` to `/leantime/`.
+   - `^~` stops your website's own regex blocks, such as `location ~ \.php$`, from handling Leantime's files. That also skips your site's own `.ht` rule. The block repeats it to keep `.htaccess` private.
+   - `try_files $uri @leantime` in the PHP block sends `.php` addresses that don't exist to Leantime. Leantime still handles them, for example old `download.php` attachment links.
    - `SCRIPT_FILENAME $request_filename` gives PHP-FPM the real path of `index.php` under `alias`. With `$fastcgi_script_name`, PHP-FPM gets `/leantime/index.php` and can't find the file.
 
 2. Set `LEAN_APP_URL` in `config/.env` as in the Apache steps.
@@ -88,4 +88,4 @@ You need Apache 2.4 with `mod_rewrite` (`sudo a2enmod rewrite`).
 
 ## Leantime is already inside the document root
 
-If Leantime's folder has to stay inside your website's document root, its other folders can be reached from the web too. Block web access to everything outside `public/`, especially `config/` and `userfiles/`, and turn off directory listings. Moving the folder out of the document root is safer.
+If Leantime's folder has to stay inside your website's document root, its other folders can be reached from the web too. Block web access to everything outside `public/`, especially `config/` and `userfiles/`. Turn off directory listings too. Moving the folder out of the document root is safer.

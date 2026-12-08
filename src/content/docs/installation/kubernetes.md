@@ -19,7 +19,7 @@ glance:
 
 Leantime's repository includes a Helm chart in its `helm` folder. It runs one Leantime pod and its own MariaDB database, with volumes for uploaded files. It isn't published in a Helm repository, so you install it from a copy of the repository.
 
-The steps below were tested with Leantime 3.15.3 on a local Kubernetes cluster; the chart is the same in 3.17.0. If you don't need Kubernetes, [Docker Compose](/installation/docker/) is simpler and covers more settings.
+The steps below were tested with Leantime 3.15.3 on a local Kubernetes cluster. The chart is the same in 3.17.0. If you don't need Kubernetes, [Docker Compose](/installation/docker/) is simpler and covers more settings.
 
 ## Before you start
 
@@ -72,13 +72,13 @@ The steps below were tested with Leantime 3.15.3 on a local Kubernetes cluster; 
    kubectl get pods
    ```
 
-6. **Open the installer.** Set up your domain as described in [How do I use my own domain?](#how-do-i-use-my-own-domain), and open it in your browser. Enter your email address, name and company name and click **Install**, then set your password and click through the welcome steps.
+6. **Open the installer.** Set up your domain as described in [How do I use my own domain?](#how-do-i-use-my-own-domain), and open it in your browser. Enter your email address, name and company name and click **Install**. Then set your password and click through the welcome steps.
 
 :::tip
-To try Leantime before you set up a domain, add `leanSessionSecure: "false"` under `app:` and `url: "http://localhost:8080"`, run `helm upgrade leantime -f values.yaml ./leantime/helm`, then `kubectl port-forward svc/leantime 8080:80`, and open `http://localhost:8080`. Without `leanSessionSecure: "false"`, you can't sign in over plain `http://`. Put both back before you go live.
+To try Leantime before you set up a domain, add `leanSessionSecure: "false"` under `app:` and `url: "http://localhost:8080"`. Run `helm upgrade leantime -f values.yaml ./leantime/helm`, then `kubectl port-forward svc/leantime 8080:80`. Open `http://localhost:8080`. Without `leanSessionSecure: "false"`, you can't sign in over plain `http://`. Put both back before you go live.
 :::
 
-The service is named after the release: `leantime` here. With another release name, the service name can differ, so check it with `kubectl get svc`.
+The service is named after the release: `leantime` here. With another release name, the service name can differ. Check it with `kubectl get svc`.
 
 ## How do I use my own domain?
 
@@ -101,7 +101,7 @@ ingress:
         - projects.example.com
 ```
 
-Set `app.url` to the same `https://` address, and apply it with `helm upgrade leantime -f values.yaml ./leantime/helm`. Leantime trusts proxies on private networks, which usually includes an ingress controller inside the cluster, so you don't need `app.trustedProxies` unless a public CDN like Cloudflare sits in front (see [Run Leantime behind a reverse proxy](/installation/reverse-proxy/)).
+Set `app.url` to the same `https://` address. Apply it with `helm upgrade leantime -f values.yaml ./leantime/helm`. Leantime trusts proxies on private networks, which usually include an ingress controller inside the cluster. You don't need `app.trustedProxies` unless a public CDN like Cloudflare sits in front (see [Run Leantime behind a reverse proxy](/installation/reverse-proxy/)).
 
 ## Which settings can I change?
 
@@ -123,9 +123,9 @@ Other settings, like OpenID Connect, Redis or the sign-in limits, can't be set t
 
 ## What can't the chart do yet?
 
-- **Run more than one pod.** Keep `replicaCount: 1` and leave `autoscaling` off. Sign-ins are kept inside each pod, the file volumes can only be attached to one node (`ReadWriteOnce`), and every pod runs Leantime's scheduled jobs.
+- **Run more than one pod.** Keep `replicaCount: 1` and leave `autoscaling` off. Sign-ins are kept inside each pod. The file volumes can only be attached to one node (`ReadWriteOnce`). Every pod runs Leantime's scheduled jobs.
 - **Keep plugins.** The plugins folder isn't on a volume, so plugins you install in **My Apps** are gone when the pod restarts. Their data in the database stays.
-- **Use your own database.** The chart always runs its own MariaDB 10.6, from Bitnami's archived `bitnamilegacy` images, and Leantime always connects to it.
+- **Use your own database.** The chart always runs its own MariaDB 10.6 from Bitnami's archived `bitnamilegacy` images. Leantime always connects to it.
 - **Use LDAP without a small fix.** `app.ldap.baseDN` and `app.ldap.userDomain` don't reach Leantime. And with `app.ldap.keys` or `app.ldap.groupAssignment` set, the install fails with `expected string`. To fix that, open `leantime/helm/templates/deployment.yaml` and add `| quote` to those two lines, so they read:
 
   ```yaml

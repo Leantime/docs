@@ -23,7 +23,7 @@ Leantime does some of its work in the background: it sends notification emails a
 | `queue:emails` | Every minute | Sends notification emails, following each person's **Email frequency** |
 | `queue:webhooks` | Every minute | Delivers personal webhooks (see [Notifications](/using-leantime/notifications/)) |
 | `queue:httprequests` and `queue:default` | Every 5 minutes | Work that plugins put in the queue |
-| `reminders:dispatch` | Every 5 minutes | Sends each person's morning summary once it's their chosen time. If a run is missed, the next one sends it, as long as that's within 3 hours of the chosen time on the same day. Otherwise that day's summary is skipped. Leantime 3.17 and later |
+| `reminders:dispatch` | Every 5 minutes | Sends each person's morning summary once it's their chosen time. If a run is missed, the next run within 3 hours of the chosen time on the same day sends it. Otherwise that day's summary is skipped. Leantime 3.17 and later |
 | `reports:dailyIngestion` | Once a day | Takes the daily snapshot of every project for reports and the sprint burndown |
 | `reports:goalValueSnapshot` | Once a day | Records goal values for the trend in [Goals](/using-leantime/goals/) |
 | `plugins:checkLicense` | Once a day | Checks marketplace plugin licenses |
@@ -51,7 +51,7 @@ The daily jobs run at midnight UTC, whatever your default time zone is.
 
 Change `/var/www/leantime` to your Leantime folder. If your host only allows a cron job every 5 minutes, that works too: the every-minute jobs then run every 5 minutes. Instead of cron, you can keep `php bin/leantime schedule:work` running as a service, for example with systemd or supervisor. It runs the jobs every minute by itself.
 
-**Shared hosting:** use your host's cron jobs (see [Shared hosting (cPanel)](/installation/shared-hosting/)). If your plan has none, have an outside service, like an uptime monitor, open this address every minute:
+**Shared hosting:** use your host's cron jobs (see [Shared hosting (cPanel)](/installation/shared-hosting/)). If your plan has none, use an outside service such as an uptime monitor. Have it open this address every minute:
 
 ```
 https://projects.example.com/cron/run
@@ -61,11 +61,11 @@ It needs no sign-in and returns an empty page. Leantime runs the jobs after it a
 
 ## What happens without a cron job?
 
-Then the jobs only run from people's browsers: while someone is signed in with Leantime open, their browser asks Leantime to run them every 5 minutes. That has three gaps:
+Then the jobs only run from people's browsers. While someone is signed in with Leantime open, their browser asks Leantime to run them every 5 minutes. That has three gaps:
 
 - Nothing runs while nobody is signed in. Emails wait until someone opens Leantime.
 - The every-minute jobs only run every 5 minutes.
-- The daily jobs only run if one of those requests lands in the first minute after midnight UTC. Most days, none does, so daily report snapshots, plugin license checks and plugin updates get skipped.
+- The daily jobs only run if one of those requests lands in the first minute after midnight UTC. Most days none does. Daily report snapshots, plugin license checks and plugin updates then get skipped.
 
 Once a cron job (or `schedule:work`) runs the jobs, you can turn the browser requests off:
 
@@ -75,7 +75,7 @@ LEAN_POOR_MANS_CRON = false
 
 ## Do I need a queue worker?
 
-No. Leantime keeps its queue (notification emails and webhooks) in its own database, and the scheduled jobs send what's in it. You don't need `queue:work`, Supervisor workers for the queue, or Redis for the queue.
+No. Leantime keeps its queue (notification emails and webhooks) in its own database. The scheduled jobs send what's in it. You don't need `queue:work`, Supervisor workers for the queue, or Redis for the queue.
 
 ## How do I check that the jobs run?
 
@@ -86,7 +86,7 @@ No. Leantime keeps its queue (notification emails and webhooks) in its own datab
 
 ## When do I need Redis?
 
-Most servers don't. Without Redis, Leantime keeps its cache and sign-ins in files on the server, which works well for one server.
+Most servers don't. Without Redis, Leantime keeps its cache and sign-ins in files on the server. This works well for one server.
 
 Use Redis when you run more than one Leantime container or server behind a load balancer. With Redis, they share:
 
@@ -98,15 +98,15 @@ Each server also needs:
 
 - the same database;
 - the same uploaded files, for example by [storing files in S3](/installation/configuration/#s3-file-storage);
-- the same `LEAN_APP_URL` and `LEAN_SESSION_PASSWORD`. Leantime uses both to name its cache, so with different values the servers don't share the cache or the sign-in limits, even on one Redis.
+- the same `LEAN_APP_URL` and `LEAN_SESSION_PASSWORD`. Leantime uses both to name its cache. With different values, the servers don't share the cache or the sign-in limits, even on one Redis.
 
-**Run the scheduled jobs on one server only.** Leantime doesn't coordinate them between servers, so two servers can send the same queued email. On your own servers, add the cron job to one of them, and set `LEAN_POOR_MANS_CRON = false` on all of them. The official Docker image always runs the jobs in every container, and has no setting to turn that off, so with several containers people can get some notification emails twice.
+**Run the scheduled jobs on one server only.** Leantime doesn't coordinate them between servers, so two servers can send the same queued email. On your own servers, add the cron job to one of them. Set `LEAN_POOR_MANS_CRON = false` on all of them. The official Docker image always runs the jobs in every container. It has no setting to turn that off. With several containers, people can get some notification emails twice.
 
 Sign-ins kept in Redis also survive when you recreate Leantime's container.
 
 ## How do I turn on Redis?
 
-Leantime needs the PHP Redis extension (`phpredis`). The official Docker image has it. On your own server, install it, for example with `sudo apt install php-redis` on Debian or Ubuntu, and restart PHP.
+Leantime needs the PHP Redis extension (`phpredis`). The official Docker image has it. On your own server, install it and restart PHP. On Debian or Ubuntu, for example, install it with `sudo apt install php-redis`.
 
 Then set:
 
@@ -119,7 +119,7 @@ LEAN_REDIS_PASSWORD = 'your-password'   # leave out if your Redis has no passwor
 ```
 
 :::caution[Warning]
-Set `LEAN_REDIS_SCHEME`. Without it, Leantime connects with TLS, and a Redis without TLS never answers: every page loads until it times out. With it empty (`''`, as in the Docker `sample.env`), every page shows a server error.
+Set `LEAN_REDIS_SCHEME`. Without it, Leantime connects with TLS. A Redis without TLS never answers, so every page loads until it times out. With it empty (`''`, as in the Docker `sample.env`), every page shows a server error.
 :::
 
 Instead of the host, port and scheme, you can give one address: `LEAN_REDIS_URL = 'tcp://redis:6379'`.
@@ -136,7 +136,7 @@ Instead of the host, port and scheme, you can give one address: `LEAN_REDIS_URL 
       - leantime-net
 ```
 
-Add `redis_data:` under `volumes:` at the end of the file. In `.env`, set `LEAN_USE_REDIS = true`, `LEAN_REDIS_HOST = 'redis'`, `LEAN_REDIS_PORT = 6379` and `LEAN_REDIS_SCHEME = 'tcp'`, and leave out `LEAN_REDIS_PASSWORD`: this Redis has no password, and Redis refuses a password it doesn't expect. Then run `docker compose up -d`.
+Add `redis_data:` under `volumes:` at the end of the file. In `.env`, set `LEAN_USE_REDIS = true`, `LEAN_REDIS_HOST = 'redis'`, `LEAN_REDIS_PORT = 6379` and `LEAN_REDIS_SCHEME = 'tcp'`. Leave out `LEAN_REDIS_PASSWORD`. This Redis has no password, and Redis refuses a password it doesn't expect. Then run `docker compose up -d`.
 
 Leantime keeps sign-ins in Redis database 1 and the cache in database 0, so clearing the cache doesn't sign anyone out. To use other databases, set `LEAN_REDIS_DB` for the cache and `LEAN_REDIS_SESSION_DB` for sign-ins.
 

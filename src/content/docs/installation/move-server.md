@@ -48,7 +48,7 @@ These commands assume the official `docker-compose.yml`, where the database serv
 
    The file ends with `-- Dump completed on …` when it's complete.
 
-3. **Archive the file volumes.** Find their names with `docker volume ls`; they start with your folder name, like `docker-leantime_userfiles`. For each of `userfiles`, `public_userfiles` and `plugins`:
+3. **Archive the file volumes.** Find their names with `docker volume ls`. They start with your folder name, like `docker-leantime_userfiles`. For each of `userfiles`, `public_userfiles` and `plugins`:
 
    ```bash
    docker run --rm -v docker-leantime_userfiles:/data -v "$PWD":/backup alpine \
@@ -94,7 +94,7 @@ These commands assume the official `docker-compose.yml`, where the database serv
 
    The image runs Leantime's scheduled jobs itself, so don't add a cron job. Keep Leantime stopped on the old server, so the jobs don't run on both servers and send some emails twice.
 
-5. **Point your domain at the new server** (DNS), and set up your reverse proxy and HTTPS there. If Leantime's address changes, update `LEAN_APP_URL` in `.env` and run `docker compose up -d` again.
+5. **Point your domain at the new server** (DNS). Set up your reverse proxy and HTTPS there. If Leantime's address changes, update `LEAN_APP_URL` in `.env` and run `docker compose up -d` again.
 
 ## Move a package installation
 
@@ -123,8 +123,8 @@ These commands assume the official `docker-compose.yml`, where the database serv
 
 3. **Put the copied folders and `config/.env` back** in the same places. Update the database settings in `.env` if they changed. Keep `.env` readable only by the web server user: `sudo chown www-data:www-data config/.env && sudo chmod 640 config/.env`.
 4. **Make the folders writable** by the web server user (often `www-data`): `storage/`, `bootstrap/cache/`, `userfiles/`, `public/userfiles/` and `app/Plugins/`.
-5. **Move the scheduled jobs.** Only one server may run Leantime's jobs, or people get some emails twice. On the old server, remove the cron job from the crontab and stop Leantime there (or point its web server away from Leantime). Removing the cron job alone isn't enough: anyone who still reaches the old server while the domain switches over makes their browser run the jobs there. Then add the cron job to the new server, as in [How do I run the scheduled jobs?](/installation/scheduled-jobs-and-redis/#how-do-i-run-the-scheduled-jobs). Without it, notification emails on the new server wait until someone opens Leantime.
-6. **Point your domain at the new server**, and update `LEAN_APP_URL` if the address changes.
+5. **Move the scheduled jobs.** Only one server may run Leantime's jobs, or people get some emails twice. On the old server, remove the cron job from the crontab and stop Leantime there (or point its web server away from Leantime). Removing the cron job alone isn't enough. Anyone who still reaches the old server while the domain switches over makes their browser run the jobs there. Then add the cron job to the new server, as in [How do I run the scheduled jobs?](/installation/scheduled-jobs-and-redis/#how-do-i-run-the-scheduled-jobs). Without it, notification emails on the new server wait until someone opens Leantime.
+6. **Point your domain at the new server**. Update `LEAN_APP_URL` if the address changes.
 
 :::tip
 Moving from a package install to Docker works the same way: import `leantime.sql` into the Docker database, and copy the file folders into the `userfiles`, `public_userfiles` and `plugins` volumes.

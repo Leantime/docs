@@ -21,11 +21,11 @@ glance:
 
 <!-- These are the steps required to install Leantime. They work for most configurations. -->
 
-To get started with Leantime, make sure you meet the [**system requirements and dependencies**](/installation/system-requirements/), and then follow the installation steps below either using **Apache** or **Nginx**:
+To get started with Leantime, make sure you meet the [**system requirements and dependencies**](/installation/system-requirements/). Then follow the installation steps below either using **Apache** or **Nginx**:
 
 ## Get the files and the database ready
 
-1. Download the latest [**release package**](https://github.com/Leantime/leantime/releases): under **Assets**, the file named `Leantime-vX.Y.Z.zip`. Don't use **Source code**: it has no `vendor` folder, and Leantime won't start without it (see [Folder 'vendor' cannot be found](/installation/common-issues/#folder-vendor-cannot-be-found)).
+1. Download the latest [**release package**](https://github.com/Leantime/leantime/releases): under **Assets**, the file named `Leantime-vX.Y.Z.zip`. Don't use **Source code**. It has no `vendor` folder, and Leantime won't start without it (see [Folder 'vendor' cannot be found](/installation/common-issues/#folder-vendor-cannot-be-found)).
 
 2. Create an empty database (MySQL 8.0+, MariaDB 10.6+ or PostgreSQL) and a database user that can use it. See [How should the database be set up?](/installation/system-requirements/#how-should-the-database-be-set-up)
 
@@ -36,7 +36,7 @@ sudo mkdir -p /var/www/html/leantime
 sudo unzip Leantime-vX.Y.Z.zip -d /var/www/html/leantime
 ```
 
-4. Give the files to the web server user, now that they're in place. Files you copy or unzip with `sudo` belong to root, and Leantime can't write to them:
+4. Give the files to the web server user, now that they're in place. Files you copy or unzip with `sudo` belong to root. Leantime can't write to them:
 
 ```bash
 cd /var/www/html/leantime
@@ -44,7 +44,7 @@ sudo chown -R www-data:www-data .   # the web server user becomes the owner
 sudo chmod -R 755 .                 # the owner can change files, everyone else can only read them
 ```
 
-On Debian and Ubuntu the web server user is `www-data`; on Red Hat, Rocky Linux and similar it's `apache`. Use that user in every command on this page. Leantime needs to write to `storage/`, `bootstrap/cache/`, `userfiles/`, `public/userfiles/` and `app/Plugins/`.
+On Debian and Ubuntu the web server user is `www-data`. On Red Hat, Rocky Linux and similar it's `apache`. Use that user in every command on this page. Leantime needs to write to `storage/`, `bootstrap/cache/`, `userfiles/`, `public/userfiles/` and `app/Plugins/`.
 
 ## Set up the web server
 
@@ -134,7 +134,7 @@ sudo systemctl restart nginx
 
 ## Install Leantime
 
-1. Create your settings file from the sample, and make sure only the web server user can read it. It will hold your database password:
+1. Create your settings file from the sample. Make sure only the web server user can read it. It will hold your database password:
 
 ```bash
 cd /var/www/html/leantime/config
@@ -154,7 +154,7 @@ LEAN_DB_PORT='3306'                     # Database default port
 LEAN_SESSION_PASSWORD=<a long random value of your own, e.g. from: openssl rand -base64 32>
 ```
 
-`LEAN_APP_URL` is the address Leantime puts in links in emails, such as invitations and password resets. Without it, Leantime uses the address you run the installer on, and keeps using it even when the address changes later, for example when you move to `https://`. Start it with `https://` or `http://`. For PostgreSQL, see [Using PostgreSQL](/installation/system-requirements/#using-postgresql).
+`LEAN_APP_URL` is the address Leantime puts in links in emails, such as invitations and password resets. Without it, Leantime uses the address you run the installer on. It keeps using that address even when the address changes later, for example when you move to `https://`. Start it with `https://` or `http://`. For PostgreSQL, see [Using PostgreSQL](/installation/system-requirements/#using-postgresql).
 
 3. Navigate to `<yourdomain.com>/install`. Enter your email address, name and company name and click **Install**. Leantime creates the database tables. Then set your password and click through the short welcome steps.
 
