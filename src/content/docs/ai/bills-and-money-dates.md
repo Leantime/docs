@@ -82,15 +82,15 @@ Your assistant only answers when you ask:
 
 ## Have your assistant check in on its own
 
-To get a money check without asking, give your assistant a schedule. For example, every Sunday evening:
+To get a money check without asking, ask your assistant for it on a schedule. In a Claude chat, for example:
 
 ```
-List my bills and money dates due in the next two weeks, and anything
-overdue, in my Leantime project "Household". Only read: don't change
-anything.
+Every Sunday at 6pm, list my bills and money dates due in the next two
+weeks, and anything overdue, in my Leantime project "Household". Only
+read: don't change anything. Then message me the list.
 ```
 
-This needs an assistant that can run on a schedule and use Leantime while it does. See [Every morning, on a schedule](/ai/standup-report/#every-morning-on-a-schedule) for how to set one up in Claude.
+The answer appears in the same chat each Sunday. See [Have your AI assistant check in on a schedule](/ai/assistant-on-a-schedule/) for how it works, and how to share the answer with your partner.
 
 ## Keep private numbers out
 
