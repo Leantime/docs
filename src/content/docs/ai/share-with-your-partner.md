@@ -73,4 +73,5 @@ Your partner can connect their own AI assistant to Leantime the same way, and as
 - [Things your AI assistant can do in Leantime](/ai/recipes/): more recipes
 - [Plan a party or a wedding](/ai/plan-a-party/)
 - [Keep track of bills and money dates](/ai/bills-and-money-dates/)
+- [Run a home project, on your own or with a contractor](/ai/home-project/)
 - [See your plans in your phone's calendar](/ai/plans-in-your-phone-calendar/)
