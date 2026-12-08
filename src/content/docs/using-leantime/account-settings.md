@@ -82,7 +82,7 @@ Leantime has no backup codes. An administrator can't switch two-factor authentic
 
 Open the **Settings** tab, choose them and click **Save**:
 
-- **Language:** 44 languages.
+- **Language:** 44 languages. Found a wrong translation? You can fix it (see [Translate Leantime](/development/translations/)).
 - **Date Format** and **Time Format:** how dates and times look everywhere in Leantime, like `11/22/2026` or `2026-11-22`, and `01:00 PM` or `13:00`.
 - **Timezone:** the times you see and enter are in this time zone. Until you choose one, Leantime uses your company's default.
 

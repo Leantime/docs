@@ -463,6 +463,7 @@ export default defineConfig({
 						{ label: 'Using the Leantime CLI', slug: 'development/commandline' },
 						{ label: 'Plugin Development', slug: 'development/plugin-development' },
 						{ label: 'Contributing', slug: 'development/contributing' },
+						{ label: 'Translate Leantime', slug: 'development/translations' },
 						{ label: 'Report a security issue', slug: 'development/security' },
 						{
 							label: 'References',
