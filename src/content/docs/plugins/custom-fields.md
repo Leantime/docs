@@ -25,7 +25,7 @@ Yes. Custom Fields is already on in every Leantime Cloud workspace. To start, se
 
 ## How do I install it on my own server?
 
-- **Leantime version:** 3.15 or later. To check yours, click the **?** (help) icon at the top right. The version is under **System**.
+- **Leantime version:** 3.15 or a later 3.x version. To check yours, click the **?** (help) icon at the top right. The version is under **System**.
 - **Get a license:** on the Leantime Marketplace it's called [Custom Fields](https://marketplace.leantime.io/product/leantime-customfields/). The license is sized by the number of users in your Leantime (see [What counts as a user?](/installation/plugin-licenses/#what-counts-as-a-user-for-a-plugin-license)).
 - **Install it** from **Company → Leantime Apps** with the license key (see [Installing from the Marketplace](/installation/plugin-installation/#installing-from-the-marketplace)), or upload it by hand (see [Manual plugin installation](/installation/plugin-installation/#manual-plugin-installation)).
 - **Nothing else to set up:** Custom Fields has no settings in `.env` and no scheduled jobs. Leantime creates the plugin's tables when you install it.
