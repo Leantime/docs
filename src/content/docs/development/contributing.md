@@ -11,7 +11,7 @@ Leantime is open source, and contributions of every kind help: reporting a bug, 
 ## How can I help without writing code?
 
 - **Report a bug.** Open an [issue on GitHub](https://github.com/Leantime/leantime/issues). Say what you did, what you expected and what happened instead. Include your Leantime version, how you installed it, and any lines from `storage/logs/`.
-- **Translate Leantime.** Translations are managed on [Crowdin](https://crowdin.com/project/leantime), not through pull requests, so they stay in sync.
+- **Fix a translation.** Change your language's file on GitHub and open a pull request. No coding needed (see [Translate Leantime](/development/translations/)).
 - **Improve the docs.** These pages live in the [Leantime/docs](https://github.com/Leantime/docs) repository. Every change goes through a pull request, so you can fix a typo or add a missing step right on GitHub.
 - **Help others** in the [community chat](https://discord.gg/4zMzJtAq9z). It's also the quickest place to ask questions while you get started.
 
