@@ -51,9 +51,9 @@ A project for the breaks is different from a project for friction work. It holds
 
 ## How do I review it each week?
 
-1. **Open the project's To-Dos** and click **Filter**.
-2. **Type `friction` in Search Term** and click **Search**. You see every friction to-do in the project. The search matches whole tags, so `friction` doesn't find `frictionless`. Choose **Table** to see the **Tags** column.
-3. **Count each break.** Search for each name on your list, like `break:invoice-dates`, and count the to-dos. Leave out the break's own to-do from your list of breaks.
+1. **Open the project's To-Dos** and click **Filter**. Clear the other filters, like **Not Done** under **Status**, so finished friction work counts too.
+2. **Type `friction` in Search Term** and click **Search**. Choose **Table** to see the **Tags** column. The search also finds to-dos with the word in their title or description. Count only the rows with the tag.
+3. **Count each break.** Search for each name on your list, like `break:invoice-dates`, and count the rows with that tag. Leave out the break's own to-do from your list of breaks.
 4. **Check the time, if your team logs it.** Each to-do's **Time Tracking** tab shows the hours logged on it.
 5. **Pick the break to fix first:** the one with the most to-dos or the most hours. Work on its to-do on the list of breaks.
 
@@ -70,9 +70,9 @@ A fixed break counts too. When a break stops, the friction work it caused stops 
 Yes, if it's connected to Leantime (see [Use Leantime from your AI assistant](/ai/use-leantime-from-your-ai-assistant/)). Ask it, for example:
 
 ```
-Find the to-dos tagged friction that changed this week, in all my
-Leantime projects. Count them by their break: tag, and add up the
-hours logged on each. List the breaks with the most to-dos first.
+Find all the to-dos tagged friction in my Leantime projects, done or
+not. Count them by their break: tag, and add up the hours logged on
+each. List the breaks with the most to-dos first.
 ```
 
 The assistant reads your to-dos and their tags and shows you the count. It doesn't change anything.
