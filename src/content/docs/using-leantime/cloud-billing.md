@@ -89,12 +89,9 @@ To delete the workspace and all its data instead, use **Delete Account** under *
 
 ### What if I cancel partway through a month or year?
 
-Your plan keeps running to the end of the period you've paid for, and you can use everything until then:
+Your plan keeps running until your next renewal date, and you can use everything until then. This works the same on a monthly or yearly plan. For example, if your plan renews on the 6th, you keep it until the 6th.
 
-- **On a monthly plan,** until the end of the month.
-- **On a yearly plan,** until your renewal date.
-
-You aren't charged again. The time left in the period isn't refunded.
+You aren't charged again. The time left until the renewal date isn't refunded.
 
 ## Is there a discount for nonprofits?
 
