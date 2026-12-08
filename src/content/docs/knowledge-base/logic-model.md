@@ -18,7 +18,7 @@ Most logic models have five parts, read from left to right:
 - **Outcomes:** the changes for the people or community you serve. New skills, different habits, better health. Many models split them into short-term, medium-term and long-term.
 - **Impact:** the lasting change you're working toward, often in a whole community or system.
 
-The first two describe your planned work. The last three describe the results you intend. The W.K. Kellogg Foundation's guide, still one of the most used, puts it the same way.
+The first two describe your planned work. The last three describe the results you intend. The W.K. Kellogg Foundation's guide puts it the same way. It's still one of the most used.
 
 ## What's the difference between outputs and outcomes?
 
@@ -32,14 +32,14 @@ As a chain of "if… then…" statements:
 
 > **If** we have volunteer tutors and a room, **then** we can run tutoring twice a week. **If** we run it, **then** 40 students get tutored each term. **If** they're tutored, **then** they read better. **If** children read better, **then** more of them finish school.
 
-Every "then" rests on an assumption. Writing the assumptions down, and the evidence for them, is what turns a logic model from a diagram into a plan you can test.
+Every "then" rests on an assumption. Writing down the assumptions and the evidence for them is what turns a logic model from a diagram into a plan you can test.
 
 ## How is a logic model different from a theory of change?
 
 They're related, and people often use the words for the same thing. The difference is in the detail:
 
 - **A logic model** shows *what* the program does and produces, step by step, in a fixed set of columns. It's good for planning, managing and measuring one program.
-- **A theory of change** explains *why* the change should happen. It usually starts from the long-term goal, works backwards to the conditions needed to get there, and spells out the assumptions and outside factors along the way. It can cover several programs or a whole organization.
+- **A theory of change** explains *why* the change should happen. It usually starts from the long-term goal and works backwards to the conditions needed to get there. It spells out the assumptions and outside factors along the way. It can cover several programs or a whole organization.
 
 Many organizations write a theory of change first, then a logic model for each program that serves it.
 
@@ -47,15 +47,15 @@ Many organizations write a theory of change first, then a logic model for each p
 
 - **Start from the impact and work backwards.** Decide the change you want, then the outcomes that would show you're getting there, then what you'd need to do.
 - **Keep it to one page.** A handful of items in each column. Detail belongs in your project plan.
-- **Make outcomes measurable.** "Families eat better" is hard to check; "fewer families say they skipped meals last month" is not. Check that it's still a change for the people you serve, not a count of what you delivered.
+- **Make outcomes measurable.** "Families eat better" is hard to check, but "fewer families say they skipped meals last month" is not. Check that it's still a change for the people you serve, not a count of what you delivered.
 - **Write down your assumptions,** especially the weak links between columns.
 - **Build it with the people involved:** staff, volunteers, and the people you serve. CDC's evaluation guidance recommends involving them from the start.
 - **Update it.** A logic model is a working document. When you learn that a step doesn't work, change it.
 
 ## Doing it in Leantime
 
-- **The Logic Model board** has the five columns, and each card has room for evidence, assumptions and why it matters. See [Logic Model](/blueprints/logic-model/).
-- **With the [Strategy Pro](/plugins/strategy-pro/) plugin,** the Logic Model of a [strategy](/using-leantime/strategies/) connects to the real work: it can be built from your programs, milestones and goals, rate how strong each link between columns is, and turn into milestones, to-dos and goals. Its outcomes become [goals](/using-leantime/goals/) with a number you can track, so the model shows real progress.
+- **The Logic Model board** has the five columns. Each card has room for evidence, assumptions and why it matters. See [Logic Model](/blueprints/logic-model/).
+- **With the [Strategy Pro](/plugins/strategy-pro/) plugin,** the Logic Model of a [strategy](/using-leantime/strategies/) connects to the real work. It can be built from your programs, milestones and goals. It can rate how strong each link between columns is. It can also turn into milestones, to-dos and goals. Its outcomes become [goals](/using-leantime/goals/) with a number you can track, so the model shows real progress.
 - **Without the plugin,** add a goal for each outcome yourself on the [Goals](/using-leantime/goals/) page to track its progress.
 - **For non-profit programs,** see [Project management for non-profits](/getting-started/nonprofits/).
 

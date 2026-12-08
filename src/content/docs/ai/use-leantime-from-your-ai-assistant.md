@@ -9,13 +9,13 @@ plugin:
   url: "https://marketplace.leantime.io/product/mcp-server/"
 ---
 
-If you already work with an AI assistant like Claude or ChatGPT, Leantime can be part of that conversation. Connect it once, and you can tell the assistant what happened in your own words: it creates the to-dos, assigns them, moves them along or sets up a new project, right there in the chat. You don't have to switch over to Leantime just to keep it up to date.
+If you already work with an AI assistant like Claude or ChatGPT, Leantime can be part of that conversation. Connect it once. Then you can tell the assistant what happened in your own words. It creates the to-dos, assigns them, moves them along or sets up a new project, right there in the chat. You don't have to switch over to Leantime just to keep it up to date.
 
 You still use Leantime to see where things stand and to decide what's next.
 
 ## Which assistants can I connect?
 
-Assistants connect through Leantime's [MCP server](/installation/leantime-mcp/). On Leantime Cloud it's already on. If you host Leantime yourself, you install the MCP Server plugin first.
+Assistants connect through Leantime's [MCP server](/installation/leantime-mcp/). It's already on in Leantime Cloud. On your own server, install the MCP Server plugin first.
 
 | Assistant | Can it connect? |
 | --- | --- |
@@ -24,11 +24,11 @@ Assistants connect through Leantime's [MCP server](/installation/leantime-mcp/).
 | Cursor, VS Code with GitHub Copilot, Windsurf, OpenAI Codex | Yes, with a token |
 | [CoChat](https://cochat.ai/), a shared AI workspace for teams | Yes |
 
-With Claude and ChatGPT, there's nothing to copy: you paste your Leantime address, sign in to Leantime and click **Allow access**. Leantime warns that it hasn't verified the app: that's expected right after you connect (see [Why does Leantime say it hasn't verified the app?](/installation/leantime-mcp/#why-does-leantime-say-it-hasnt-verified-the-app)). A Claude connector you add once also works in the Claude phone apps. For the other assistants, you create a token in Leantime and add it to the assistant's settings. The [MCP server page](/installation/leantime-mcp/#step-3-connect-your-ai-assistant) has the steps for each.
+With Claude and ChatGPT, there's nothing to copy. You paste your Leantime address, sign in to Leantime and click **Allow access**. Leantime warns that it hasn't verified the app. That's expected right after you connect (see [Why does Leantime say it hasn't verified the app?](/installation/leantime-mcp/#why-does-leantime-say-it-hasnt-verified-the-app)). A Claude connector you add once also works in the Claude phone apps. For the other assistants, you create a token in Leantime and add it to the assistant's settings. The [MCP server page](/installation/leantime-mcp/#step-3-connect-your-ai-assistant) has the steps for each.
 
 If you host Leantime yourself, signing in from Claude and ChatGPT needs Leantime 3.16 or later, reachable from the internet.
 
-In Leantime Cloud, you can also ask [L.E.O.](/ai/leantime-cloud-ai/), the assistant built into Leantime, for many of the same things.
+In Leantime Cloud, you can also ask [L.E.O.](/ai/leantime-cloud-ai/) for many of the same things. It's the assistant built into Leantime.
 
 ## Stop updating to-dos by hand
 
@@ -57,7 +57,7 @@ You don't need to know to-do numbers or the exact status names. If the assistant
 >
 > **Assistant:** Done. "Write homepage copy" is waiting for approval with Ben, due Thursday, with the comment "First draft is done and ready for your review."
 
-Most assistants ask before they change anything. Keep that on: it's your chance to catch a wrong to-do or a wrong person before it happens.
+Most assistants ask before they change anything. Keep that on. It's your chance to catch a wrong to-do or a wrong person before it happens.
 
 ## Turn notes into to-dos and assignments
 
@@ -69,11 +69,11 @@ Chloe takes the volunteer schedule, Ben the supplier calls, due Friday.
 Everything else is mine. Put them all in the Volunteers trained milestone.
 ```
 
-The assistant creates the to-dos, assigns them and sets the dates in one go, then lists what it made.
+The assistant creates the to-dos, assigns them and sets the dates in one go. Then it lists what it made.
 
 With a mail connector, the assistant can read the emails itself, or check your inbox every morning. See [Turn emails into tasks](/ai/emails-to-tasks/). For the complete recipe, with tags and a project update, see [Turn your notes into to-dos](/ai/meeting-notes-to-todos/). Notes on paper or a whiteboard work too: send a photo (see [Turn a photo of your whiteboard or notebook into to-dos](/ai/photo-to-todos/)).
 
-Add people to the project's team before you assign them to-dos. Leantime won't assign a to-do to someone who isn't on the team (unless they can see the project anyway, like an Administrator), and the assistant tells you so. On Leantime Cloud, and on self-hosted Leantime 3.16.0 or later with MCP Server plugin 2.1.0 or later, the assistant can add people to the team too (see [Add or remove people from a project's team](/ai/project-for-someone-else/#add-or-remove-people-from-a-projects-team)). On older versions, do it on the project's **Team** tab (see [Projects](/using-leantime/managing-projects/)), then ask again.
+Add people to the project's team before you assign them to-dos. Leantime won't assign a to-do to someone who isn't on the team (unless they can see the project anyway, like an Administrator). The assistant tells you so. It can add people to the team too (see [Add or remove people from a project's team](/ai/project-for-someone-else/#add-or-remove-people-from-a-projects-team)). This works on Leantime Cloud. On your own server, it needs Leantime 3.16.0 or later with MCP Server plugin 2.1.0 or later. On older versions, do it on the project's **Team** tab (see [Projects](/using-leantime/managing-projects/)), then ask again.
 
 ## Start a new project in one message
 
@@ -152,7 +152,7 @@ For the complete recipe, posted every Friday, see [Get a weekly project summary]
 - **It created to-dos you don't want.** The assistant can't delete to-dos. Delete them in Leantime, or ask it to move them to a status like **Archived**.
 - **It can't find something.** It only sees the projects you can see. Check that you're on the project's team.
 
-The assistant works with your account and your permissions, so everything it does shows your name, the same as if you'd done it yourself. To have an assistant work under its own name, see [Running an AI agent as a team member](/installation/leantime-mcp/#running-an-ai-agent-as-a-team-member).
+The assistant works with your account and your permissions. Everything it does shows your name, the same as if you'd done it yourself. To have an assistant work under its own name, see [Running an AI agent as a team member](/installation/leantime-mcp/#running-an-ai-agent-as-a-team-member).
 
 ## Related
 

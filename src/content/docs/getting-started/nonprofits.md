@@ -6,7 +6,7 @@ head:
     content: "Non-profit project management: programs and logic models"
 ---
 
-For non-profits, NGOs, charities and other mission-driven teams: the work is there to change something, funders want to see that it does, and small teams often juggle programs, volunteers and reports at once. The setup below keeps the mission at the top and the day-to-day work connected to it.
+For non-profits, NGOs, charities and other mission-driven teams: the work is there to change something, and funders want to see that it does. Small teams often juggle programs, volunteers and reports at once. The setup below keeps the mission at the top and the day-to-day work connected to it.
 
 ## How should a non-profit set up Leantime?
 
@@ -18,7 +18,7 @@ Take a food network that wants to feed more families:
 | **[Program](/using-leantime/programs/)** | Community Pantries | One funded area of work, with its own dates and team |
 | **Project** | Open the Eastside pantry | The work itself: milestones, to-dos and docs |
 
-Strategies and programs come from the [Strategy Pro](/plugins/strategy-pro/) and [Programs](/plugins/programs/) plugins when you self-host, and are included in Leantime Cloud. A small team without them can start with one project per program and add the levels above later.
+When you self-host, strategies and programs come from the [Strategy Pro](/plugins/strategy-pro/) and [Programs](/plugins/programs/) plugins. They're included in Leantime Cloud. A small team without them can start with one project per program and add the levels above later.
 
 ![Leantime's Projects menu: a strategy, a program under it, and a project under the program](/_images/getting-started/leantime-strategy-program-project-structure.webp)
 
@@ -27,7 +27,7 @@ Strategies and programs come from the [Strategy Pro](/plugins/strategy-pro/) and
 A Logic Model shows how your work leads to change: the **Inputs** you invest, the **Activities** you do, the **Outputs** they produce, the **Outcomes** you expect and the **Impact** you're working toward. Funders often ask for one.
 
 - **In core Leantime,** the Logic Model is a [Blueprint](/blueprints/logic-model/): a board you fill with cards, one per input, activity, output, outcome and impact.
-- **With the [Strategy Pro](/plugins/strategy-pro/) plugin,** the Logic Model sits inside your strategy and connects to the work: build it from your programs, [milestones](/using-leantime/roadmap-planning/) and goals, rate how strong each link is, and turn it into milestones, to-dos and goals.
+- **With the [Strategy Pro](/plugins/strategy-pro/) plugin,** the Logic Model sits inside your strategy and connects to the work. Build it from your programs, [milestones](/using-leantime/roadmap-planning/) and goals. Rate how strong each link is, and turn it into milestones, to-dos and goals.
 
 How to fill one out, step by step: [Logic Model](/blueprints/logic-model/). New to logic models? See [What is a logic model?](/knowledge-base/logic-model/)
 
@@ -40,11 +40,11 @@ How to fill one out, step by step: [Logic Model](/blueprints/logic-model/). New 
 ## How do volunteers, partners and funders get access?
 
 - **Volunteers** who do the work need the **Editor** role on the projects they help with.
-- **Partners or funders** who only follow along can be **Read Only** or **Commenter**. Add them to a [client](/using-leantime/managing-clients/) for their organization and set their projects to **Everyone assigned to this client**, so they see only what's theirs.
+- **Partners or funders** who only follow along can be **Read Only** or **Commenter**. Add them to a [client](/using-leantime/managing-clients/) for their organization. Then set their projects to **Everyone assigned to this client**, so they see only what's theirs.
 
 ## Tips for non-profits
 
-- **Keep grant reports simple:** for the quarter you pick, the Status Report shows the milestones finished, what's in progress and the project updates, and it prints to PDF. Its goals show where each one stands today, even for a past quarter. To show a funder how a goal moved, post a project update with the goal's number at each reporting date; the report for that period includes it.
+- **Keep grant reports simple:** for the quarter you pick, the Status Report shows the milestones finished, what's in progress and the project updates. It prints to PDF. Its goals show where each one stands today, even for a past quarter. To show a funder how a goal moved, post a project update with the goal's number at each reporting date. The report for that period includes it.
 - **Write procedures once in Docs,** like volunteer onboarding or food-safety checks, and link them to the milestone they belong to (see [Docs](/using-leantime/docs/)).
 - **Small team, many hats?** Mark the one or two projects you're on this week as favorites (the star), and let the rest wait.
 

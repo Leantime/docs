@@ -61,13 +61,13 @@ The assistant reads the project's timesheets for each person, keeps the billable
 >
 > **Total: 1,992.50 USD**
 
-The assistant can't see which hours are already invoiced, so these totals include them. If you've invoiced part of the period, use the exact lines below.
+The assistant can't see which hours are already invoiced. These totals include them. If you've invoiced part of the period, use the exact lines below.
 
 ## Exact lines: from a timesheet export
 
 1. **Open Company → All Timesheets.**
 2. **Click Filter** and choose the project, the dates, the type **General, billable** and **Not invoiced**.
-3. **Click Export.** Leantime downloads the list as a CSV file, one row per entry, with the to-do, the person, the type, the description and an **Invoiced** column.
+3. **Click Export.** Leantime downloads the list as a CSV file with one row per entry. Each row has the to-do, the person, the type, the description and an **Invoiced** column.
 4. **Give the file to your assistant** with a request like this:
 
 ```
@@ -102,7 +102,7 @@ The assistant can't mark time as invoiced for you. See [How do I mark time as in
 ## Tips
 
 - **Rates aren't in Leantime.** Put them in the request, per person or one for everyone.
-- **Billable means the type.** Time logged as **General, billable** counts. If your team logs billable work under other types, like **Development** or **Project Management**, name those types in the request. For the exact lines, also choose **All Types** in the filter, because it takes one type at a time. The request then keeps only the types you named, and when you mark the time as invoiced, untick the entries of other types.
+- **Billable means the type.** Time logged as **General, billable** counts. If your team logs billable work under other types, like **Development** or **Project Management**, name those types in the request. For the exact lines, also choose **All Types** in the filter, because it takes one type at a time. The request then keeps only the types you named. When you mark the time as invoiced, untick the entries of other types.
 - **Check the hours before you invoice.** People sometimes log time late. Ask the assistant which to-dos finished in the period have no time logged (see [Catch up on your timesheet](/ai/use-leantime-from-your-ai-assistant/#routines-worth-keeping)).
 - **No file?** Not every assistant can make a PDF or a spreadsheet. Ask for a table instead, and paste it into your invoicing tool.
 - **Use the same dates everywhere.** The same dates in the request, the filter and the export keep the invoice and the **Invoiced** marks to the same time.

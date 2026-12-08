@@ -14,9 +14,9 @@ AI assistants like Claude, ChatGPT, Copilot and Cursor can help you install, con
 
 ## How do I give the assistant the right information?
 
-Assistants know a little about Leantime from their training, but not the current setting names, and they guess. Give them the real documentation:
+Assistants know a little about Leantime from their training. They don't know the current setting names, so they guess. Give them the real documentation:
 
-- **One page:** give the assistant the page's Markdown version by adding `.md` to its address, for example `https://docs.leantime.io/installation/docker.md`, or open that address and paste the text into the chat. Pages with a **Copy page for AI** button do this in one click.
+- **One page:** give the assistant the page's Markdown version. Add `.md` to its address, for example `https://docs.leantime.io/installation/docker.md`. Or open that address and paste the text into the chat. Pages with a **Copy page for AI** button do this in one click.
 - **Your error:** paste the exact message or log lines, not a description of them.
 - **Your setup:** your Leantime version (the release or Docker image tag you installed), how you installed it (Docker, package, NAS), your web server and database.
 
@@ -39,18 +39,18 @@ and tell me how to check that each step worked.
 - Your full `.env` file, unless you replace every secret with a placeholder like `<db password>`
 - Database dumps or exports with your team's data
 
-The assistant doesn't need real secrets to help; placeholders work just as well. A coding agent that runs commands on your server can read files there, so only use one on machines where that's acceptable.
+The assistant doesn't need real secrets to help. Placeholders work just as well. A coding agent that runs commands on your server can read files there. Only use one on machines where that's acceptable.
 
 ## How do I know the answer is right?
 
-- **Check setting names against the docs.** Leantime's own settings start with `LEAN_` and are listed in the [configuration reference](/installation/configuration/). Some plugins add settings that don't, like `GOOGLE_CLIENT_ID` and `AUTH_CREATE_USER` for [Advanced Authentication](/plugins/advanced-authentication/); those are on the plugin's page. If the assistant suggests a name you can't find in either place, ask where it comes from.
+- **Check setting names against the docs.** Leantime's own settings start with `LEAN_` and are listed in the [configuration reference](/installation/configuration/). Some plugins add settings that don't, like `GOOGLE_CLIENT_ID` and `AUTH_CREATE_USER` for [Advanced Authentication](/plugins/advanced-authentication/). Those are on the plugin's page. If the assistant suggests a name you can't find in either place, ask where it comes from.
 - **Ask how to test each step,** and test before you move on.
 - **Change one thing at a time,** so you know which change fixed or broke something.
 - **Back up before upgrades or database commands.** See [Backup and restore](/installation/backup-restore/).
 
 ## Which words help the assistant understand me?
 
-Precise words get precise answers. "It doesn't work" leads to guesses; "the container is unhealthy and the log says `nginx entered FATAL state`" leads to the fix. The [glossary](/ai/glossary/) explains the words that come up when you run Leantime, so you can recognise them and use them.
+Precise words get precise answers. "It doesn't work" leads to guesses. Saying "the container is unhealthy and the log says `nginx entered FATAL state`" leads to the fix. The [glossary](/ai/glossary/) explains the words that come up when you run Leantime, so you can recognise them and use them.
 
 ## Can the assistant work in Leantime for me?
 

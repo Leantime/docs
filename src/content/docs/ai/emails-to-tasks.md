@@ -17,7 +17,7 @@ glance:
   result: "Emails turned into Leantime tasks with an assignee, a priority and a due date, on request or every morning"
 ---
 
-Emails that need work, like customer requests, are easy to lose in an inbox. When Leantime and your mail are both connected to Claude, the assistant reads the emails and creates one task per conversation in the right Leantime project, with an assignee, a priority and a due date. Ask when you need it, or let it run every morning.
+Emails that need work, like customer requests, are easy to lose in an inbox. When Leantime and your mail are both connected to Claude, the assistant reads the emails. It creates one task per conversation in the right Leantime project, with an assignee, a priority and a due date. Ask when you need it, or let it run every morning.
 
 ## What do I need?
 
@@ -26,9 +26,9 @@ Emails that need work, like customer requests, are easy to lose in an inbox. Whe
 
 ## Connect your email
 
-In Claude, open **Customize → Connectors** and connect **Gmail**, then sign in with Google. Claude can then search and read your emails and add or remove labels. The connector can also send, reply to and forward emails, and this recipe never needs that. So every request on this page says "never send, reply to or forward an email". Keep that line when you write your own.
+In Claude, open **Customize → Connectors** and connect **Gmail**, then sign in with Google. Claude can then search and read your emails and add or remove labels. The connector can also send, reply to and forward emails. This recipe never needs that. So every request on this page says "never send, reply to or forward an email". Keep that line when you write your own.
 
-Gmail can't be connected from Claude Code directly. Connect it in Claude on the web: Claude Code uses it from there when you're signed in with the same account.
+Gmail can't be connected from Claude Code directly. Connect it in Claude on the web. Claude Code uses it from there when you're signed in with the same account.
 
 ## Ask when you need it
 
@@ -108,9 +108,9 @@ At the end, list the tasks you created and the comments you added.
 Good to know:
 
 - **The label holds only what's left to do.** The assistant takes the label off each conversation it handled, so the next run starts with only new ones.
-- **Fewer duplicates.** Each task records the Gmail thread it came from, and the assistant searches Leantime for that thread before it creates a task. So if a label stays on, or a customer's conversation is labelled again, it doesn't get a second task: a new reply becomes a comment on the existing task, and you can see how often a customer followed up. The search doesn't see archived to-dos or closed projects, though. If you archived a customer's task and they write again, they get a new task.
-- **It doesn't wait for your OK.** When you ask in a chat, the assistant shows you the list first. A scheduled task creates the tasks on its own and leaves you a summary, and you fix anything afterwards. It may still stop to ask before an action it isn't sure about. Check its results for the first few days.
-- **Scheduled tasks in Claude Code** need a paid Claude plan, run at most once an hour, and are still a preview. See [Claude's documentation](https://code.claude.com/docs/en/routines).
+- **Fewer duplicates.** Each task records the Gmail thread it came from. The assistant searches Leantime for that thread before it creates a task. So if a label stays on, or a customer's conversation is labelled again, it doesn't get a second task. A new reply becomes a comment on the existing task. You can see how often a customer followed up. The search doesn't see archived to-dos or closed projects, though. If you archived a customer's task and they write again, they get a new task.
+- **It doesn't wait for your OK.** When you ask in a chat, the assistant shows you the list first. A scheduled task creates the tasks on its own and leaves you a summary. You fix anything afterwards. It may still stop to ask before an action it isn't sure about. Check its results for the first few days.
+- **Scheduled tasks in Claude Code:** what they need and how often they run is in [Claude's documentation](https://code.claude.com/docs/en/routines).
 
 ## What makes the tasks useful?
 
@@ -120,7 +120,7 @@ The same rules work for both workflows. Put them in your request, or in the sche
 - **The title says who and what:** "Customer: what they need". People can scan the list without opening anything.
 - **The description has what the customer asked for,** and the order or receipt numbers someone needs to look it up.
 - **The description ends with the Gmail thread,** as a line like `Gmail thread: 18c2f9a1b3e4d5f6`. That's the conversation's ID, not an email address. With it, the assistant finds the task again when the customer replies, and doesn't create a second one. When a customer writes about the same thing twice, for example once through a chat form and once by email, both threads go on the same task.
-- **Leave out email addresses, phone numbers and account numbers,** in the description and in comments about later replies. Everyone on the project sees the task, and the reply goes out from your mailbox anyway.
+- **Leave out email addresses, phone numbers and account numbers,** in the description and in comments about later replies. Everyone on the project sees the task. The reply goes out from your mailbox anyway.
 - **Set a priority from the reason they wrote.** For example, money and legal questions rank higher, and how-to questions lower.
 - **Set a due date for the first reply.** With the priority, it makes urgent requests stand out on the board and in My Work.
 - **Add a collaborator** for whoever should follow along, for example the person who answers the customer while someone else fixes the problem.
@@ -128,7 +128,7 @@ The same rules work for both workflows. Put them in your request, or in the sche
 ## What are the limits?
 
 - **Your emails go to your AI provider.** The emails the assistant reads, and the tasks it creates, are part of your conversation with Claude. Check that this is allowed for your team before you use it for customer mail.
-- **The Gmail connector can send emails.** It can also reply and forward. This recipe never needs that, so keep the line "never send, reply to or forward an email" in your request and in the scheduled task. It matters most for the scheduled task, which runs without asking for your OK. Reply to the customer from your mailbox, as usual.
+- **The Gmail connector can send emails.** It can also reply and forward. This recipe never needs that. Keep the line "never send, reply to or forward an email" in your request and in the scheduled task. It matters most for the scheduled task, which runs without asking for your OK. Reply to the customer from your mailbox, as usual.
 - **Labels are changes to your mailbox.** Until you trust the workflow, ask the assistant to show you what it will change before it adds or removes a label.
 - **It can't delete tasks.** If it created tasks you don't want, delete them in Leantime.
 

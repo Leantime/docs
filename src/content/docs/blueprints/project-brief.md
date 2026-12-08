@@ -6,7 +6,7 @@ head:
     content: "Project brief template: agree on a project before it starts"
 ---
 
-A project brief is the one page everyone can agree on before work starts: what the project is, why it matters, who decides, and what it can spend. In Leantime it's a board, so each part can be discussed and accepted on its own.
+A project brief is the one page everyone can agree on before work starts: what the project is, why it matters, who decides, and what it can spend. In Leantime it's a board. Each part can be discussed and accepted on its own.
 
 ![Leantime's Project Brief board: Summary and Mission, the RACI boxes (Responsible, Accountable, Consulted, Informed), budget and timeline](/_images/blueprints/leantime-project-brief-raci.webp)
 
@@ -27,9 +27,9 @@ Each card has a title and a **Description**.
 
 ## How do I get the brief agreed?
 
-Each card has a status: **Pending**, **Accepted** or **Rejected**. Share the board with the people involved, discuss each card in its **Discussion**, and set it to **Accepted** once everyone agrees. To see what's still open, choose **Pending** in the **All status** filter.
+Each card has a status: **Pending**, **Accepted** or **Rejected**. Share the board with the people involved. Discuss each card in its **Discussion**. Set it to **Accepted** once everyone agrees. To see what's still open, choose **Pending** in the **All status** filter.
 
-Keep the brief up to date as the project changes. If the budget or timeline moves, change the card and accept it again, so the brief stays the version everyone works from.
+Keep the brief up to date as the project changes. If the budget or timeline moves, change the card and accept it again. The brief then stays the version everyone works from.
 
 ## What next?
 

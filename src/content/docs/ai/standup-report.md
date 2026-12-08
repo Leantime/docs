@@ -19,7 +19,7 @@ glance:
   result: "A short standup per project, in your chat or posted as a project update every morning"
 ---
 
-Your AI assistant can write the standup for a project from what's in Leantime: what got done since yesterday, what's in progress, what's waiting for approval, what's blocked, and the time people logged. Ask for it when you need it, or have Claude write it every morning and post it as a project update, so the team reads it before the meeting, or instead of one.
+Your AI assistant can write the standup for a project from what's in Leantime: what got done since yesterday, what's in progress, what's waiting for approval, what's blocked, and the time people logged. Ask for it when you need it. Or have Claude write it every morning and post it as a project update. Then the team reads it before the meeting, or instead of one.
 
 ## Ask when you need it
 
@@ -59,7 +59,7 @@ For your own standup across all your projects, ask "Give me my standup: what I f
 > A scheduled run that reads Leantime was tested in Claude. Posting the standup on a schedule wasn't. Read the first few standups it writes before you rely on it.
 
 1. **Add Leantime as a connector in Claude** (see [Add Leantime as a connector in Claude](/ai/recipes/#add-leantime-as-a-connector-in-claude)). A scheduled task runs in the cloud. It uses the connectors of your Claude account, not a Leantime connection you added in Claude Code on your computer.
-2. **In a Claude chat, ask for it on a schedule.** Start with when, like "Every working day at 9:00," the same time the instructions count from, then give it instructions like these (see [Have your AI assistant check in on a schedule](/ai/assistant-on-a-schedule/)). If you work in Claude Code, you can create it at [claude.ai/code/routines](https://claude.ai/code/routines) or with `/schedule` instead.
+2. **In a Claude chat, ask for it on a schedule.** Start with when, like "Every working day at 9:00," the same time the instructions count from. Then give it instructions like these (see [Have your AI assistant check in on a schedule](/ai/assistant-on-a-schedule/)). If you work in Claude Code, you can create it at [claude.ai/code/routines](https://claude.ai/code/routines) or with `/schedule` instead.
 
 ```
 Every working day, write the standup for the Leantime project
@@ -78,11 +78,11 @@ paragraphs and bulleted lists. Set the status to yellow if anything
 is blocked or overdue, otherwise green.
 ```
 
-The update appears on the project's overview under **Project Updates**, and the project's team is told about it, like any project update (see [Notifications](/using-leantime/notifications/)). If the project sends its updates to Slack, Discord, Mattermost, Telegram or Zulip, it goes there too (see [Project integrations](/using-leantime/integrations/)).
+The update appears on the project's overview under **Project Updates**. The project's team is told about it, like any project update (see [Notifications](/using-leantime/notifications/)). If the project sends its updates to Slack, Discord, Mattermost, Telegram or Zulip, it goes there too (see [Project integrations](/using-leantime/integrations/)).
 
 Good to know:
 
-- **Scheduled tasks in Claude Code** need a paid Claude plan, run at most once an hour, and are still a preview. See [Claude's documentation](https://code.claude.com/docs/en/routines).
+- **Scheduled tasks in Claude Code:** what they need and how often they run is in [Claude's documentation](https://code.claude.com/docs/en/routines).
 - **It doesn't wait for your OK.** It posts the update on its own. Read the first few, and adjust the instructions if something is missing or too long.
 - **One task can cover several projects.** Name each one, and ask for one update per project.
 

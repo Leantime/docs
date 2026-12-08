@@ -13,7 +13,7 @@ For managed service providers (MSPs), agencies, consultancies and development fi
 | For | What to create |
 |---|---|
 | **Each customer** | A [client](/using-leantime/managing-clients/), with a project per piece of work: "Website rebuild", "Managed IT, 2027", "Security audit" |
-| **Your own business** | Projects for your internal work, for example "Sales and marketing" and "Internal tools", with no client or with a client named after your company |
+| **Your own business** | Projects for your internal work, for example "Sales and marketing" and "Internal tools". Give them no client, or a client named after your company. |
 | **Shared infrastructure** | A project for the servers and tools every customer depends on, with only your own staff on its team |
 
 Starting out with a few customers and a small team? One project per customer is enough. Add more projects for a customer when the work splits into separate pieces with different deadlines.
@@ -25,14 +25,14 @@ Starting out with a few customers and a small team? One project per customer is 
 3. **Add your staff to each project's Team tab.** Your own team usually doesn't belong to a client, so add them to the projects they work on.
 4. **Optional: let the customer follow along.** Add their people to their client and give them the **Commenter** or **Read Only** role. With **Everyone assigned to this client**, they see their own projects and nothing else.
 
-Never set a customer project, or your internal projects, to **Everyone in this organization**: that includes your customers' accounts.
+Never set a customer project or your internal projects to **Everyone in this organization**. That setting includes your customers' accounts.
 
 ## How do I show customers how their work is going?
 
 - **Write each project's purpose** in its description, in the customer's words: what will be better for them when it's done.
 - **Use milestones for the stages you agree with the customer**, like "Discovery", "Build" and "Launch", so both sides see where the work is.
-- **Give recurring work a goal**, for a managed-services contract for example "Tickets resolved within a day: 95%".
-- **Post a project update** when something changes; it shows on the Project Hub card as On Track, At Risk or Off Track.
+- **Give recurring work a goal**. For a managed-services contract, that could be "Tickets resolved within a day: 95%".
+- **Post a project update** when something changes. It shows on the Project Hub card as On Track, At Risk or Off Track.
 
 ## Tips for client work in Leantime
 

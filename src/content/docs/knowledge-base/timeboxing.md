@@ -14,10 +14,10 @@ The block is the limit, not the work. When it ends, you stop and decide what's n
 
 - **Work fills the time you give it.** C. Northcote Parkinson opened a 1955 essay in *The Economist* with the line that became Parkinson's law: work expands to fill the time available for its completion. Give a task the whole afternoon and it takes the whole afternoon. A fixed block makes you decide what "done" means for this round.
 - **Deciding when makes you more likely to start.** Psychologists call a plan that says when and where you'll act an implementation intention. In a review of 94 studies, Peter Gollwitzer and Paschal Sheeran found that people who made one reached their goals clearly more often than people who only had the goal. A time box is that kind of plan.
-- **Your calendar shows what fits.** A to-do list can grow forever. A calendar has only so many hours, so time boxing shows early when there's more work than time, while you can still move or drop something.
+- **Your calendar shows what fits.** A to-do list can grow forever. A calendar has only so many hours. Time boxing shows early when there's more work than time, while you can still move or drop something.
 - **One thing at a time.** During the block you work on one to-do, not five.
 
-Teams use the same idea. In [Scrum](/knowledge-base/scrum/), sprints have a fixed length of a month or less, and each meeting has a set maximum length.
+Teams use the same idea. In [Scrum](/knowledge-base/scrum/), sprints have a fixed length of a month or less. Each meeting has a set maximum length.
 
 ## How do I time-box my work?
 
@@ -34,11 +34,11 @@ A due date is when something has to be finished. A time box is when you'll work 
 
 ## What about the Pomodoro technique?
 
-The Pomodoro technique, created by Francesco Cirillo, is time boxing in short blocks: 25 minutes of focus, then a short break, and a longer break after four rounds. It helps most with work that's hard to start or easy to drift away from. Longer blocks suit work that needs a while to get into, like writing or design.
+Francesco Cirillo created the Pomodoro technique. It's time boxing in short blocks: 25 minutes of focus, then a short break, and a longer break after four rounds. It helps most with work that's hard to start or easy to drift away from. Longer blocks suit work that needs a while to get into, like writing or design.
 
 ## Doing it in Leantime
 
-- **Time-box a to-do:** open it and, under **Schedule**, give **Work Start** and **Work End** a time. A date without a time only plans the day (see [How do I plan time for a to-do?](/using-leantime/calendars/#how-do-i-plan-time-for-a-to-do)).
+- **Time-box a to-do:** open it and give **Work Start** and **Work End** a time under **Schedule**. A date without a time only plans the day (see [How do I plan time for a to-do?](/using-leantime/calendars/#how-do-i-plan-time-for-a-to-do)).
 - **Plan your day by dragging:** on [My Work](/using-leantime/my-work-dashboard/#how-do-i-plan-my-day-with-the-calendar-widget), drag a to-do from **My ToDos** onto a time in the Calendar widget. It becomes a block on your calendar. Drag the block to move it.
 - **See your week:** [My Calendar](/using-leantime/calendars/) shows your time boxes next to due dates and your other events. Subscribe to it from Google, Outlook or Apple Calendar to see the blocks there too.
 - **Check how it went:** **Time boxed tasks completed** on My Work counts how many of today's time-boxed to-dos are done.

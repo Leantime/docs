@@ -14,34 +14,34 @@ Advanced Authentication lets your team sign in to a self-hosted Leantime with th
 
 ## What does it add?
 
-- **The Leantime Mobile app.** On a self-hosted server, the app for [iPhone](https://apps.apple.com/app/leantime-mobile/id6773767264) and [Android](https://play.google.com/store/apps/details?id=io.leantime.mobile) can't sign in without this plugin, with a password or with a sign-in provider. With it, your team signs in on their phones, two-factor authentication works there too, and you can turn on phone notifications (see [Set up the mobile app on a self-hosted server](/installation/mobile-app-setup/)).
+- **The Leantime Mobile app.** On a self-hosted server, the app for [iPhone](https://apps.apple.com/app/leantime-mobile/id6773767264) and [Android](https://play.google.com/store/apps/details?id=io.leantime.mobile) can't sign in without this plugin. That goes for passwords and for sign-in providers. With it, your team signs in on their phones and two-factor authentication works there too. You can also turn on phone notifications (see [Set up the mobile app on a self-hosted server](/installation/mobile-app-setup/)).
 - **Sign-in buttons for the accounts people already have:** Google, Microsoft, GitHub, GitLab, Gitea, Okta, Keycloak, Authentik, Auth0, PropelAuth and eduID.
 - **SAML 2.0 single sign-on**, for identity providers that use SAML. In the browser only for now: SAML isn't available in the mobile app yet.
 
-If you only need single sign-on in the browser through an OpenID Connect provider (Keycloak, Authentik, Entra ID and others) or LDAP, that's built into Leantime; see [Authentication](/installation/authentication-configuration/). You need this plugin for the mobile app, the ready-made sign-in buttons and SAML.
+If you only need single sign-on in the browser through an OpenID Connect provider (Keycloak, Authentik, Entra ID and others) or LDAP, that's built into Leantime (see [Authentication](/installation/authentication-configuration/)). You need this plugin for the mobile app, the ready-made sign-in buttons and SAML.
 
 ## Do I have it on Leantime Cloud?
 
-No, and you don't need to install it there: Leantime Cloud has its own sign-in. Advanced Authentication is for self-hosted Leantime.
+No. You don't need to install it there: Leantime Cloud has its own sign-in. Advanced Authentication is for self-hosted Leantime.
 
 ## How do I install it on my own server?
 
-- **Leantime version:** any Leantime 3 release; the mobile app's provider buttons need Leantime 3.10.2 or later and Advanced Authentication 1.4.0 or later. To check your Leantime version, click the **?** (help) icon at the top right; the version is under **System**.
+- **Leantime version:** any Leantime 3 release. The mobile app's provider buttons need Leantime 3.10.2 or later and Advanced Authentication 1.4.0 or later. To check your Leantime version, click the **?** (help) icon at the top right. The version is under **System**.
 - **Get a license:** on the Leantime Marketplace it's called [Advanced Authentication](https://marketplace.leantime.io/product/advanced-auth/). The license is sized by the number of users in your Leantime (see [What counts as a user?](/installation/plugin-licenses/#what-counts-as-a-user-for-a-plugin-license)).
 - **Install it** from **Company → Leantime Apps** with the license key (see [Installing from the Marketplace](/installation/plugin-installation/#installing-from-the-marketplace)), or upload it by hand (see [Manual plugin installation](/installation/plugin-installation/#manual-plugin-installation)).
 - **Set up your sign-in providers** in `config/.env`, as described below. The plugin has no scheduled jobs.
 
 ## How do I keep it up to date?
 
-Leantime checks the marketplace for plugin updates every day and tells administrators; turn on **Update plugins automatically** in **My Apps** to have minor updates installed for you (see [How do plugin updates work?](/installation/plugin-licenses/#how-do-plugin-updates-work)). With Leantime 3.16 or later, use Advanced Authentication 1.5.0 or later, so signing in with a provider also works when an AI assistant connects to Leantime. Before you update Leantime itself, check that your Advanced Authentication version supports the new release (see [What happens to plugins when I update Leantime?](/installation/plugin-licenses/#what-happens-to-plugins-when-i-update-leantime)).
+Leantime checks the marketplace for plugin updates every day and tells administrators. To have minor updates installed for you, turn on **Update plugins automatically** in **My Apps** (see [How do plugin updates work?](/installation/plugin-licenses/#how-do-plugin-updates-work)). With Leantime 3.16 or later, use Advanced Authentication 1.5.0 or later. With it, signing in with a provider also works when an AI assistant connects to Leantime. Before you update Leantime itself, check that your Advanced Authentication version supports the new release (see [What happens to plugins when I update Leantime?](/installation/plugin-licenses/#what-happens-to-plugins-when-i-update-leantime)).
 
 ## Who can use it?
 
-Owners and Administrators set it up under **Company Settings → Authentication Settings**. Everyone with a Leantime account can then sign in with an enabled provider, in the browser and in the mobile app (except SAML, which is browser-only for now).
+Owners and Administrators set it up under **Company Settings → Authentication Settings**. Everyone with a Leantime account can then sign in with an enabled provider, in the browser and in the mobile app. SAML is browser-only for now.
 
 ## General setup
 
-Each provider below has a key, like `GOOGLE`. The key is the start of the provider's setting names and, in lowercase, the end of its callback URL.
+Each provider below has a key, like `GOOGLE`. The key is the start of the provider's setting names. In lowercase, it's also the end of its callback URL.
 
 All providers require at least:
 
@@ -62,7 +62,7 @@ Register this callback (redirect) URL with each provider:
 https://yourdomain.com/advancedAuth/callback/{provider}
 ```
 
-`{provider}` is the provider's key in lowercase, for example `https://yourdomain.com/advancedAuth/callback/google`. Leantime builds this URL from `LEAN_APP_URL` and sends it to the provider, and most providers require an exact match.
+`{provider}` is the provider's key in lowercase, for example `https://yourdomain.com/advancedAuth/callback/google`. Leantime builds this URL from `LEAN_APP_URL` and sends it to the provider. Most providers require an exact match.
 
 Once a provider's settings are in the environment file, **Authentication Settings** shows a switch for it. Turn it on to show its button on the login page.
 
@@ -72,7 +72,7 @@ In AdvancedAuth 1.4.1 and earlier, switching a provider off only hides its butto
 
 ## Enabling a provider
 
-1. Add the provider's variables to `config/.env` (or your container's environment variables) and restart Leantime (the container, or PHP on a package install) so it reads the new settings.
+1. Add the provider's variables to `config/.env` (or your container's environment variables). Then restart Leantime (the container, or PHP on a package install) so it reads the new settings.
 2. Sign in as an Owner or Administrator and go to **Company Settings → Authentication Settings**.
 3. The provider's tile now shows a toggle instead of **(Not configured)**. Switch it on and click **Save Settings**.
 
@@ -109,7 +109,7 @@ These options are under **Company Settings → Authentication Settings**:
 
 | Setting | What it does |
 |---------|--------------|
-| **Restrict to specific domain** | Only emails at the domain you enter (for example `example.com`) can sign in, with a provider or with a password. The domain must match exactly: subdomains don't count, and the check is case-sensitive, so enter it in lowercase. |
+| **Restrict to specific domain** | Only emails at the domain you enter (for example `example.com`) can sign in, with a provider or with a password. The domain must match exactly: subdomains don't count. The check is case-sensitive, so enter it in lowercase. |
 | **Hide Login Form** | Removes the email and password form from the login page. Only turn this on after you have confirmed a provider login works. |
 | **Auto-redirect to provider** | When exactly one provider is enabled, the login page sends users straight to it. After a failed provider login, the redirect is skipped for the rest of that browser session so users don't get stuck in a loop. |
 
@@ -119,7 +119,7 @@ If you hide the login form and then can't sign in, turn it back on from the serv
 php ./bin/leantime setting:save --key=auth.hideDefaultLogin --value=off
 ```
 
-If `LEAN_APP_URL` isn't set, the website and the command line use separate setting caches, and the website can keep serving the old value for up to an hour. To apply the change immediately, delete the contents of `storage/framework/cache/` (with the default file cache).
+If `LEAN_APP_URL` isn't set, the website and the command line use separate setting caches. The website can keep serving the old value for up to an hour. To apply the change immediately, delete the contents of `storage/framework/cache/` (with the default file cache).
 
 ## Mobile app sign-in
 
@@ -206,7 +206,7 @@ This provider only works with GitLab.com. For a self-managed GitLab instance, us
 2. Go to **Google Auth Platform → Branding** (shown as **OAuth consent screen** in some accounts) and fill in the app name and support email.
 3. Under **Audience**, choose who can sign in:
    - **Internal:** only users in your Google Workspace organization. This is the simplest way to keep other Google accounts out.
-   - **External:** any Google account. Leantime only asks for the basic `openid`, `email` and `profile` scopes, so Google's test-user list does **not** limit who can sign in, even while the app's status is **Testing**. Don't rely on it for access control. Publishing doesn't normally need a Google review.
+   - **External:** any Google account. Leantime only asks for the basic `openid`, `email` and `profile` scopes. Because of that, Google's test-user list does **not** limit who can sign in, even while the app's status is **Testing**. Don't rely on it for access control. Publishing doesn't normally need a Google review.
 4. Go to **Clients → Create client** and choose **Web application**.
 5. Under **Authorized redirect URIs**, add `https://yourdomain.com/advancedAuth/callback/google`. You don't need to add any JavaScript origins.
 6. Click **Create** and copy the **Client ID** and **Client secret**. Copy the secret right away, because Google may not show it again.
@@ -218,7 +218,7 @@ GOOGLE_CLIENT_ID=your-client-id.apps.googleusercontent.com
 GOOGLE_CLIENT_SECRET=your-client-secret
 ```
 
-Leantime matches the Google account's email to the user's Leantime email, and it refuses Google accounts whose email isn't verified. With an **External** audience, anyone with a Google account can reach the login step. If `AUTH_CREATE_USER=true`, also turn on **Restrict to specific domain** so only your organization's emails get accounts.
+Leantime matches the Google account's email to the user's Leantime email. It refuses Google accounts whose email isn't verified. With an **External** audience, anyone with a Google account can reach the login step. If `AUTH_CREATE_USER=true`, also turn on **Restrict to specific domain** so only your organization's emails get accounts.
 
 ### Keycloak (Key: `KEYCLOAK`)
 [Documentation](https://github.com/SocialiteProviders/Keycloak)
@@ -228,7 +228,7 @@ Leantime matches the Google account's email to the user's Leantime email, and it
 3. Turn on **Client authentication** and keep **Standard flow** checked. Click **Next**.
 4. Under **Valid redirect URIs**, enter `https://yourdomain.com/advancedAuth/callback/keycloak`. Click **Save**.
 5. Open the client's **Credentials** tab and copy the **Client secret**.
-6. Open the client's **Client scopes** tab and check that `email` and `profile` are assigned as **Default**. Leantime only requests the `openid` scope, so the email reaches Leantime only through these default scopes.
+6. Open the client's **Client scopes** tab and check that `email` and `profile` are assigned as **Default**. Leantime only requests the `openid` scope. The email reaches Leantime only through these default scopes.
 7. Add the values to your environment file and [enable the provider](#enabling-a-provider):
 
 ```ini
@@ -241,9 +241,9 @@ KEYCLOAK_CLIENT_ID=leantime
 KEYCLOAK_CLIENT_SECRET=your-client-secret
 ```
 
-Leantime builds the endpoints as `{KEYCLOAK_BASE_URL}/realms/{KEYCLOAK_REALM}/protocol/openid-connect/...`. Keycloak 16 and earlier serve these under `/auth`, so include it there: `KEYCLOAK_BASE_URL=https://keycloak.example.com/auth`.
+Leantime builds the endpoints as `{KEYCLOAK_BASE_URL}/realms/{KEYCLOAK_REALM}/protocol/openid-connect/...`. Keycloak 16 and earlier serve these under `/auth`. Include it there: `KEYCLOAK_BASE_URL=https://keycloak.example.com/auth`.
 
-Keycloak sends `email_verified` for each user, and Leantime refuses unverified emails. For users created by an administrator, switch on **Email verified** in the user's details, or set `AUTH_REQUIRE_VERIFIED_EMAIL=false`.
+Keycloak sends `email_verified` for each user. Leantime refuses unverified emails. For users created by an administrator, switch on **Email verified** in the user's details, or set `AUTH_REQUIRE_VERIFIED_EMAIL=false`.
 
 ### Laravel Passport (Key: `LARAVELPASSPORT`)
 [Documentation](https://github.com/SocialiteProviders/Laravel-Passport)
@@ -324,7 +324,7 @@ OKTA_CLIENT_ID=your-client-id
 OKTA_CLIENT_SECRET=your-client-secret
 ```
 
-Leantime uses Okta's org authorization server (`{OKTA_BASE_URL}/oauth2/v1/...`), which every Okta org has. Custom authorization servers such as `default` aren't supported.
+Leantime uses Okta's org authorization server (`{OKTA_BASE_URL}/oauth2/v1/...`). Every Okta org has one. Custom authorization servers such as `default` aren't supported.
 
 Users who aren't assigned to the app see an Okta error ("User is not assigned to the client application"). Assign them, or their group, under the app's **Assignments** tab.
 
@@ -407,7 +407,7 @@ SAML2_SP_ORG_URL=https://yourdomain.com
 3. Ensure `LEAN_SESSION_SECURE=true` only if using HTTPS
 4. For SAML: verify certificate paths are correct and files are readable by the web server
 
-A GitHub error that says *"The redirect_uri is not associated with this application"* (Microsoft shows this as error `AADSTS50011`) means the callback URL Leantime sent doesn't match the one registered with the provider. Compare them for http vs https, a subfolder, or a trailing slash. If `LEAN_APP_URL` is empty, Leantime builds the callback from the incoming request, which behind a reverse proxy can come out as `http://` or an internal hostname. Set `LEAN_APP_URL` to your public URL.
+A GitHub error that says *"The redirect_uri is not associated with this application"* means the callback URL Leantime sent doesn't match the one registered with the provider. Microsoft shows this as error `AADSTS50011`. Compare them for http vs https, a subfolder, or a trailing slash. If `LEAN_APP_URL` is empty, Leantime builds the callback from the incoming request. Behind a reverse proxy, that can come out as `http://` or an internal hostname. Set `LEAN_APP_URL` to your public URL.
 
 ### Provider not showing on the login page
 

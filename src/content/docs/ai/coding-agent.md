@@ -19,18 +19,18 @@ glance:
   result: "To-dos worked on by the agent, with its plan, result and pull request link in the comments, waiting for your review"
 ---
 
-A coding agent like Claude Code can work through to-dos in Leantime. You tag the to-dos you want it to do with `agent`. The agent finds them, comments with its plan, does the work, comments with the result and a link to the pull request, and moves the to-do to **Waiting for Approval** for you to review. The to-do stays assigned to the person who's responsible for it, and the tags show where each one is.
+A coding agent like Claude Code can work through to-dos in Leantime. You tag the to-dos you want it to do with `agent`. The agent finds them and comments with its plan. It does the work, then comments with the result and a link to the pull request. It moves the to-do to **Waiting for Approval** for you to review. The to-do stays assigned to the person who's responsible for it. The tags show where each one is.
 
 Running several agents, or one that isn't a coding agent, like Claude or ChatGPT in the chat or on a schedule? See [Give each AI agent its own to-do list](/ai/agent-todo-lists/).
 
 ## How the hand-off works
 
-Tags work like labels in an inbox: anyone on the project can add one, everyone sees them, and they don't change who the to-do belongs to.
+Tags work like labels in an inbox. Anyone on the project can add one, and everyone sees them. They don't change who the to-do belongs to.
 
 | Tag | Means | Who sets it |
 | --- | --- | --- |
 | `agent` | Ready for the agent | You, or anyone on the team |
-| `agent-done` | The agent finished; waiting for review | The agent |
+| `agent-done` | The agent finished. Waiting for review | The agent |
 | `agent-question` | The agent needs an answer before it can go on | The agent |
 
 Tell the team about the tags the way you'd tell them about any other way of working: in your next meeting, or in the project's description.
@@ -74,7 +74,7 @@ paragraphs and lists.
 
 Why some of these rules matter:
 
-- **"Exactly agent."** Leantime's search also matches parts of words, so a search for `agent` finds to-dos tagged `agent-done` or `agent-question` too, and any to-do that mentions an agent. Checking the tags keeps the agent from picking up finished or blocked work again.
+- **"Exactly agent."** Leantime's search also matches parts of words. A search for `agent` finds to-dos tagged `agent-done` or `agent-question` too, and any to-do that mentions an agent. Checking the tags keeps the agent from picking up finished or blocked work again.
 - **"Start every comment with Claude:"** The agent signs in as you, so its comments show your name. The prefix tells the team which comments the agent wrote.
 - **"Keep the to-do's other tags."** When the agent changes tags, it sends the whole list. Without this rule, it can drop tags like `accessibility` that someone else added.
 - **"Write comments in HTML."** Line breaks in plain text can run together into one paragraph in Leantime.
@@ -88,7 +88,7 @@ Open Claude Code in the repository and ask:
 Work through the Leantime to-dos tagged agent.
 ```
 
-The agent lists the to-dos it found and starts on the first one. Leantime doesn't start the agent by itself: it works when you, or your automation, start it.
+The agent lists the to-dos it found and starts on the first one. Leantime doesn't start the agent by itself. It works when you, or your automation, start it.
 
 ## What you see in Leantime
 
@@ -110,7 +110,7 @@ Open the project's to-dos and look at **Waiting for Approval**, or ask your assi
 
 ## Good to know
 
-- **The agent works as you.** It sees and changes what your account can, and the to-do's history shows your name. To give the agent its own account and name instead, see [Running an AI agent as a team member](/installation/leantime-mcp/#running-an-ai-agent-as-a-team-member).
+- **The agent works as you.** It sees and changes what your account can. The to-do's history shows your name. To give the agent its own account and name instead, see [Running an AI agent as a team member](/installation/leantime-mcp/#running-an-ai-agent-as-a-team-member).
 - **Statuses differ per project.** If your project calls it "Review" instead of "Waiting for Approval", change the rules to match.
 - **Other coding agents** like Cursor, VS Code with GitHub Copilot or Codex connect with a token (see [Step 3: Connect your AI assistant](/installation/leantime-mcp/#step-3-connect-your-ai-assistant)). Put the same rules in their instructions file.
 - **Start small.** One or two tagged to-dos at a time are easier to review than ten.

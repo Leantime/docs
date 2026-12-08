@@ -22,11 +22,11 @@ A paper is too big to feel progress on. Split each stage into outcomes small eno
 
 - **For your own work:** make each outcome a to-do and its steps subtasks.
 - **For work you share:** make each outcome a small [milestone](/using-leantime/roadmap-planning/), so co-authors see it on the timeline.
-- **For outcomes you report on,** like papers submitted or participants recruited, use a goal with a number and link it to the milestones that move it (see [Goals](/using-leantime/goals/)).
+- **For outcomes you report on,** like papers submitted or participants recruited, use a goal with a number. Link it to the milestones that move it (see [Goals](/using-leantime/goals/)).
 
 ## Where do notes, protocols and sources go?
 
-- **Docs** holds protocols, meeting notes and reading notes, and can show the milestone a doc belongs to (see [Docs](/using-leantime/docs/)).
+- **Docs** holds protocols, meeting notes and reading notes. A doc can show the milestone it belongs to (see [Docs](/using-leantime/docs/)).
 - **The Insights board** collects what you saw, what people told you and what you read, and what it means (see [Observe / Learn - Insights](/blueprints/insights/)).
 - **Files** keeps the PDFs and data files that belong to the project.
 
@@ -34,6 +34,6 @@ A paper is too big to feel progress on. Split each stage into outcomes small eno
 
 - **Plan your writing time in My Work:** drag a to-do onto the calendar to block the time for it (see [My Work Dashboard](/using-leantime/my-work-dashboard/)).
 - **Supervisors and co-authors** who only read along can have the **Commenter** role.
-- **Deadline moved?** Change the milestone's due date. When an unfinished stage is pushed past the end of the period, the Status Report lists it under **Changed this period**, which helps at supervision meetings. Dates moved within the period don't show there (see [Reports](/using-leantime/reports/)).
+- **Deadline moved?** Change the milestone's due date. When an unfinished stage is pushed past the end of the period, the Status Report lists it under **Changed this period**. This helps at supervision meetings. Dates moved within the period don't show there (see [Reports](/using-leantime/reports/)).
 
 Back to [How should I organize my work in Leantime?](/getting-started/organize-your-work/)

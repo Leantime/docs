@@ -6,9 +6,9 @@ head:
     content: "Logic model template: how to fill one out in Leantime"
 ---
 
-A logic model shows how your work leads to change: what you put in, what you do, what that produces, what changes because of it, and the difference you're working toward. Funders often ask for one, and it's a good way to check that a program's plan holds together.
+A logic model shows how your work leads to change: what you put in, what you do, what that produces, what changes because of it, and the difference you're working toward. Funders often ask for one. It's also a good way to check that a program's plan holds together.
 
-In Leantime, the Logic Model is a board in every project. With the [Strategy Pro](/plugins/strategy-pro/) plugin it also connects to the work itself: it can be built from your programs, goals and milestones, and it can turn into projects, milestones, to-dos and goals.
+In Leantime, the Logic Model is a board in every project. With the [Strategy Pro](/plugins/strategy-pro/) plugin it also connects to the work itself. It can be built from your programs, goals and milestones. It can also turn into projects, milestones, to-dos and goals.
 
 ![Leantime's Logic Model board for an after-school tutoring project, with cards in Inputs, Activities, Outputs, Outcomes and Impact](/_images/blueprints/leantime-logic-model-board.webp)
 
@@ -34,7 +34,7 @@ Outputs count what you did. Outcomes describe what changed for the people you se
 2. **Add the Outcomes** that would show you're getting there, in the next year or two. Make them something you could count or observe.
 3. **Fill in Activities and Outputs:** what you'll do, and what that produces.
 4. **List the Inputs:** the people, money, places and partners the activities need.
-5. **Read it from left to right as a chain of "if… then…":** if we have these inputs, we can run these activities; if we run them, we produce these outputs; and so on. Where a step doesn't follow, add a card or change one.
+5. **Read it from left to right as a chain of "if… then…":** If we have these inputs, we can run these activities. If we run them, we produce these outputs. And so on. Where a step doesn't follow, add a card or change one.
 
 Three to five cards per column is plenty. A logic model is a summary, not a work plan.
 
@@ -52,9 +52,9 @@ Give each card a **Status** as you learn: **Hypothesis**, **Testing**, **Validat
 
 ## How do I connect the Logic Model to the work?
 
-> **Everything in this section needs the [Strategy Pro](/plugins/strategy-pro/) plugin.** On Leantime Cloud it's already on. On your own server, see [Strategy Pro](/plugins/strategy-pro/) to install it.
+> **Everything in this section needs the [Strategy Pro](/plugins/strategy-pro/) plugin.** It's already on in Leantime Cloud. On your own server, install it first (see [Strategy Pro](/plugins/strategy-pro/)).
 
-A [strategy](/using-leantime/strategies/) has its own **Logic Model** in its menu, and there it connects to the programs, projects, goals and milestones under the strategy. You need to be on the strategy's team to use these features.
+A [strategy](/using-leantime/strategies/) has its own **Logic Model** in its menu. There it connects to the programs, projects, goals and milestones under the strategy. You need to be on the strategy's team to use these features.
 
 ### Build it from the work you already have
 
@@ -68,7 +68,7 @@ The first time you open the Logic Model of a strategy that already has work unde
    | Stage | What Leantime suggests |
    | --- | --- |
    | **Inputs** | The people in your programs' **Resources** plans |
-   | **Activities** | The programs and projects under the strategy. You can also type new ones, one per line, and they're created for real. |
+   | **Activities** | The programs and projects under the strategy. You can also type new ones, one per line. They're created for real. |
    | **Outputs** | Completed milestones |
    | **Outcomes** | The goals of the strategy |
    | **Impact** | Nothing: you write it yourself |
@@ -76,15 +76,15 @@ The first time you open the Logic Model of a strategy that already has work unde
    ![The Activities stage of the Logic Model wizard: two programs picked, with boxes to add new programs or projects](/_images/blueprints/leantime-logic-model-wizard-activities.webp)
 
    If a stage finds nothing, you type your own items instead. **Skip this stage** moves on.
-3. **Check the review** and click **Add to canvas**. Each card that came from your work stays linked to it, so **Pull in new work** won't suggest it again.
+3. **Check the review** and click **Add to canvas**. Each card that came from your work stays linked to it. **Pull in new work** won't suggest it again.
 
 ![The wizard's review step: 16 items to add, grouped by stage](/_images/blueprints/leantime-logic-model-wizard-review.webp)
 
-Later, when there's new work, open the menu at the top right of the board (⋮) and click **Pull in new work**. Leantime suggests only what's new since the last time.
+When there's new work later, open the menu at the top right of the board (⋮) and click **Pull in new work**. Leantime suggests only what's new since the last time.
 
 ### Start from a sample
 
-Open the menu (⋮), click **Choose a framework**, and under **Sample content** pick one: **Community Health Initiative**, **K-12 Education Program**, **Urban Conservation Program**, **Youth Civic Engagement Initiative** or **Workforce Development Grant**. Choose **Add alongside** to keep your own cards, or **Replace all items** to start over. Then change the cards to fit your program.
+Open the menu (⋮) and click **Choose a framework**. Under **Sample content**, pick one: **Community Health Initiative**, **K-12 Education Program**, **Urban Conservation Program**, **Youth Civic Engagement Initiative** or **Workforce Development Grant**. Choose **Add alongside** to keep your own cards, or **Replace all items** to start over. Then change the cards to fit your program.
 
 ![Logic Model sample content: community health, K-12 education, urban conservation, youth civic engagement and workforce development](/_images/blueprints/leantime-logic-model-sample-content.webp)
 
@@ -94,7 +94,7 @@ Open the menu (⋮), click **Choose a framework**, and under **Sample content** 
 
 - **Theory of Change:** the line at the top turns your cards into one sentence: "If we invest in… and deliver on…, we produce…". Read it out loud: if it doesn't make sense, neither does the model.
 - **Progress bars:** the bar under each column name shows how many of its cards are **Validated**.
-- **Connections:** the circle at the top right of each column rates the link to the next column. Click it to choose **Strong**, **Needs work** or **Gap**, and write down the **Key assumption**, the **Risk level** and your **Evidence**.
+- **Connections:** the circle at the top right of each column rates the link to the next column. Click it to choose **Strong**, **Needs work** or **Gap**. Then write down the **Key assumption**, the **Risk level** and your **Evidence**.
 
 ![Rating the connection from Activities to Outputs: Strong, with the key assumption, a low risk level and the evidence](/_images/blueprints/leantime-logic-model-connection-rating.webp)
 
@@ -105,7 +105,7 @@ Open a card to see what it's tied to and how far along it is.
 ![An Outcomes card with its evidence, a target of 200, a current value of 120 and a linked goal](/_images/blueprints/leantime-logic-model-outcome-card.webp)
 
 - **Progress tracking:** type a **Target** and the **Current** value. The card shows a small progress bar on the board.
-- **Linked projects:** the work this card is tied to. On the board, the card shows a link for each one (a program, project, milestone or goal); click it to open the work.
+- **Linked projects:** the work this card is tied to. On the board, the card shows a link for each one (a program, project, milestone or goal). Click it to open the work.
 - **Create a new project:** starts a project under the strategy for this card, and links it. You need permission to create projects.
 
 ### Turn the model into work
@@ -115,11 +115,11 @@ When the model is ready, open the menu (⋮) and click **Create Work from Canvas
 1. **Milestones:** one per Output. Change the names and dates, or untick what you don't need.
 2. **Tasks:** one to-do per Activity, grouped under a milestone.
 3. **Goals:** one per Outcome, with a metric, a start value and a target.
-4. **Review:** choose where the work goes: an **Existing Project**, a **New Project**, or a **New Program** (with the [Programs](/plugins/programs/) plugin, which makes a project per activity instead). Then click **Generate Work**.
+4. **Review:** choose where the work goes: an **Existing Project**, a **New Project**, or a **New Program**. A **New Program** needs the [Programs](/plugins/programs/) plugin and makes a project per activity instead. Then click **Generate Work**.
 
 ![Create Work from Canvas: choose an existing project, a new project or a new program, and review the milestones, to-dos and goals](/_images/blueprints/leantime-logic-model-create-work.webp)
 
-Each new milestone, to-do and goal stays linked to its card, so the Logic Model shows the work it led to. Inputs don't become work.
+Each new milestone, to-do and goal stays linked to its card. The Logic Model then shows the work it led to. Inputs don't become work.
 
 ### Show it to your board or funders
 

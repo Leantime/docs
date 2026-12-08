@@ -5,7 +5,7 @@ description: "Plain-language guides to the project management ideas behind Leant
 
 These pages explain the ideas behind managing projects: where they come from, what they ask of a team, and when they help. They're about the methods, not about Leantime's buttons. Each one ends with a short section on doing it in Leantime, with links to the how-to pages.
 
-You don't need a method to start. Most teams borrow a few practices that fit, like a board that shows work in progress or a short look back after each stretch of work, and add more when they need them.
+You don't need a method to start. Most teams borrow a few practices that fit, like a board that shows work in progress or a short look back after each stretch of work. They add more when they need them.
 
 ## Where should I start?
 
@@ -19,7 +19,7 @@ You don't need a method to start. Most teams borrow a few practices that fit, li
 
 ## How do these methods fit together?
 
-They overlap more than their names suggest. Lean is the oldest of them: it came from manufacturing, and Kanban grew out of it. Agile came from software teams and shares Lean's focus on small batches and fast feedback. Scrum is one way to work in an agile way. Design thinking works alongside all of them: it helps you decide what's worth building, and you come back to it whenever what you learn sends you back to the problem.
+They overlap more than their names suggest. Lean is the oldest of them. It came from manufacturing, and Kanban grew out of it. Agile came from software teams and shares Lean's focus on small batches and fast feedback. Scrum is one way to work in an agile way. Design thinking works alongside all of them. It helps you decide what's worth building. You come back to it whenever what you learn sends you back to the problem.
 
 | If you want to… | Look at |
 | --- | --- |

@@ -6,7 +6,7 @@ head:
     content: "Glossary: self-hosting and Leantime terms in plain language"
 ---
 
-The words that come up when you install and run Leantime, in plain language. Knowing them helps you follow the guides, and using them gets you precise answers from people and AI assistants.
+The words that come up when you install and run Leantime, in plain language. Knowing them helps you follow the guides. Using them gets you precise answers from people and AI assistants.
 
 ## Servers and hosting
 
@@ -46,7 +46,7 @@ The words that come up when you install and run Leantime, in plain language. Kno
 
 **Recreate (a container).** Delete the container and start a new one from the image, which applies new settings. A plain restart keeps the old settings.
 
-**Logs.** The messages an app writes while it runs. `docker compose logs leantime` shows the container's; Leantime's own are in `storage/logs/`.
+**Logs.** The messages an app writes while it runs. `docker compose logs leantime` shows the container's. Leantime's own are in `storage/logs/`.
 
 **Docker socket.** The connection Docker is controlled through, `/var/run/docker.sock`. A container that gets the socket, like Traefik, can control Docker and the server.
 
@@ -54,15 +54,15 @@ The words that come up when you install and run Leantime, in plain language. Kno
 
 ## Leantime configuration
 
-**Environment variable.** A named setting passed to an application, like `LEAN_APP_URL`. Leantime's own settings start with `LEAN_`. Some plugins add settings that don't, like Advanced Authentication's `GOOGLE_CLIENT_ID`; those are listed on the plugin's page.
+**Environment variable.** A named setting passed to an application, like `LEAN_APP_URL`. Leantime's own settings start with `LEAN_`. Some plugins add settings that don't, like Advanced Authentication's `GOOGLE_CLIENT_ID`. Those are listed on the plugin's page.
 
-**`.env` file.** A text file with one setting per line, `NAME = 'value'`. Leantime reads `config/.env`; Docker Compose reads the `.env` next to `docker-compose.yml`.
+**`.env` file.** A text file with one setting per line, `NAME = 'value'`. Leantime reads `config/.env`. Docker Compose reads the `.env` next to `docker-compose.yml`.
 
 **`LEAN_APP_URL`.** The exact address people use to open Leantime, with `http://` or `https://`. Many login, email and redirect problems come from this being missing or wrong.
 
 **Session** and **cookie.** After you log in, your browser keeps a small cookie that tells Leantime who you are. If the cookie isn't sent back (for example, a secure cookie over plain http), you're logged out on every click.
 
-**Cron job** / **scheduler.** Background work that runs on a timer, such as sending emails. The Docker image runs it for you; on a package install you add a cron job.
+**Cron job** / **scheduler.** Background work that runs on a timer, such as sending emails. The Docker image runs it for you. On a package install, you add a cron job.
 
 **SMTP.** How Leantime sends email, through your mail provider's server. It needs a host, port, username, password and encryption (`tls` or `ssl`).
 

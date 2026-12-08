@@ -35,8 +35,8 @@ Use the **All status** and **All related** filters to see, for example, every th
 ## How do I use it?
 
 - **Collect widely, then focus.** Add everything the team notices, then pick the few trends and threats that would change your plans.
-- **Feed the important ones into your plans.** A threat might belong on the [Risk Analysis](/blueprints/risk-analysis/); a trend might be an opportunity in your [SWOT Analysis](/blueprints/swot-analysis/). Link a milestone from the card when you need to act.
-- **Repeat it** once or twice a year, on a new board, to see what changed.
+- **Feed the important ones into your plans.** A threat might belong on the [Risk Analysis](/blueprints/risk-analysis/). A trend might be an opportunity in your [SWOT Analysis](/blueprints/swot-analysis/). Link a milestone from the card when you need to act.
+- **Repeat it** once or twice a year on a new board to see what changed.
 
 ## Sources and further reading
 

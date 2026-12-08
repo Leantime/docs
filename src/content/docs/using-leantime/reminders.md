@@ -7,7 +7,7 @@ head:
 checked: "3.17"
 ---
 
-Leantime looks ahead for you. Once a day, it sends you a short morning summary of what's coming up: your to-dos that are due, milestones about to end and, for project managers, projects about to end. When nothing is coming up, it sends nothing.
+Leantime looks ahead for you. Once a day, it sends you a short morning summary of what's coming up: your to-dos that are due and milestones about to end. Project managers also see projects about to end. When nothing is coming up, it sends nothing.
 
 Reminders are in Leantime 3.17 and later, and on Leantime Cloud.
 
@@ -15,9 +15,9 @@ Reminders are in Leantime 3.17 and later, and on Leantime Cloud.
 
 - **Your to-dos that are due soon.** Yours are the to-dos assigned to you, and unassigned to-dos you created. When each one shows up depends on its reminder (see [How do I choose how often a to-do reminds me?](#how-do-i-choose-how-often-a-to-do-reminds-me)).
 - **Milestones you own,** a week before and the day before they end.
-- **Projects ending,** a week before and the day before, for the people on the project with the Company Manager role or higher, in Leantime or for this project. If nobody on the project has that role, everyone on it gets them.
-- **To-dos that repeat every day or every weekday and are due today,** as one line, like "Routine tasks today: 3". If you chose an earlier reminder for one of them, the days before it's due list it on its own, like any other to-do.
-- **To-dos that were due earlier and are still open,** as one quiet line, like "2 still open from earlier". They're never listed one by one, and on their own they don't send a summary.
+- **Projects ending,** a week before and the day before. These go to the people on the project with the Company Manager role or higher, in Leantime or for this project. If nobody on the project has that role, everyone on it gets them.
+- **To-dos that repeat every day or every weekday and are due today,** as one line, like "Routine tasks today: 3". Did you choose an earlier reminder for one of them? Then it's listed on its own in the days before it's due, like any other to-do.
+- **To-dos that were due earlier and are still open,** as one quiet line, like "2 still open from earlier". They're never listed one by one. On their own, they don't send a summary.
 
 The summary lists up to 5 items, most urgent first, and says how many more there are. Done to-dos, closed projects, and anything you can't see in Leantime are left out.
 
@@ -40,7 +40,7 @@ Click the summary, or **See what's coming up** in the email, to open the **Comin
 3. **Change the settings** and click the **Save** under them:
    - **Send me a morning summary:** switch it off to stop the summary and all reminders.
    - **Time:** when the summary comes, in your time zone (see [How do I change my language, date format or time zone?](/using-leantime/account-settings/#how-do-i-change-my-language-date-format-or-time-zone)).
-   - **How often to-dos remind you:** your default for your to-dos. You can choose differently for one to-do. To-dos that repeat every day or every weekday remind you only the morning they're due, whatever this default, unless it's **Don't remind me**.
+   - **How often to-dos remind you:** your default for your to-dos. You can choose differently for one to-do. To-dos that repeat every day or every weekday remind you only the morning they're due. This applies whatever your default is, unless it's **Don't remind me**.
 
 ![The Morning summary settings (outlined): the summary switch, the time in your timezone, how often to-dos remind you, and Save](/_images/using-leantime/leantime-reminders-morning-summary.webp)
 
@@ -57,7 +57,7 @@ Open the to-do's **⋮** menu (on its card, at the top of the open to-do, or in 
 | **Only the morning it's due** | Just that morning |
 | **Don't remind me** | Never |
 
-The menu shows the current choice, like **Remind me: Day before**, and marks your default with **Your default**. When you pick something other than the reminder one of your own to-dos already follows, **Use this for all my to-dos** appears and makes that choice your default. To change your default at any time, use **How often to-dos remind you** in the Morning summary settings (see [How do I change the time or turn it off?](#how-do-i-change-the-time-or-turn-it-off)).
+The menu shows the current choice, like **Remind me: Day before**. It marks your default with **Your default**. When you pick something other than the reminder one of your own to-dos already follows, **Use this for all my to-dos** appears. It makes that choice your default. To change your default at any time, use **How often to-dos remind you** in the Morning summary settings (see [How do I change the time or turn it off?](#how-do-i-change-the-time-or-turn-it-off)).
 
 - **A to-do needs a due date** to remind you.
 - **Someone else's to-do:** if you can see it, pick a reminder to add it to your own summary. It doesn't remind the person it's assigned to.
@@ -82,7 +82,7 @@ A summary goes out within three hours after each person's chosen time, and no la
 - **The to-do has no due date,** or its reminder is **Don't remind me**.
 - **The to-do isn't yours:** choose a reminder for it with **Remind me**.
 - **It came at the wrong time:** check your time zone under **My Profile → Settings**.
-- **No email:** check the **Receive email notifications** switch, and on your own server, your email settings.
+- **No email:** check the **Receive email notifications** switch. On your own server, also check your email settings.
 - **On your own server:** check that the scheduled jobs run (see above).
 
 ## Can my AI assistant use reminders?

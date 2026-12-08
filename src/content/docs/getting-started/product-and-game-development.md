@@ -14,12 +14,12 @@ For game studios, software and product teams, and startups: you build something,
 |---|---|
 | **One to three people, one product or game** | One project. A milestone per release ("Demo build", "Early access", "1.0"), with its to-dos under it. |
 | **A larger team, one product** | A project per area, like "Game client", "Backend" and "Art and audio", if each has its own people and pace. Otherwise keep one project and use milestones. |
-| **Several products or games** | A [client](/using-leantime/managing-clients/) per product (the field is called **Client / Product**), with its projects under it. The [Programs](/plugins/programs/) plugin can group the projects of one product line. |
+| **Several products or games** | A [client](/using-leantime/managing-clients/) per product, with its projects under it. The field is called **Client / Product**. The [Programs](/plugins/programs/) plugin can group the projects of one product line. |
 
 ## How do I plan releases with milestones in Leantime?
 
 - **Make each release a milestone** with a due date: the stage ends when the build ships.
-- **Keep outcomes small inside a release.** "Level 1 playable" or "Sign-up works" are outcomes you can finish in days, not weeks; track them as to-dos with subtasks, or as smaller [milestones](/using-leantime/roadmap-planning/) if several people share one.
+- **Keep outcomes small inside a release.** "Level 1 playable" or "Sign-up works" are outcomes you can finish in days, not weeks. Track them as to-dos with subtasks, or as smaller [milestones](/using-leantime/roadmap-planning/) if several people share one.
 - **Group the board by milestone** to see each release's work together (see [To-Dos](/using-leantime/task-management/)).
 
 ## Where do ideas, feedback and playtest notes go?

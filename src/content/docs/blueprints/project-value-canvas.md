@@ -35,7 +35,7 @@ Give each card a status as you learn: **Draft**, **In review**, **Validated: Val
 
 ## What next?
 
-- **Check the open questions.** For each card in **Draft** or **In review**, decide how you'll find out, like talking to five people or looking at last year's numbers, and create a milestone for it from the card's **Linked Milestone**.
+- **Check the open questions.** For each card in **Draft** or **In review**, decide how you'll find out, like talking to five people or looking at last year's numbers. Then create a milestone for it from the card's **Linked Milestone**.
 - **Turn the benefit into a goal.** Something you can measure, like "families served each week" (see [Goals](/using-leantime/goals/)).
 - **Go deeper** with the [Lean Canvas](/blueprints/lean-canvas/) if the project needs a business model, or the [Project Brief](/blueprints/project-brief/) to agree on roles, budget and timeline.
 

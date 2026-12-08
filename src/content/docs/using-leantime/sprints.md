@@ -91,3 +91,4 @@ See [User Management](/using-leantime/user-management/) for what each role does.
 - [Reports](/using-leantime/reports/)
 - [Retrospectives](/using-leantime/retrospectives/)
 - [Programs](/using-leantime/programs/)
+- [Organize product and game development](/getting-started/product-and-game-development/)

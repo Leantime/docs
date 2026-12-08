@@ -25,20 +25,20 @@ Yes. Notes is already on in every Leantime Cloud workspace. To start, see [How d
 
 ## How do I install it on my own server?
 
-- **Leantime version:** 3.13 or later. To check yours, click the **?** (help) icon at the top right; the version is under **System**.
+- **Leantime version:** 3.13 or later. To check yours, click the **?** (help) icon at the top right. The version is under **System**.
 - **Get a license:** on the Leantime Marketplace it's called [Notes](https://marketplace.leantime.io/product/leantime-notes/). The license is sized by the number of users in your Leantime (see [What counts as a user?](/installation/plugin-licenses/#what-counts-as-a-user-for-a-plugin-license)).
 - **Install it** from **Company → Leantime Apps** with the license key (see [Installing from the Marketplace](/installation/plugin-installation/#installing-from-the-marketplace)), or upload it by hand (see [Manual plugin installation](/installation/plugin-installation/#manual-plugin-installation)).
 - **Nothing else to set up:** Notes has no settings in `.env` and no scheduled jobs.
 
-After it's on, **Notes** shows in the left menu under **My Work**, and the **Notes** widget in the Widget Manager.
+After it's on, **Notes** shows in the left menu under **My Work**. The **Notes** widget shows in the Widget Manager.
 
 ## How do I keep it up to date?
 
-Leantime checks the marketplace for plugin updates every day and tells administrators; turn on **Update plugins automatically** in **My Apps** to have minor updates installed for you (see [How do plugin updates work?](/installation/plugin-licenses/#how-do-plugin-updates-work)). Before you update Leantime itself, check that your Notes version supports the new release (see [What happens to plugins when I update Leantime?](/installation/plugin-licenses/#what-happens-to-plugins-when-i-update-leantime)).
+Leantime checks the marketplace for plugin updates every day and tells administrators. To have minor updates installed for you, turn on **Update plugins automatically** in **My Apps** (see [How do plugin updates work?](/installation/plugin-licenses/#how-do-plugin-updates-work)). Before you update Leantime itself, check that your Notes version supports the new release (see [What happens to plugins when I update Leantime?](/installation/plugin-licenses/#what-happens-to-plugins-when-i-update-leantime)).
 
 ## Who can use it?
 
-Notes is there for people with the Editor role or higher. Each person sees only their own notes, Administrators and Owners included. There's no way to share them.
+Notes is there for people with the Editor role or higher. Each person sees only their own notes. Even Administrators and Owners see only their own. There's no way to share them.
 
 ## What if something goes wrong?
 

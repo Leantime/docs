@@ -6,17 +6,17 @@ head:
     content: "Leantime features: what it can and can't do"
 ---
 
-Leantime is a free, open source project management system you can host yourself. It covers to-dos, milestones, [goals](/using-leantime/goals/), docs, ideas, time tracking and reports. Plugins from the [Leantime Marketplace](https://marketplace.leantime.io/) add more, and [Leantime Cloud](https://leantime.io/pricing/) runs everything for you.
+Leantime is a free, open source project management system you can host yourself. It covers to-dos, milestones, [goals](/using-leantime/goals/), docs, ideas, time tracking and reports. Plugins from the [Leantime Marketplace](https://marketplace.leantime.io/) add more. [Leantime Cloud](https://leantime.io/pricing/) runs everything for you.
 
-This page lists what's included where, then answers the "Can Leantime…?" questions people ask most, each with a link to the how-to.
+This page lists what's included where. Then it answers the "Can Leantime…?" questions people ask most, each with a link to the how-to.
 
 ## What makes Leantime different?
 
 Most project tools manage tasks. Leantime also keeps in view why the work matters:
 
-- **The why stays next to the work.** Goals and milestones (and, with plugins, strategies and programs) connect to the to-dos that move them forward, so you see what your work is for and how far it has come.
+- **The why stays next to the work.** Goals and milestones (and, with plugins, strategies and programs) connect to the to-dos that move them forward. You see what your work is for and how far it has come.
 - **Built for how people actually work.** Leantime is designed with cognitive accessibility in mind, including for people with ADHD.
-- **Project management without the jargon.** Proven practices like Kanban, Scrum and Lean are built in as simple steps, so you don't need training to use them.
+- **Project management without the jargon.** Proven practices like Kanban, Scrum and Lean are built in as simple steps. You don't need training to use them.
 
 To set this up for your team, see [How should I organize my work?](/getting-started/organize-your-work/)
 
@@ -28,7 +28,7 @@ To set this up for your team, see [How should I organize my work?](/getting-star
 | **You pay** | Nothing | Once per plugin license, sized by number of users. Includes one year of updates. | A monthly or yearly subscription per user |
 | **Who runs it** | You | You | Leantime |
 | **Features** | All core features below | Core features plus the plugins you buy | Everything, including AI features |
-| **Support** | Community ([Discord](https://discord.gg/4zMzJtAq9z), [GitHub](https://github.com/Leantime/leantime/issues)) | Community; [priority support plans](https://marketplace.leantime.io/) available | Yes |
+| **Support** | Community ([Discord](https://discord.gg/4zMzJtAq9z), [GitHub](https://github.com/Leantime/leantime/issues)) | Community, with [priority support plans](https://marketplace.leantime.io/) available | Yes |
 
 Not sure yet? Install the open source edition with [Docker](/installation/docker/) in about 10 minutes, or start a [Cloud trial](https://leantime.io/pricing/). You can move a self-hosted instance to Cloud later.
 
@@ -36,7 +36,7 @@ Not sure yet? Install the open source edition with [Docker](/installation/docker
 
 "Core" means it's included in the free open source edition. "Plugin" means you add it from the marketplace on a self-hosted instance.
 
-Trying Leantime Cloud? The marketplace plugins are switched on there (except Advanced Authentication, which is for self-hosted servers), so a Cloud workspace shows more than the open source edition has on its own. The **Open source** column below tells you which features are core and which come from a plugin.
+Trying Leantime Cloud? The marketplace plugins are switched on there, so a Cloud workspace shows more than the open source edition has on its own. The exception is Advanced Authentication, which is for self-hosted servers. The **Open source** column below tells you which features are core and which come from a plugin.
 
 ### Plan and do the work
 
@@ -127,7 +127,7 @@ The app is the personal side of your workspace:
 
 #### Is Leantime free?
 
-Yes. The open source edition is free to download, use and host under the AGPLv3 license, with no limits on users, projects or to-dos. Plugins and Leantime Cloud are paid.
+Yes. The open source edition is free to download, use and host under the AGPLv3 license. There are no limits on users, projects or to-dos. Plugins and Leantime Cloud are paid.
 
 #### Can Leantime run in Docker?
 
@@ -143,7 +143,7 @@ Yes, since Leantime 3.7. Set `LEAN_DB_DEFAULT_CONNECTION = 'pgsql'` before you i
 
 #### Can Leantime run on Windows or IIS?
 
-Yes. Docker Desktop on Windows works. For IIS, Leantime ships URL Rewrite rules in `public/web.config`; point the site at the `public` folder.
+Yes. Docker Desktop on Windows works. For IIS, Leantime ships URL Rewrite rules in `public/web.config`. Point the site at the `public` folder.
 
 #### Can Leantime run on a Synology NAS or Raspberry Pi?
 
@@ -161,15 +161,15 @@ Yes. We can migrate your data for a small fee. Ask through the chat on [leantime
 
 #### Can Leantime remind me when something is due?
 
-Yes, from Leantime 3.17. Each person gets a morning summary of their to-dos due soon, milestones ending and, for project managers, projects ending, in the bell, by email and on their phone. Each to-do's **Remind me** chooses how often it shows up. See [Reminders and the morning summary](/using-leantime/reminders/).
+Yes, from Leantime 3.17. Each person gets a morning summary in the bell, by email and on their phone. It lists their to-dos due soon and milestones ending. Project managers also see projects ending. Each to-do's **Remind me** chooses how often it shows up. See [Reminders and the morning summary](/using-leantime/reminders/).
 
 #### Can a to-do have more than one person assigned?
 
-Yes. A to-do has one assignee, who owns it, and any number of collaborators, who are notified and see it in their work.
+Yes. A to-do has one assignee, who owns it. It can also have any number of collaborators. Collaborators are notified and see the to-do in their work.
 
 #### Does Leantime have subtasks?
 
-Yes. Open a to-do and add subtasks; each has its own status, assignee and dates.
+Yes. Open a to-do and add subtasks. Each has its own status, assignee and dates.
 
 #### Can I set dependencies between to-dos?
 
@@ -185,7 +185,7 @@ Yes. On the [Kanban](/knowledge-base/kanban/) board, click **Group By** and choo
 
 #### Does Leantime have a Gantt chart?
 
-Yes. **Milestones** shows your milestones on a timeline, and you can show their to-dos too. See [Milestones](/using-leantime/roadmap-planning/).
+Yes. **Milestones** shows your milestones on a timeline. You can show their to-dos too. See [Milestones](/using-leantime/roadmap-planning/).
 
 #### Can I create recurring to-dos?
 
@@ -205,11 +205,11 @@ Yes, with the [Whiteboards](https://marketplace.leantime.io/product/leantime-whi
 
 #### Can I manage several projects together?
 
-Yes. **My Work** shows your to-dos across all projects. To run several projects as one program, with their to-dos on one board and their milestones on one timeline, use the [Programs](/plugins/programs/) plugin.
+Yes. **My Work** shows your to-dos across all projects. To run several projects as one program, use the [Programs](/plugins/programs/) plugin. It puts their to-dos on one board and their milestones on one timeline.
 
 #### Can I search across all my projects?
 
-Yes. The search box at the top of every page, or **⌘K** / **Ctrl+K**, finds to-dos, projects, docs, ideas, goals, Blueprint cards, comments and files in every project you can see, with filters for project, dates and your own work. See [Search](/using-leantime/search/).
+Yes. Use the search box at the top of every page, or **⌘K** / **Ctrl+K**. It finds to-dos, projects, docs, ideas, goals, Blueprint cards, comments and files in every project you can see. You can filter by project, dates and your own work. See [Search](/using-leantime/search/).
 
 ### Time and calendars
 
@@ -225,7 +225,7 @@ Yes. In **My Calendar**, open **Integrate Calendar**, create your iCal URL and s
 
 #### Does Leantime support single sign-on (SSO)?
 
-Yes, on self-hosted Leantime: OpenID Connect and LDAP / Active Directory are built in; see [Authentication](/installation/authentication-configuration/). They aren't available on Leantime Cloud. The [Advanced Authentication](https://marketplace.leantime.io/product/advanced-auth/) plugin adds SAML and ready-made sign-in with Google, Microsoft, GitHub, Okta and more; see [Advanced Auth](/plugins/advanced-authentication/).
+Yes, on self-hosted Leantime. OpenID Connect and LDAP / Active Directory are built in (see [Authentication](/installation/authentication-configuration/)). They aren't available on Leantime Cloud. The [Advanced Authentication](https://marketplace.leantime.io/product/advanced-auth/) plugin adds SAML and ready-made sign-in with Google, Microsoft, GitHub, Okta and more (see [Advanced Auth](/plugins/advanced-authentication/)).
 
 #### Does Leantime have two-factor authentication?
 
@@ -237,7 +237,7 @@ Read Only, Commenter, Editor, Company Manager, Administrator and Owner. Clients 
 
 #### Can an administrator reset a user's password?
 
-Not directly. Users reset their own password with **Forgot password**, which sends an email, so [set up email](/installation/email-configuration/) first.
+Not directly. Users reset their own password with **Forgot password**. It sends an email, so [set up email](/installation/email-configuration/) first.
 
 ### Integrations and data
 
@@ -259,21 +259,21 @@ Yes, a JSON-RPC API with API keys and personal access tokens. See [Use the Leant
 
 #### Can I import from Jira, Trello or Asana?
 
-Yes, through a CSV file. Export your data from the other tool as CSV, then in Leantime open **Integrations** (administrators only), choose CSV import, and match each column to a Leantime field. You can import to-dos, projects, users, ideas, goals and milestones.
+Yes, through a CSV file. Export your data from the other tool as CSV. Then in Leantime open **Integrations** (administrators only), choose CSV import, and match each column to a Leantime field. You can import to-dos, projects, users, ideas, goals and milestones.
 
 #### Can I export my data?
 
-Yes. To-do lists and timesheets export to CSV, Blueprint boards export to XML, and reports print to PDF from your browser. For a full copy of a self-hosted instance, [back up](/installation/backup-restore/) both the database and the uploaded files (`userfiles/` and `public/userfiles/`).
+Yes. To-do lists and timesheets export to CSV. Blueprint boards export to XML. Reports print to PDF from your browser. For a full copy of a self-hosted instance, [back up](/installation/backup-restore/) both the database and the uploaded files (`userfiles/` and `public/userfiles/`).
 
 #### Does Leantime have an activity log?
 
-Each to-do has a **History** tab, and docs show who changed what. There's no company-wide audit log.
+Each to-do has a **History** tab. Docs show who changed what. There's no company-wide audit log.
 
 ### AI
 
 #### Can I use Leantime with Claude, ChatGPT, Cursor or VS Code?
 
-Yes, with the [MCP Server](https://marketplace.leantime.io/product/mcp-server/) plugin, which is included on Leantime Cloud. Your AI assistant can then find, create and update to-dos, log time and more, with your permissions. See [MCP server](/installation/leantime-mcp/).
+Yes, with the [MCP Server](https://marketplace.leantime.io/product/mcp-server/) plugin. It's included on Leantime Cloud. Your AI assistant can then find, create and update to-dos, log time and more, with your permissions. See [MCP server](/installation/leantime-mcp/).
 
 #### Does Leantime have built-in AI?
 
@@ -288,9 +288,9 @@ Yes. Leantime Mobile is available for [iPhone](https://apps.apple.com/app/leanti
 - **Leantime Cloud:** enter your workspace name (as in yourteam.leantime.io). Everything in the app works.
 - **Self-hosted:** your server needs the [Advanced Authentication](https://marketplace.leantime.io/product/advanced-auth/) plugin. Without it, you can't sign in from the app at all. Notes in the app also needs the [Notes](https://marketplace.leantime.io/product/leantime-notes/) plugin.
 
-It's the personal side of your workspace: **Today** shows what's worth your attention, **Plan tomorrow** sets a short list for the next day, **Now** is a focus timer that logs your time, and **Tasks** and **Notes** keep your to-dos and thoughts with your projects. You also get your calendar, timesheet, progress and notifications.
+It's the personal side of your workspace. **Today** shows what's worth your attention. **Plan tomorrow** sets a short list for the next day. **Now** is a focus timer that logs your time. **Tasks** and **Notes** keep your to-dos and thoughts with your projects. You also get your calendar, timesheet, progress and notifications.
 
-To look around before you connect, tap **Explore the demo** on the app's first screen: it opens a sample workspace, with no account or server needed. In the EU, the iPhone app is in the [TestFlight beta](https://testflight.apple.com/join/nHF3AGwx) until it reaches the App Store there. See [Leantime on your phone](/using-leantime/mobile-app/) for setup, sign-in and troubleshooting.
+To look around before you connect, tap **Explore the demo** on the app's first screen. It opens a sample workspace. You don't need an account or a server. In the EU, the iPhone app is in the [TestFlight beta](https://testflight.apple.com/join/nHF3AGwx) until it reaches the App Store there. See [Leantime on your phone](/using-leantime/mobile-app/) for setup, sign-in and troubleshooting.
 
 ### Accessibility
 

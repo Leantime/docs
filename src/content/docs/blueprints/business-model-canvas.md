@@ -6,7 +6,7 @@ head:
     content: "Business Model Canvas template: the nine building blocks"
 ---
 
-The Business Model Canvas shows how an organization creates value, delivers it and pays for it, on one page. Use it when a project changes how your organization works: a new service, a new partner, a new way of funding the work.
+The Business Model Canvas shows on one page how an organization creates value, delivers it and pays for it. Use it when a project changes how your organization works: a new service, a new partner, a new way of funding the work.
 
 The canvas is by Alexander Osterwalder and Yves Pigneur, published by Strategyzer. For an early idea you still need to test, the [Lean Canvas](/blueprints/lean-canvas/) is quicker.
 
@@ -16,7 +16,7 @@ To start one, open **Think → Blueprints** in the project and click **Business 
 
 ## What goes in each box?
 
-The right side of the board is about your customers, the left side about your organization, and the middle connects them.
+The right side of the board is about your customers. The left side is about your organization. The middle connects them.
 
 - **Customer Segments:** the groups you serve.
 - **Value Proposition:** what you offer each group, and why it matters to them.
@@ -30,19 +30,19 @@ The right side of the board is about your customers, the left side about your or
 
 A good order is customers and value first, then how you reach them, then what it takes and what it costs.
 
-Each card has **Assumptions**, **Data** and a **Conclusion**, and a status: **Draft**, **In review**, **Validated: Valid**, **On Hold** or **Validated: Invalid**.
+Each card has **Assumptions**, **Data** and a **Conclusion**. It also has a status: **Draft**, **In review**, **Validated: Valid**, **On Hold** or **Validated: Invalid**.
 
 ## How do I use it?
 
 - **Map how things work today** on one board, and how you want them to work on a second one (see [Can I have more than one board of the same kind?](/using-leantime/blueprints/#can-i-have-more-than-one-board-of-the-same-kind)). The differences are your project's work.
-- **Check the links between boxes.** Every value proposition needs a customer segment and a channel; every key activity should serve a value proposition. A box that connects to nothing is a question to ask.
-- **Mark what you've checked** with the card status, and link a milestone to the cards you need to test or change.
+- **Check the links between boxes.** Every value proposition needs a customer segment and a channel. Every key activity should serve a value proposition. A box that connects to nothing is a question to ask.
+- **Mark what you've checked** with the card status. Link a milestone to the cards you need to test or change.
 
 ## What's the Detailed Business Model?
 
 **Detailed Business Model** is a longer version with 15 boxes. It isn't in the **Templates** list in Leantime 3.17. If your project already has one, it shows under **Jump right back in** and works like any other board.
 
-It splits customers into segments, jobs-to-be-done, relationships and delivery; activities into competitive advantage, cost advantage and outsourced; and resources into perishable, capital, labor and skills. It comes from the book *Design Thinking for Strategy*. Use it when the nine boxes are too broad for your discussion.
+It splits customers into segments, jobs-to-be-done, relationships and delivery. It splits activities into competitive advantage, cost advantage and outsourced. It splits resources into perishable, capital, labor and skills. It comes from the book *Design Thinking for Strategy*. Use it when the nine boxes are too broad for your discussion.
 
 ## Sources and further reading
 
