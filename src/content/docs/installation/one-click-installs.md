@@ -1,14 +1,14 @@
 ---
 title: "One-click installs"
-description: "Installed Leantime from Coolify, Dokploy, Easypanel, Hostinger or Railway? Check the version, secret key, volumes, email and backups the template set up."
+description: "Installed Leantime from Coolify, Cloudron, YunoHost, TurnKey, Unraid or another one-click template? Check the version, secret key, storage, email and backups."
 head:
   - tag: title
-    content: "Leantime one-click installs: Coolify, Dokploy, Easypanel"
+    content: "Leantime one-click installs: Coolify, Cloudron, Unraid and more"
 edition: self-hosted
 checked: "3.15"
 ---
 
-Some hosting platforms install Leantime for you from a template of their own: Coolify, Dokploy, Easypanel, Hostinger, Railway and others. This page lists what to check after such an install, so your Leantime is safe, keeps its data and stays up to date.
+Some hosting platforms and server tools install Leantime for you from a template of their own: Coolify, Dokploy, Easypanel, Cloudron, YunoHost, PikaPods, Elestio, TurnKey Linux, the Proxmox helper scripts, Unraid and others. This page lists what to check after such an install, so your Leantime is safe, keeps its data and stays up to date.
 
 :::caution[Warning]
 Leantime doesn't maintain these templates and doesn't support them. Support comes from each platform. We can't guarantee that a template installs the latest Leantime version, or that every feature works on it. For Leantime that we run and support for you, see [Leantime Cloud](https://leantime.io/pricing/).
@@ -26,7 +26,7 @@ All the templates on this page use the official [`leantime/leantime`](https://hu
 6. **Email.** Templates don't set up email, so Leantime can't send invitations, password resets or notifications. Add your mail server's settings (see [Email configuration](/installation/email-configuration/)).
 7. **Backups.** Check what the platform backs up. You need the database, the file volumes, and your settings with the secret key (see [Backup and restore](/installation/backup-restore/)).
 
-Leantime's scheduled jobs (like sending notification emails) run inside the official image. There's nothing to set up for them.
+Leantime's scheduled jobs (like sending notification emails) run inside the official image. There's nothing to set up for them. Templates that install Leantime without Docker need a cron job for them (see [How do I check that the jobs run?](/installation/scheduled-jobs-and-redis/#how-do-i-check-that-the-jobs-run)).
 
 ## What do I change on Coolify?
 
@@ -51,6 +51,58 @@ Easypanel's Leantime template sets up Leantime with MySQL, but not the secret ke
 - **`LEAN_SESSION_PASSWORD`:** add it to the environment, with your own long random value.
 - **Volumes:** add mounts for `/var/www/html/userfiles`, `/var/www/html/public/userfiles` and `/var/www/html/app/Plugins`. Without them, uploaded files and plugins are gone after a redeploy.
 
+## What do I change on Cloudron?
+
+Cloudron maintains its own Leantime app. It sets up the database and email, and installs a current version. Change one thing:
+
+- **The admin password:** after the install, Cloudron shows a default admin account. Sign in and change its password right away.
+
+For the app itself, ask in the [Cloudron forum](https://forum.cloudron.io/category/171/leantime).
+
+## What do I change on YunoHost?
+
+The YunoHost package installs a current version with MariaDB. It sends email through YunoHost's own mail server. Check two things:
+
+- **The language:** the install form suggests French (`fr-FR`). Choose your own.
+- **How long sign-ins last:** the package sets `LEAN_SESSION_EXPIRATION` to `28800`. Leantime counts minutes, so that's 20 days. Set it to `480` for 8 hours, in the app's `config/.env`.
+
+The package also skips checking the mail server's certificate (`LEAN_EMAIL_SMTP_SSLNOVERIFY = true`). That's fine for YunoHost's own mail server. If you send through another one, set it to `false`.
+
+## What do I change on PikaPods?
+
+PikaPods runs Leantime for you and updates it, usually every week. Two things:
+
+- **Finish the setup right away.** Whoever completes the install page first becomes the owner.
+- **Turn on backups.** PikaPods can back up your pod every night to your own S3 storage. Switch it on in the pod's settings.
+
+## What do I change on Elestio?
+
+Elestio runs Leantime on a server it manages, with updates, backups and HTTPS. It uses its own image, `elestio/leantime`. Go through [What should I check after a one-click install?](#what-should-i-check-after-a-one-click-install), especially the version and email.
+
+## What do I change on TurnKey Linux?
+
+TurnKey Linux offers Leantime as a ready-made server image: an ISO, a virtual machine or a Proxmox template. TurnKey maintains it, not Leantime. Its updates often come months after ours. The current image installs Leantime 3.9.8.
+
+- **Update Leantime after you install.** The image is a package installation, so follow [How do I upgrade with the command line updater?](/installation/upgrade-guide/#how-do-i-upgrade-with-the-command-line-updater) Read [What changed between versions?](/installation/upgrade-guide/#what-changed-between-versions) first. Several versions since 3.9 update the database.
+- **Check the scheduled jobs** (see [How do I check that the jobs run?](/installation/scheduled-jobs-and-redis/#how-do-i-check-that-the-jobs-run)).
+
+For the image itself, ask TurnKey's support.
+
+## What do I change with the Proxmox helper scripts?
+
+The community [Proxmox VE Helper-Scripts](https://community-scripts.org/scripts/leantime) have a Leantime script. A community member maintains it. It installs the newest release in a container without Docker, with Apache, PHP and MariaDB. Change three things:
+
+- **Add the cron job.** The script doesn't add it. Without it, reminders and notification emails don't go out (see [How do I run the scheduled jobs?](/installation/scheduled-jobs-and-redis/#how-do-i-run-the-scheduled-jobs)).
+- **Set the address and email.** `LEAN_APP_URL` and the email settings are empty. Set them in `/opt/leantime/config/.env`.
+- **Use HTTPS.** Leantime runs on plain `http://`. Put a reverse proxy in front (see [Run Leantime behind a reverse proxy](/installation/reverse-proxy/)).
+
+## What about Unraid and Portainer?
+
+Both have their own pages, with the settings to change, updates and backups:
+
+- [Install Leantime on Unraid](/installation/unraid/), from the **Apps** tab
+- [Install Leantime with Portainer](/installation/portainer/), including what to change on a community template
+
 ## What about Hostinger, Railway and other platforms?
 
 Hostinger offers Leantime on its VPS plans. Railway has several Leantime templates made by its community. Their templates can change, so go through [What should I check after a one-click install?](#what-should-i-check-after-a-one-click-install) after you install. Ask the platform's support if a setting isn't there.
@@ -62,6 +114,8 @@ For the template, the platform's own settings and its servers, ask the platform'
 ## Related
 
 - [Install Leantime with Docker](/installation/docker/)
+- [Install Leantime on Unraid](/installation/unraid/)
+- [Install Leantime with Portainer](/installation/portainer/)
 - [Other ways to install Leantime](/installation/other-methods/)
 - [Upgrade Leantime](/installation/upgrade-guide/)
 - [Backup and restore](/installation/backup-restore/)

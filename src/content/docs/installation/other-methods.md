@@ -1,16 +1,16 @@
 ---
 title: "Other ways to install Leantime"
-description: "Install Leantime with Portainer, on TrueNAS or Unraid, or on a Raspberry Pi: a tested Compose file, the settings to change, and how to update."
+description: "Install Leantime on TrueNAS or a Raspberry Pi with a tested Compose file, and find the guides for Portainer, Unraid, a subfolder and shared hosting."
 head:
   - tag: title
-    content: "Install Leantime with Portainer, TrueNAS, Unraid or a Pi"
+    content: "Install Leantime on TrueNAS, a Raspberry Pi and more"
 edition: self-hosted
 checked: "3.15"
 ---
 
 Leantime runs anywhere Docker runs. This page covers Portainer, TrueNAS, Unraid and a Raspberry Pi, plus installs in a subfolder or on shared hosting. All of them use the official [`leantime/leantime`](https://hub.docker.com/r/leantime/leantime) image, or the release package for shared hosting.
 
-For a Synology NAS, see [Synology NAS](/installation/synology/). For Kubernetes, see [Install Leantime on Kubernetes](/installation/kubernetes/). For platforms that install Leantime from their own template, like Coolify, see [One-click installs](/installation/one-click-installs/).
+For a Synology NAS, see [Synology NAS](/installation/synology/). For Portainer and Unraid, see [Install Leantime with Portainer](/installation/portainer/) and [Install Leantime on Unraid](/installation/unraid/). For Kubernetes, see [Install Leantime on Kubernetes](/installation/kubernetes/). For platforms that install Leantime from their own template, like Coolify, see [One-click installs](/installation/one-click-installs/).
 
 ## Which Compose file do I use?
 
@@ -78,12 +78,7 @@ Once Leantime is running, open `http://<server address>:8080`. Enter your email 
 
 ## How do I install Leantime with Portainer?
 
-1. In Portainer, open your environment and go to **Stacks** → **Add stack**.
-2. Name the stack `leantime`, choose **Web editor**, and paste the [Compose file](#which-compose-file-do-i-use) with your values.
-3. Click **Deploy the stack**. The first start takes a few minutes while the database sets itself up.
-4. Open Leantime and run the installer.
-
-**To update:** open the stack, click **Editor**, change the version in `leantime/leantime:3.17.0`, and click **Update the stack**. Your data stays in the stack's volumes. Then open Leantime and click **Update Now!** if it asks (see [Upgrade Leantime](/installation/upgrade-guide/)).
+Add a stack and paste the [Compose file](#which-compose-file-do-i-use) above. The steps, updates, backups and fixes for community templates are in [Install Leantime with Portainer](/installation/portainer/).
 
 ## How do I install Leantime on TrueNAS?
 
@@ -100,23 +95,7 @@ The volumes in the Compose file live in TrueNAS's apps dataset. To keep the file
 
 ## How do I install Leantime on Unraid?
 
-Unraid's **Apps** tab (Community Applications) has a Leantime template. A community member maintains it, not Leantime. It uses the official image, but needs a database you install separately.
-
-1. **Install MariaDB** from the **Apps** tab, and create a database and a user for Leantime in it.
-2. **Install Leantime:** search the **Apps** tab for `leantime` and open the template.
-3. **Change these values** before you click **Apply**:
-
-   | Setting | What to put there |
-   | --- | --- |
-   | `LEAN_DB_HOST`, `LEAN_DB_USER`, `LEAN_DB_PASSWORD`, `LEAN_DB_DATABASE` | Your MariaDB server's address, and the user, password and database you created |
-   | `LEAN_APP_URL` | The address you open Leantime at, like `http://192.168.1.20:8080` |
-   | `LEAN_SESSION_PASSWORD` | Your own long random value. The template's default is a public sample value. |
-   | `LEAN_TRUSTED_PROXIES` | Clear it. The template's default trusts every visitor. Anyone could then fake their address and get around the sign-in limits. When it's empty, Leantime trusts proxies on your own network. |
-   | `LEAN_DEFAULT_TIMEZONE` | Your time zone |
-
-4. Open Leantime and run the installer.
-
-If uploads fail, the folders under `appdata` probably belong to root. Leantime's image runs as user 1000, so give it those folders. For example, run `chown -R 1000:0 /mnt/user/appdata/leantime` (see [Docker troubleshooting](/installation/docker-troubleshooting/)).
+From the **Apps** tab, with a few template settings changed. See [Install Leantime on Unraid](/installation/unraid/).
 
 ## Can I run Leantime on a Raspberry Pi?
 
