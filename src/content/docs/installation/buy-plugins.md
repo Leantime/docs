@@ -78,7 +78,7 @@ Everything else is in the free open source edition (see [Which edition is right 
 
 ## What license are the plugins under?
 
-Paid plugins are under the Leantime Enterprise License. Leantime itself is open source under the [AGPLv3](https://github.com/Leantime/leantime/blob/master/LICENSE). For the plugin license text, email [support@leantime.io](mailto:support@leantime.io).
+Paid plugins are under the Leantime Enterprise License. Leantime itself is open source under the [AGPLv3](https://github.com/Leantime/leantime/blob/master/LICENSE). You get the plugin license text when you buy. If you can't find it, email [support@leantime.io](mailto:support@leantime.io) for a copy.
 
 ## Is there a discount for nonprofits?
 
