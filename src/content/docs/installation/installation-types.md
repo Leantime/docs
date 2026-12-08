@@ -13,13 +13,15 @@ Choose how to install Leantime. Check the [system requirements](/installation/sy
 - [Docker based installation](/installation/docker/)
     - [Synology NAS](/installation/synology/)
     - [Kubernetes (Helm)](/installation/kubernetes/)
-- [Portainer, TrueNAS, Unraid and Raspberry Pi](/installation/other-methods/)
-- [One-click installs (Coolify, Dokploy, Easypanel and others)](/installation/one-click-installs/)
+    - [Portainer](/installation/portainer/)
+    - [Unraid](/installation/unraid/)
+- [TrueNAS and Raspberry Pi](/installation/other-methods/)
+- [One-click installs (Coolify, Cloudron, YunoHost, TurnKey and others)](/installation/one-click-installs/)
 
 The official Docker image runs Leantime's [scheduled jobs](/installation/scheduled-jobs-and-redis/) for you. They send notification emails and run the daily jobs. With a package installation or shared hosting, you add a cron job for them.
 
 ## Can someone install Leantime for me?
 
-Yes. If you'd rather not install Leantime yourself, the Leantime team can install it on your server, or install it and keep it maintained and up to date. These are paid services. See the [Leantime Marketplace](https://marketplace.leantime.io/) for the installation and support plans.
+Yes. The Leantime team can install it on your server. They can also keep it maintained and up to date for you. These are paid services. See the [Leantime Marketplace](https://marketplace.leantime.io/) for the installation and support plans.
 
 To do it yourself with help from other users, ask in the [community chat](https://discord.gg/4zMzJtAq9z).

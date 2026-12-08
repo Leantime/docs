@@ -51,7 +51,20 @@ Leantime officially supports:
 
 Want the Leantime team to install it for you? See [Can someone install Leantime for me?](/installation/installation-types/#can-someone-install-leantime-for-me)
 
-**Note:** Cloudron, Elestio, Turnkey, Coolify and other platforms that install Leantime from their own templates are not officially supported. Support comes from each platform. See [One-click installs](/installation/one-click-installs/) for what to check after installing from one.
+**Note:** Cloudron, Elestio, TurnKey, Coolify and other platforms that install Leantime from their own templates are not officially supported. Support comes from each platform. See [One-click installs](/installation/one-click-installs/) for what to check after installing from one.
+
+### Can I install Leantime with CapRover or Zeabur?
+
+Yes. Both have a Leantime template made by their community. Leantime doesn't maintain them, and both default to an old version. Check these before your team starts:
+
+- **CapRover:**
+  - The version field suggests 2.3.6. Type a current version, like `3.17.0`.
+  - Since Leantime 3.4 the container listens on port 8080. Set the app's **Container HTTP Port** to `8080`.
+  - Add **Persistent Directories** for `/var/www/html/userfiles`, `/var/www/html/public/userfiles` and `/var/www/html/app/Plugins`. Without them, uploads and plugins are gone after a redeploy.
+  - The template sets `LEAN_SESSION_EXPIRATION` to `28800`. Leantime counts minutes, so that's 20 days. Set it to `480` for 8 hours.
+- **Zeabur:** the template installs 3.5.7 and keeps the database in a file (SQLite). Leantime supports MySQL, MariaDB and PostgreSQL (see [System requirements](/installation/system-requirements/)). Use a current version with one of those, and set up email.
+
+Then go through [What should I check after a one-click install?](/installation/one-click-installs/#what-should-i-check-after-a-one-click-install)
 
 ### How do I set the correct file permissions?
 
