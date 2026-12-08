@@ -52,7 +52,7 @@ Sam is told about each to-do the assistant gives them. You can also send a photo
 
 Each person's [morning summary](/using-leantime/reminders/) lists their own to-dos that are due. Your assistant changes your reminders, not your partner's. If your partner wants reminding earlier, they ask their own assistant or change it in Leantime.
 
-To keep an eye on one of your partner's to-dos too, ask: "Remind me about Sam's passport renewal." It's added to your summary as well, and Sam's reminders don't change.
+To keep an eye on one of your partner's to-dos too, ask: "Remind me about Sam's passport renewal." It's added to your summary too. Sam's reminders don't change.
 
 ## Check in together
 
@@ -60,12 +60,12 @@ To keep an eye on one of your partner's to-dos too, ask: "Remind me about Sam's 
 - "What did Sam finish since Sunday?"
 - "Move the gutters to next weekend."
 
-Your partner can connect their own AI assistant to Leantime the same way, and ask it the same questions (see [Connect your assistant](/ai/recipes/#connect-your-assistant)).
+Your partner can connect their own AI assistant the same way (see [Connect your assistant](/ai/recipes/#connect-your-assistant)). Then they can ask it the same questions.
 
 ## What can go wrong?
 
 - **Your partner can't be given a to-do:** they need to be on the project's team first. Ask the assistant to add them, then try again.
-- **An event you add is only on your calendar.** Each person's calendar shows their own events and their own to-dos. For a date you both need, like a school play, give each of you a to-do with that due date.
+- **An event you add is only on your calendar.** Each person's calendar shows their own events and their own to-dos. Need a date you both see, like a school play? Give each of you a to-do with that due date.
 - **Your partner can't change to-dos:** their role needs to be **Editor** or higher. See [Roles](/using-leantime/user-management/#roles).
 
 ## Related
@@ -73,4 +73,5 @@ Your partner can connect their own AI assistant to Leantime the same way, and as
 - [Things your AI assistant can do in Leantime](/ai/recipes/): more recipes
 - [Plan a party or a wedding](/ai/plan-a-party/)
 - [Keep track of bills and money dates](/ai/bills-and-money-dates/)
+- [Run a home project, on your own or with a contractor](/ai/home-project/)
 - [See your plans in your phone's calendar](/ai/plans-in-your-phone-calendar/)

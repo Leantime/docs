@@ -19,7 +19,7 @@ glance:
   result: "An answer from Leantime that arrives on its own, every morning, every week or once"
 ---
 
-Your AI assistant can check Leantime for you on a schedule, without you asking each time. Ask for it once in a chat, in plain words, and the answer comes back at the time you chose.
+Your AI assistant can check Leantime for you on a schedule, without you asking each time. Ask for it once in a chat, in plain words. The answer comes back at the time you chose.
 
 ## Do I need this, or are reminders enough?
 
@@ -58,7 +58,7 @@ We tested this with a one-time check. The answer appeared in the chat 10 minutes
 An answer in your chat is only for you. To share it with your partner, your team or a client, have the assistant post it in Leantime:
 
 - **As a project update** on the project's overview. The project's team is told about it. The [standup](/ai/standup-report/) and [weekly summary](/ai/weekly-summary/) recipes work this way.
-- **As a comment** on a to-do, like "Weekly money check", with an @mention of the people who should see it, like `@Sam`. Everyone you @mention is told (see [How do I @mention someone?](/using-leantime/comments/#how-do-i-mention-someone)).
+- **As a comment** on a to-do, like "Weekly money check". @mention the people who should see it, like `@Sam`. Everyone you @mention is told (see [How do I @mention someone?](/using-leantime/comments/#how-do-i-mention-someone)).
 
 Then everyone gets it the way they get any Leantime news: in the bell, by email or in the Leantime phone app. This writes to Leantime, so leave out "only read" for this part.
 
@@ -80,7 +80,7 @@ Other assistants can run on a schedule too. We haven't tested them with Leantime
 
 ## What can go wrong?
 
-- **It says it can't reach Leantime:** add Leantime as a connector in your assistant's account, not only in Claude Code or on one computer.
+- **It says it can't reach Leantime:** add Leantime as a connector in your assistant's account. A connection in Claude Code or on one computer isn't enough.
 - **It says it sent a notification, but none came:** look in the chat. The answer is there.
 - **It explains something it can't know:** in one test it guessed why a to-do was in the list. If an explanation matters, ask how it knows.
 

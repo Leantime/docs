@@ -8,6 +8,9 @@ plugin:
   name: "MCP Server"
   url: "https://marketplace.leantime.io/product/mcp-server/"
 checked: "3.17"
+alsoNeeds:
+  - need: files
+    without: "ask for a table, and paste it into your invoicing tool"
 glance:
   minutes: 10
   level: "Beginner"

@@ -73,6 +73,19 @@ Every page sets `glance` in its own front matter.
 
 `needs`, `where` and `result` accept `code`, **bold** and [links](/path/). The box is also published as structured data and included in the page's Markdown copy.
 
+### What an AI recipe also needs
+
+Every AI recipe needs Leantime connected to an assistant. For anything else it needs, like photos, a schedule, Gmail or a plugin, set `alsoNeeds` instead of writing it into `glance.needs`:
+
+```yaml
+alsoNeeds:
+  - need: recurring-tasks            # photos, schedule, files, gmail, coding-agent, recurring-tasks or caldav
+    for: "for bills that repeat"     # optional: when the recipe works without it
+    without: "add each bill as its own to-do"   # optional: what to do without it
+```
+
+The At a glance box lists it under **You need**, with where a plugin comes from (Leantime Cloud, or the Marketplace on your own server). Add the same tag to the recipe's row in the **Also needs** column of `ai/recipes.md`; the build stops if the two disagree. The tags and their wording are in `src/lib/recipe-needs.ts`.
+
 ## Components
 
 Use these the same way everywhere. A page that needs Steps, Tabs or Cards is an `.mdx` file.

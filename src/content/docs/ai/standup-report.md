@@ -8,12 +8,13 @@ plugin:
   name: "MCP Server"
   url: "https://marketplace.leantime.io/product/mcp-server/"
 checked: "3.17"
+alsoNeeds:
+  - need: schedule
 glance:
   minutes: 10
   level: "Beginner"
   needs:
     - "An AI assistant connected to Leantime"
-    - "For the morning schedule: Claude, with Leantime added as a connector"
     - "For everyone's logged hours: the Company Manager role or higher"
   result: "A short standup per project, in your chat or posted as a project update every morning"
 ---

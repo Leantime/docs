@@ -27,7 +27,7 @@ You connect by signing in to Leantime from your assistant. There's no token to c
 - **ChatGPT:** add Leantime as a custom MCP server, with OAuth (see [ChatGPT](/installation/leantime-mcp/#chatgpt)).
 - **Claude Code:** add the server with one command, and sign in (see [Claude Code](/installation/leantime-mcp/#claude-code)).
 
-On Leantime Cloud, the MCP server is already on. If you host Leantime yourself, install the MCP Server plugin first, and check that your version supports signing in from your assistant (see [Before you start](/installation/leantime-mcp/#before-you-start)).
+On Leantime Cloud, the MCP server is already on. If you host Leantime yourself, install the MCP Server plugin first. Check that your version supports signing in from your assistant (see [Before you start](/installation/leantime-mcp/#before-you-start)).
 
 ## Turn what's on your mind into to-dos
 

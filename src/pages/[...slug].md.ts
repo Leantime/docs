@@ -1,6 +1,7 @@
 import type { APIRoute, GetStaticPaths } from 'astro';
 import { getCollection, type CollectionEntry } from 'astro:content';
 import { whatsNewMarkdown } from '../lib/whats-new-markdown';
+import { needLines } from '../lib/recipe-needs';
 
 const SITE = 'https://docs.leantime.io';
 
@@ -41,13 +42,19 @@ export const GET: APIRoute<{ entry: CollectionEntry<'docs'> }> = ({ props }) => 
 	const header = [`# ${entry.data.title}`, ''];
 	if (entry.data.description) header.push(`> ${entry.data.description}`, '');
 	header.push(`Source: ${url}`, '');
-	const { glance } = entry.data;
+	const { glance, alsoNeeds = [] } = entry.data;
 	if (glance) {
+		// Same list as the page's At a glance box: glance.needs, then each alsoNeeds entry with its plugin lines.
+		const sentence = (line: string) => (/[.!?]$/.test(line) ? line : `${line}.`);
+		const needs = [
+			...(glance.needs ?? []),
+			...alsoNeeds.map((n) => needLines(n.need, n.without, n.for).map(sentence).join(' ')),
+		];
 		header.push('## At a glance', '');
 		if (glance.minutes)
 			header.push(`- Time: ${glance.maxMinutes ? `${glance.minutes} to ${glance.maxMinutes}` : `about ${glance.minutes}`} minutes`);
 		if (glance.level) header.push(`- Level: ${glance.level}`);
-		if (glance.needs?.length) header.push(`- You need: ${glance.needs.join('; ')}`);
+		if (needs.length) header.push(`- You need: ${needs.join('; ')}`);
 		if (glance.where?.length) header.push(`- Where you'll work, in order: ${glance.where.map((place, i) => `${i + 1}. ${place}`).join('; ')}`);
 		if (glance.result) header.push(`- At the end: ${glance.result}`);
 		header.push('');

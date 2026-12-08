@@ -8,13 +8,16 @@ plugin:
   name: "MCP Server"
   url: "https://marketplace.leantime.io/product/mcp-server/"
 checked: "3.17"
+alsoNeeds:
+  - need: recurring-tasks
+    for: "for bills that repeat"
+    without: "add each bill as its own to-do"
 glance:
   minutes: 5
   level: "Beginner"
   needs:
     - "An AI assistant connected to Leantime"
     - "For reminders: Leantime Cloud, or 3.17 with MCP Server 2.1.0"
-    - "For bills that repeat, the **Recurring Tasks plugin**. Leantime Cloud: included. Your own server: buy it on the [Marketplace](https://marketplace.leantime.io/product/recurring-tasks/). Without it: add each bill as its own to-do."
   result: "A to-do for each bill or money date, with its due date and a reminder before it"
 ---
 
@@ -33,7 +36,7 @@ Add these to my Leantime project "Household", assigned to me:
 Remind me 3 days before each one. Show me the list first.
 ```
 
-You can also send a photo of the bills, or of a list on paper (see [Turn a photo of your whiteboard or notebook into to-dos](/ai/photo-to-todos/)).
+You can also send a photo of the bills or a list on paper (see [Turn a photo of your whiteboard or notebook into to-dos](/ai/photo-to-todos/)).
 
 ## What you get
 
@@ -58,14 +61,14 @@ The assistant can't make a to-do repeat yet. Set that up in Leantime:
 
 1. **Open the bill's to-do** and click **Recurring** (↻) next to **Due Date**.
 2. **Switch on Repeat Task.**
-3. **Set Repeat every** to 1 **Month(s)**, and **Repeat on day** to the day it's due, like 9.
+3. **Set Repeat every** to 1 **Month(s)**. Set **Repeat on day** to the day it's due, like 9.
 4. **Click Save.**
 
 ![A to-do's repeat settings: Repeat every 1 Month(s), Repeat on day 9, and Leantime's note that it creates a new task every month on day 9](/_images/ai/leantime-ai-bills-repeat-monthly.webp)
 
-Each month gets its own copy of the to-do. **The copy is created on the day it's due**, so it reminds you that morning, not days before. See [When is the next one created?](/using-leantime/task-management/#when-is-the-next-one-created)
+Each month gets its own copy of the to-do. **The copy is created on the day it's due.** It reminds you that morning, not days before. See [When is the next one created?](/using-leantime/task-management/#when-is-the-next-one-created)
 
-**For a warning days ahead, add the bills as separate to-dos instead.** Ask the assistant: "Add the electricity bill for the next 12 months, due on the 9th of each month, and remind me 3 days before each one." Each one then reminds you on time.
+**For a warning days ahead, add the bills as separate to-dos instead.** Ask the assistant: "Add the electricity bill for the next 12 months, due on the 9th. Remind me 3 days before each one." Then each one reminds you on time.
 
 Repeating to-dos come with the [Recurring Tasks](/plugins/recurring-todos/) plugin.
 - **Leantime Cloud:** included. Nothing to set up.

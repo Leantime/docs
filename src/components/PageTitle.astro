@@ -10,9 +10,15 @@
 const PAGE_TITLE_ID = '_top';
 import { SECTION_NAMES, sectionOf } from '../lib/sections';
 import { EDITION_LABELS, MARKETPLACE_URL, availabilityOf } from '../lib/availability';
+import { needLines } from '../lib/recipe-needs';
 
 const { entry, id } = Astro.locals.starlightRoute;
 const { title, glance, section: sectionOverride } = entry.data;
+/** "You need": the page's own lines, then what the recipe also needs (alsoNeeds), one item each. */
+const needItems: string[][] = [
+	...(glance?.needs ?? []).map((line) => [line]),
+	...(entry.data.alsoNeeds ?? []).map((n) => needLines(n.need, n.without, n.for)),
+];
 const availability = id ? availabilityOf(id, entry.data) : undefined;
 const hasLabels = availability && (availability.showFeature || availability.edition || availability.checked);
 const section = sectionOf(id, sectionOverride);
@@ -85,15 +91,15 @@ const levelRank = { Beginner: 1, 'Some experience': 2, Advanced: 3 };
 				</div>
 			</header>
 			<div class="lt-glance-body">
-				{glance.needs && glance.needs.length > 0 && (
+				{needItems.length > 0 && (
 					<div class="lt-glance-block">
 						<h3 class="lt-block-title">
 							<svg aria-hidden="true" viewBox="0 0 24 24" width="16" height="16"><path fill="currentColor" d="M19 3H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V5a2 2 0 0 0-2-2Zm-9 14-5-5 1.4-1.4 3.6 3.6 7.6-7.6L19 8l-9 9Z"/></svg>
 							You need
 						</h3>
 						<ul class="lt-needs">
-							{glance.needs.map((need) => (
-								<li set:html={inline(need)} />
+							{needItems.map((lines) => (
+								<li set:html={lines.map(inline).join('<br />')} />
 							))}
 						</ul>
 					</div>

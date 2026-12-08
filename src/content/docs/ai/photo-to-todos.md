@@ -8,11 +8,13 @@ plugin:
   name: "MCP Server"
   url: "https://marketplace.leantime.io/product/mcp-server/"
 checked: "3.17"
+alsoNeeds:
+  - need: photos
 glance:
   minutes: 1
   level: "Beginner"
   needs:
-    - "An AI assistant connected to Leantime that accepts photos"
+    - "An AI assistant connected to Leantime"
     - "For reminders: Leantime Cloud, or 3.17 with MCP Server 2.1.0"
   result: "A to-do for each item on the board or page, with its due date, priority and a reminder"
 ---

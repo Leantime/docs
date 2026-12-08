@@ -190,7 +190,7 @@ Cloudflare sits in front of your own proxy, or of Leantime itself.
 
 - **Set SSL/TLS to Full (strict)** and give your server a certificate, for example a free Cloudflare Origin Certificate. With **Flexible**, Cloudflare talks to your server over plain HTTP, and the redirect to HTTPS on your server sends the browser in a loop.
 - **Set `LEAN_APP_URL` and `LEAN_SESSION_SECURE = true`** as described above.
-- **Uploads:** Cloudflare's Free and Pro plans accept uploads of up to 100 MB, the same as Leantime.
+- **Uploads:** Cloudflare limits how big an upload can be. If large files fail to upload, check the limit for your Cloudflare plan.
 
 ### Only let Cloudflare reach your server
 

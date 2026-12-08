@@ -7,12 +7,13 @@ head:
 plugin:
   name: "MCP Server"
   url: "https://marketplace.leantime.io/product/mcp-server/"
+alsoNeeds:
+  - need: gmail
 glance:
   minutes: 10
   level: "Beginner"
   needs:
     - "A Leantime account and a Claude account"
-    - "Gmail"
   result: "Emails turned into Leantime tasks with an assignee, a priority and a due date, on request or every morning"
 ---
 

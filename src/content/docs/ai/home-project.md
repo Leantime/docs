@@ -69,7 +69,7 @@ Share the project with them, so you both see the same to-dos and dates:
 
 Alex is told about the project and about each to-do. Questions and photos go in comments on the to-do, so they stay with the work. Ask the assistant "What did Alex comment on this week?" to catch up.
 
-**Check your other projects before you invite them.** They can open any project that's open to **Everyone in this organization**, or to everyone with their client, not only the ones you add them to. A project set to **Only the users I choose under 'Team'**, the default, stays closed to them. See [Who can see a project?](/using-leantime/user-management/#who-can-see-a-project)
+**Check your other projects before you invite them.** They can open more than the projects you add them to. They can also open projects that are open to **Everyone in this organization** or to everyone with their client. Projects set to **Only the users I choose under 'Team'** stay closed to them. That's the default. See [Who can see a project?](/using-leantime/user-management/#who-can-see-a-project)
 
 ## Keep the details together
 

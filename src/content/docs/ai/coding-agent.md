@@ -8,11 +8,13 @@ plugin:
   name: "MCP Server"
   url: "https://marketplace.leantime.io/product/mcp-server/"
 checked: "3.17"
+alsoNeeds:
+  - need: coding-agent
 glance:
   minutes: 15
   level: "Some experience"
   needs:
-    - "Claude Code, or another coding agent that supports MCP, connected to Leantime"
+    - "Leantime connected to your coding agent"
     - "A Leantime project with to-dos, and the repository the work is in"
   result: "To-dos worked on by the agent, with its plan, result and pull request link in the comments, waiting for your review"
 ---

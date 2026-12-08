@@ -8,12 +8,15 @@ plugin:
   name: "CalDAV Calendar Sync"
   url: "https://marketplace.leantime.io/product/caldav-calendar-sync/"
 checked: "3.17"
+alsoNeeds:
+  - need: caldav
+    for: "to add and change events from your calendar app"
+    without: "subscribe to the read-only link"
 glance:
   minutes: 10
   level: "Beginner"
   needs:
     - "A calendar app on your phone or computer"
-    - "To add and change events from your calendar app, the **CalDAV Calendar Sync plugin**. Leantime Cloud: included. Your own server: free on the [Marketplace](https://marketplace.leantime.io/product/caldav-calendar-sync/). Without it: subscribe to the read-only link."
   where:
     - "Leantime, under **My Calendar**"
     - "Your calendar app's settings"
@@ -59,7 +62,7 @@ Keep the address private: anyone who has it can see your calendar. Copy it from 
 2. **Create an app password** under **CalDAV Accounts → App passwords**, and copy it.
 3. **Add a CalDAV account in your calendar app.** On an iPhone, in the Calendar settings: **Add Account → Other → Add CalDAV Account**. Use the address, your Leantime email and the app password.
 
-The details, and what to do if it doesn't connect, are in [How do I see Leantime in my calendar app (with CalDAV)?](/using-leantime/calendars/#how-do-i-see-leantime-in-my-calendar-app-with-caldav)
+For the details and what to do if it doesn't connect, see [How do I see Leantime in my calendar app (with CalDAV)?](/using-leantime/calendars/#how-do-i-see-leantime-in-my-calendar-app-with-caldav)
 
 To-dos show in the calendar app read-only. Change them in Leantime, or ask the assistant.
 
@@ -73,7 +76,7 @@ Once your calendar is connected, plan in plain words and check your phone:
 
 ## What can go wrong?
 
-- **An event's time changed to all day:** in the current version, changing an event through the assistant turns it into an all-day event. Change event times in Leantime or in your calendar app. Creating and deleting events through the assistant works.
+- **An event's time changed to all day:** in the current version, the assistant does this when it changes an event. Change event times in Leantime or in your calendar app. Creating and deleting events through the assistant works.
 - **Changes are slow to show up in Google Calendar:** subscriptions refresh on Google's schedule, which can take hours.
 - **The iPhone can't connect:** use the app password, not your Leantime password. Check the address ends in `/caldav/server/`.
 
