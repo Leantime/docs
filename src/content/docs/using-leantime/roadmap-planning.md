@@ -6,9 +6,9 @@ head:
     content: "Milestones and the project timeline in Leantime"
 ---
 
-A milestone is a stretch of work with a clear result: something you can point to when it's done, like "Site agreed", "Volunteers trained" or "Pantry open". It has a start date, an end date and an owner, and the to-dos that get it done. Milestones turn a long project into steps, and show everyone where the project stands.
+A milestone is a stretch of work with a clear result: something you can point to when it's done, like "Site agreed", "Volunteers trained" or "Pantry open". It has a start date, an end date, an owner and the to-dos that get it done. Milestones turn a long project into steps. They show everyone where the project stands.
 
-Goals and milestones work together. A goal says what you want to change and how you'll measure it; milestones are the work that gets you there. See [Goals](/using-leantime/goals/).
+Goals and milestones work together. A goal says what you want to change and how you'll measure it. Milestones are the work that gets you there. See [Goals](/using-leantime/goals/).
 
 ## How do I create a milestone?
 
@@ -58,13 +58,13 @@ It's a reminder, not a rule: Leantime doesn't stop you from planning a milestone
 
 ## How is a milestone's progress worked out?
 
-The timeline shows progress as **(N% Done)** after each milestone's name, and the bar fills up as it grows.
+The timeline shows progress as **(N% Done)** after each milestone's name. The bar fills up as it grows.
 
 Progress counts the to-dos in the milestone, weighted by their effort and priority: a large, high-priority to-do counts for more than a small, low-priority one. A to-do counts as done when it's in a status of the **Done** type. To-dos without an effort set get a default weight.
 
 ## How do I link milestones to goals?
 
-From the goal: open the goal, go to its **Progress** tab, and under **Milestones** click **New milestone** or **Link one you already have**. A goal can have several milestones, from the same project. See [Goals](/using-leantime/goals/).
+Do it from the goal. Open the goal and go to its **Progress** tab. Under **Milestones**, click **New milestone** or **Link one you already have**. A goal can have several milestones, from the same project. See [Goals](/using-leantime/goals/).
 
 ## What makes a good milestone?
 

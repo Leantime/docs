@@ -39,7 +39,7 @@ Open the project, open **Data Room** in the left menu and click **Reports**. The
 
 - **Summary:** planned hours, hours left, logged hours and open to-dos.
 - **Cumulative Flow:** how many to-dos were new, in progress and done on each day. Switch between **Number of To-Dos**, **Effort** and **Hours** above the chart. A band that keeps growing while **Done** stays flat means work is piling up.
-- **Sprint Burndown:** when the project has [sprints](/using-leantime/sprints/#how-do-i-follow-a-sprints-progress), the work left in the sprint you pick, day by day.
+- **Sprint Burndown:** the work left in the sprint you pick, day by day. It shows when the project has [sprints](/using-leantime/sprints/#how-do-i-follow-a-sprints-progress).
 - **Project Progress:** done and open to-dos as a ring.
 - **Milestones:** each milestone's due date and progress.
 
@@ -49,7 +49,7 @@ How a to-do counts as new, in progress or done comes from its status's **Report 
 
 ## How does Leantime calculate progress?
 
-Progress shows up in several places, and they don't all count the same way, because each answers a slightly different question. In all of them, a to-do counts as done when its status's **Report As** setting is **Done**.
+Progress shows up in several places. They don't all count the same way, because each answers a slightly different question. In all of them, a to-do counts as done when its status's **Report As** setting is **Done**.
 
 | Where you see it | What it answers | How it's counted |
 |---|---|---|
@@ -69,7 +69,7 @@ Both are right: the report gives more weight to the urgent to-do that's already 
 
 ## What's in a program or strategy report?
 
-The reports above cover one project. A [program](/using-leantime/programs/) and a [strategy](/using-leantime/strategies/) each have a **Report** that covers everything under them, for your leadership, board or funders. They come with the [Programs](/plugins/programs/) and [Strategy Pro](/plugins/strategy-pro/) plugins; the strategy report is in beta. They're put together from the work underneath, so there's nothing extra to fill in.
+The reports above cover one project. A [program](/using-leantime/programs/) and a [strategy](/using-leantime/strategies/) each have a **Report** that covers everything under them, for your leadership, board or funders. They come with the [Programs](/plugins/programs/) and [Strategy Pro](/plugins/strategy-pro/) plugins. The strategy report is in beta. They're put together from the work underneath, so there's nothing extra to fill in.
 
 1. **Click Report** in the program's or strategy's menu.
 2. **Pick the period** at the top right: **Last quarter** (the default), **This quarter** or **Next quarter**. The arrows step back and forward.
@@ -78,7 +78,7 @@ The reports above cover one project. A [program](/using-leantime/programs/) and 
 | Tab | What it shows |
 | --- | --- |
 | **Overview** | Milestones completed, goals on track, overdue milestones and hours logged in the period, each with **See list**. **Peak this period** picks a completed milestone worth showing, **Needs attention** lists things like projects with no update in 30 days, and **What the team is saying** shows the latest status updates. In a strategy, **Theory health** shows how strong each link of the [Logic Model](/blueprints/logic-model/) is. |
-| **Logic Model** | What you believe will happen, what the outputs are producing, how each outcome is doing, what it's all for, and where it's most at risk. It reads the program's or strategy's Logic Model; until that has cards, the tab shows how to start one. |
+| **Logic Model** | What you believe will happen, what the outputs are producing, how each outcome is doing, what it's all for, and where it's most at risk. It reads the program's or strategy's Logic Model. Until that has cards, the tab shows how to start one. |
 | **Resources & Coverage** | People and capacity from the programs' [Resources](/using-leantime/programs/#how-do-i-plan-peoples-time-with-resources) plans: how much of everyone's time is booked, a row per project (or per program, in a strategy), the work still to do against the time available, and gaps to discuss, like someone booked past their hours. **Show in** switches between hours and days. |
 | **Impact Journey** | Where things stood before the work, how far each outcome has come against its target, and the change you're working toward. |
 
@@ -86,17 +86,17 @@ The reports above cover one project. A [program](/using-leantime/programs/) and 
 
 ![A program report's Resources & Coverage tab: people at 71% of capacity, weekly hours per project, and a capacity gap](/_images/plugins/leantime-program-report-resources.webp)
 
-At the top right, the report says **On track**, **At risk** or **Off track**. It comes from the latest status update on the program or strategy, or, without one, from its goals; the line under it says which. Open the menu (⋮) to set it yourself under **Set verdict**, go back to the calculated one with **Revert to metrics**, or **Print** the report or save it as a PDF.
+At the top right, the report says **On track**, **At risk** or **Off track**. It comes from the latest status update on the program or strategy. Without one, it comes from its goals. The line under it says which. Open the menu (⋮) to set it yourself under **Set verdict**, go back to the calculated one with **Revert to metrics**, or **Print** the report or save it as a PDF.
 
 **To get the most out of it:** post status updates on the program or strategy, give goals a target and link them to the Logic Model's outcomes, keep the **Resources** plan current, and fill in **The world today, before this work** on the Logic Model's Impact card.
 
 ## How do I share a report?
 
-Click **Print** at the top of the Status Report. Your browser's print window opens, where you can print it or save it as a PDF to send.
+Click **Print** at the top of the Status Report. Your browser's print window opens. Print it there, or save it as a PDF to send.
 
 ## What if something goes wrong?
 
 - **I don't see Reports in the left menu.** Reports may be switched off for this project on the **Modules** tab of **Project Settings** (see [How do I switch features on or off for a project?](/using-leantime/managing-projects/#how-do-i-switch-features-on-or-off-for-a-project)).
 - **The top of the report says "No update".** Nobody has posted a project update yet. Post one on the Project Overview with **Update Status**.
 - **Done to-dos don't count as done.** Check the **Report As** setting of the status they're in.
-- **Hours show 0.** No time was logged on this project's to-dos in the period you picked; check the timesheets for those dates (see [Time tracking](/using-leantime/timesheets/)). If Time tracking is switched off for the project, nobody can log new time, but hours logged earlier still count.
+- **Hours show 0.** No time was logged on this project's to-dos in the period you picked. Check the timesheets for those dates (see [Time tracking](/using-leantime/timesheets/)). If Time tracking is switched off for the project, nobody can log new time. Hours logged earlier still count.

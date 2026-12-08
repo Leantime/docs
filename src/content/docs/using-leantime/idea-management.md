@@ -14,7 +14,7 @@ Good ideas turn up in the middle of other work and get lost. The Ideas board in 
 3. **Give it a short name,** and describe it below. Add [tags](/using-leantime/tags/) if they help you find it later.
 4. **Click Save & Close,** or **Save** to keep it open.
 
-New ideas start as **New Idea**. Adding and changing ideas needs the Editor role or higher; Commenters can join the discussion.
+New ideas start as **New Idea**. Adding and changing ideas needs the Editor role or higher. Commenters can join the discussion.
 
 ## How do I move an idea forward?
 
@@ -33,7 +33,7 @@ Drag a card to another column, or change the status from the chip on the card. A
 
 ## How do I turn an idea into work?
 
-Open the idea. Once it's saved, **Linked Milestone** lets you **create and link a new milestone** or **link an existing milestone**. Add the to-dos to that milestone, and the idea stays connected to the work that delivers it.
+Open the idea. Once it's saved, **Linked Milestone** lets you **create and link a new milestone** or **link an existing milestone**. Add the to-dos to that milestone. The idea then stays connected to the work that delivers it.
 
 Use the **Discussion** at the bottom of the idea to talk it over with the team.
 
@@ -48,7 +48,7 @@ Leantime opens the view you used last.
 
 ## Can I have more than one idea board?
 
-Yes. A board called **Board** is made for you the first time you open Ideas. To start another one, for a different theme or season, click the board name at the top and choose **Create New Board**. Use the **⋮** menu at the top right to rename or delete a board; deleting a board deletes its ideas.
+Yes. A board called **Board** is made for you the first time you open Ideas. To start another one, for a different theme or season, click the board name at the top and choose **Create New Board**. Use the **⋮** menu at the top right to rename or delete a board. Deleting a board deletes its ideas.
 
 ## Related
 

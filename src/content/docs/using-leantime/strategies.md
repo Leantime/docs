@@ -15,7 +15,7 @@ Use it when several projects serve the same bigger aim, and you want to see whet
 
 ![Leantime's Strategy Overview: a card per focus area (Customer, Financial, Internal Processes, Learning & Growth) with goals, and its programs](/_images/plugins/leantime-strategy-overview.webp)
 
-Strategies come with the [Strategy Pro](/plugins/strategy-pro/) plugin. On Leantime Cloud it's already on; on your own server, see [Strategy Pro](/plugins/strategy-pro/) to install it.
+Strategies come with the [Strategy Pro](/plugins/strategy-pro/) plugin. It's already on in Leantime Cloud. On your own server, install it first (see [Strategy Pro](/plugins/strategy-pro/)).
 
 ## How do I create a strategy?
 
@@ -52,7 +52,7 @@ Focus areas are the big themes your strategy works on. Every new strategy starts
 
 ## How do my projects' goals count toward the strategy?
 
-A project goal can report into a strategy goal. That way the number on the strategy moves as the projects make progress, and you don't have to add it up yourself.
+A project goal can report into a strategy goal. That way the number on the strategy moves as the projects make progress. You don't have to add it up yourself.
 
 On the strategy goal, **Dependency Reporting** decides how this works:
 
@@ -64,7 +64,7 @@ On the strategy goal, **Dependency Reporting** decides how this works:
 
 Then link the project goals to it from the project: see [Can a project goal count toward a bigger goal?](/using-leantime/goals/#can-a-project-goal-count-toward-a-bigger-goal)
 
-A project can only link to the goals of the strategy it belongs to, directly or through its program, so connect it to the strategy first (see the next section). A program's goals report into the strategy the same way.
+A project can only link to the goals of the strategy it belongs to, directly or through its program. Connect it to the strategy first (see the next section). A program's goals report into the strategy the same way.
 
 ## How do I connect a project or program to my strategy?
 
@@ -72,7 +72,7 @@ A project can only link to the goals of the strategy it belongs to, directly or 
 2. **Under Part of Plan or Strategy, choose the strategy.** ("Plan" here means a program.)
 3. **Click Save.**
 
-A program goes under a strategy the same way, in its **Plan Settings**, and its projects then sit under both. The Strategy Overview shows the programs and projects directly under the strategy in **Plans & Projects**, each with its progress.
+A program goes under a strategy the same way, in its **Plan Settings**. Its projects then sit under both. The Strategy Overview shows the programs and projects directly under the strategy in **Plans & Projects**, each with its progress.
 
 ## What are the Logic Model, Planning Boards and Report?
 
@@ -84,7 +84,7 @@ A program goes under a strategy the same way, in its **Plan Settings**, and its 
 
 - **Who can access this project?** in the strategy's settings decides who can see it.
 - **If everyone in your organization can see it,** only the people on the strategy's **Team** can change it. Everyone else can look but not edit.
-- **Settings** need the Company Manager role or higher, and so does deleting a strategy.
+- **Settings** need the Company Manager role or higher. So does deleting a strategy.
 
 ## Related
 

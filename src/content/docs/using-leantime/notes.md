@@ -9,11 +9,11 @@ plugin:
   url: "https://marketplace.leantime.io/product/leantime-notes/"
 ---
 
-Not everything belongs in a project yet: a question for the city, ideas for an opening day, a list of people to thank. The Notes plugin gives you a private place for them, next to your work in Leantime, so they don't end up on sticky notes or in another app.
+Not everything belongs in a project yet: a question for the city, ideas for an opening day, a list of people to thank. The Notes plugin gives you a private place for them, next to your work in Leantime. That way they don't end up on sticky notes or in another app.
 
 ![Leantime's Notes page: three notes in the Quick Notes notebook, one open on the right, and the notebook switcher outlined](/_images/plugins/leantime-notes-notebooks.webp)
 
-Notes come with the [Notes](/plugins/notes/) plugin. On Leantime Cloud it's already on; on your own server, see [Notes](/plugins/notes/) to install it.
+Notes come with the [Notes](/plugins/notes/) plugin. It's already on in Leantime Cloud. On your own server, install it first (see [Notes](/plugins/notes/)).
 
 ## How do I write a note?
 
@@ -22,13 +22,13 @@ Notes come with the [Notes](/plugins/notes/) plugin. On Leantime Cloud it's alre
 3. **Give it a title**, add tags if you like, and write.
 4. **Click Save.** "Last Saved On" under the note shows when it was saved.
 
-The **Notes** box on your [My Work dashboard](/using-leantime/my-work-dashboard/) works the same way: click **New Note** there to start one without leaving the dashboard.
+The **Notes** box on your [My Work dashboard](/using-leantime/my-work-dashboard/) works the same way. Click **New Note** there to start one without leaving the dashboard.
 
-Notes is there for people with the Editor role or higher, in the browser and in the [Leantime app](/using-leantime/mobile-app-how-to/#how-do-i-take-a-note). If someone's role changes to Read Only or Commenter, their notes are kept, and they come back when the role goes up again.
+Notes is there for people with the Editor role or higher, in the browser and in the [Leantime app](/using-leantime/mobile-app-how-to/#how-do-i-take-a-note). If someone's role changes to Read Only or Commenter, their notes are kept. They come back when the role goes up again.
 
 ## Who can see my notes?
 
-Only you. Notes and notebooks belong to the person who wrote them, and there's no way to share them. For writing your team should see, use the project's [Docs](/using-leantime/docs/).
+Only you. Notes and notebooks belong to the person who wrote them. There's no way to share them. For writing your team should see, use the project's [Docs](/using-leantime/docs/).
 
 ## How do I organize my notes?
 

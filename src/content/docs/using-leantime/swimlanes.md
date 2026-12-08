@@ -7,7 +7,7 @@ head:
 checked: "3.17"
 ---
 
-Swimlanes split the Kanban board into rows, one per person, milestone, priority or sprint, for example. The status columns stay the same, so you see where each group's work stands at a glance.
+Swimlanes split the Kanban board into rows, for example one per person, milestone, priority or sprint. The status columns stay the same, so you see where each group's work stands at a glance.
 
 In Leantime, swimlanes are under **Group By** on the Kanban board. There's no separate swimlane setting.
 
@@ -19,9 +19,9 @@ In Leantime, swimlanes are under **Group By** on the Kanban board. There's no se
 
 ![Leantime's Kanban board grouped by milestone: the Group By menu open, and a swimlane for each milestone across the status columns](/_images/using-leantime/leantime-kanban-swimlanes-group-by.webp)
 
-To go back to one board, click **Group By** and choose **No Grouping**. Grouping only changes the view: nothing about your to-dos changes.
+To go back to one board, click **Group By** and choose **No Grouping**. Grouping only changes the view. Nothing about your to-dos changes.
 
-The number on the **Group By** button shows that a grouping is on. The **To-Dos** link in the menu brings you back to the board as you left it, grouping included, while you're signed in.
+The number on the **Group By** button shows that a grouping is on. While you're signed in, the **To-Dos** link in the menu brings you back to the board as you left it. That includes the grouping.
 
 ## Which grouping should I choose?
 
@@ -38,7 +38,7 @@ Pick the question you want the board to answer:
 | Bugs or tasks? | **Type** | One per type, like task, bug or story |
 | How far along is each larger to-do? | **Parent Task** | One per to-do with subtasks, named after it, plus **No Parent Task** |
 
-You only get a row for values your to-dos have: with no Critical to-dos, there's no Critical row.
+You only get a row for values your to-dos have. With no Critical to-dos, there's no Critical row.
 
 With **Parent Task**, subtasks of subtasks go under the top-level parent. To-dos without a parent, including the parents themselves, stay in **No Parent Task**.
 
@@ -52,7 +52,7 @@ Click a row's name to fold it away when you don't need it.
 
 ## Can I move a to-do to another row?
 
-Yes. Drag the card into another row, and Leantime changes that field on the to-do. Drop it in a different column at the same time to change its status too.
+Yes. Drag the card into another row. Leantime changes that field on the to-do. Drop it in a different column at the same time to change its status too.
 
 | Grouped by | Dragging to another row |
 |---|---|
@@ -62,7 +62,7 @@ Yes. Drag the card into another row, and Leantime changes that field on the to-d
 | **Due Date** | Sets a new due date: **Overdue** gives it yesterday's date, **Due This Week** this Saturday, **Due Next Week** next week's Saturday, **Due Later** three weeks from today, and **No Due Date** removes it |
 | **Type** or **Parent Task** | Changes nothing but the status. The card goes back to its own row when the page reloads |
 
-It works the other way round as well: change a card's priority, milestone or assignee from its chips, and the card moves to that row.
+It works the other way round as well. Change a card's priority, milestone or assignee from its chips, and the card moves to that row.
 
 ## Can I add a to-do straight into a row?
 
@@ -73,7 +73,7 @@ Yes. **Add To-Do** inside a row fills in that row's value for you, like the prio
 
 ## Can I group the Table or List view?
 
-Yes. **Group By** in the Table and List views puts the to-dos in sections instead of rows across columns. There you can also group by **Status**, which the Kanban board already shows as columns.
+Yes. **Group By** in the Table and List views puts the to-dos in sections instead of rows across columns. There you can also group by **Status**. The Kanban board already shows statuses as columns.
 
 On your [My Work Dashboard](/using-leantime/my-work-dashboard/), the **My ToDos** widget has its own **Group By**: due dates, project or priority.
 

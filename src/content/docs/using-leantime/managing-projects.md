@@ -16,8 +16,8 @@ A project holds your to-dos, [milestones](/using-leantime/roadmap-planning/), [g
    ![Leantime's Projects menu, with Start something new outlined under Open Project Hub](/_images/using-leantime/leantime-projects-menu.webp)
 
 2. **Type the project's name** in the title field.
-3. **Describe what the project is for** in the box below it. Everyone on the project sees this on the Project Overview, so a sentence or two about the goal helps.
-4. **Optional: set the dates and client.** Fill in **Start Date** and **Due Date**, and choose the **Client / Product** the project belongs to (see [Clients](/using-leantime/managing-clients/)).
+3. **Describe what the project is for** in the box below it. Everyone on the project sees this on the Project Overview. A sentence or two about the goal helps.
+4. **Optional: set the dates and client.** Fill in **Start Date** and **Due Date**. Choose the **Client / Product** the project belongs to (see [Clients](/using-leantime/managing-clients/)).
 5. **Choose who can access the project** (see [Who can see a project?](#who-can-see-a-project-in-leantime)).
 6. **Click Save.**
 
@@ -69,7 +69,7 @@ Some plugins add their own switches to this list.
 
 ## How do I change the to-do statuses?
 
-Every project has its own list of statuses, the columns you see on the to-do board.
+Every project has its own list of statuses. They're the columns you see on the to-do board.
 
 1. **Open Project Settings** and go to the **To-Do Status Settings** tab.
 2. **Change a status:** its **Label**, its **Color**, its order (**Sort Position**), and whether it appears as a column (**Show on Kanban Board**).
@@ -84,13 +84,13 @@ The **Archived** status can't be renamed or removed.
 
 - **The Projects menu** at the top lists your projects under **My Projects**, **Favorites**, **Recent** and **All Projects**. You can filter it by client and group it.
 - **My Work → Project Hub** shows your projects as cards, with your favorites at the top (see [What's on the Project Hub?](#whats-on-the-project-hub)).
-- **Company → All Projects** lists every project in a table, closed ones included, for Company Managers, Administrators and Owners. The **Project Status** column shows which are closed.
+- **Company → All Projects** lists every project in a table, closed ones included. It's for Company Managers, Administrators and Owners. The **Project Status** column shows which are closed.
 
 **Several projects that belong together?** A [program](/using-leantime/programs/) groups them, with one view of their to-dos, milestones and people. A [strategy](/using-leantime/strategies/) goes a level up, to the goals your programs and projects serve.
 
 ## What's on the Project Hub?
 
-The Project Hub shows your projects as cards, favorites first, with enough on each card to see where things stand without opening the project.
+The Project Hub shows your projects as cards, favorites first. Each card shows enough to see where things stand without opening the project.
 
 ![The Project Hub: a favorite project with 20% progress and On Track, its star outlined, and all assigned projects below](/_images/using-leantime/leantime-project-hub.webp)
 
@@ -101,9 +101,9 @@ Open it from **My Work → Project Hub**. Each card shows:
 - **The latest status:** **On Track**, **At Risk** or **Off Track**, from the most recent [project update](#whats-on-the-project-overview). It says **No Status** until someone posts one.
 - **The team:** who's working on the project.
 
-**Keep your current projects at the top.** Click the star on a card to make the project a favorite. It moves up to **My Favorites**, above everything else, so the projects you're working on now are the first thing you see. Click the star again to move it back. The star on a project's Overview does the same.
+**Keep your current projects at the top.** Click the star on a card to make the project a favorite. It moves up to **My Favorites**, above everything else. The projects you're working on now are the first thing you see. Click the star again to move it back. The star on a project's Overview does the same.
 
-**Show one client at a time.** Choose a client under **All Clients** at the top right to show only that client's projects, so the others don't compete for your attention.
+**Show one client at a time.** Choose a client under **All Clients** at the top right to show only that client's projects. The others then don't compete for your attention.
 
 ## What's on the Project Overview?
 
@@ -134,8 +134,8 @@ The copy gets the project's to-dos and milestones, its Ideas, Goals and Docs, it
 
 **Close it**, unless you're sure you'll never need it again.
 
-- **To close a project,** open **Project Settings**, set **Project Status** to **Closed** on the **Project Details** tab, and click **Save**. The project leaves the Projects menu and the Project Hub, and everything in it stays. To open it again, find it under **Company → All Projects** and set its **Project Status** back to **Active**.
-- **To delete a project,** open **Project Settings**, click **Delete** at the top right, and confirm with **Yes, delete!**. Leantime deletes the project and all its to-dos, and you can't undo it. [Back up your database](/installation/backup-restore/) first if you might need anything from it.
+- **To close a project,** open **Project Settings**, set **Project Status** to **Closed** on the **Project Details** tab, and click **Save**. The project leaves the Projects menu and the Project Hub. Everything in it stays. To open it again, find it under **Company → All Projects** and set its **Project Status** back to **Active**.
+- **To delete a project,** open **Project Settings**, click **Delete** at the top right, and confirm with **Yes, delete!**. Leantime deletes the project and all its to-dos. You can't undo it. [Back up your database](/installation/backup-restore/) first if you might need anything from it.
 
 ## What if something goes wrong?
 

@@ -50,7 +50,7 @@ The **ⓘ** next to **Add To-Do** lists the three shortcuts for the box.
 | **⌘S** / **Ctrl+S** | Saves while you edit |
 | **Esc** | Stops editing and saves your changes |
 
-**Esc** also stops editing when you press it to close one of the editor's lists, like the `/` menu. Your changes are saved, so press **⌘E** / **Ctrl+E** to carry on.
+**Esc** also stops editing when you press it to close one of the editor's lists, like the `/` menu. Your changes are saved. Press **⌘E** / **Ctrl+E** to carry on.
 
 ## What can I type in the editor?
 
@@ -68,7 +68,7 @@ Bold, italic, undo and the other common formatting shortcuts work as in most edi
 
 ## How do I resize the sidebar?
 
-On pages with a sidebar, like Docs and My Calendar, move to the line between the sidebar and the page (**Resize sidebar**) with **Tab**:
+Some pages have a sidebar, like Docs and My Calendar. Use **Tab** to move to the line between the sidebar and the page (**Resize sidebar**):
 
 - **←** / **→** make the sidebar narrower or wider.
 - **Home** makes it as narrow as it goes, **End** as wide.

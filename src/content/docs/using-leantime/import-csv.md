@@ -36,7 +36,7 @@ Import in this order, so each step finds what the next one needs:
 4. **Milestones,** if you use them.
 5. **To-dos.**
 
-Imported to-dos send the same notifications as to-dos you add by hand. Each assignee gets "assigned to you" in their notifications, and by email or on their phone if they have those switched on. The project team gets an update, filtered by each person's own [notification settings](/using-leantime/notifications/#how-do-i-choose-which-notifications-i-get-in-leantime). You, the person importing, get neither: not for to-dos assigned to you, and not for the team update. For a big import, tell your team first.
+Imported to-dos send the same notifications as to-dos you add by hand. Each assignee gets "assigned to you" in their notifications. They also get it by email or on their phone if they have those switched on. The project team gets an update, filtered by each person's own [notification settings](/using-leantime/notifications/#how-do-i-choose-which-notifications-i-get-in-leantime). As the person importing, you get neither: no "assigned to you" and no team update. For a big import, tell your team first.
 
 ## Step 1: Export from your old tool
 
@@ -67,10 +67,10 @@ Leantime fills in the matching automatically when a column has the same name as 
 
 Also check:
 
-- **Every row has an assignee's email.** An empty cell, or a name instead of an email, stops the import with "The Author/userId column must contain only valid User emails". To assign everything to yourself, delete the `Assigned To` column: without it, every to-do is assigned to the person importing.
+- **Every row has an assignee's email.** An empty cell stops the import with "The Author/userId column must contain only valid User emails". So does a name instead of an email. To assign everything to yourself, delete the `Assigned To` column. Without it, every to-do is assigned to the person importing.
 - **Assignees are on the project's team.** Someone who isn't stops the import at that row (see [Why didn't everything import?](#why-didnt-everything-import)).
 - **Statuses match.** A status that doesn't exist in the project, like Jira's `To Do`, becomes the project's **New** status.
-- **Priorities are numbers.** Words like `High` are left out without a warning. Replace them with numbers first; in a spreadsheet, use find and replace.
+- **Priorities are numbers.** Words like `High` are left out without a warning. Replace them with numbers first. In a spreadsheet, use find and replace.
 - **Dates are in a format Leantime reads.** Jira's `01/Dec/26 9:00 AM` and dates with milliseconds, like `2026-12-01T17:00:00.000Z`, are rejected. Change them to `2026-12-01`.
 - **Delete the columns you don't need.** It makes the matching screen shorter.
 
@@ -112,7 +112,7 @@ Column names in exports can vary with your settings and plan. These are the usua
 | Due Date | `Due Date` | Already `2026-12-01` |
 | Tags | `Tags` | |
 
-Fill in an email for tasks nobody was assigned to, or remove those rows and import them separately without the `Assigned To` column.
+Fill in an email for tasks nobody was assigned to. Or remove those rows and import them separately without the `Assigned To` column.
 
 ## Step 3: Import
 
@@ -121,9 +121,9 @@ Fill in an email for tasks nobody was assigned to, or remove those rows and impo
 3. **What are you importing?** Choose **To-Dos** (or Projects, Users, Ideas, Goals or Milestones) and click **Next**.
 4. **Field matching:** check that every column points at the right Leantime field. Columns you renamed in step 2 are already matched. Choose **Don't map** for anything you don't want.
 
-   > **Important:** Columns Leantime doesn't recognise are set to **Id** at first. Change each one to the right field, or to **Don't map**, before you continue. A column left on **Id** is read as Leantime IDs: a row whose number matches an existing to-do or project **updates that item** instead of creating a new one. Only match a column to **Id** when it holds IDs from this Leantime, on purpose (see [Can I update items I already imported?](#can-i-update-items-i-already-imported)).
+   > **Important:** Columns Leantime doesn't recognise are set to **Id** at first. Change each one to the right field, or to **Don't map**, before you continue. A column left on **Id** is read as Leantime IDs. A row whose number matches an existing to-do or project **updates that item** instead of creating a new one. Only match a column to **Id** on purpose, when it holds IDs from this Leantime (see [Can I update items I already imported?](#can-i-update-items-i-already-imported)).
 
-5. **Review:** Leantime lists any problems it found, such as an unknown email address, a date it can't read, a missing required column or an effort value it doesn't know. While there are problems, you can only click **Go back**: fix the matching, or fix the CSV and upload it again.
+5. **Review:** Leantime lists any problems it found, such as an unknown email address, a date it can't read, a missing required column or an effort value it doesn't know. While there are problems, you can only click **Go back**. Then fix the matching, or fix the CSV and upload it again.
 6. When there are no problems, click **Confirm**. You'll see **Your data was synced successfully.**
 7. **Look for a red message at the top** before you close the page. If there is one, not everything was imported (see below).
 
@@ -133,9 +133,9 @@ Try a file with three or four rows first, check the result on the board, then im
 
 ## Why didn't everything import?
 
-Some problems only show up when Leantime saves the rows, after **Confirm**. Then the import stops at the row with the problem, and a red message says why, for example "There was a problem with the import Ben Ortiz can't see the Website Redesign project because they aren't on its team." The page still says **Your data was synced successfully.**
+Some problems only show up when Leantime saves the rows, after **Confirm**. Then the import stops at the row with the problem. A red message says why, for example "There was a problem with the import Ben Ortiz can't see the Website Redesign project because they aren't on its team." The page still says **Your data was synced successfully.**
 
-The rows above that row are imported; that row and the ones after it aren't. To finish:
+The rows above that row are imported. That row and the ones after it aren't. To finish:
 
 1. Fix the problem, for example by adding the person to the project's team.
 2. Delete the rows that were already imported from your CSV, so they aren't created twice.
@@ -152,7 +152,7 @@ The rows above that row are imported; that row and the ones after it aren't. To 
 | Goals | Title, **CanvasId** (required: the ID of an existing goal board), Start Value, Current Value, End Value (all required), Metric, Status, Start Date, End Date, Assigned To |
 | Milestones | Title, Description, Assigned To, Status, Edit From / Edit To (the milestone's dates), Project |
 
-Imported to-dos are all of the type **Task**; change the type afterwards where you need Bug or Story. Comments, attachments and time entries aren't part of the CSV import.
+Imported to-dos are all of the type **Task**. Change the type afterwards where you need Bug or Story. Comments, attachments and time entries aren't part of the CSV import.
 
 ## Can I update items I already imported?
 
@@ -164,7 +164,7 @@ Yes, for most imports. Export or note the Leantime IDs, put them in an `Id` colu
 | Ideas, Goals, Milestones | Update that item | Also treated as updates, so nothing new is created |
 | Users | No Id column. Users are matched by email: an existing email updates that user | A new email creates a user |
 
-So for ideas, goals and milestones, put new items and updates in **separate files**, and leave the Id column out of the file with new items.
+So for ideas, goals and milestones, put new items and updates in **separate files**. Leave the Id column out of the file with new items.
 
 ## Related
 
