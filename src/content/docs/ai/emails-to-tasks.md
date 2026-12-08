@@ -1,6 +1,6 @@
 ---
 title: "Turn emails into tasks"
-description: "Turn customer emails into Leantime tasks with Claude and Gmail: one task per conversation, with an owner, priority and due date, on request or every morning."
+description: "Turn customer emails or support conversations into Leantime tasks with Claude: one per conversation, with an owner, priority, due date and tag."
 head:
   - tag: title
     content: "Turn emails into tasks with Claude and Leantime's MCP server"
@@ -112,6 +112,40 @@ Good to know:
 - **It doesn't wait for your OK.** When you ask in a chat, the assistant shows you the list first. A scheduled task creates the tasks on its own and leaves you a summary. You fix anything afterwards. It may still stop to ask before an action it isn't sure about. Check its results for the first few days.
 - **Scheduled tasks in Claude Code:** see [Claude's documentation](https://code.claude.com/docs/en/routines) for what they need and how often they run.
 
+## From a support tool instead of email
+
+If your customers write through a help desk or chat tool, the assistant can read those conversations the same way. It needs a way in:
+
+- **The tool's connector,** if your assistant has one for it. Check your assistant's list of connectors.
+- **A browser extension,** like Claude in Chrome, when there's no connector. The assistant opens the tool in your browser, where you're already signed in, and reads the conversations on the page.
+
+Ask the same way, and say what it may do in the tool:
+
+```
+Open our help desk in the browser and read the conversations in the
+"Open" view. For each one, create a task in the Leantime project
+"Customer Service" with the usual rules. End the description with a
+line "Conversation: " and the conversation's link.
+Only read the help desk. Don't reply, close, assign or tag anything there.
+Show me the list first.
+```
+
+The conversation's link does the same job as the Gmail thread ID. With it, the assistant finds the task again when the customer writes back.
+
+A browser extension clicks around on your behalf. Watch the first few runs, and keep the line about what it may not do in every request.
+
+## Note what your help docs are missing
+
+Some questions come in because the answer isn't in your help docs, or it's hard to find. Add a line to your request:
+
+```
+If a question isn't answered in our help docs at help.example.com, also
+create a to-do in the project "Help Docs": the question, in the
+customer's words, and which page should answer it.
+```
+
+Each of those to-dos is a page to write or fix. Once it's done, the same question comes in less often.
+
 ## What makes the tasks useful?
 
 The same rules work for both workflows. Put them in your request, or in the scheduled task's instructions:
@@ -122,6 +156,7 @@ The same rules work for both workflows. Put them in your request, or in the sche
 - **The description ends with the Gmail thread,** as a line like `Gmail thread: 18c2f9a1b3e4d5f6`. That's the conversation's ID, not an email address. With it, the assistant finds the task again when the customer replies, and doesn't create a second one. When a customer writes about the same thing twice, for example once through a chat form and once by email, both threads go on the same task.
 - **Leave out email addresses, phone numbers and account numbers,** in the description and in comments about later replies. Everyone on the project sees the task. The reply goes out from your mailbox anyway.
 - **Set a priority from the reason they wrote.** For example, money and legal questions rank higher, and how-to questions lower.
+- **Tag each task by area,** like `billing`, `login` or `how-to`. Use the same tags every time. After a few weeks, you can see which areas bring in the most requests (see [Tags](/using-leantime/tags/)).
 - **Set a due date for the first reply.** With the priority, it makes urgent requests stand out on the board and in My Work.
 - **Add a collaborator** for whoever should follow along, for example the person who answers the customer while someone else fixes the problem.
 
@@ -131,6 +166,7 @@ The same rules work for both workflows. Put them in your request, or in the sche
 - **The Gmail connector can send emails.** It can also reply and forward. This recipe never needs that. Keep the line "never send, reply to or forward an email" in your request and in the scheduled task. It matters most for the scheduled task, which runs without asking for your OK. Reply to the customer from your mailbox, as usual.
 - **Labels are changes to your mailbox.** Until you trust the workflow, ask the assistant to show you what it will change before it adds or removes a label.
 - **It can't delete tasks.** If it created tasks you don't want, delete them in Leantime.
+- **A browser extension acts as you** in the support tool. It can see everything you can see there. Keep the request to reading, and say what it may not do.
 
 More limits that apply to every recipe are on [Things your AI assistant can do in Leantime](/ai/recipes/#what-are-the-limits).
 
