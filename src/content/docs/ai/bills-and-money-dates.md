@@ -8,13 +8,16 @@ plugin:
   name: "MCP Server"
   url: "https://marketplace.leantime.io/product/mcp-server/"
 checked: "3.17"
+alsoNeeds:
+  - need: recurring-tasks
+    for: "for bills that repeat"
+    without: "add each bill as its own to-do"
 glance:
   minutes: 5
   level: "Beginner"
   needs:
     - "An AI assistant connected to Leantime"
     - "For reminders: Leantime Cloud, or 3.17 with MCP Server 2.1.0"
-    - "For bills that repeat, the **Recurring Tasks plugin**. Leantime Cloud: included. Your own server: buy it on the [Marketplace](https://marketplace.leantime.io/product/recurring-tasks/). Without it: add each bill as its own to-do."
   result: "A to-do for each bill or money date, with its due date and a reminder before it"
 ---
 

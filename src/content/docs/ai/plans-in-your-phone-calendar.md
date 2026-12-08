@@ -8,12 +8,15 @@ plugin:
   name: "CalDAV Calendar Sync"
   url: "https://marketplace.leantime.io/product/caldav-calendar-sync/"
 checked: "3.17"
+alsoNeeds:
+  - need: caldav
+    for: "to add and change events from your calendar app"
+    without: "subscribe to the read-only link"
 glance:
   minutes: 10
   level: "Beginner"
   needs:
     - "A calendar app on your phone or computer"
-    - "To add and change events from your calendar app, the **CalDAV Calendar Sync plugin**. Leantime Cloud: included. Your own server: free on the [Marketplace](https://marketplace.leantime.io/product/caldav-calendar-sync/). Without it: subscribe to the read-only link."
   where:
     - "Leantime, under **My Calendar**"
     - "Your calendar app's settings"

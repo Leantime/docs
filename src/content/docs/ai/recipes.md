@@ -16,30 +16,34 @@ For shorter examples of what to ask, see [Use Leantime from your AI assistant](/
 
 ## Pick an outcome
 
-| You want | Recipe | Works with |
+Every recipe needs Leantime connected to your AI assistant (see [Connect your assistant](#connect-your-assistant)). **Also needs** says what else it needs.
+
+| You want | Recipe | Also needs |
 | --- | --- | --- |
-| What's on your mind, or a meeting's action items, to become assigned to-dos | [Turn your notes into to-dos](/ai/meeting-notes-to-todos/) <span class="lt-pills"><span class="lt-pill lt-pill-time">About 1 min</span> <span class="lt-pill">Capture</span></span> | Any connected assistant |
-| Your whiteboard, notebook page or sticky notes to become to-dos, without typing them again | [Turn a photo of your whiteboard or notebook into to-dos](/ai/photo-to-todos/) <span class="lt-pills"><span class="lt-pill lt-pill-time">About 1 min</span> <span class="lt-pill">Capture</span></span> | Any connected assistant that accepts photos |
-| A short report every morning: what got done, what's in progress, what's blocked, and the time logged | [Get a standup report every morning](/ai/standup-report/) <span class="lt-pills"><span class="lt-pill lt-pill-time">About 10 min</span> <span class="lt-pill">Reporting</span></span> | Any connected assistant; Claude for the morning schedule |
-| A weekly summary posted for the team, your manager or a client: done, blocked, coming up, milestones and decisions | [Get a weekly project summary](/ai/weekly-summary/) <span class="lt-pills"><span class="lt-pill lt-pill-time">About 10 min</span> <span class="lt-pill">Reporting</span></span> | Any connected assistant; Claude for the Friday schedule |
-| A coding agent to pick up to-dos you tag for it, and hand them back for review | [Hand to-dos to a coding agent](/ai/coding-agent/) <span class="lt-pills"><span class="lt-pill lt-pill-time">About 15 min</span> <span class="lt-pill">Agents</span></span> | Claude Code, or another coding agent |
-| Several AI agents, each working through the to-dos tagged for it, in the order you set | [Give each AI agent its own to-do list](/ai/agent-todo-lists/) <span class="lt-pills"><span class="lt-pill lt-pill-time">About 15 min</span> <span class="lt-pill">Agents</span></span> | Any connected assistant or agent |
-| Customer emails to become tasks with an owner, a priority and a due date | [Turn emails into tasks](/ai/emails-to-tasks/) <span class="lt-pills"><span class="lt-pill lt-pill-time">About 10 min</span> <span class="lt-pill">Capture</span></span> | Claude with the Gmail connector |
-| A project ready for a teammate: the project, its team and their first to-dos | [Set up a project for someone else](/ai/project-for-someone-else/) <span class="lt-pills"><span class="lt-pill">Planning</span></span> | Any connected assistant |
-| An invoice from the billable time your team logged, and the time marked as invoiced | [Turn timesheets into an invoice](/ai/invoice-from-timesheets/) <span class="lt-pills"><span class="lt-pill lt-pill-time">About 10 min</span> <span class="lt-pill">Finance</span></span> | Any connected assistant; one that makes files for a PDF or spreadsheet |
-| Goals with a number to move, the milestones behind them, and a check-in every week | [Set goals and check in on them every week](/ai/goals-check-in/) <span class="lt-pills"><span class="lt-pill lt-pill-time">About 5 min</span> <span class="lt-pill">Goals</span></span> | Any connected assistant; Claude for the weekly schedule |
+| What's on your mind, or a meeting's action items, to become assigned to-dos | [Turn your notes into to-dos](/ai/meeting-notes-to-todos/) <span class="lt-pills"><span class="lt-pill lt-pill-time">About 1 min</span></span> | — |
+| Your whiteboard, notebook page or sticky notes to become to-dos, without typing them again | [Turn a photo of your whiteboard or notebook into to-dos](/ai/photo-to-todos/) <span class="lt-pills"><span class="lt-pill lt-pill-time">About 1 min</span></span> | <span class="lt-pill">Photos</span> |
+| A short report every morning: what got done, what's in progress, what's blocked, and the time logged | [Get a standup report every morning](/ai/standup-report/) <span class="lt-pills"><span class="lt-pill lt-pill-time">About 10 min</span></span> | <span class="lt-pill">Schedule</span> |
+| A weekly summary posted for the team, your manager or a client: done, blocked, coming up, milestones and decisions | [Get a weekly project summary](/ai/weekly-summary/) <span class="lt-pills"><span class="lt-pill lt-pill-time">About 10 min</span></span> | <span class="lt-pill">Schedule</span> |
+| A coding agent to pick up to-dos you tag for it, and hand them back for review | [Hand to-dos to a coding agent](/ai/coding-agent/) <span class="lt-pills"><span class="lt-pill lt-pill-time">About 15 min</span></span> | <span class="lt-pill">Coding agent</span> |
+| Several AI agents, each working through the to-dos tagged for it, in the order you set | [Give each AI agent its own to-do list](/ai/agent-todo-lists/) <span class="lt-pills"><span class="lt-pill lt-pill-time">About 15 min</span></span> | — |
+| Customer emails to become tasks with an owner, a priority and a due date | [Turn emails into tasks](/ai/emails-to-tasks/) <span class="lt-pills"><span class="lt-pill lt-pill-time">About 10 min</span></span> | <span class="lt-pill">Gmail</span> |
+| A project ready for a teammate: the project, its team and their first to-dos | [Set up a project for someone else](/ai/project-for-someone-else/) | — |
+| An invoice from the billable time your team logged, and the time marked as invoiced | [Turn timesheets into an invoice](/ai/invoice-from-timesheets/) <span class="lt-pills"><span class="lt-pill lt-pill-time">About 10 min</span></span> | <span class="lt-pill">Files</span> |
+| Goals with a number to move, the milestones behind them, and a check-in every week | [Set goals and check in on them every week](/ai/goals-check-in/) <span class="lt-pills"><span class="lt-pill lt-pill-time">About 5 min</span></span> | <span class="lt-pill">Schedule</span> |
+
+**Photos**, **Schedule** and **Files**: an assistant that can do that (see [Which assistant can do what?](#which-assistant-can-do-what)). **Gmail**: Gmail connected to your assistant. **Coding agent**: Claude Code or another coding agent. **Recurring Tasks** and **CalDAV** are plugins: Leantime Cloud includes them, and if you host Leantime yourself you get them from the Marketplace (CalDAV is free). Each recipe says what to do without them.
 
 ## For your life outside work
 
 Leantime isn't only for work. The same assistant can plan a party, keep track of bills and run a home project.
 
-| You want | Recipe | Works with |
+| You want | Recipe | Also needs |
 | --- | --- | --- |
-| A birthday, holiday party or wedding planned back from the date, with reminders and the party on your calendar | [Plan a party or a wedding](/ai/plan-a-party/) <span class="lt-pills"><span class="lt-pill lt-pill-time">About 5 min</span> <span class="lt-pill">Home</span></span> | Any connected assistant |
-| Bills, renewals and tax dates as to-dos, with a reminder before each one | [Keep track of bills and money dates](/ai/bills-and-money-dates/) <span class="lt-pills"><span class="lt-pill lt-pill-time">About 5 min</span> <span class="lt-pill">Home</span></span> | Any connected assistant |
-| A renovation or build with phases and steps on your calendar, on your own or shared with your contractor | [Run a home project, on your own or with a contractor](/ai/home-project/) <span class="lt-pills"><span class="lt-pill lt-pill-time">About 10 min</span> <span class="lt-pill">Home</span></span> | Any connected assistant |
-| One household project with your partner, the jobs split between you and each of you reminded | [Share home plans with your partner](/ai/share-with-your-partner/) <span class="lt-pills"><span class="lt-pill lt-pill-time">About 5 min</span> <span class="lt-pill">Home</span></span> | Any connected assistant |
-| What you plan in Leantime in Apple Calendar, Google Calendar or on your Android phone | [See your plans in your phone's calendar](/ai/plans-in-your-phone-calendar/) <span class="lt-pills"><span class="lt-pill lt-pill-time">About 10 min</span> <span class="lt-pill">Home</span></span> | Any calendar app |
+| A birthday, holiday party or wedding planned back from the date, with reminders and the party on your calendar | [Plan a party or a wedding](/ai/plan-a-party/) <span class="lt-pills"><span class="lt-pill lt-pill-time">About 5 min</span></span> | — |
+| Bills, renewals and tax dates as to-dos, with a reminder before each one | [Keep track of bills and money dates](/ai/bills-and-money-dates/) <span class="lt-pills"><span class="lt-pill lt-pill-time">About 5 min</span></span> | <span class="lt-pill">Recurring Tasks</span> |
+| A renovation or build with phases and steps on your calendar, on your own or shared with your contractor | [Run a home project, on your own or with a contractor](/ai/home-project/) <span class="lt-pills"><span class="lt-pill lt-pill-time">About 10 min</span></span> | — |
+| One household project with your partner, the jobs split between you and each of you reminded | [Share home plans with your partner](/ai/share-with-your-partner/) <span class="lt-pills"><span class="lt-pill lt-pill-time">About 5 min</span></span> | — |
+| What you plan in Leantime in Apple Calendar, Google Calendar or on your Android phone | [See your plans in your phone's calendar](/ai/plans-in-your-phone-calendar/) <span class="lt-pills"><span class="lt-pill lt-pill-time">About 10 min</span></span> | <span class="lt-pill">CalDAV</span> |
 
 ## Connect your assistant
 
@@ -75,6 +79,26 @@ A Leantime connection you add this way stays on that computer. A scheduled task 
 ### Which apps are connected?
 
 Apps you connected by signing in are listed under **My Profile → Personal Access Tokens → Connected apps**. Click **Disconnect** to remove one: it loses access right away.
+
+## Which assistant can do what?
+
+Most recipes work with any assistant that can connect to Leantime. Some need more: photos, a schedule, files, or working in your browser. Here's what each assistant's own help pages say. We tested Claude with Leantime. The rest isn't tested with Leantime yet.
+
+| | Claude | ChatGPT | Gemini | Microsoft 365 Copilot |
+| --- | --- | --- | --- | --- |
+| **Connect Leantime** | Every plan | Business, Enterprise, Edu | Personal accounts, US | Your admin connects it |
+| **Photos** | Yes | Yes | Yes | Yes |
+| **Schedule, using Leantime** | Yes, tested | Not confirmed | Not confirmed | Not confirmed |
+| **Works in your browser** | Paid plans | Paid plans | Most countries | In Edge, if your admin allows it |
+| **Files** (PDF, spreadsheet) | Yes | Documents and spreadsheets | Yes | Word, Excel, PowerPoint |
+
+- **Claude Free** can have one custom connector.
+- **ChatGPT Pro** can connect Leantime, but only to read.
+- **Gemini** needs you to be 18 or over.
+- **Not confirmed** means the assistant can run on a schedule, but its help pages don't say a scheduled run can use a connector like Leantime.
+- **Coding agents**, like Claude Code, Codex, Cursor and VS Code, can all connect Leantime. Claude Code, Codex and Cursor can also run on a schedule.
+
+Checked in December 2026. These change often, so check the assistant's own pages: [Claude](https://support.claude.com/en/articles/11175166-getting-started-with-custom-connectors-using-remote-mcp), [ChatGPT](https://help.openai.com/en/articles/12584461), [Gemini](https://support.google.com/gemini/answer/17209137), [Microsoft 365 Copilot](https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/set-up-custom-federated-connectors), [Claude Code](https://code.claude.com/docs/en/mcp).
 
 ## When the assistant has no tool for it
 

@@ -37,6 +37,21 @@ export const collections = {
 					.string()
 					.regex(/^\/_images\/[^\s]+\.(?:webp|png|jpe?g)$/)
 					.optional(),
+				/**
+				 * For AI recipes: what the recipe needs besides Leantime connected to an assistant
+				 * (src/lib/recipe-needs.ts). Shown under "You need" and as tags in the recipes table.
+				 */
+				alsoNeeds: z
+					.array(
+						z.object({
+							need: z.enum(['photos', 'schedule', 'files', 'gmail', 'coding-agent', 'recurring-tasks', 'caldav']),
+							/** What it's for, when the recipe works without it, e.g. "for bills that repeat". */
+							for: z.string().optional(),
+							/** What to do without it, e.g. "add each bill as its own to-do". */
+							without: z.string().optional(),
+						}),
+					)
+					.optional(),
 				/** The Leantime version the page was last checked against, e.g. "3.14". */
 				checked: z.string().optional(),
 				/**

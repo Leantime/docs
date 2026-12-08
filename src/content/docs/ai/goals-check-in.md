@@ -8,6 +8,8 @@ plugin:
   name: "MCP Server"
   url: "https://marketplace.leantime.io/product/mcp-server/"
 checked: "3.17"
+alsoNeeds:
+  - need: schedule
 glance:
   minutes: 5
   level: "Beginner"
