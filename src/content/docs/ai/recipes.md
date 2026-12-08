@@ -10,7 +10,7 @@ plugin:
 checked: "3.17"
 ---
 
-Once Leantime is connected to an AI assistant like Claude, you can hand it whole pieces of work, not just questions. Each page below is a complete recipe: what to ask, what you get, and what to check. Copy the request and adjust the project names and people to yours.
+Connect Leantime to an AI assistant like Claude, and you can hand it whole pieces of work. It does more than answer questions. Each page below is a complete recipe: what to ask, what you get, and what to check. Copy the request and adjust the project names and people to yours.
 
 For shorter examples of what to ask, see [Use Leantime from your AI assistant](/ai/use-leantime-from-your-ai-assistant/). To have a recipe run on its own every morning or week, see [Have your AI assistant check in on a schedule](/ai/assistant-on-a-schedule/).
 
@@ -31,7 +31,7 @@ Every recipe needs Leantime connected to your AI assistant (see [Connect your as
 | An invoice from the billable time your team logged, and the time marked as invoiced | [Turn timesheets into an invoice](/ai/invoice-from-timesheets/) <span class="lt-pills"><span class="lt-pill lt-pill-time">About 10 min</span></span> | <span class="lt-pill">Files</span> |
 | Goals with a number to move, the milestones behind them, and a check-in every week | [Set goals and check in on them every week](/ai/goals-check-in/) <span class="lt-pills"><span class="lt-pill lt-pill-time">About 5 min</span></span> | <span class="lt-pill">Schedule</span> |
 
-**Photos**, **Schedule** and **Files**: an assistant that can do that (see [Which assistant can do what?](#which-assistant-can-do-what)). **Gmail**: Gmail connected to your assistant. **Coding agent**: Claude Code or another coding agent. **Recurring Tasks** and **CalDAV** are plugins: Leantime Cloud includes them, and if you host Leantime yourself you get them from the Marketplace (CalDAV is free). Each recipe says what to do without them.
+**Photos**, **Schedule** and **Files**: an assistant that can do that (see [Which assistant can do what?](#which-assistant-can-do-what)). **Gmail**: Gmail connected to your assistant. **Coding agent**: Claude Code or another coding agent. **Recurring Tasks** and **CalDAV** are plugins. Leantime Cloud includes them. If you host Leantime yourself, get them from the Marketplace (CalDAV is free). Each recipe says what to do without them.
 
 ## For your life outside work
 
@@ -47,7 +47,7 @@ Leantime isn't only for work. The same assistant can plan a party, keep track of
 
 ## Connect your assistant
 
-Every recipe uses Leantime's [MCP server](/installation/leantime-mcp/). On Leantime Cloud it's already on. If you host Leantime yourself, install the MCP Server plugin first, and check that your version supports signing in from your assistant (see [Before you start](/installation/leantime-mcp/#before-you-start)).
+Every recipe uses Leantime's [MCP server](/installation/leantime-mcp/). On Leantime Cloud it's already on. If you host Leantime yourself, install the MCP Server plugin first. Check that your version supports signing in from your assistant (see [Before you start](/installation/leantime-mcp/#before-you-start)).
 
 With **Claude, ChatGPT and Claude Code**, you connect by signing in: there's nothing to copy. **Cursor, VS Code, Windsurf and Codex** use a token you create in Leantime. The [MCP server page](/installation/leantime-mcp/#step-3-connect-your-ai-assistant) has the steps for each.
 
@@ -60,9 +60,9 @@ With **Claude, ChatGPT and Claude Code**, you connect by signing in: there's not
 3. Choose **Sign in now**, and **Register automatically** for the OAuth client. Leantime doesn't support **Use Claude's published identity** yet, even though Claude recommends it. Claude may have chosen these already.
 4. Click **Add**, sign in to Leantime, and click **Allow access**. Leantime warns that it hasn't verified the app. That's expected for a connector you've just added (see [Why does Leantime say it hasn't verified the app?](/installation/leantime-mcp/#why-does-leantime-say-it-hasnt-verified-the-app)).
 
-On Claude Team and Enterprise, an owner adds the connector for the organization first, under **Organization settings → Connectors**. Then each person connects their own Leantime account under **Customize → Connectors**.
+If your organization manages your Claude account, an owner may have to add the connector first. See [Claude's help on custom connectors](https://support.claude.com/en/articles/11175166-getting-started-with-custom-connectors-using-remote-mcp).
 
-A connector you add in Claude works in Claude on the web, in Claude Desktop and in the phone apps, and in scheduled tasks. If you sign in to Claude Code with the same Claude account, it works there too.
+A connector you add in Claude works everywhere you use Claude: on the web, in Claude Desktop, in the phone apps and in scheduled tasks. If you sign in to Claude Code with the same Claude account, it works there too.
 
 ### Or connect Leantime in Claude Code
 
@@ -72,7 +72,7 @@ Run once in a terminal, with your Leantime address:
 claude mcp add --transport http --scope user leantime https://your-leantime-url/mcp
 ```
 
-Then type `/mcp` in Claude Code, choose **leantime**, then **Authenticate**, and sign in to Leantime in your browser. The [MCP server page](/installation/leantime-mcp/#claude-code) has the details, and how to use a token instead.
+Then type `/mcp` in Claude Code and choose **leantime**, then **Authenticate**. Sign in to Leantime in your browser. The [MCP server page](/installation/leantime-mcp/#claude-code) has the details, and how to use a token instead.
 
 A Leantime connection you add this way stays on that computer. A scheduled task that runs in the cloud can't use it.
 
@@ -92,9 +92,9 @@ Most recipes work with any assistant that can connect to Leantime. Some need mor
 | **Works in your browser** | Yes | Yes | Yes | Yes, in Edge |
 | **Files** (PDF, spreadsheet) | Yes | Documents and spreadsheets | Yes | Word, Excel, PowerPoint |
 
-- **Not every plan has every feature.** What your plan includes, and in which countries, is on the assistant's own pages: [Claude](https://support.claude.com/en/articles/11175166-getting-started-with-custom-connectors-using-remote-mcp), [ChatGPT](https://help.openai.com/en/articles/12584461), [Gemini](https://support.google.com/gemini/answer/17209137), [Microsoft 365 Copilot](https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/set-up-custom-federated-connectors).
+- **Not every plan has every feature.** Each assistant's own pages say what your plan includes: [Claude](https://support.claude.com/en/articles/11175166-getting-started-with-custom-connectors-using-remote-mcp), [ChatGPT](https://help.openai.com/en/articles/12584461), [Gemini](https://support.google.com/gemini/answer/17209137), [Microsoft 365 Copilot](https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/set-up-custom-federated-connectors).
 - **Not confirmed** means the assistant can run on a schedule, but its help pages don't say a scheduled run can use a connector like Leantime.
-- **Coding agents**, like Claude Code, Codex, Cursor and VS Code, can all connect Leantime too (see [MCP server: connect your own assistant](/installation/leantime-mcp/#step-3-connect-your-ai-assistant)).
+- **Coding agents** can connect Leantime too: Claude Code, Codex, Cursor, VS Code and others (see [MCP server: connect your own assistant](/installation/leantime-mcp/#step-3-connect-your-ai-assistant)).
 
 ## When the assistant has no tool for it
 
@@ -120,10 +120,10 @@ Before you try it:
 
 ## What are the limits?
 
-- **The assistant works as you.** It sees and changes only what your Leantime account can, with your role, and everything it does shows your name. To have an assistant work under its own name, see [Running an AI agent as a team member](/installation/leantime-mcp/#running-an-ai-agent-as-a-team-member).
-- **Self-hosted Leantime needs the MCP Server plugin,** and has to be reachable from the internet for Claude on the web and for scheduled tasks.
+- **The assistant works as you.** It sees and changes only what your Leantime account can. Everything it does shows your name. To have an assistant work under its own name, see [Running an AI agent as a team member](/installation/leantime-mcp/#running-an-ai-agent-as-a-team-member).
+- **Self-hosted Leantime needs the MCP Server plugin.** For Claude on the web and scheduled tasks, it also has to be reachable from the internet.
 - **What you share goes to your AI provider.** The notes, emails and to-dos the assistant reads are part of your conversation with it. Check that this is allowed for your team.
-- **It can't delete to-dos.** If it created to-dos you don't want, delete them in Leantime, or see [When the assistant has no tool for it](#when-the-assistant-has-no-tool-for-it).
+- **It can't delete to-dos.** Delete unwanted to-dos in Leantime (see [When the assistant has no tool for it](#when-the-assistant-has-no-tool-for-it)).
 - **Check its work at first.** Ask it to show you what it will change before it changes many to-dos at once, until you trust the recipe.
 
 ## Related

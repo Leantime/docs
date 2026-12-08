@@ -155,13 +155,12 @@ In every example, replace `https://your-leantime-url` with your Leantime address
 
 You're back in Claude, and Leantime is connected. A connector you add on claude.ai also works in Claude Desktop and the Claude phone apps.
 
-- **Claude Team and Enterprise:** an owner adds the connector for the organization under **Organization settings → Connectors** (**Add → Custom → Web**), with the same choices. Then each person opens **Customize → Connectors**, finds Leantime and clicks **Connect** to sign in with their own Leantime account.
-- **Claude Free** can have one custom connector.
+- **If your organization manages your Claude account,** an owner may have to add the connector first. See [Claude's help on custom connectors](https://support.claude.com/en/articles/11175166-getting-started-with-custom-connectors-using-remote-mcp).
 - **To change these choices later,** remove the connector in **Customize → Connectors** and add it again.
 
 ### ChatGPT
 
-1. In ChatGPT, add a custom MCP server or connector. Where to find this depends on your plan, and OpenAI changes the menus often: see [Connecting custom MCP servers in ChatGPT](https://help.openai.com/en/articles/12584461-developer-mode-and-mcp-apps-in-chatgpt). On some plans you first switch on **Developer mode**; on work plans, an admin may have to allow it.
+1. In ChatGPT, add a custom MCP server or connector. OpenAI moves this setting often, so follow [Connecting custom MCP servers in ChatGPT](https://help.openai.com/en/articles/12584461-developer-mode-and-mcp-apps-in-chatgpt).
 2. Paste `https://your-leantime-url/mcp` as the address, and choose **OAuth** for authentication.
 3. Sign in to Leantime and click **Allow access**. Leantime warns that it hasn't verified the app: that's expected (see the next section).
 

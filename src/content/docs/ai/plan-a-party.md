@@ -39,7 +39,7 @@ For a wedding, list your own steps: the venue, the guest list, save-the-dates, t
 
 - **A project** for the party, with the date and place in its description.
 - **Milestones** for each stage, ending on the day.
-- **To-dos with due dates**, each under its milestone, so you see what's late on the [Timeline](/using-leantime/roadmap-planning/).
+- **To-dos with due dates** under their milestones. The [Timeline](/using-leantime/roadmap-planning/) shows what's late.
 - **Reminders** in your [morning summary](/using-leantime/reminders/), from 3 days before each to-do is due.
 - **The party on your calendar**, at the time you gave.
 
@@ -76,7 +76,7 @@ Two places in Leantime work well for the look and feel of the party:
 
 ## Keep your recipes
 
-- **In Docs:** make a page for each recipe, with a picture, the ingredients as a checklist, and the steps. Docs pages work like a wiki, so you can keep a "Party food" page with a page per dish under it. See [Docs](/using-leantime/docs/).
+- **In Docs:** make a page for each recipe. Add a picture, the ingredients as a checklist and the steps. Docs pages work like a wiki: keep a "Party food" page with a page for each dish under it. See [Docs](/using-leantime/docs/).
 - **On the to-do:** once you've picked a dish, ask the assistant to put the recipe on its to-do:
 
   ```
