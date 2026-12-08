@@ -93,7 +93,25 @@ Removing the stack keeps the volumes. Deleting the volumes deletes your data.
 
 ## How do I back up Leantime in Portainer?
 
-Back up the database and the file volumes. The commands for the official Docker setup work here too. Run them on the server, with the container names Portainer shows under **Containers** (see [Backup and restore](/installation/backup-restore/)).
+Back up three things: the database, the files and the stack's settings. Run the commands in a terminal on the server. Portainer names the containers after the stack, like `leantime-leantime_db-1` and `leantime-leantime-1`. Check yours under **Containers**.
+
+1. **The database:**
+
+   ```bash
+   docker exec leantime-leantime_db-1 sh -c 'exec mysqldump --no-tablespaces -u"$MYSQL_USER" -p"$MYSQL_PASSWORD" "$MYSQL_DATABASE"' > leantime_backup_$(date +%Y%m%d).sql
+   ```
+
+2. **The files:**
+
+   ```bash
+   docker cp leantime-leantime-1:/var/www/html/userfiles ./userfiles_backup
+   docker cp leantime-leantime-1:/var/www/html/public/userfiles ./public_userfiles_backup
+   docker cp leantime-leantime-1:/var/www/html/app/Plugins ./plugins_backup
+   ```
+
+3. **The settings.** Open the stack, click **Editor** and copy the Compose file. With the official files, also copy the settings under **Environment variables**. Keep the copy private. It holds the secret key and the passwords.
+
+A restore needs the same secret key. Otherwise everyone's calendar (iCal) links change. For the restore steps, see [Backup and restore](/installation/backup-restore/). Where that page uses `docker compose exec` or `docker compose cp`, use `docker exec` or `docker cp` with your container names.
 
 ## How do I install plugins?
 
@@ -108,7 +126,7 @@ Yes, once Leantime has an HTTPS address that they can reach. The phone app also 
 Some community template lists for Portainer include Leantime. Leantime doesn't maintain these templates. One that's often used was written for older versions. Check these things in yours:
 
 - **The port.** Since Leantime 3.4 the container listens on port 8080. A template that maps to port 80, like `4805:80`, shows no page at all. Change it to `4805:8080`.
-- **Volumes for files.** Without volumes for `userfiles`, `public/userfiles` and `app/Plugins`, uploads, your logo and plugins are gone after an update.
+- **Volumes for files.** The stack needs volumes for `userfiles`, `public/userfiles` and `app/Plugins`. Without them, uploads, your logo and plugins are gone after an update.
 - **The secret key.** Without `LEAN_SESSION_PASSWORD`, set your own long random value.
 - **Passwords.** Replace any passwords written into the template.
 - **The database version.** MySQL 5.7 no longer gets security fixes. The official setup uses MySQL 8.4.
@@ -119,7 +137,7 @@ The easiest fix is to move to the stack on this page.
 
 It works like moving to a new server. Export the database and copy the files out of the old stack. Then deploy the new stack and bring them in. Follow [Move Leantime to a new server](/installation/move-server/#move-a-docker-installation), with these differences:
 
-- **Use the same Leantime version** in the new stack as in the old one. Update afterwards.
+- **Use the same Leantime version** in the new stack as in the old one. Update afterwards. Versions before 3.4 listen on port 80. For those, map the port as `8080:80` for now. Change it to `8080:8080` once you update to 3.4 or later.
 - **Copy the files out of the container** if the old stack has no volumes for them, before you change anything. For example: `docker cp leantime:/var/www/html/userfiles ./userfiles`. Do the same for `/var/www/html/public/userfiles` and `/var/www/html/app/Plugins`.
 - **Don't run the installer** in the new stack. Import the database first.
 - **Keep the old stack** stopped, not removed, until the new one works.

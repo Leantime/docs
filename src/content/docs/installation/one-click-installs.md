@@ -8,22 +8,24 @@ edition: self-hosted
 checked: "3.15"
 ---
 
-Some hosting platforms and server tools install Leantime for you from a template of their own: Coolify, Dokploy, Easypanel, Cloudron, YunoHost, PikaPods, Elestio, TurnKey Linux, the Proxmox helper scripts, Unraid and others. This page lists what to check after such an install, so your Leantime is safe, keeps its data and stays up to date.
+Some hosting platforms and server tools install Leantime for you from a template of their own: Coolify, Dokploy, Easypanel, Cloudron, YunoHost, PikaPods, Elestio, TurnKey Linux, the Proxmox helper scripts, Unraid and others. This page lists what to check after such an install. Then your Leantime is safe, keeps its data and stays up to date.
 
 :::caution[Warning]
 Leantime doesn't maintain these templates and doesn't support them. Support comes from each platform. We can't guarantee that a template installs the latest Leantime version, or that every feature works on it. For Leantime that we run and support for you, see [Leantime Cloud](https://leantime.io/pricing/).
 :::
 
-All the templates on this page use the official [`leantime/leantime`](https://hub.docker.com/r/leantime/leantime) Docker image, so the settings are the same as in [Install Leantime with Docker](/installation/docker/). Where the platform shows the template's settings (often called environment variables), you can change them.
+Most Docker templates use the official [`leantime/leantime`](https://hub.docker.com/r/leantime/leantime) image. The ones on Coolify, Dokploy, Easypanel and Unraid do. Their settings are the same as in [Install Leantime with Docker](/installation/docker/). You change them where the platform shows the template's settings, often called environment variables.
+
+Cloudron, YunoHost, PikaPods, Elestio, TurnKey Linux and the Proxmox helper scripts install Leantime their own way. Some of them handle updates, storage or email for you. Their sections below say what to check.
 
 ## What should I check after a one-click install?
 
-1. **The Leantime version.** Open the help menu (the question mark icon at the top right). The version is under **System**, for example **Leantime V3.17.0**. Compare it with the [latest release](https://github.com/Leantime/leantime/releases). If it's older, change the image tag in the platform and redeploy. For example, change it to `leantime/leantime:3.17.0`. Then open Leantime and click **Update Now!** if it asks (see [Upgrade Leantime](/installation/upgrade-guide/)). A template set to `latest` updates whenever the platform pulls the image again. Set a version number to update when you choose.
-2. **The secret key, `LEAN_SESSION_PASSWORD`.** It has to be a long random value of your own. If the template doesn't set it, or sets the value from Leantime's sample file, set your own (make one with `openssl rand -base64 32`). Set it before your team starts: changing it later changes everyone's calendar (iCal) links.
+1. **The Leantime version.** Open the help menu (the question mark icon at the top right). The version is under **System**, for example **Leantime V3.17.0**. Compare it with the [latest release](https://github.com/Leantime/leantime/releases). If it's older, update it. On a Docker template, change the image tag and redeploy, for example to `leantime/leantime:3.17.0`. On other platforms, update it the platform's way. Then open Leantime and click **Update Now!** if it asks (see [Upgrade Leantime](/installation/upgrade-guide/)). A template set to `latest` updates whenever the platform pulls the image again. Set a version number to update when you choose.
+2. **The secret key, `LEAN_SESSION_PASSWORD`.** It has to be a long random value of your own. Set your own if the template doesn't set one or uses the value from Leantime's sample file. Make one with `openssl rand -base64 32`. Set it before your team starts: changing it later changes everyone's calendar (iCal) links.
 3. **How long sign-ins last, `LEAN_SESSION_EXPIRATION`.** It's in minutes. 480 keeps people signed in for 8 hours without activity. Some templates set 28800, which is 20 days.
 4. **The address, `LEAN_APP_URL`.** It has to be the `https://` address people open, so links in emails work. With HTTPS, also set `LEAN_SESSION_SECURE = true`.
-5. **Volumes for your files.** Leantime keeps uploaded files in `/var/www/html/userfiles` and `/var/www/html/public/userfiles`, and plugins in `/var/www/html/app/Plugins`. Each needs a volume, or the files are gone when the platform redeploys the container. The database needs one too.
-6. **Email.** Templates don't set up email, so Leantime can't send invitations, password resets or notifications. Add your mail server's settings (see [Email configuration](/installation/email-configuration/)).
+5. **Volumes for your files** (Docker templates). Leantime keeps uploaded files in `/var/www/html/userfiles` and `/var/www/html/public/userfiles`, and plugins in `/var/www/html/app/Plugins`. Each needs a volume, or the files are gone when the platform redeploys the container. The database needs one too.
+6. **Email.** Most templates don't set up email. Without it, Leantime can't send invitations, password resets or notifications. Cloudron and YunoHost set it up for you. Elsewhere, add your mail server's settings (see [Email configuration](/installation/email-configuration/)).
 7. **Backups.** Check what the platform backs up. You need the database, the file volumes, and your settings with the secret key (see [Backup and restore](/installation/backup-restore/)).
 
 Leantime's scheduled jobs (like sending notification emails) run inside the official image. There's nothing to set up for them. Templates that install Leantime without Docker need a cron job for them (see [How do I check that the jobs run?](/installation/scheduled-jobs-and-redis/#how-do-i-check-that-the-jobs-run)).

@@ -70,10 +70,13 @@ Leantime keeps its data in a database that the template doesn't include. You ins
 
 ## How do I back up Leantime on Unraid?
 
-Back up both parts:
+Back up three things:
 
 - **A database dump.** Copying the database's raw files while it runs may not restore. Take a dump with `mysqldump` (or `mariadb-dump`) from the database container's console instead (see [Backup and restore](/installation/backup-restore/)).
 - **The appdata folder** `/mnt/user/appdata/leantime`, for example with an appdata backup plugin from the **Apps** tab.
+- **The container's settings.** They aren't in appdata. Unraid keeps them on the USB flash drive, in a file named after the container, like `my-Leantime.xml`. It's in the folder `/boot/config/plugins/dockerMan/templates-user/`. Back up the flash drive from **Main → Flash → Flash Backup**, or copy that file. Keep it private. It holds the secret key and the passwords.
+
+When you restore, use the same `LEAN_SESSION_PASSWORD`. Otherwise everyone's calendar (iCal) links change.
 
 ## How do I install plugins?
 
