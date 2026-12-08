@@ -19,7 +19,7 @@ glance:
   result: "A project update with the week's summary and a green, yellow or red status"
 ---
 
-Your AI assistant can write a project's weekly summary from what's in Leantime: what got done, what's waiting for approval or blocked, what's due next week, how the milestones are doing, what was decided and the time logged. It posts the summary as a project update, so the team, your manager or a client can read where the project stands without a meeting. Ask for it on Friday, or have Claude write it every Friday on a schedule.
+Your AI assistant can write a project's weekly summary from what's in Leantime: what got done, what's waiting for approval or blocked, what's due next week, how the milestones are doing, what was decided and the time logged. It posts the summary as a project update. Then the team, your manager or a client can read where the project stands without a meeting. Ask for it on Friday, or have Claude write it every Friday on a schedule.
 
 ## Ask for it on Friday
 
@@ -72,7 +72,7 @@ is blocked or overdue, red if a milestone will be missed, otherwise green.
 
 Good to know:
 
-- **Scheduled tasks in Claude Code** need a paid Claude plan, run at most once an hour, and are still a preview. See [Claude's documentation](https://code.claude.com/docs/en/routines).
+- **Scheduled tasks in Claude Code:** see [Claude's documentation](https://code.claude.com/docs/en/routines) for what they need and how often they run.
 - **It doesn't wait for your OK.** It posts the update on its own. Read the first few, and adjust the instructions if something is missing or too long.
 - **One task can cover several projects.** Name each one, and ask for one update per project.
 
@@ -84,7 +84,7 @@ Good to know:
 
 ## Tips
 
-- **"Done this week" means changed this week.** The assistant finds to-dos that are Done and were changed since Monday, so a to-do finished earlier and edited this week shows up too (see [What does "done since yesterday" mean?](/ai/standup-report/#what-does-done-since-yesterday-mean)). If one appears that wasn't finished this week, ask the assistant to leave it out.
+- **"Done this week" means changed this week.** The assistant finds to-dos that are Done and were changed since Monday. A to-do finished earlier and edited this week shows up too (see [What does "done since yesterday" mean?](/ai/standup-report/#what-does-done-since-yesterday-mean)). If one appears that wasn't finished this week, ask the assistant to leave it out.
 - **Keep blocked to-dos explained.** The summary can only say why something is blocked if someone wrote it in a comment.
 - **Decisions come from project updates.** If your team records decisions in meeting notes, post them as a project update first (see [Turn meeting notes into to-dos](/ai/meeting-notes-to-todos/)).
 - **Time needs logging, and the right role.** The hours come from the project's timesheets (see [Time tracking](/using-leantime/timesheets/)). Seeing everyone's time needs the Company Manager role or higher. As an Editor, leave out the Time line, or ask only for your own hours.

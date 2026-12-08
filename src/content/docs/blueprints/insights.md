@@ -29,12 +29,12 @@ If the board is wider than your window, scroll it sideways to reach **Derived Kn
 - **Insight description:** what you learned, in one or two sentences.
 - **Supporting data gathered:** where it comes from: how many people, where, when.
 
-Mark each card's status as you go, from **Draft** to **Validated: Valid** or **Validated: Invalid**, and tag what it's about with **Relates to**, like **Customers** or **Offerings**.
+Mark each card's status as you go, from **Draft** to **Validated: Valid** or **Validated: Invalid**. Tag what it's about with **Relates to**, like **Customers** or **Offerings**.
 
 ## How do I use it?
 
 - **Record as you go.** Add a card after each interview or visit, while it's fresh.
-- **Separate what you saw from what you think.** Observations and interviews hold what happened; **Derived Knowledge** holds what it means.
+- **Separate what you saw from what you think.** Observations and interviews hold what happened. **Derived Knowledge** holds what it means.
 - **Act on what you learn.** Take the derived knowledge into a [Project Value Canvas](/blueprints/project-value-canvas/) or [Lean Canvas](/blueprints/lean-canvas/), or link a milestone to test it.
 
 ## Related
@@ -42,3 +42,4 @@ Mark each card's status as you go, from **Draft** to **Validated: Valid** or **V
 - [Blueprints](/using-leantime/blueprints/)
 - [Design thinking](/knowledge-base/idea-development/)
 - [Ideas](/using-leantime/idea-management/)
+- [Organize research and academic work](/getting-started/research/)

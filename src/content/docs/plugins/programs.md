@@ -11,7 +11,7 @@ plugin:
 
 The Programs plugin adds programs to Leantime: a group of projects that work toward the same result, with all their to-dos, milestones, people and goals in one place.
 
-On the Leantime Marketplace it's called **Program Plans**, and some screens say "Plan" where they mean a program, like **Plan Settings**.
+On the Leantime Marketplace it's called **Program Plans**. Some screens say "Plan" where they mean a program, like **Plan Settings**.
 
 ![A program's Projects page in Leantime: two pantry projects in the New column, with Add Project outlined](/_images/plugins/leantime-program-projects.webp)
 
@@ -27,22 +27,22 @@ Yes. Programs is already on in every Leantime Cloud workspace. To start, see [Ho
 
 ## How do I install it on my own server?
 
-- **Leantime version:** 3.13 or later. To check yours, click the **?** (help) icon at the top right; the version is under **System**.
+- **Leantime version:** 3.13 or later. To check yours, click the **?** (help) icon at the top right. The version is under **System**.
 - **Get a license** from the [Leantime Marketplace](https://marketplace.leantime.io/product/leantime-program-plans/). The license is sized by the number of users in your Leantime (see [What counts as a user?](/installation/plugin-licenses/#what-counts-as-a-user-for-a-plugin-license)).
 - **Install it** from **Company → Leantime Apps** with the license key (see [Installing from the Marketplace](/installation/plugin-installation/#installing-from-the-marketplace)), or upload it by hand (see [Manual plugin installation](/installation/plugin-installation/#manual-plugin-installation)). Leantime creates the plugin's tables when you install it.
 - **Nothing else to set up:** Programs has no settings in `.env` and no scheduled jobs.
 - **For Resources,** give people their **Weekly hours** under **Company → User Management** (see [How do I set how many hours someone works?](/using-leantime/user-management/#how-do-i-set-how-many-hours-someone-works)). Without them, planners type each person's hours on the Resources page.
-- **With [Strategy Pro](/plugins/strategy-pro/),** programs sit under strategies, and the strategy report adds up their Resources plans.
+- **With [Strategy Pro](/plugins/strategy-pro/),** programs sit under strategies. The strategy report adds up their Resources plans.
 
 After it's on, **Start something new** in the project menu offers **Create a Program**.
 
 ## How do I keep it up to date?
 
-Leantime checks the marketplace for plugin updates every day and tells administrators; turn on **Update plugins automatically** in **My Apps** to have minor updates installed for you (see [How do plugin updates work?](/installation/plugin-licenses/#how-do-plugin-updates-work)). Before you update Leantime itself, check that your Programs version supports the new release (see [What happens to plugins when I update Leantime?](/installation/plugin-licenses/#what-happens-to-plugins-when-i-update-leantime)).
+Leantime checks the marketplace for plugin updates every day and tells administrators. To have minor updates installed for you, turn on **Update plugins automatically** in **My Apps** (see [How do plugin updates work?](/installation/plugin-licenses/#how-do-plugin-updates-work)). Before you update Leantime itself, check that your Programs version supports the new release (see [What happens to plugins when I update Leantime?](/installation/plugin-licenses/#what-happens-to-plugins-when-i-update-leantime)).
 
 ## Who can use it?
 
-Creating a program needs the Editor role or higher; its **Plan Settings** need the Company Manager role or higher. Who can see a program is set in its settings, like a project.
+Creating a program needs the Editor role or higher. Its **Plan Settings** need the Company Manager role or higher. Who can see a program is set in its settings, like a project.
 
 ## What if something goes wrong?
 

@@ -19,15 +19,15 @@ For one person: a freelancer, a job seeker, someone changing careers, or anyone 
 Big goals, like a new job or a finished course, are far away. Smaller outcomes on the way show that the effort is adding up:
 
 - **Split a big goal into outcomes you can finish in a few days,** like "CV updated", "Three applications sent", "Two interviews prepared". Track them as to-dos, or as small [milestones](/using-leantime/roadmap-planning/).
-- **Give the big goal a number** if it has one, like applications sent or modules finished, and link it to your milestones (see [Goals](/using-leantime/goals/)).
-- **Look back now and then.** The Status Report shows the milestones you finished in a period, and My Work counts the to-dos you completed in the last seven days. Both are easy to forget on a hard week (see [Reports](/using-leantime/reports/)).
+- **Give the big goal a number** if it has one, like applications sent or modules finished. Link it to your milestones (see [Goals](/using-leantime/goals/)).
+- **Look back now and then.** The Status Report shows the milestones you finished in a period. My Work counts the to-dos you completed in the last seven days. Both are easy to forget on a hard week (see [Reports](/using-leantime/reports/)).
 
 ## How do I plan my day in Leantime?
 
 - **My Work** shows your to-dos from every project and the numbers for today and the week (see [My Work Dashboard](/using-leantime/my-work-dashboard/)).
 - **Drag a to-do onto the calendar** to give it a time. Plan a few things, not everything.
-- **Set a daily intention** with the [Daily Intentions](/plugins/daily-intentions/) plugin, on Leantime Cloud: for a to-do, decide when you'll start it and what the first step is. Doing it the evening before makes the morning easier.
-- **On your phone,** the Leantime Mobile app's **Today** view shows what's worth your attention, and **Plan tomorrow** sets a short list for the next day. On a self-hosted server, the app needs the Advanced Authentication plugin.
+- **Set a daily intention** with the [Daily Intentions](/plugins/daily-intentions/) plugin on Leantime Cloud. For a to-do, decide when you'll start it and what the first step is. Doing it the evening before makes the morning easier.
+- **On your phone,** the Leantime Mobile app's **Today** view shows what's worth your attention. **Plan tomorrow** sets a short list for the next day. On a self-hosted server, the app needs the Advanced Authentication plugin.
 
 ## How do I keep Leantime calm?
 

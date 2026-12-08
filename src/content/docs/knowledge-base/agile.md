@@ -3,13 +3,13 @@ title: "Agile project management in Leantime"
 description: "Agile basics and how Leantime supports them: kanban, Scrum, sprints, retrospectives, and estimating effort and velocity."
 ---
 
-Agile is a set of values and principles for work where you can't know everything up front. Instead of planning the whole project and delivering it at the end, an agile team delivers in small pieces, checks each one with the people it's for, and adjusts the plan as it learns.
+Agile is a set of values and principles for work where you can't know everything up front. An agile team doesn't plan the whole project and deliver it at the end. It delivers in small pieces, checks each one with the people it's for, and adjusts the plan as it learns.
 
 Agile isn't a single method. [Scrum](/knowledge-base/scrum/) and [Kanban](/knowledge-base/kanban/) are two common ways of putting it into practice.
 
 ## Where does Agile come from?
 
-In 2001, seventeen software developers met in Utah and wrote the [Manifesto for Agile Software Development](https://agilemanifesto.org/). They had each been working in lighter-weight ways than the heavy, document-driven processes common at the time, and wanted to name what those ways had in common.
+In 2001, seventeen software developers met in Utah and wrote the [Manifesto for Agile Software Development](https://agilemanifesto.org/). They had each been working in lighter-weight ways than the heavy, document-driven processes common at the time. They wanted to name what those ways had in common.
 
 The idea behind it is older: delivering in small, frequent batches is also at the heart of [Lean](/knowledge-base/whatislean/). Agile started in software, but the same thinking now runs marketing teams, nonprofits, agencies and research labs.
 
@@ -22,7 +22,7 @@ The Manifesto names four. It values:
 - **Customer collaboration** over contract negotiation
 - **Responding to change** over following a plan
 
-The Manifesto adds: "while there is value in the items on the right, we value the items on the left more." Plans and documents still matter; they just come second.
+The Manifesto adds: "while there is value in the items on the right, we value the items on the left more." Plans and documents still matter. They just come second.
 
 Outside software, read "working software" as "a finished result someone can use": a published page, a delivered workshop, a tested prototype.
 

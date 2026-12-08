@@ -6,7 +6,7 @@ head:
     content: "Risk analysis template: impact and probability matrix"
 ---
 
-A risk analysis lists what could go wrong, how likely it is, how much it would hurt, and what you'll do about it. Leantime's board sorts risks into a grid by impact and probability, so the ones that need attention first stand out.
+A risk analysis lists what could go wrong, how likely it is, how much it would hurt, and what you'll do about it. Leantime's board sorts risks into a grid by impact and probability. The ones that need attention first stand out.
 
 ![Leantime's Risk Analysis board: four boxes by impact and probability, with a high-impact, high-probability risk outlined](/_images/blueprints/leantime-risk-analysis-matrix.webp)
 
@@ -28,9 +28,9 @@ To start one, open **Think → Blueprints** in the project and click **Risk Anal
 
 ## How do I keep risks under control?
 
-- **Turn the top risks into work.** Open a saved card, and under **Linked Milestone** click **Create and link a new milestone** and give it a name. Then open the [milestone](/using-leantime/roadmap-planning/) to set its owner and dates, and add to-dos for the mitigation work. Each card links to one milestone.
+- **Turn the top risks into work.** Open a saved card. Under **Linked Milestone**, click **Create and link a new milestone** and give it a name. Then open the [milestone](/using-leantime/roadmap-planning/) to set its owner and dates, and add to-dos for the mitigation work. Each card links to one milestone.
 - **Show where each risk stands** with its status: **Draft**, **In review**, **Validated: Valid**, **On Hold** or **Validated: Invalid**.
-- **Look at the board again** at each milestone or retrospective. Move cards when the impact or probability changes, and add new risks as you learn.
+- **Look at the board again** at each milestone or retrospective. Move cards when the impact or probability changes. Add new risks as you learn.
 
 ## Related
 

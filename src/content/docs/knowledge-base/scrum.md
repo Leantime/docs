@@ -6,11 +6,11 @@ head:
     content: "What is Scrum? Sprints, roles, events and artifacts"
 ---
 
-Scrum is a framework for doing [agile](/knowledge-base/agile/) work in fixed-length cycles called sprints. The [Scrum Guide](https://scrumguides.org/scrum-guide.html) calls it "a lightweight framework that helps people, teams and organizations generate value through adaptive solutions for complex problems." It's deliberately small: a few roles, a few meetings and a few lists, and the team fills in the rest.
+Scrum is a framework for doing [agile](/knowledge-base/agile/) work in fixed-length cycles called sprints. The [Scrum Guide](https://scrumguides.org/scrum-guide.html) calls it "a lightweight framework that helps people, teams and organizations generate value through adaptive solutions for complex problems." It's deliberately small: a few roles, a few meetings and a few lists. The team fills in the rest.
 
 ## Where does Scrum come from?
 
-The name comes from rugby. Hirotaka Takeuchi and Ikujiro Nonaka used it in a 1986 Harvard Business Review article, "The New New Product Development Game", for teams that move forward together. Ken Schwaber and Jeff Sutherland shaped it into a framework for software in the 1990s, and still maintain the Scrum Guide. Its current version is from 2020.
+The name comes from rugby. Hirotaka Takeuchi and Ikujiro Nonaka used it in a 1986 Harvard Business Review article, "The New New Product Development Game", for teams that move forward together. Ken Schwaber and Jeff Sutherland shaped it into a framework for software in the 1990s. They still maintain the Scrum Guide. Its current version is from 2020.
 
 ## What is a sprint?
 
@@ -20,9 +20,9 @@ Keeping sprints the same length makes it easier to plan, and to see how much the
 
 ## Who is on a Scrum team?
 
-A Scrum team is small, "typically 10 or fewer people", and has three accountabilities:
+A Scrum team is small: "typically 10 or fewer people". It has three accountabilities:
 
-- **Product Owner:** decides what's most valuable, keeps the list of work (the Product Backlog) in order, and is one person, not a committee.
+- **Product Owner:** decides what's most valuable and keeps the list of work (the Product Backlog) in order. The Product Owner is one person, not a committee.
 - **Scrum Master:** helps the team and the organization understand and use Scrum, and removes what gets in the team's way. Not a project manager who assigns work.
 - **Developers:** the people doing the work, whatever their skills. They decide how to do it.
 
@@ -34,7 +34,7 @@ There are no sub-teams or hierarchy inside a Scrum team. The team manages itself
 | --- | --- |
 | **The Sprint** | The container for all the other events |
 | **Sprint Planning** | Decide why this sprint matters (the Sprint Goal), what to take on, and how |
-| **Daily Scrum** | A 15-minute check-in for the developers, same time every day, to adjust the plan toward the Sprint Goal |
+| **Daily Scrum** | A 15-minute check-in for the developers at the same time every day, to adjust the plan toward the Sprint Goal |
 | **Sprint Review** | Show the result to the people it's for, and decide what to do next |
 | **Sprint Retrospective** | Look at how the team worked, and pick changes to make next time |
 

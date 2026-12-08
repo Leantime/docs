@@ -22,7 +22,7 @@ Yes. Daily Intentions is already on in every Leantime Cloud workspace. It isn't 
 
 ## Why does it help?
 
-Daily Intentions are based on implementation intentions, also called if-then plans: "When situation X comes, I'll do Y." Deciding the moment and the action ahead of time links the two, so when the moment comes, you act without having to decide again.
+Daily Intentions are based on implementation intentions, also called if-then plans: "When situation X comes, I'll do Y." Deciding the moment and the action ahead of time links the two. When the moment comes, you act without having to decide again.
 
 A review of 94 studies found that if-then plans helped people reach their goals more often than goals alone. They've also been studied for focus and self-control in children with ADHD. Leantime's version fits the plan to the to-dos you already have: the to-do, the moment, and the first step.
 

@@ -12,7 +12,7 @@ Two things often get called "phases": the management activities that run through
 
 ## What are the phases of a project?
 
-A common way to describe them, close to the process groups in the Project Management Institute's *PMBOK Guide*. They overlap more than a numbered list suggests: you keep planning as you learn, and monitoring runs the whole time.
+A common way to describe them, close to the process groups in the Project Management Institute's *PMBOK Guide*. They overlap more than a numbered list suggests. You keep planning as you learn, and monitoring runs the whole time.
 
 1. **Initiating:** decide why the project is worth doing, what success looks like, and who's involved. The output is often a short brief.
 2. **Planning:** work out what needs to happen, in what order, by when, and by whom. Break the work into pieces and spot the risks.
@@ -26,24 +26,24 @@ Teams under pressure tend to jump straight to executing. The cost shows up later
 
 The management activities above always overlap. The question is how the work itself is staged. There are two broad approaches:
 
-- **Plan-driven (often called waterfall):** the work moves through stages in sequence, for example design, then build, then test, then launch. Each stage finishes before the next starts, and the plan is set early, while planning and monitoring carry on throughout. It suits work where the steps depend on each other and change is expensive: building work, events, regulated processes, fixed-price contracts.
-- **Iterative:** the team works in small loops, planning a little, delivering a little and learning as it goes, many times over. This is how [agile](/knowledge-base/agile/) methods like [Scrum](/knowledge-base/scrum/) work. It suits work where you'll learn what's needed along the way.
+- **Plan-driven (often called waterfall):** the work moves through stages in sequence, for example design, then build, then test, then launch. Each stage finishes before the next starts. The plan is set early, but planning and monitoring carry on throughout. It suits work where the steps depend on each other and change is expensive: building work, events, regulated processes, fixed-price contracts.
+- **Iterative:** the team works in small loops, many times over. It plans a little, delivers a little and learns as it goes. This is how [agile](/knowledge-base/agile/) methods like [Scrum](/knowledge-base/scrum/) work. It suits work where you'll learn what's needed along the way.
 
 Many projects mix them: a fixed overall plan with a milestone for each stage, and iterative work inside each stage.
 
 ## Where do milestones and timelines fit?
 
-A **milestone** marks a point in the project: the end of a phase, or a result that matters, like "Site agreed" or "First version live". Milestones turn a long project into steps you can check off, and give everyone shared dates to work toward.
+A **milestone** marks a point in the project: the end of a phase, or a result that matters, like "Site agreed" or "First version live". Milestones turn a long project into steps you can check off. They give everyone shared dates to work toward.
 
-A **timeline**, often drawn as a Gantt chart, shows the work as bars across a calendar, so you can see what overlaps and what depends on what. The chart is named after Henry Gantt, who used bar charts to plan and track production in the 1910s.
+A **timeline** shows the work as bars across a calendar, so you can see what overlaps and what depends on what. It's often drawn as a Gantt chart. The chart is named after Henry Gantt, who used bar charts to plan and track production in the 1910s.
 
-When one step can't start until another finishes, that's a **dependency**. The longest chain of dependent steps sets the earliest the project can finish, so delays there delay everything.
+When one step can't start until another finishes, that's a **dependency**. The longest chain of dependent steps sets the earliest the project can finish. Delays there delay everything.
 
 ## Doing it in Leantime
 
 - **Initiating:** the **Project Brief** and **Project Value Canvas** [blueprints](/using-leantime/blueprints/) help you agree on the why before the work starts.
-- **Planning:** set up [milestones](/using-leantime/roadmap-planning/) for each phase or result, and break them into [to-dos](/using-leantime/task-management/). A milestone can depend on another milestone, and the timeline draws the arrow between them.
-- **Monitoring:** the project's [Reports](/using-leantime/reports/) show progress against the milestones, and [goals](/using-leantime/goals/) show whether the work moves the result.
+- **Planning:** set up [milestones](/using-leantime/roadmap-planning/) for each phase or result, and break them into [to-dos](/using-leantime/task-management/). A milestone can depend on another milestone. The timeline draws the arrow between them.
+- **Monitoring:** the project's [Reports](/using-leantime/reports/) show progress against the milestones. [Goals](/using-leantime/goals/) show whether the work moves the result.
 - **Closing:** a [retrospective](/using-leantime/retrospectives/) captures what to continue, stop and start next time.
 
 See also [How should I organize my work in Leantime?](/getting-started/organize-your-work/)

@@ -20,13 +20,13 @@ glance:
   result: "Tagged to-dos worked through in order, each with the agent's plan and result in its comments, waiting for your review"
 ---
 
-Tag to-dos for an AI agent, and it works through them in Leantime: it finds the to-dos with its tag, chooses the order, comments as it goes, and hands the finished work back to you for review. With one tag per agent, several agents can work in the same projects without taking each other's work. It works with any assistant connected to Leantime's MCP server, such as Claude, ChatGPT, Claude Code, Codex, Cursor, VS Code with GitHub Copilot or Windsurf.
+Tag to-dos for an AI agent, and it works through them in Leantime. It finds the to-dos with its tag, chooses the order, comments as it goes, and hands the finished work back to you for review. With one tag per agent, several agents can work in the same projects without taking each other's work. It works with any assistant connected to Leantime's MCP server, such as Claude, ChatGPT, Claude Code, Codex, Cursor, VS Code with GitHub Copilot or Windsurf.
 
 For a coding agent that works in a code repository and opens pull requests, see [Hand to-dos to a coding agent](/ai/coding-agent/). It uses the same idea, with the steps for branches and reviews.
 
 ## How does it work?
 
-**Each agent has its own tag.** Use one tag per agent, like `agent-site` for the agent that works on the website, and `agent-docs` for the one that writes help articles. An agent only picks up to-dos with its tag, so you hand work to an agent by tagging it.
+**Each agent has its own tag.** Use one tag per agent, like `agent-site` for the agent that works on the website, and `agent-docs` for the one that writes help articles. An agent only picks up to-dos with its tag. You hand work to an agent by tagging it.
 
 **The status shows where each to-do is:**
 
@@ -41,7 +41,7 @@ On the Kanban board, filtered by the agent's tag, you see each to-do move across
 
 ![A Leantime Kanban board filtered by the agent-site tag after a run: two to-dos Blocked and two Waiting for Approval](/_images/ai/leantime-ai-agent-kanban.webp)
 
-**The agent chooses the order** the way you tell it to. The rules below use the highest priority first, then the earliest due date, and skip anything Blocked or Waiting for Approval.
+**The agent chooses the order** the way you tell it to. The rules below use the highest priority first, then the earliest due date. They skip anything Blocked or Waiting for Approval.
 
 ## Step 1: Tag the to-dos
 
@@ -49,7 +49,7 @@ The agent only knows what's in the to-do. Write it the way you would for a new c
 
 - **The title says what to do:** "Write the text for the 404 page", not "404".
 - **The description says when it's done,** and holds what the agent needs, like notes, links or examples.
-- **Add the agent's tag** in the to-do's **Tags** field, and set the priority and due date you want it to follow.
+- **Add the agent's tag** in the to-do's **Tags** field. Set the priority and due date you want it to follow.
 
 ![A to-do's fields in Leantime: Status New, Priority High, assigned to Ada, and the agent-docs tag](/_images/ai/leantime-ai-agent-todo-tags.webp)
 
@@ -89,20 +89,20 @@ paragraphs and lists.
 Why some of these rules matter:
 
 - **"Start every comment with Claude:"** The agent signs in as you, so its comments show your name. Use the agent's name, so the team can tell its comments apart.
-- **"Don't change its tags or its description."** When an agent changes tags, it sends the whole list, and can drop tags someone else added. Comments keep the agent's work separate from what you wrote.
+- **"Don't change its tags or its description."** When an agent changes tags, it sends the whole list. It can drop tags someone else added. Comments keep the agent's work separate from what you wrote.
 - **"Write comments in HTML."** Line breaks in plain text can run together into one paragraph in Leantime.
 - **"Never set Done."** Done is your call, after you've reviewed the work.
 
 ## Step 3: Set it up on your platform
 
-> These platforms change often. The table follows each vendor's documentation as of 30 November 2026; the Leantime side was tested.
+> These platforms change often. The table follows each vendor's documentation as of 30 November 2026. The Leantime side was tested.
 
 Connect the platform to Leantime first (see [Step 3: Connect your AI assistant](/installation/leantime-mcp/#step-3-connect-your-ai-assistant)). Then put the rules where it reads them every time:
 
 | Platform | Put the rules in | Run it on a schedule |
 | --- | --- | --- |
 | **Claude Code** | `CLAUDE.md` in the repository, or `~/.claude/CLAUDE.md` for all your projects | Scheduled tasks, with `/schedule` or at claude.ai/code/routines |
-| **Claude** (web and Desktop) | A project's instructions, then chat in that project | **Scheduled** tasks, on paid plans |
+| **Claude** (web and Desktop) | A project's instructions, then chat in that project | **Scheduled** tasks |
 | **ChatGPT** | **Project settings → Instructions**, then chat in that project | Not with a custom MCP server yet: start it yourself |
 | **Codex** | `AGENTS.md` in the repository | `codex exec` from a scheduled job, or **Scheduled** in the ChatGPT desktop app |
 | **Cursor** (now Grok Build) | `.cursor/rules/`, or `AGENTS.md` | **Automations**, which run cloud agents |
@@ -111,7 +111,7 @@ Connect the platform to Leantime first (see [Step 3: Connect your AI assistant](
 
 Before you put an agent on a schedule:
 
-- **Most scheduled runs happen in the platform's cloud, not on your computer.** They use the Leantime connection set up there: a connector on claude.ai, the MCP settings at cursor.com/agents, the repository's Copilot MCP settings, or **Customize → MCPs** in Devin. A connection you added only on your computer, like with `claude mcp add`, isn't there. For these, Leantime has to be reachable from the internet over HTTPS, and for Claude on the standard port 443.
+- **Most scheduled runs happen in the platform's cloud, not on your computer.** They use the Leantime connection set up there: a connector on claude.ai, the MCP settings at cursor.com/agents, the repository's Copilot MCP settings, or **Customize → MCPs** in Devin. A connection you added only on your computer, like with `claude mcp add`, isn't there. For these, Leantime has to be reachable from the internet over HTTPS. For Claude, it also has to be on the standard port 443.
 - **A job on your own computer**, like `codex exec` from cron, uses your computer's MCP settings. Leantime only has to be reachable from that computer.
 - **Copilot automations can't sign in to Leantime:** give them a token in the MCP settings (see [Step 2: Create a token](/installation/leantime-mcp/#step-2-create-a-token)).
 - **Use the "Let it run" request** below as the scheduled task's instructions. Nobody is there to answer "Plan, then wait".
@@ -173,10 +173,10 @@ Open the project's to-dos and look at **Waiting for Approval** and **Blocked**, 
 
 ## Good to know
 
-- **Name the project.** The assistant's to-do tools can't filter by tag yet, so the agent reads the project's open to-dos and keeps the ones with its tag. Across all your projects, a search returns 20 to-dos unless the agent asks for more.
-- **The agent works as you.** It sees and changes what your account can, and the to-dos' history shows your name. To give an agent its own name, connect it with its own Leantime user (see [Running an AI agent as a team member](/installation/leantime-mcp/#running-an-ai-agent-as-a-team-member)). That user counts like any other: toward your Leantime Cloud plan and your plugin licenses.
-- **Running several agents at once?** Give each one its own name: its own user, or the agent's name at the start of each comment, as in the rules above. And have each agent clean up only what it created, never "everything since" a point in time: another agent may have added things in between.
-- **One tag, one agent.** Setting a to-do to In Progress tells other agents it's taken, but it doesn't lock it: two agents with the same tag can both start on the same to-do, and the last change wins. Keep each agent's tag its own.
+- **Name the project.** The assistant's to-do tools can't filter by tag yet. The agent reads the project's open to-dos instead and keeps the ones with its tag. Across all your projects, a search returns 20 to-dos unless the agent asks for more.
+- **The agent works as you.** It sees and changes what your account can. The to-dos' history shows your name. To give an agent its own name, connect it with its own Leantime user (see [Running an AI agent as a team member](/installation/leantime-mcp/#running-an-ai-agent-as-a-team-member)). That user counts like any other: toward your Leantime Cloud plan and your plugin licenses.
+- **Running several agents at once?** Give each one its own name: its own user, or the agent's name at the start of each comment, as in the rules above. Have each agent clean up only what it created, never "everything since" a point in time. Another agent may have added things in between.
+- **One tag, one agent.** Setting a to-do to In Progress tells other agents it's taken, but it doesn't lock it. Two agents with the same tag can both start on the same to-do. The last change wins. Keep each agent's tag its own.
 - **Statuses differ per project.** If your project calls it "Review" instead of "Waiting for Approval", change the rules to match.
 - **Start small.** Two or three tagged to-dos are easier to review than twenty.
 

@@ -59,3 +59,8 @@ Leantime won't delete a client while its projects still have to-dos ("Client has
 
 - **I don't see All Clients.** Managing clients needs the Administrator or Owner role.
 - **A client's user can't see a project.** Check that the project belongs to their client. Also check that **Who can access this project?** is **Everyone assigned to this client**. Or add them to the project's **Team** tab.
+
+## Related
+
+- [Organize client work: MSPs, agencies and consultancies](/getting-started/client-work/)
+- [Who can see a project?](/using-leantime/user-management/#who-can-see-a-project)

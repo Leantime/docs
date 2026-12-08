@@ -6,7 +6,7 @@ head:
     content: "SWOT analysis for projects: template and how to use it"
 ---
 
-A SWOT analysis looks at where a project stands: its **Strengths** and **Weaknesses**, which are inside your team or organization, and the **Opportunities** and **Threats** around it. It helps you decide what to build on and what to protect against.
+A SWOT analysis looks at where a project stands. **Strengths** and **Weaknesses** are inside your team or organization. **Opportunities** and **Threats** are around it. It helps you decide what to build on and what to protect against.
 
 ![Leantime's SWOT Analysis board: cards in Strengths, Weaknesses, Opportunities and Threats, under Helpful and Harmful](/_images/blueprints/leantime-swot-analysis-board.webp)
 
@@ -14,7 +14,7 @@ To start one, open **Think → Blueprints** in the project and click **SWOT Anal
 
 ## What goes in each part?
 
-The board is a 2×2 grid. The left side is **Helpful**, the right side **Harmful**.
+The board is a 2×2 grid. The left side is **Helpful**. The right side is **Harmful**.
 
 - **Strengths** (inside, helpful): what makes success easier. An experienced team, a supporter who opens doors, a space you already have.
 - **Weaknesses** (inside, harmful): what makes it harder. Missing skills, no budget for something you need, a team that's new to working together.
@@ -30,7 +30,7 @@ Each card has a **Description** and **Data**: what backs it up.
 3. **Pick what matters most.** Not every card needs action. Look for strengths you can use to take an opportunity, and weaknesses that make a threat worse.
 4. **Turn the top items into work.** Open the card and use **Linked Milestone** to create a milestone for it.
 
-A SWOT is a snapshot. Start a new board when things change, like one per year or per phase, so you can compare (see [Can I have more than one board of the same kind?](/using-leantime/blueprints/#can-i-have-more-than-one-board-of-the-same-kind)).
+A SWOT is a snapshot. Start a new board when things change, like one per year or per phase. Then you can compare them (see [Can I have more than one board of the same kind?](/using-leantime/blueprints/#can-i-have-more-than-one-board-of-the-same-kind)).
 
 ## Related
 

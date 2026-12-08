@@ -103,3 +103,4 @@ On your phone, the Leantime app tracks time too: **Start Work** on a to-do, the 
 - [My Work Dashboard](/using-leantime/my-work-dashboard/)
 - [To-Dos](/using-leantime/task-management/)
 - [Projects](/using-leantime/managing-projects/#how-do-i-switch-features-on-or-off-for-a-project)
+- [Organize client work](/getting-started/client-work/)

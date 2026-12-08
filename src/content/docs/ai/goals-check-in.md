@@ -20,7 +20,7 @@ glance:
   result: "Goals with milestones and to-dos, updated numbers every week, and a check-in under Project Updates"
 ---
 
-Your AI assistant can turn what you want a project to achieve into [goals](/using-leantime/goals/) in Leantime, each with a number to move, and plan the milestones and to-dos that should move it. Then, once a week, it can update the numbers, flag the goals that are falling behind, and post a short check-in on the project for your team.
+Your AI assistant can turn what you want a project to achieve into [goals](/using-leantime/goals/) in Leantime, each with a number to move. It can also plan the milestones and to-dos that should move it. Then, once a week, it can update the numbers, flag the goals that are falling behind, and post a short check-in on the project for your team.
 
 ## Set up your goals
 
@@ -39,7 +39,7 @@ from 7 December to 29 January, with to-dos for the work it needs.
 Show me the plan before you create anything.
 ```
 
-The assistant creates the board, then each goal with its start, current and target number, links the second goal to the milestone you named, and adds the new milestone and its to-dos. Asking for the plan first gives you a chance to change the to-dos before they exist.
+The assistant creates the board, then each goal with its start, current and target number. It links the second goal to the milestone you named, and adds the new milestone and its to-dos. Asking for the plan first gives you a chance to change the to-dos before they exist.
 
 ![Two goals on a goal board in Leantime after a check-in: one On Track at 20%, one At Risk at 11%, each with its linked milestone](/_images/ai/leantime-ai-goals-board-after-check-in.webp)
 
@@ -47,7 +47,7 @@ Good to know:
 
 - **A goal is a result, not a task.** "More people finish checkout" with a number to move works better than "Rebuild the checkout". The work goes in milestones and to-dos (see [Why doesn't finishing a milestone change the goal's number?](/using-leantime/goals/#why-doesnt-finishing-a-milestone-change-the-goals-number)).
 - **One milestone per goal from the assistant.** Linking another milestone replaces the first. To link more, open the goal's **Progress** tab in Leantime (see [How do I link a goal to milestones?](/using-leantime/goals/#how-do-i-link-a-goal-to-milestones)).
-- **Name the board or the goals you want.** The assistant can't list a project's goal boards. When a project has goals already, it finds the board through them; for a new board, ask it to create one.
+- **Name the board or the goals you want.** The assistant can't list a project's goal boards. When a project has goals already, it finds the board through them. For a new board, ask it to create one.
 
 ## Check in every week
 
@@ -63,7 +63,7 @@ Then post a project update called "Goals check-in" with one line per
 goal and what's next, status yellow if any goal is at risk.
 ```
 
-The assistant updates each goal's **Current** number, compares the progress with the time left and with how far its milestone has come, and sets the status. It answers with something like this, and posts the same under **Project Updates** on the project's overview:
+The assistant updates each goal's **Current** number. It compares the progress with the time left and with how far its milestone has come, and sets the status. It answers with something like this, and posts the same under **Project Updates** on the project's overview:
 
 > **Goals check-in, week of 1 December**
 >
@@ -74,7 +74,7 @@ The assistant updates each goal's **Current** number, compares the progress with
 
 ![The goals check-in as a project update on the Website Redesign overview, with status yellow](/_images/ai/leantime-ai-goals-check-in-project-update.webp)
 
-The project's team is told about the update like any project update, and it goes to Slack or another chat tool if the project sends its updates there (see [Project integrations](/using-leantime/integrations/)).
+The project's team is told about the update like any project update. It also goes to Slack or another chat tool if the project sends its updates there (see [Project integrations](/using-leantime/integrations/)).
 
 ### Where do the numbers come from?
 
@@ -82,7 +82,7 @@ From you, unless the assistant can read them somewhere. Leantime keeps the goal'
 
 ### Can it run every week on its own?
 
-> Each step these requests ask for was tested with Leantime 3.17, but the requests weren't run as a whole in an assistant, either by hand or on a schedule. Check the first few check-ins before you rely on them.
+> Each step these requests ask for was tested with Leantime 3.17. But the requests weren't run as a whole in an assistant, either by hand or on a schedule. Check the first few check-ins before you rely on them.
 
 Yes. Ask Claude in a chat to run it every week, the same way as the [morning standup](/ai/standup-report/#every-morning-on-a-schedule) (see [Have your AI assistant check in on a schedule](/ai/assistant-on-a-schedule/)). The task needs the numbers from somewhere it can read them. Otherwise it can only update the statuses from the milestones and post a reminder to add the numbers.
 

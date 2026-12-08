@@ -59,7 +59,7 @@ Show me the list before you create anything.
 
 ![A handwritten notebook page headed Life admin: pay the electricity bill by the 15th, renew the car insurance before January, groceries, the dentist, a crossed-out line and a birthday gift for Saturday](/_images/ai/leantime-ai-photo-to-todos-notebook.webp)
 
-The assistant turns "due 15th" and "(Sat)" into dates, using the date at the top of the page, and asks about the ones it can't be sure of, like "before Jan". A shopping list can be one to-do with the items in its description, or one to-do per item: the assistant asks which you'd like.
+The assistant turns "due 15th" and "(Sat)" into dates, using the date at the top of the page. It asks about the ones it can't be sure of, like "before Jan". A shopping list can be one to-do with the items in its description, or one to-do per item. The assistant asks which you'd like.
 
 If your [morning summary](/using-leantime/reminders/#whats-in-my-morning-summary) is on, Leantime reminds you there about to-dos with a due date. Unless you've changed your reminder settings, that's the day before a to-do is due and the morning it's due. To hear about one earlier, ask the assistant to "remind me more often". You're then reminded every morning from the to-do's start date, or from three days before if it has none.
 
@@ -93,7 +93,7 @@ In one test it also gave a neutral title to a line the writer probably wouldn't 
 - **Add a word of context for shorthand.** The assistant can read "CDIO" but can't know what it stands for. "CDIO is the client workshop" makes a to-do you'll understand next week.
 - **Name the project**, or the assistant has to ask. Your own errands can go in your personal project.
 - **One board or page per photo** keeps the list short enough to check.
-- **Check the tags and priorities.** Leantime can't set them while it creates a to-do yet, so the assistant sets them in a second step. If they're missing in the list, ask it to add them.
+- **Check the tags and priorities.** Leantime can't set them while it creates a to-do yet. The assistant sets them in a second step. If they're missing in the list, ask it to add them.
 
 ## What can go wrong?
 

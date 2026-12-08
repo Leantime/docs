@@ -2,16 +2,16 @@ import { getCollection } from 'astro:content';
 import { defineRouteMiddleware } from '@astrojs/starlight/route-data';
 import { SITE, cardImage, pageImage } from './lib/preview-image';
 
-/** Section names for breadcrumbs and articleSection, keyed by the first URL segment. */
+/** Section names for breadcrumbs and articleSection, keyed by the first URL segment. They match the menu's group names. */
 const SECTIONS: Record<string, string> = {
-	installation: 'Installation & Configuration',
-	'using-leantime': 'Using Leantime',
-	'getting-started': 'Getting Started',
-	'knowledge-base': 'Knowledge Base',
+	installation: 'Self-host Leantime',
+	'using-leantime': 'Use Leantime',
+	'getting-started': 'Start here',
+	'knowledge-base': 'Project management concepts',
 	ai: 'AI with Leantime',
 	plugins: 'Plugins',
 	blueprints: 'Blueprints',
-	development: 'Development',
+	development: 'Build on Leantime',
 	api: 'API',
 	technical: 'References',
 };

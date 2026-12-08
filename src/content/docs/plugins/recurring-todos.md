@@ -9,7 +9,7 @@ plugin:
   url: "https://marketplace.leantime.io/product/recurring-tasks/"
 ---
 
-The Recurring Tasks plugin repeats a to-do on a schedule, like restocking every Monday or a report at the end of every month, so you set it up once instead of adding it again each time.
+The Recurring Tasks plugin repeats a to-do on a schedule, like restocking every Monday or a report at the end of every month. You set it up once instead of adding it again each time.
 
 ![Recurring to-do settings in Leantime: repeat every week on Monday, triggered on the due date, creating a new task each time](/_images/plugins/leantime-recurring-tasks-settings.webp)
 
@@ -25,16 +25,16 @@ Yes. Recurring Tasks is already on in every Leantime Cloud workspace. To start, 
 
 ## How do I install it on my own server?
 
-- **Leantime version:** any Leantime 3 release. To check yours, click the **?** (help) icon at the top right; the version is under **System**.
+- **Leantime version:** any Leantime 3 release. To check yours, click the **?** (help) icon at the top right. The version is under **System**.
 - **Get a license:** on the Leantime Marketplace it's called [Recurring Tasks](https://marketplace.leantime.io/product/recurring-tasks/). The license is sized by the number of users in your Leantime (see [What counts as a user?](/installation/plugin-licenses/#what-counts-as-a-user-for-a-plugin-license)).
 - **Install it** from **Company → Leantime Apps** with the license key (see [Installing from the Marketplace](/installation/plugin-installation/#installing-from-the-marketplace)), or upload it by hand (see [Manual plugin installation](/installation/plugin-installation/#manual-plugin-installation)).
-- **Set up Leantime's cron job.** The plugin checks for repeats every minute through Leantime's scheduler. Without a [cron job](/installation/scheduled-jobs-and-redis/#how-do-i-run-the-scheduled-jobs), Leantime only runs the scheduler while someone is using it, so on a quiet day a repeat can come late. The plugin has no settings in `.env`.
+- **Set up Leantime's cron job.** The plugin checks for repeats every minute through Leantime's scheduler. Without a [cron job](/installation/scheduled-jobs-and-redis/#how-do-i-run-the-scheduled-jobs), Leantime only runs the scheduler while someone is using it. On a quiet day a repeat can come late. The plugin has no settings in `.env`.
 
 After it's on, **Recurring** (↻) shows next to **Due Date** on every to-do.
 
 ## How do I keep it up to date?
 
-Leantime checks the marketplace for plugin updates every day and tells administrators; turn on **Update plugins automatically** in **My Apps** to have minor updates installed for you (see [How do plugin updates work?](/installation/plugin-licenses/#how-do-plugin-updates-work)). Before you update Leantime itself, check that your Recurring Tasks version supports the new release (see [What happens to plugins when I update Leantime?](/installation/plugin-licenses/#what-happens-to-plugins-when-i-update-leantime)).
+Leantime checks the marketplace for plugin updates every day and tells administrators. To have minor updates installed for you, turn on **Update plugins automatically** in **My Apps** (see [How do plugin updates work?](/installation/plugin-licenses/#how-do-plugin-updates-work)). Before you update Leantime itself, check that your Recurring Tasks version supports the new release (see [What happens to plugins when I update Leantime?](/installation/plugin-licenses/#what-happens-to-plugins-when-i-update-leantime)).
 
 ## Who can use it?
 

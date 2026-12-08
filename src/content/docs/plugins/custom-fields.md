@@ -9,7 +9,7 @@ plugin:
   url: "https://marketplace.leantime.io/product/leantime-customfields/"
 ---
 
-The Custom Fields plugin lets you add your own fields to to-dos, for the details your team tracks that Leantime doesn't have a field for: a budget code, a cost estimate, which client contact asked for it.
+The Custom Fields plugin lets you add your own fields to to-dos. They hold the details your team tracks that Leantime doesn't have a field for: a budget code, a cost estimate, which client contact asked for it.
 
 ![A to-do's Custom Fields tab in Leantime, with a Food type choice and an Estimated cost of 850, and the Save Fields button](/_images/plugins/leantime-custom-fields-todo.webp)
 
@@ -25,17 +25,17 @@ Yes. Custom Fields is already on in every Leantime Cloud workspace. To start, se
 
 ## How do I install it on my own server?
 
-- **Leantime version:** 3.13 or later. To check yours, click the **?** (help) icon at the top right; the version is under **System**.
+- **Leantime version:** 3.13 or later. To check yours, click the **?** (help) icon at the top right. The version is under **System**.
 - **Get a license:** on the Leantime Marketplace it's called [Custom Fields](https://marketplace.leantime.io/product/leantime-customfields/). The license is sized by the number of users in your Leantime (see [What counts as a user?](/installation/plugin-licenses/#what-counts-as-a-user-for-a-plugin-license)).
 - **Install it** from **Company → Leantime Apps** with the license key (see [Installing from the Marketplace](/installation/plugin-installation/#installing-from-the-marketplace)), or upload it by hand (see [Manual plugin installation](/installation/plugin-installation/#manual-plugin-installation)).
 - **Nothing else to set up:** Custom Fields has no settings in `.env` and no scheduled jobs. Leantime creates the plugin's tables when you install it.
-- **Before you remove it:** **Remove** deletes the plugin's tables, so every field and everything people entered in them is gone. To stop using it for a while, **Disable** it instead (see [What's the difference between Disable and Remove?](/installation/plugin-licenses/#whats-the-difference-between-disable-and-remove)).
+- **Before you remove it:** **Remove** deletes the plugin's tables. Every field and everything people entered in them is gone. To stop using it for a while, **Disable** it instead (see [What's the difference between Disable and Remove?](/installation/plugin-licenses/#whats-the-difference-between-disable-and-remove)).
 
 After it's on, **Custom Fields** shows under **Company**, in the **Administration** menu.
 
 ## How do I keep it up to date?
 
-Leantime checks the marketplace for plugin updates every day and tells administrators; turn on **Update plugins automatically** in **My Apps** to have minor updates installed for you (see [How do plugin updates work?](/installation/plugin-licenses/#how-do-plugin-updates-work)). Before you update Leantime itself, check that your Custom Fields version supports the new release (see [What happens to plugins when I update Leantime?](/installation/plugin-licenses/#what-happens-to-plugins-when-i-update-leantime)).
+Leantime checks the marketplace for plugin updates every day and tells administrators. To have minor updates installed for you, turn on **Update plugins automatically** in **My Apps** (see [How do plugin updates work?](/installation/plugin-licenses/#how-do-plugin-updates-work)). Before you update Leantime itself, check that your Custom Fields version supports the new release (see [What happens to plugins when I update Leantime?](/installation/plugin-licenses/#what-happens-to-plugins-when-i-update-leantime)).
 
 ## Who can use it?
 

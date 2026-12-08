@@ -6,7 +6,7 @@ head:
     content: "Lean Canvas template: what goes in each box"
 ---
 
-The Lean Canvas fits a whole business idea on one page, so you can see quickly whether it holds together and what you still need to test. It's meant for early ideas: new products, services and programs, where you know less than you'd like.
+The Lean Canvas fits a whole business idea on one page. You can see quickly whether it holds together and what you still need to test. It's meant for early ideas, where you know less than you'd like: new products, services and programs.
 
 The Lean Canvas is by Ash Maurya, adapted from the Business Model Canvas. For a model of how an established organization works, use the [Business Model Canvas](/blueprints/business-model-canvas/) instead.
 
@@ -31,13 +31,13 @@ A good order to fill it in is customer and problem first, then the rest.
 - **Key Metrics:** the few numbers that show it's working.
 - **Unfair Advantage:** what others can't easily copy or buy.
 
-Each card has **Assumptions**, **Data** and a **Conclusion**, and a status: **Draft**, **In review**, **Validated: Valid**, **On Hold** or **Validated: Invalid**.
+Each card has **Assumptions**, **Data** and a **Conclusion**. It also has a status: **Draft**, **In review**, **Validated: Valid**, **On Hold** or **Validated: Invalid**.
 
 ## How do I use it?
 
 - **Fill it in quickly.** A first canvas should take less than an hour. Leave a box empty rather than guess at length.
-- **Mark what you know and what you assume.** Most cards start as **Draft**. The riskiest assumptions, often the problem and the early adopters, are the ones to test first.
-- **Test, then update.** Link a milestone to the card you're testing, under **Linked Milestone** on the saved card. Each card links to one milestone. Change the card's status when you know more. Start a new board when the idea changes a lot, so you keep the history.
+- **Mark what you know and what you assume.** Most cards start as **Draft**. Test the riskiest assumptions first. Often these are the problem and the early adopters.
+- **Test, then update.** Link a milestone to the card you're testing, under **Linked Milestone** on the saved card. Each card links to one milestone. Change the card's status when you know more. Start a new board when the idea changes a lot to keep the history.
 
 ## Sources and further reading
 
