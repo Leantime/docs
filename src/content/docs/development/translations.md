@@ -63,7 +63,11 @@ Yes, in one pull request:
 
 Set up Leantime for development (see [Development setup](/installation/development/)). Edit the file in `app/Language`, then clear the cached translations:
 
-```bash
+```bash title="Terminal, in the leantime folder (Docker)"
+docker compose --file .dev/docker-compose.yaml exec leantime-dev php bin/leantime language:clear
+```
+
+```bash title="Terminal, in the leantime folder (your own machine)"
 php bin/leantime language:clear
 ```
 
