@@ -140,6 +140,10 @@ export const onRequest = defineRouteMiddleware(async (context) => {
 		author: { '@id': 'https://leantime.io/#organization' },
 		publisher: { '@id': 'https://leantime.io/#organization' },
 		wordCount: entry.body ? entry.body.split(/\s+/).filter(Boolean).length : undefined,
+		// The docs are CC BY 4.0; the generated API reference follows Leantime's AGPLv3 (see LICENSE).
+		license: id.startsWith('api/classes/')
+			? 'https://www.gnu.org/licenses/agpl-3.0.en.html'
+			: 'https://creativecommons.org/licenses/by/4.0/',
 	};
 	// The page's own image, else its title card (src/pages/og/[...slug].png.ts).
 	const preview = (await pageImage(entry.body, entry.data.previewImage, title)) ?? cardImage(id, title);

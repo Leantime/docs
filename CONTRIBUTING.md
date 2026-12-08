@@ -176,6 +176,10 @@ Every page except the home page and drafts is also published as plain Markdown (
 - Put placeholders in angle brackets (`<your domain>`) and say what goes there.
 - Never put real secrets in examples. Use `<client secret>` or obviously fake values.
 
+## License
+
+The docs are licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) (see [LICENSE](LICENSE)). By opening a pull request, you agree that your contribution is licensed the same way. There's no separate agreement to sign.
+
 ## Before you open a pull request
 
 ```bash

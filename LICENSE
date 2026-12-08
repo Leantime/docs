@@ -1,0 +1,27 @@
+Leantime documentation
+Copyright (c) Leantime and contributors
+
+The documentation in this repository, published at https://docs.leantime.io,
+is licensed under the Creative Commons Attribution 4.0 International License
+(CC BY 4.0). That covers the pages in src/content/docs and the images in
+public/_images.
+
+  Summary: https://creativecommons.org/licenses/by/4.0/
+  Legal code: https://creativecommons.org/licenses/by/4.0/legalcode
+
+You may share and adapt the documentation for any purpose, including
+commercially, as long as you give credit ("Leantime documentation,
+docs.leantime.io"), link to the license, and say if you made changes.
+
+Exceptions:
+
+- Code examples in the documentation, like commands and configuration
+  files, may be copied and used without credit.
+- The API reference in src/content/docs/api/classes is generated from
+  comments in Leantime's source code. It is licensed under the GNU Affero
+  General Public License v3, like Leantime itself:
+  https://github.com/Leantime/leantime/blob/master/LICENSE
+- The Leantime name and logo are not covered by this license.
+
+Contributions: by opening a pull request, you agree that your contribution
+is licensed under CC BY 4.0, like the rest of the documentation.
