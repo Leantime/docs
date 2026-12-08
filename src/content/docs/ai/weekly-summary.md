@@ -72,7 +72,7 @@ is blocked or overdue, red if a milestone will be missed, otherwise green.
 
 Good to know:
 
-- **Scheduled tasks in Claude Code:** what they need and how often they run is in [Claude's documentation](https://code.claude.com/docs/en/routines).
+- **Scheduled tasks in Claude Code:** see [Claude's documentation](https://code.claude.com/docs/en/routines) for what they need and how often they run.
 - **It doesn't wait for your OK.** It posts the update on its own. Read the first few, and adjust the instructions if something is missing or too long.
 - **One task can cover several projects.** Name each one, and ask for one update per project.
 

@@ -110,7 +110,7 @@ Good to know:
 - **The label holds only what's left to do.** The assistant takes the label off each conversation it handled, so the next run starts with only new ones.
 - **Fewer duplicates.** Each task records the Gmail thread it came from. The assistant searches Leantime for that thread before it creates a task. So if a label stays on, or a customer's conversation is labelled again, it doesn't get a second task. A new reply becomes a comment on the existing task. You can see how often a customer followed up. The search doesn't see archived to-dos or closed projects, though. If you archived a customer's task and they write again, they get a new task.
 - **It doesn't wait for your OK.** When you ask in a chat, the assistant shows you the list first. A scheduled task creates the tasks on its own and leaves you a summary. You fix anything afterwards. It may still stop to ask before an action it isn't sure about. Check its results for the first few days.
-- **Scheduled tasks in Claude Code:** what they need and how often they run is in [Claude's documentation](https://code.claude.com/docs/en/routines).
+- **Scheduled tasks in Claude Code:** see [Claude's documentation](https://code.claude.com/docs/en/routines) for what they need and how often they run.
 
 ## What makes the tasks useful?
 
