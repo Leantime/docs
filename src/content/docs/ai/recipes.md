@@ -60,7 +60,7 @@ With **Claude, ChatGPT and Claude Code**, you connect by signing in: there's not
 3. Choose **Sign in now**, and **Register automatically** for the OAuth client. Leantime doesn't support **Use Claude's published identity** yet, even though Claude recommends it. Claude may have chosen these already.
 4. Click **Add**, sign in to Leantime, and click **Allow access**. Leantime warns that it hasn't verified the app; that's expected when you've just added the connector (see [Why does Leantime say it hasn't verified the app?](/installation/leantime-mcp/#why-does-leantime-say-it-hasnt-verified-the-app)).
 
-On Claude Team and Enterprise, an owner adds the connector for the organization first, under **Organization settings → Connectors**; then each person connects their own Leantime account under **Customize → Connectors**. On the Free plan you can add one custom connector.
+On Claude Team and Enterprise, an owner adds the connector for the organization first, under **Organization settings → Connectors**; then each person connects their own Leantime account under **Customize → Connectors**.
 
 A connector you add in Claude works in Claude on the web, in Claude Desktop and in the phone apps, and in scheduled tasks. If you sign in to Claude Code with the same Claude account, it works there too.
 
