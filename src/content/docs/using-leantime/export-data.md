@@ -38,8 +38,9 @@ CSV files open in Excel, Google Sheets and Numbers.
 
 1. **Open the project** and click **To-Dos**.
 2. **Choose Table** at the top.
-3. **Filter the list** if you want fewer to-dos. The file has the to-dos the table shows.
-4. **Click Export.** Leantime downloads a CSV file.
+3. **Turn off Group By** if it's on. With groups, the file only has the first group.
+4. **Filter the list** if you want fewer to-dos. The file has the to-dos the table shows.
+5. **Click Export.** Leantime downloads a CSV file.
 
 The file has one row per to-do. It has every column in the table, even ones you hid with **Columns**. It also has each to-do's description, which the table doesn't show.
 
@@ -47,8 +48,10 @@ Each export covers one project. To export several projects, repeat the steps in 
 
 ## How do I export time?
 
-- **Your own time:** open **My Timesheets**, choose **List View** and click **Export**.
-- **Everyone's time:** open **Company → All Timesheets**, filter the list and click **Export**. This needs the Company Manager role or higher.
+- **Your own time:** open **My Timesheets** and choose **List View**. Set the dates, then click **Export**.
+- **Everyone's time:** open **Company → All Timesheets**. Set the dates and any other filters, then click **Export**. This needs the Company Manager role or higher.
+
+Both lists start at the current week. The file has only the dates you set, so set them first to export older time.
 
 The file has one row per entry, with its date, hours, to-do and project. It also says whether the time is invoiced, approved and paid (see [Time tracking](/using-leantime/timesheets/)).
 
@@ -61,7 +64,7 @@ The file has one row per entry, with its date, hours, to-do and project. It also
 
 ## Can I move from Leantime Cloud to my own server?
 
-Yes. Write to us at [support@leantime.io](mailto:support@leantime.io) with your workspace's address. We export your workspace's data so you can bring it into your own Leantime. There's a small fee. Ask us about it when you write.
+Yes. Write to us at [support@leantime.io](mailto:support@leantime.io) with your workspace's address. We export your workspace's data so you can bring it into your own Leantime. There's a small fee. Ask us about it, and about your uploaded files, when you write.
 
 Set up your own server first (see [Install Leantime](/installation/installation-types/)). Then cancel your Cloud plan once your data is moved (see [Leantime Cloud billing](/using-leantime/cloud-billing/)).
 
@@ -69,7 +72,7 @@ Set up your own server first (see [Install Leantime](/installation/installation-
 
 Yes. Write to us at [support@leantime.io](mailto:support@leantime.io). Send us your Leantime database, and we move it into a new Cloud workspace for you. There's a small fee. Ask us about it when you write.
 
-To make the database copy, see [Backup & Restore](/installation/backup-restore/).
+Uploaded files aren't in the database. They're in the `userfiles/` and `public/userfiles/` folders, or your S3 bucket. Ask us about them when you write. To make the database copy, see [Backup & Restore](/installation/backup-restore/).
 
 ## How do I back up my own server?
 
