@@ -10,17 +10,17 @@ plugin:
 checked: "3.17"
 glance:
   minutes: 15
-  level: "Some experience"
+  level: "Beginner"
   needs:
     - "Two or more AI chats or agents connected to Leantime"
     - "A project where they can leave to-dos for each other"
   where:
     - "Leantime, for the to-dos, tags and comments"
     - "Each assistant's standing instructions, for its rules"
-  result: "Agents that pick up each other's work, leave notes you can read later, and wait for you on anything that needs a yes"
+  result: "Chats and agents that pick up each other's work, leave notes you can read later, and wait for you on anything that needs a yes"
 ---
 
-You probably use more than one AI chat. Maybe a chat in the terminal writes code. A chat in the browser plans your week. You ask a quick question from your phone. Maybe you use different assistants for different jobs: ChatGPT for one kind of task, Grok for another, Claude Code for a third.
+You probably have more than one AI chat open. One for writing, one for research and one for planning your week. Maybe one on your phone for quick questions. Maybe you use different assistants for different jobs: ChatGPT for one kind of task, Grok for another, Claude Code for a third.
 
 Each of those chats can't see the others. What one learned, the next one doesn't know.
 
