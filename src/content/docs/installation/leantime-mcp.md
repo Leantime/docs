@@ -477,6 +477,7 @@ Each recipe is one job, start to finish: what to ask, what you get back and what
 - [Turn a brain dump into a project](/ai/brain-dump-to-project/)
 - [Get unstuck: find the first step that fits your energy](/ai/get-unstuck/)
 - [Plan your week with your AI assistant](/ai/set-up-my-week/)
+- [Find a reason to start a to-do you keep putting off](/ai/find-your-why/)
 - [Have your AI assistant check in on a schedule](/ai/assistant-on-a-schedule/)
 - [Run a team of AI agents that hand work to each other](/ai/agents-hand-off/)
 - [Give each AI agent its own to-do list](/ai/agent-todo-lists/)

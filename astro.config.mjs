@@ -117,6 +117,7 @@ const AI_RECIPES = [
 	'ai/brain-dump-to-project|A brain dump to a project',
 	'ai/get-unstuck|Get unstuck',
 	'ai/set-up-my-week|Plan your week',
+	'ai/find-your-why|Find a reason to start',
 	'ai/invoice-from-timesheets|An invoice from timesheets',
 	'ai/plan-a-party|A party or a wedding',
 	'ai/bills-and-money-dates|Bills and money dates',
