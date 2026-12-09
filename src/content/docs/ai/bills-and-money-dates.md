@@ -3,7 +3,7 @@ title: "Keep track of bills and money dates"
 description: "Have Claude or ChatGPT turn your bills, renewals and tax dates into Leantime to-dos with due dates, so your morning summary reminds you before each one."
 head:
   - tag: title
-    content: "Track bills and due dates in Leantime with your AI assistant"
+    content: "Track bills and due dates with AI in Leantime"
 plugin:
   name: "MCP Server"
   url: "https://marketplace.leantime.io/product/mcp-server/"
@@ -101,7 +101,7 @@ What you tell the assistant goes to your AI provider. Leave out account numbers,
 
 ## Related
 
-- [Things your AI assistant can do in Leantime](/ai/recipes/): more recipes
+- [How to use AI for the project work you already do](/ai/recipes/): more recipes
 - [Share home plans with your partner](/ai/share-with-your-partner/): split the bills between you
 - [See your plans in your phone's calendar](/ai/plans-in-your-phone-calendar/)
 - [Turn timesheets into an invoice](/ai/invoice-from-timesheets/): for money you're owed for work

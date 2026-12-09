@@ -5,10 +5,14 @@
  * you are and what the page is.
  */
 import Default from '@astrojs/starlight/components/MarkdownContent.astro';
+import { isRecipe, mcpServerUrl, MCP_INSTALL_PATH } from '../lib/recipes';
 
 const { entry, id } = Astro.locals.starlightRoute;
 // Pages outside the docs collection (the search page, pagefind: false) have no Markdown copy.
 const markdownUrl = id && !entry.data.draft && entry.data.pagefind !== false ? `/${id}.md` : undefined;
+// AI recipes name the assistants they work with first, and end with how to set them up
+// (src/lib/recipes.ts). Plain HTML in the page, so search engines and AI assistants read it too.
+const recipe = isRecipe(id, entry.data);
 ---
 
 {
@@ -26,7 +30,25 @@ const markdownUrl = id && !entry.data.draft && entry.data.pagefind !== false ? `
 	)
 }
 
-<Default><slot /></Default>
+<Default>
+	{recipe && <p class="lt-recipe-works-with">Works with Claude, ChatGPT or any AI assistant that supports MCP, on Leantime Cloud or your own server.</p>}
+	<slot />
+	{
+		recipe && (
+			<aside class="lt-recipe-setup" aria-label="Set it up">
+				<p class="lt-recipe-setup-title">Set it up</p>
+				<ul>
+					<li>
+						<strong>Leantime Cloud:</strong> the MCP server is already on. <a href={MCP_INSTALL_PATH}>Connect your assistant</a>.
+					</li>
+					<li>
+						<strong>Your own server:</strong> get the <a href={mcpServerUrl(id!)}>MCP Server plugin</a>, then follow the <a href={MCP_INSTALL_PATH}>install guide</a>.
+					</li>
+				</ul>
+			</aside>
+		)
+	}
+</Default>
 
 <script>
 	// Screenshots shown smaller than they are (custom.css limits their height) open full size on click,
@@ -94,6 +116,23 @@ const markdownUrl = id && !entry.data.draft && entry.data.pagefind !== false ? `
 </script>
 
 <style>
+	.lt-recipe-works-with {
+		color: var(--sl-color-gray-2);
+	}
+	.lt-recipe-setup {
+		margin-top: 2.5rem;
+		padding: 1rem 1.25rem;
+		border: 1px solid var(--sl-color-gray-5);
+		border-radius: var(--lt-radius-small);
+	}
+	.lt-recipe-setup-title {
+		margin: 0;
+		font-weight: 600;
+		color: var(--sl-color-white);
+	}
+	.lt-recipe-setup ul {
+		margin-top: 0.5rem;
+	}
 	.lt-page-tools {
 		display: flex;
 		flex-wrap: wrap;

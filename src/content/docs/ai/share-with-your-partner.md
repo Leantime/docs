@@ -3,7 +3,7 @@ title: "Share home plans with your partner"
 description: "Plan your household together in Leantime: one shared project, to-dos split between you by your AI assistant, and each of you reminded about your own."
 head:
   - tag: title
-    content: "Share household to-dos with your partner in Leantime"
+    content: "Share home plans with your partner using AI in Leantime"
 plugin:
   name: "MCP Server"
   url: "https://marketplace.leantime.io/product/mcp-server/"
@@ -70,7 +70,7 @@ Your partner can connect their own AI assistant the same way (see [Connect your 
 
 ## Related
 
-- [Things your AI assistant can do in Leantime](/ai/recipes/): more recipes
+- [How to use AI for the project work you already do](/ai/recipes/): more recipes
 - [Plan a party or a wedding](/ai/plan-a-party/)
 - [Keep track of bills and money dates](/ai/bills-and-money-dates/)
 - [Run a home project, on your own or with a contractor](/ai/home-project/)
