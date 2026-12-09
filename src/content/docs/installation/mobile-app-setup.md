@@ -8,7 +8,7 @@ glance:
   minutes: 15
   level: "Some experience"
   needs:
-    - "An administrator account on a self-hosted Leantime, 3.9.5 or later (3.16.0 or later for phone notifications)"
+    - "An administrator account on a self-hosted Leantime, 3.10.2 or later (3.16.0 or later for phone notifications)"
     - "A license for the [Advanced Authentication](/plugins/advanced-authentication/) plugin"
     - "HTTPS with a certificate from a public authority"
   where:
@@ -26,7 +26,7 @@ On Leantime Cloud there's nothing to set up: the app and its notifications work 
 
 When the app says **Mobile sign-in isn't set up on** your server, it reached your server, but the server isn't ready for phones yet. If you're the administrator:
 
-1. **Check your Leantime version.** Click the **?** (help) icon at the top right of Leantime. The version is at the bottom, under **System**. The app needs 3.9.5 or later. If yours is older, [update Leantime](/installation/upgrade-guide/) first.
+1. **Check your Leantime version.** Click the **?** (help) icon at the top right of Leantime. The version is at the bottom, under **System**. You need 3.10.2 or later, because Advanced Authentication needs it. If yours is older, [update Leantime](/installation/upgrade-guide/) first.
 2. **Install and enable the Advanced Authentication plugin** with its license key. The steps are in [How do I install Advanced Authentication on my own server?](/plugins/advanced-authentication/#how-do-i-install-it-on-my-own-server) For the app, you don't need to set up any sign-in providers: people can sign in with their Leantime email and password. If the plugin is already installed, check that it's enabled and its license is current.
 3. **Check that it worked.** In the app, choose **Your own server**, or tap **Use a different server** if the message is still showing. Enter the same address and tap **Continue**. When the sign-in screen appears, mobile sign-in is set up.
 
@@ -36,8 +36,7 @@ Still not working? Find the app's message in [What does the app's error message 
 
 | You need | For | Why |
 | --- | --- | --- |
-| **Leantime 3.9.5 or later** | Signing in | Older versions can't answer the app. |
-| **Leantime 3.10.2 or later** | Signing in with a company login (SSO) | |
+| **Leantime 3.10.2 or later** | Everything in the app | Advanced Authentication needs it. |
 | **Leantime 3.16.0 or later** | Phone notifications | Earlier versions push every change in a project to everyone on it. |
 | **The [Advanced Authentication](/plugins/advanced-authentication/) plugin, enabled, with a valid license** | Everything in the app | It signs the app in with its own token, so the app never stores anyone's password. Access can be revoked without changing the password. The relay for phone notifications checks the same license. See [installing a plugin](/installation/plugin-installation/). |
 | **HTTPS with a certificate from a public authority,** such as Let's Encrypt, at an address phones can reach | Signing in | Phones don't accept self-signed certificates. A certificate from your own authority works only once it's installed and trusted on each phone. |
