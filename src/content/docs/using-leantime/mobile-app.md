@@ -170,7 +170,7 @@ Each phone signs in with its own key, called a token. The app never stores your 
 
 You don't need to change your password.
 
-Administrators can't remove one phone for someone else. To cut off all of a person's phones, deactivate their account (see [User management](/using-leantime/user-management/)).
+Administrators can't remove one phone for someone else. To cut off all of a person's phones, deactivate their account (see [User management](/using-leantime/user-management/)). This needs Leantime 3.15.1 or later. On older versions the phone keeps working, so [update Leantime](/installation/upgrade-guide/) first.
 
 ## How do I delete my account or my data?
 
