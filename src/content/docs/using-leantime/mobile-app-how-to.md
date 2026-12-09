@@ -17,7 +17,7 @@ The app has five tabs at the bottom: **Today**, **Tasks**, **Now**, **Notes** an
 
 Open **Today**. At the top, a bar runs from a sun to a moon across your day, split into **morning** (until noon), **afternoon** (until 6 pm) and **evening**. The white dot is now. The bar's color follows the sun: yellow in the morning, orange in the afternoon, pink at sunset and violet at night. It's there for time blindness: one glance tells you how much of the day has passed, without reading a clock. If you've set an evening plan-tomorrow reminder, a small amber tick marks it.
 
-![The Leantime mobile app's Today tab: today's must-do with Resume, the schedule, Quick Wins and what's due today](/_images/using-leantime/leantime-mobile-app-today-must-do.webp)
+![The Leantime mobile app's Today tab: today's must-do with Start, the task you last worked on with Resume, the schedule, Quick Wins and what's due today](/_images/using-leantime/leantime-mobile-app-today-must-do.webp)
 
 Below it, Today shows:
 
@@ -31,6 +31,7 @@ Then, in this order unless you change it:
 - **Due Today** and **Tomorrow**.
 - **Tasks to Consider:** up to three tasks with no due date that are Critical or High priority, or were added in the last seven days.
 - **Overdue**, folded until you tap it.
+- **Done Today**, at the end: the tasks you finished today.
 
 On the Quick Wins, Due Today and Tasks to Consider cards, swipe left and tap **Start** to start working on a task, or swipe right and tap **Done** to finish it.
 
@@ -40,7 +41,7 @@ To change the order or hide sections, tap the gear at the top right (**Customize
 
 Tap **Choose today's must-do** on Today. The app asks **What's your one thing today?**: the must-do that moves your work forward.
 
-![What's your one thing today? Three to-dos due today, and buttons to choose another, add a task or see what's coming up](/_images/using-leantime/leantime-mobile-app-one-thing.webp)
+![What's your one thing today? Three to-dos due today with one picked, then Choose from all tasks, Add a new task and See everything coming up](/_images/using-leantime/leantime-mobile-app-one-thing.webp)
 
 1. Pick one of the suggestions. The app offers up to three, from what's due today, what you were working on, what's coming up and what's been waiting. If yesterday's one thing is still open, it comes first.
 2. Or, under **Something else?**, use **Choose from all tasks** or **Add a new task**. With Leantime 3.17 or later, **See everything coming up** shows the days ahead first.
@@ -81,7 +82,21 @@ At the top right, the magnifier searches your tasks. The arrows change the order
 
 To finish a task without opening it, swipe it right and tap **Done**. Tap **Undo** within about five seconds if you didn't mean to.
 
-To see a project's tasks, including other people's, open **You → Your Projects** and tap the project. Group its tasks **By status** or **By person**. Tap the active one again to reverse the order. Tap the star next to a project to keep it at the top of Your Projects.
+## How do I see how a project is going?
+
+Open **You → Your Projects**. Each project shows:
+
+- **Its status,** like **On track**, **At risk** or **No status**.
+- **Project progress:** how much of it is done, like "51% complete".
+- **Its team,** as avatars.
+
+Tap the star next to a project to keep it at the top. Starred projects come first.
+
+![Your Projects: three projects, each with its status, its progress as a percentage and its team](/_images/using-leantime/leantime-mobile-app-your-projects-progress.webp)
+
+Tap a project to open it. At the top are its progress, **About this project** and **Docs**. Below them are all its open tasks, yours and other people's. Group the tasks **By status** or **By person**. Tap the active one again to reverse the order.
+
+![A project in the app: On track and 68% complete, About this project, Docs, and its open tasks grouped by status](/_images/using-leantime/leantime-mobile-app-project-tasks.webp)
 
 ## How do I track my time?
 
@@ -140,9 +155,13 @@ On a self-hosted server, Notes needs the [Notes](https://marketplace.leantime.io
 
 ## How do I read a project's docs?
 
-Open **You → Your Projects** and tap a project. **Docs**, under the project's description, shows how many pages it has. Tap it for the list of page titles. A page that sits under another one is indented. Once a project has 10 or more pages, **Find a doc** at the top searches the titles. Pull down to refresh.
+Open **You → Your Projects** and tap a project. **Docs**, under the project's description, shows how many pages it has. Tap it for the list of page titles. The pages are grouped by space, with the number of pages in each (see [How do I organize docs?](/using-leantime/docs/#how-do-i-organize-docs)). A page that sits under another one is indented. Once a project has 10 or more pages, **Find a doc** at the top searches the titles. Pull down to refresh.
 
-Tap a page to read it. Under the title, you see when it last changed and who changed it, like "Updated 2 days ago by Ben". Links open in your phone's browser. Pictures saved in Leantime show as **Picture** links. Tap one to open it in the browser. You need to be signed in to Leantime there. Pictures from other websites show in the page.
+![A project's Docs in the app: pages grouped under the spaces Launch Handbook and Meeting Notes, with one page indented under another](/_images/using-leantime/leantime-mobile-app-project-docs.webp)
+
+Tap a page to read it. Under the title, you see when it last changed. When Leantime recorded who changed it, you see that too, like "Updated 2 days ago by Ben". Otherwise you see who created the page. Links open in your phone's browser. Pictures saved in Leantime show as **Picture** links. Tap one to open it in the browser. You need to be signed in to Leantime there. Pictures from other websites show in the page.
+
+![A doc page in the app: the title, Created by Mike Johnson and Updated 1 day ago, a numbered list and a quote](/_images/using-leantime/leantime-mobile-app-doc-page.webp)
 
 The app is for reading. To add or change a doc, or to see its tags, milestone, activity and comments, use Leantime in the browser (see [Docs](/using-leantime/docs/)).
 
