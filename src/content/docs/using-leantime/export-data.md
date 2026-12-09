@@ -48,10 +48,10 @@ Each export covers one project. To export several projects, repeat the steps in 
 
 ## How do I export time?
 
-- **Your own time:** open **My Timesheets** and choose **List View**. Set the dates, then click **Export**.
-- **Everyone's time:** open **Company → All Timesheets**. Set the dates and any other filters, then click **Export**. This needs the Company Manager role or higher.
+- **Your own time:** open **My Timesheets** and choose **List View**. Set the dates and click **Search**. Then click **Export**.
+- **Everyone's time:** open **Company → All Timesheets**. Set the dates and any other filters, and click **Search**. Then click **Export**. This needs the Company Manager role or higher.
 
-Both lists start at the current week. The file has only the dates you set, so set them first to export older time.
+Both lists start at the current week. The file has only what the list shows, so click **Search** after you change the dates.
 
 The file has one row per entry, with its date, hours, to-do and project. It also says whether the time is invoiced, approved and paid (see [Time tracking](/using-leantime/timesheets/)).
 
