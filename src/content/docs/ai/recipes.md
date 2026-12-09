@@ -211,3 +211,4 @@ Before you try it:
 - [Use Leantime from your AI assistant](/ai/use-leantime-from-your-ai-assistant/): shorter examples and routines
 - [MCP server: connect your own assistant](/installation/leantime-mcp/): setup for every assistant, and the full list of what it can do
 - [AI in Leantime Cloud (L.E.O.)](/ai/leantime-cloud-ai/): the assistant built into Leantime Cloud
+- [Lean Project Management Software: Optimizing the Work Not the Headcount](https://leantime.io/lean-project-management-software/) on the Leantime blog: how these recipes keep improvement loops running
