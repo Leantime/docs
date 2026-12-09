@@ -68,8 +68,9 @@ for (const [route, page] of pages) {
 		warnings.push(`${page.rel}: ${boldQuestions.length} questions in bold text (make them ### headings, for FAQ data and anchors)`);
 	}
 
-	// The words a reader sees: link labels stay, link and image addresses go.
-	const visible = body.replace(/!\[([^\]]*)\]\([^)]*\)/g, '$1').replace(/\]\([^)]*\)/g, ']');
+	// The words a reader sees, including sample prompts in code blocks: link labels stay, link and
+	// image addresses go.
+	const visible = page.body.replace(/!\[([^\]]*)\]\([^)]*\)/g, '$1').replace(/\]\([^)]*\)/g, ']');
 	const text = (visible + ' ' + front(page.front, 'title')).toLowerCase();
 	const titleWords = searchTitle.split(':')[0].toLowerCase().replace(/[^a-z0-9 -]/g, ' ').split(/\s+/)
 		.filter((word) => word.length > 2 && !STOP.has(word));
