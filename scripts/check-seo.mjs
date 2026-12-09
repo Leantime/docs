@@ -68,11 +68,15 @@ for (const [route, page] of pages) {
 		warnings.push(`${page.rel}: ${boldQuestions.length} questions in bold text (make them ### headings, for FAQ data and anchors)`);
 	}
 
-	const text = (body + ' ' + front(page.front, 'title')).toLowerCase();
+	// The words a reader sees: link labels stay, link and image addresses go.
+	const visible = body.replace(/!\[([^\]]*)\]\([^)]*\)/g, '$1').replace(/\]\([^)]*\)/g, ']');
+	const text = (visible + ' ' + front(page.front, 'title')).toLowerCase();
 	const titleWords = searchTitle.split(':')[0].toLowerCase().replace(/[^a-z0-9 -]/g, ' ').split(/\s+/)
 		.filter((word) => word.length > 2 && !STOP.has(word));
-	// A plural in the title matches the singular on the page (tasks / task).
-	const missing = titleWords.filter((word) => !new RegExp(`\\b${word.replace(/s$/, '')}`).test(text));
+	// Whole words only. A plural in the title matches the singular on the page and the other way
+	// round (tasks / task), but "plan" doesn't match "planet".
+	const escape = (word) => word.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+	const missing = titleWords.filter((word) => !new RegExp(`\\b${escape(word.replace(/s$/, ''))}(s|es)?\\b`).test(text));
 	if (missing.length) notes.push(`${page.rel}: search title word${missing.length > 1 ? 's' : ''} not on the page: ${missing.join(', ')}`);
 	const linked = new Set();
 	for (const [, target] of body.matchAll(/\]\((\/[^)\s#]*)/g)) {
