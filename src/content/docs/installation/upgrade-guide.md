@@ -49,7 +49,7 @@ You don't have to upgrade one version at a time. Leantime runs every database ch
 
 3.10 changed more than any version since. Check these three things before you upgrade, and the rest is the same as any upgrade:
 
-1. **Set `LEAN_APP_URL`** to your public address, like `https://projects.example.com`. If a reverse proxy changes the host name, Leantime refuses forms without it. It also holds back password reset and invite emails until an owner or admin signs in.
+1. **Set `LEAN_APP_URL`** to your public address, like `https://projects.example.com`. Without it, two things can go wrong. If a reverse proxy changes the host name, Leantime refuses forms. And Leantime holds back password reset and invite emails until an owner or admin signs in.
 2. **Expect everyone to sign in again once.** Password reset links sent before the upgrade stop working.
 3. **Check times after the upgrade.** The server now always runs in UTC. People who never chose a time zone get `LEAN_DEFAULT_TIMEZONE`. Times saved before 3.10 in another time zone can show shifted.
 
