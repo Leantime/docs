@@ -38,7 +38,7 @@ Without a card, choose a plan to keep going after the trial (see [How do I choos
 
 ## How do I choose or change my plan?
 
-1. On the Billing page, click **Change Plan**.
+1. On the Billing page, click **Pick a Plan**. If you already have a plan, the button says **Change Plan**.
 2. **How big is your team?** Choose the number of users.
 3. **Choose your plan,** and **Monthly** or **Yearly**. Yearly billing costs less.
 4. Check the **Change Summary**. It shows your current plan next to the new one. Then confirm. You enter or confirm your card on a secure Stripe page.
