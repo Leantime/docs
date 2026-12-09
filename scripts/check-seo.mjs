@@ -4,6 +4,12 @@
 //   - a page without a hand-written description (missing, or the first paragraph cut off with "…")
 //   - a description outside 110-160 characters, or a search title over 65 characters
 //   - a page no other page links to (only the menu reaches it)
+//   - an FAQ written as bold questions (3 or more `**Question?**` lines): question headings
+//     (`### Question?`) give the page FAQPage data (src/routeData.ts) and an anchor per answer
+//
+// It also prints notes, which never fail the check:
+//   - words from the search title (before any colon) that the page text never uses. Search
+//     engines and AI answers look for those words on the page, not only in the title.
 //
 // It prints warnings and doesn't stop the build; with --strict it exits with an error instead,
 // for checking a content PR before it merges. Generated reference pages (api/classes,
@@ -40,6 +46,9 @@ for (const path of files(ROOT)) {
 }
 
 const warnings = [];
+const notes = [];
+// Words too common to expect on the page.
+const STOP = new Set('a an and or the to of in on for with by your you from is are how do can my its at as be this that into more leantime'.split(' '));
 const inbound = new Map([...pages.keys()].map((route) => [route, 0]));
 
 for (const [route, page] of pages) {
@@ -53,6 +62,18 @@ for (const [route, page] of pages) {
 	if (searchTitle.length > 65) warnings.push(`${page.rel}: search title is ${searchTitle.length} characters (aim for 65 or fewer)`);
 
 	const body = page.body.replace(/^\s{0,3}(```|~~~)[\s\S]*?^\s{0,3}\1/gm, '');
+
+	const boldQuestions = body.match(/^\*\*[^*\n]+\?\*\*\s*$/gm) ?? [];
+	if (boldQuestions.length >= 3) {
+		warnings.push(`${page.rel}: ${boldQuestions.length} questions in bold text (make them ### headings, for FAQ data and anchors)`);
+	}
+
+	const text = (body + ' ' + front(page.front, 'title')).toLowerCase();
+	const titleWords = searchTitle.split(':')[0].toLowerCase().replace(/[^a-z0-9 -]/g, ' ').split(/\s+/)
+		.filter((word) => word.length > 2 && !STOP.has(word));
+	// A plural in the title matches the singular on the page (tasks / task).
+	const missing = titleWords.filter((word) => !new RegExp(`\\b${word.replace(/s$/, '')}`).test(text));
+	if (missing.length) notes.push(`${page.rel}: search title word${missing.length > 1 ? 's' : ''} not on the page: ${missing.join(', ')}`);
 	const linked = new Set();
 	for (const [, target] of body.matchAll(/\]\((\/[^)\s#]*)/g)) {
 		const to = target.replace(/\/?$/, '/').toLowerCase();
@@ -66,5 +87,6 @@ for (const [route, count] of inbound) {
 }
 
 for (const warning of warnings.sort()) console.warn(`SEO: ${warning}`);
-console.log(`check-seo: ${pages.size} pages checked, ${warnings.length} to look at`);
+for (const note of notes.sort()) console.log(`SEO note: ${note}`);
+console.log(`check-seo: ${pages.size} pages checked, ${warnings.length} to look at, ${notes.length} notes`);
 if (strict && warnings.length) process.exit(1);

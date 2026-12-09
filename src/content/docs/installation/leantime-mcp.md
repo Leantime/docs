@@ -1,6 +1,6 @@
 ---
 title: "MCP server: connect AI assistants to Leantime"
-description: "Connect Claude, ChatGPT or another AI assistant to Leantime. Turn notes and emails into to-dos and get reports in plain language. Setup takes about 10 minutes."
+description: "Connect Claude, ChatGPT or another AI assistant to Leantime. Turn notes and emails into to-dos, log time and get reports. Setup takes about 10 minutes."
 head:
   - tag: title
     content: "Project Management MCP Server: Connect Claude to Leantime"
@@ -20,7 +20,7 @@ glance:
   result: "An AI assistant that lists your Leantime projects and can find and update to-dos, log time and more, with your permissions."
 ---
 
-Leantime is open source project management for non-project managers. Its MCP Server lets AI assistants such as Claude, ChatGPT, Cursor, VS Code Copilot, Windsurf and Codex work directly in your Leantime. Instead of copying to-do lists into a chat, you ask the assistant. It reads and updates Leantime for you:
+Leantime is open source project management for non-project managers. Its MCP Server lets AI assistants such as Claude, ChatGPT, Cursor, VS Code Copilot, Windsurf and Codex work directly in your Leantime. Instead of copying to-do lists into a chat, you ask the assistant. It reads and updates your to-dos, projects and time tracking for you:
 
 - "What's due for me this week, and what's overdue?"
 - "Create these five tasks in the Website project and put them in the Launch milestone."
