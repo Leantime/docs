@@ -1,6 +1,6 @@
 ---
 title: "MCP server: connect AI assistants to Leantime"
-description: "Connect Claude, ChatGPT or another AI assistant to Leantime. Turn notes and emails into tasks and get reports in plain language. Setup takes about 10 minutes."
+description: "Connect Claude, ChatGPT or another AI assistant to Leantime. Turn notes and emails into to-dos and get reports in plain language. Setup takes about 10 minutes."
 head:
   - tag: title
     content: "Project Management MCP Server: Connect Claude to Leantime"
