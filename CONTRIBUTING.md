@@ -166,7 +166,7 @@ Most people arrive from a search or an AI assistant, on the page that answers th
 - **Moved a page?** Add the old path to `redirects` in `astro.config.mjs`.
 - **Added a page for a whole section** (like `src/content/docs/installation/index.md`, shown at `/installation/`)? Delete that section's line from the `map` at the top of `nginx.conf`. Until then, the section's address redirects to its first page (`/installation/` → Installation types), so the new page would never be seen on the live site. `npm run dev` and `npm run preview` don't use nginx, so they'd show the page anyway.
 
-`npm run check:seo` lists pages without a description, descriptions and search titles of the wrong length, pages nothing links to, and FAQs written as bold text. The build prints the same list as warnings. It also prints notes, which don't fail the check, for search title words the page never uses. Use those words in the page, or change the title.
+`npm run check:seo` lists pages without a description, descriptions and search titles of the wrong length, pages nothing links to, and FAQs written as bold text. The build prints the same list as warnings. It also prints notes, which don't fail the check, for search title words the page never uses. A note is a hint, not a to-do. Use the word only where a reader would expect it, like the first paragraph. If it doesn't fit, change the title instead. Never add words just to clear a note: a page that repeats search words reads badly and ranks worse.
 
 ## AI-friendly pages
 
