@@ -80,7 +80,8 @@ for (const [route, page] of pages) {
 		const all = new Set([word, `${word}s`, `${word}es`]);
 		if (word.endsWith('ies')) all.add(`${word.slice(0, -3)}y`);
 		if (word.endsWith('y')) all.add(`${word.slice(0, -1)}ies`);
-		if (word.endsWith('es')) all.add(word.slice(0, -2));
+		// Only plurals that add -es: boxes, processes, watches, statuses. Not notes (note, not "not").
+		if (/(ss|x|z|ch|sh|[^aeiou]us)es$/.test(word)) all.add(word.slice(0, -2));
 		if (word.endsWith('s') && !word.endsWith('ss')) all.add(word.slice(0, -1));
 		return [...all];
 	};
