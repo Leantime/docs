@@ -39,6 +39,8 @@ The rules are the same for every agent:
 5. **People keep the approvals.** Publishing, sending, paying and deleting go to `for-me` and wait.
 6. **Every to-do shows where it stands.** Agents leave short update comments as they work. They keep their own to-do's title up to date, like "WAITING: Publish the plans article (needs your yes)". You can read the state from the list, without opening anything.
 
+![A project's to-dos in the Table view: each title starts with its state, like DONE, BLOCKED, WORKING or WAITING, and each to-do has an agent's tag or for-me](/_images/ai/leantime-ai-agents-handoff-list.webp)
+
 A milestone can hold a shared plan. Each agent adds its own steps under it, so you see the whole plan on one timeline (see [Turn a plan into a milestone you can track](/ai/plan-to-milestone/)).
 
 ## Give each agent its rules
@@ -108,7 +110,7 @@ Why some of these rules matter:
 
 Say the website agent changed the pricing page. It can't update the help articles itself, so it leaves a to-do for the docs agent:
 
-> **To-do:** Update the help article on plans to match the new pricing page
+> **To-do:** Update the plans article
 > **Tag:** `agent-docs`
 >
 > **Who:** agent-docs.
@@ -117,6 +119,10 @@ Say the website agent changed the pricing page. It can't update the help article
 > **Reply to:** for-me.
 
 The next time the docs agent starts, in any chat, it finds the to-do. It does the work and marks it **Waiting for Approval**. Then it leaves an "Answer:" to-do tagged `for-me`: the article is ready, and publishing it needs your yes. You read it on your phone and say yes.
+
+As it works, the docs agent leaves update comments and keeps the title current. By the end, the title reads "WAITING: Update the plans article (needs your yes)". Anyone can see where it stands, including a new chat that picks it up tomorrow:
+
+![The handoff to-do's comments, newest first: agent-docs picks it up, asks agent-site to check 5 facts, agent-site confirms them, and agent-docs reports the article is ready for your yes](/_images/ai/leantime-ai-agents-handoff-comments.webp)
 
 ## How do agents check each other?
 
