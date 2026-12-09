@@ -1,9 +1,9 @@
 ---
 title: "MCP server: connect AI assistants to Leantime"
-description: "Connect Claude, ChatGPT, Cursor, VS Code, Windsurf and Codex to Leantime with the MCP server: sign-in or tokens, client setup, every tool, and security."
+description: "Connect Claude, ChatGPT or another AI assistant to Leantime. Turn notes and emails into to-dos and get reports in plain language. Setup takes about 10 minutes."
 head:
   - tag: title
-    content: "Leantime MCP server: connect Claude, ChatGPT and Cursor"
+    content: "Project Management MCP Server: Connect Claude to Leantime"
 plugin:
   name: "MCP Server"
   url: "https://marketplace.leantime.io/product/mcp-server/"
@@ -20,7 +20,7 @@ glance:
   result: "An AI assistant that lists your Leantime projects and can find and update to-dos, log time and more, with your permissions."
 ---
 
-The MCP Server lets AI assistants such as Claude, ChatGPT, Cursor, VS Code Copilot, Windsurf and Codex work directly in your Leantime. Instead of copying task lists into a chat, you ask the assistant. It reads and updates Leantime for you:
+Leantime is open source project management for non-project managers. Its MCP Server lets AI assistants such as Claude, ChatGPT, Cursor, VS Code Copilot, Windsurf and Codex work directly in your Leantime. Instead of copying to-do lists into a chat, you ask the assistant. It reads and updates Leantime for you:
 
 - "What's due for me this week, and what's overdue?"
 - "Create these five tasks in the Website project and put them in the Launch milestone."
@@ -33,7 +33,7 @@ This page is the setup. For what to ask once you're connected, see [Use Leantime
 
 **On this page**
 
-1. [How it works](#how-it-works)
+1. [What is the Leantime MCP server?](#what-is-the-leantime-mcp-server)
 2. [Before you start](#before-you-start)
 3. [Step 1: Install the plugin (self-hosted only)](#step-1-install-the-plugin-self-hosted-only)
 4. [Step 2: Create a token](#step-2-create-a-token)
@@ -47,7 +47,7 @@ This page is the setup. For what to ask once you're connected, see [Use Leantime
 12. [Troubleshooting](#troubleshooting)
 13. [FAQ](#faq)
 
-## How it works
+## What is the Leantime MCP server?
 
 [MCP (Model Context Protocol)](https://modelcontextprotocol.io/) is an open standard that lets AI assistants call tools in other applications. Leantime's MCP server is a single web address on your Leantime:
 
@@ -593,22 +593,28 @@ Also make sure the proxy doesn't buffer or time out short requests to `/mcp`. Re
 
 ## FAQ
 
-**Is it available on Leantime Cloud?**
+### Is it available on Leantime Cloud?
+
 Yes. Use the address you open Leantime Cloud with, plus `/mcp`. Connect Claude or ChatGPT by signing in, and other assistants with a Personal Access Token.
 
-**Can I use it with ChatGPT or Claude.ai in the browser, or on my phone?**
+### Can I use it with ChatGPT or Claude.ai in the browser, or on my phone?
+
 Yes, on Leantime Cloud and on self-hosted Leantime 3.16 or later: add it as a connector and sign in (see [Step 3](#step-3-connect-your-ai-assistant)). A Claude connector you add on the web also works in the Claude phone apps. Your Leantime has to be reachable from the internet over HTTPS, and not installed in a subfolder.
 
-**Can I give the assistant read-only access?**
+### Can I give the assistant read-only access?
+
 Not with a token setting yet. Use your assistant's tool approval settings to allow only the read tools, or connect with a separate user that has the **Read Only** role. (In the current version, a Read Only user can still add, edit and delete events on their own calendar through MCP.)
 
-**Can the assistant delete my tasks or projects?**
-No. The only tool that deletes anything is `deleteEvent`, for calendar events. The assistant can still change tasks (status, assignee, dates), so keep approvals on for changes.
+### Can the assistant delete my to-dos or projects?
 
-**I used the `leantime-mcp` npm package before. Do I need to change anything?**
+No. The only tool that deletes anything is `deleteEvent`, for calendar events. The assistant can still change to-dos (status, assignee, dates), so keep approvals on for changes.
+
+### I used the `leantime-mcp` npm package before. Do I need to change anything?
+
 Yes. The npm bridge is deprecated. Replace it with one of the configurations in Step 3. Your existing token keeps working. Then remove the old package with `npm uninstall -g leantime-mcp`.
 
-**Is there an MCP server that works without the plugin?**
+### Is there an MCP server that works without the plugin?
+
 [daniel-eder/leantime-mcp](https://github.com/daniel-eder/leantime-mcp) is a community project that uses Leantime's [JSON-RPC API](/api/usage/) with an API key. It isn't maintained by the Leantime team.
 
 ## Resources
