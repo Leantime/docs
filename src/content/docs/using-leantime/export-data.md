@@ -5,6 +5,15 @@ head:
   - tag: title
     content: "Export data from Leantime: to-dos, timesheets and moves"
 checked: "3.17"
+glance:
+  minutes: 5
+  level: "Beginner"
+  needs:
+    - "A Leantime account that can see the work you want to export"
+    - "The Company Manager role or higher, to export everyone's time"
+  where:
+    - "Leantime, on the screen you want to export: **To-Dos**, **Timesheets**, a board or **My Calendar**"
+  result: "Your work as CSV, XML or image files you can open anywhere, or a request to move your whole workspace."
 ---
 
 You can download most of your work from Leantime yourself. Each export covers one part of your work, like a project's to-dos or your team's time. There's no single button that exports a whole workspace.
