@@ -111,11 +111,12 @@ Don't see **Phone notifications**? Update the app to the latest version.
 
 Tap it to open the task. A notification about a project opens the project.
 
-You can also act without opening the app. On iPhone, press and hold the notification to see its buttons. On Android, expand it:
+You can also act without opening the app. On iPhone, press and hold the notification to see its buttons. On Android, expand it.
 
-- **Reply:** write a comment on the task.
-- **Mark done:** finish the task.
-- **Start timer:** start tracking time on the task.
+- **On a comment:** **Reply**. Type your answer and send it. It's added as a comment on the task.
+- **On a task:** **Mark done** finishes the task. **Start timer** starts tracking time on it.
+
+Other notifications, like project updates and the morning summary, have no buttons. On iPhone, a button you tap on the lock screen asks you to unlock first.
 
 Your workspace's administrator sets how much a notification shows on your lock screen: everything, names only, or nothing but "New activity in Leantime".
 
@@ -188,8 +189,9 @@ The app is built to be calm:
 
 - **Large text:** it follows your phone's text size, including the largest sizes.
 - **Less motion:** it follows your phone's setting to reduce motion.
-- **No pressure:** there are no streaks, scores or badges. **Progress** shows what you did, not a number to chase.
-- **Quiet:** sounds are off until you turn them on.
+- **No pressure:** there are no streaks, scores, badges or confetti. **Progress** shows what you did, not a number to chase.
+- **Quiet if you want:** on iPhone, notifications can arrive **Quietly**, with no banner or sound (see [Can I get notifications on my phone?](#can-i-get-notifications-on-my-phone)).
+- **Fewer buzzes:** under **Settings → Sounds & Haptics**, **Only for meaningful moments** keeps vibration for finishing tasks and your one thing.
 
 ## Still stuck?
 
