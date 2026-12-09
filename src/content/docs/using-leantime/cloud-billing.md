@@ -22,15 +22,17 @@ Only the Owner sees **Billing** in the menu. If you started the trial, you're th
 | --- | --- |
 | **Your Current Plan** | Your plan, its status (**Active**, **Past Due** or **Payment Failed**), how many users you pay for, and the price. **Change Plan** and **Cancel Subscription** are here. |
 | **AI Credit Add-Ons** | Extra AI credits you buy every month, on top of your plan's |
-| **Usage Metrics** | **Users** and **Tasks** (to-dos): how many you have, out of what your plan allows. **AI Credits**: how many are left this month. |
+| **Usage Metrics** | **Users**: how many you have, out of how many you pay for. **Tasks**: how many to-dos you have. Plans don't limit projects or to-dos. **AI Credits**: how many are left this month. |
 | **Billing Information** | Your card, **Update Payment Method**, your last payment and your invoices |
 | **Danger Zone** | **Delete Account**, which deletes the whole workspace |
 
 ## How does the free trial work?
 
-When your workspace can start a trial, the Billing page shows **You're eligible for a free trial!** Click **Start Free Trial**. It starts right away. You don't need a card. The page then shows how many days are left and the date it ends.
+When your workspace can start a trial, the Billing page shows **You're eligible for a free trial!** Click **Start Free Trial**. It starts right away and lasts two weeks. You don't need a card. The page then shows how many days are left and the date it ends.
 
-During the trial you can use L.E.O. (Leantime's AI), the API and the plugins Strategy Pro, Programs, Notes, Whiteboards, Pomodoro and Custom Fields. There's no limit on to-dos.
+Add a card during the trial and you get two more weeks free: a full month in total. When the free month ends, your card is charged and your plan renews.
+
+During the trial you can use L.E.O. (Leantime's AI), the API and the plugins Strategy Pro, Programs, Notes, Whiteboards, Pomodoro and Custom Fields. There's no limit on projects or to-dos, during the trial or after.
 
 To keep going after the trial, choose a plan (see [How do I choose or change my plan?](#how-do-i-choose-or-change-my-plan)). If the trial ends without one, see [What happens to an inactive workspace?](#what-happens-to-an-inactive-workspace)
 
@@ -69,17 +71,17 @@ Leantime checks your plan's status about once an hour. If it still shows the old
 
 ## Why does Leantime say I've exceeded my plan's limits?
 
-"You have exceeded the limits of your subscription. Please purchase more credits or remove users." means your workspace has more users, or more to-dos, than your plan allows. **Usage Metrics** on the Billing page shows which. Until it's fixed, Leantime sends people to the Billing page instead of their work.
+"You have exceeded the limits of your subscription. Please purchase more credits or remove users." means your workspace has more users than your plan pays for. **Usage Metrics** on the Billing page shows which. Until it's fixed, Leantime sends people to the Billing page instead of their work.
 
 The Owner can fix it in one of these ways:
 
 - **Pay for more users:** click **Change Plan** and raise the number of users.
 - **Remove people** who no longer need access, in **Company → User Management** (see [How do I deactivate or delete someone?](/using-leantime/user-management/#how-do-i-deactivate-or-delete-someone)).
-- **Choose a plan,** if the trial ended and you're over the free to-do limit.
+- **Choose a plan,** if the trial ended.
 
 ## I'm on the team, and Leantime only shows Billing or an error
 
-Your workspace's plan needs attention: a payment failed, or the workspace has more users or to-dos than its plan allows. Only the Owner can fix that, so ask them. They can follow [What happens when a payment fails?](#what-happens-when-a-payment-fails) or [Why does Leantime say I've exceeded my plan's limits?](#why-does-leantime-say-ive-exceeded-my-plans-limits) If you can't reach the Owner, email [support@leantime.io](mailto:support@leantime.io) with your workspace's address, like `yourteam.leantime.io`.
+Your workspace's plan needs attention: a payment failed, or the workspace has more users than its plan pays for. Only the Owner can fix that, so ask them. They can follow [What happens when a payment fails?](#what-happens-when-a-payment-fails) or [Why does Leantime say I've exceeded my plan's limits?](#why-does-leantime-say-ive-exceeded-my-plans-limits) If you can't reach the Owner, email [support@leantime.io](mailto:support@leantime.io) with your workspace's address, like `yourteam.leantime.io`.
 
 ## How do I cancel?
 

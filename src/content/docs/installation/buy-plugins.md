@@ -58,7 +58,7 @@ Your updates and support keep running until the end of the year you've paid for.
 
 ## Can I try a plugin before I buy it?
 
-Yes, on Leantime Cloud. Leantime Cloud has the plugin features already switched on. Start a [free two-week Cloud trial](https://accounts.leantime.io/accounts/register/) to try them before you buy a license for your own server (see [How does the free trial work?](/using-leantime/cloud-billing/#how-does-the-free-trial-work)).
+Yes, on Leantime Cloud. Leantime Cloud has the plugin features already switched on. Start a [free Cloud trial](https://accounts.leantime.io/accounts/register/) to try them before you buy a license for your own server (see [How does the free trial work?](/using-leantime/cloud-billing/#how-does-the-free-trial-work)).
 
 This is what each plugin adds to Leantime on your own server:
 

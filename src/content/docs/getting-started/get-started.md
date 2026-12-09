@@ -1,6 +1,6 @@
 ---
 title: "Get started with Leantime"
-description: "Start a two-week Leantime Cloud trial or install Leantime on your own server, invite your team, and decide how to organize your work."
+description: "Start a free Leantime Cloud trial or install Leantime on your own server, invite your team, and decide how to organize your work."
 head:
   - tag: title
     content: "Get started with Leantime: Cloud trial or your own server"
@@ -10,15 +10,15 @@ There are two ways to use Leantime. Only the first step differs. On Leantime Clo
 
 ## How do I start with Leantime Cloud?
 
-1. **Start a free two-week trial** at [accounts.leantime.io](https://accounts.leantime.io/accounts/register/). Your workspace gets its own address, like yourteam.leantime.io.
+1. **Start a free two-week trial** at [accounts.leantime.io](https://accounts.leantime.io/accounts/register/). Add a card during the trial to get two more weeks, a full month free. Your workspace gets its own address, like yourteam.leantime.io.
 2. **Sign in and look around.** Cloud includes the marketplace plugins and the AI features inside Leantime. The exception is [Advanced Authentication](/plugins/advanced-authentication/), which is for self-hosted servers only. It adds SAML and sign-in with Google, Microsoft, GitHub and others. To see which features are core and which come from a plugin, see [What can Leantime do?](/getting-started/features/)
 3. **Invite your team** from **Company → User Management** (see [User Management](/using-leantime/user-management/)).
 
-To keep going after two weeks, choose a plan under **Company → Billing** (see [Billing on Leantime Cloud](/using-leantime/cloud-billing/)). If you don't, your workspace is paused and kept for 180 days, so you can come back to it. To pick it up again, email support@leantime.io. To remove it sooner, delete it yourself (see [Delete your Leantime Cloud account](/using-leantime/delete-cloud-account/)). The [privacy policy](https://leantime.io/privacy/) has the details.
+To keep going after the trial, choose a plan under **Company → Billing** (see [Billing on Leantime Cloud](/using-leantime/cloud-billing/)). If you don't, your workspace is paused and kept for 180 days, so you can come back to it. To pick it up again, email support@leantime.io. To remove it sooner, delete it yourself (see [Delete your Leantime Cloud account](/using-leantime/delete-cloud-account/)). The [privacy policy](https://leantime.io/privacy/) has the details.
 
 ## Is there a free plan?
 
-Leantime Cloud has no free plan. It starts with a free two-week trial. Then you choose a paid plan (see [Billing on Leantime Cloud](/using-leantime/cloud-billing/)).
+Leantime Cloud has no free plan. It starts with a free two-week trial, or a full month if you add a card. Then you choose a paid plan. Plans don't limit projects or to-dos (see [Billing on Leantime Cloud](/using-leantime/cloud-billing/)).
 
 The open source edition is free: you can host it yourself at no cost, for as many people as you like. Paid plugins and support are optional.
 
