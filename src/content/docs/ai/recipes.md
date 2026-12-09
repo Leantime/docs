@@ -79,6 +79,17 @@ Every recipe needs Leantime connected to your AI assistant (see [Connect your as
 
 **Photos**, **Schedule** and **Files**: an assistant that can do that (see [Which assistant can do what?](#which-assistant-can-do-what)). **Gmail**: Gmail connected to your assistant. **Coding agent**: Claude Code or another coding agent. **Recurring Tasks** and **CalDAV** are plugins. Leantime Cloud includes them. If you host Leantime yourself, get them from the Marketplace (CalDAV is free). Each recipe says what to do without them.
 
+## When getting started is the hard part
+
+For when you work on your own, or a to-do is too big to start. Each one ends with a single step you can take today.
+
+| You want | Recipe | Also needs |
+| --- | --- | --- |
+| Everything in your head sorted into a project with milestones and to-dos, and a first step for tomorrow | [Turn a brain dump into a project](/ai/brain-dump-to-project/) <span class="lt-pills"><span class="lt-pill lt-pill-time">About 5 min</span></span> | — |
+| A to-do you keep putting off broken into small steps, and the one that fits your energy right now | [Get unstuck: find the first step that fits your energy](/ai/get-unstuck/) <span class="lt-pills"><span class="lt-pill lt-pill-time">About 5 min</span></span> | — |
+| Your week planned around the three things that matter most, with time blocked and room to breathe | [Plan your week with your AI assistant](/ai/set-up-my-week/) <span class="lt-pills"><span class="lt-pill lt-pill-time">About 5 min</span></span> | — |
+| A reason of your own to start the to-dos you keep avoiding, found by answering a few questions | [Find a reason to start a to-do you keep putting off](/ai/find-your-why/) <span class="lt-pills"><span class="lt-pill lt-pill-time">About 5 min</span></span> | — |
+
 ## For your life outside work
 
 Leantime isn't only for work. The same assistant can plan a party, keep track of bills and run a home project.
