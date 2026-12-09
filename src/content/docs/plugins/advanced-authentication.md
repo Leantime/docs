@@ -26,7 +26,7 @@ No. You don't need to install it there: Leantime Cloud has its own sign-in. Adva
 
 ## How do I install it on my own server?
 
-- **Leantime version:** any Leantime 3 release. The mobile app's provider buttons need Leantime 3.10.2 or later and Advanced Authentication 1.4.0 or later. To check your Leantime version, click the **?** (help) icon at the top right. The version is under **System**.
+- **Leantime version:** 3.10.2 or later, for Advanced Authentication 1.3.1 and later. The mobile app's provider buttons need Leantime 3.10.2 or later and Advanced Authentication 1.4.0 or later. To check your Leantime version, click the **?** (help) icon at the top right. The version is under **System**.
 - **Get a license:** on the Leantime Marketplace it's called [Advanced Authentication](https://marketplace.leantime.io/product/advanced-auth/). The license is sized by the number of users in your Leantime (see [What counts as a user?](/installation/plugin-licenses/#what-counts-as-a-user-for-a-plugin-license)).
 - **Install it** from **Company → Leantime Apps** with the license key (see [Installing from the Marketplace](/installation/plugin-installation/#installing-from-the-marketplace)), or upload it by hand (see [Manual plugin installation](/installation/plugin-installation/#manual-plugin-installation)).
 - **Set up your sign-in providers** in `config/.env`, as described below. The plugin has no scheduled jobs.
