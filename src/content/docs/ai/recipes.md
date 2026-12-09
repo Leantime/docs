@@ -90,6 +90,17 @@ For when you work on your own, or a to-do is too big to start. Each one ends wit
 | Your week planned around the three things that matter most, with time blocked and room to breathe | [Plan your week with your AI assistant](/ai/set-up-my-week/) <span class="lt-pills"><span class="lt-pill lt-pill-time">About 5 min</span></span> | — |
 | A reason of your own to start the to-dos you keep avoiding, found by answering a few questions | [Find a reason to start a to-do you keep putting off](/ai/find-your-why/) <span class="lt-pills"><span class="lt-pill lt-pill-time">About 5 min</span></span> | — |
 
+## For research and grant work
+
+For theses, research projects and grant-funded studies, often run by one person with a deadline far away.
+
+| You want | Recipe | Also needs |
+| --- | --- | --- |
+| A thesis plan or a grant's timeline as milestones in order, with the deadlines as to-dos and early reminders | [Turn a grant or thesis timeline into milestones](/ai/research-timeline-to-milestones/) <span class="lt-pills"><span class="lt-pill lt-pill-time">About 5 min</span></span> | — |
+| A number for your progress, like papers read or words written, updated from a chat | [Track research progress with a number](/ai/research-goal-numbers/) <span class="lt-pills"><span class="lt-pill lt-pill-time">About 5 min</span></span> | — |
+| Your advisor or funder meeting notes as to-dos, with what you promised marked and easy to find | [Turn advisor or funder meetings into to-dos](/ai/advisor-meeting-to-todos/) <span class="lt-pills"><span class="lt-pill lt-pill-time">About 2 min</span></span> | — |
+| A short research update drafted from your own work, and posted on the project | [Draft a research update and post it to the project](/ai/research-update/) <span class="lt-pills"><span class="lt-pill lt-pill-time">About 5 min</span></span> | — |
+
 ## For your life outside work
 
 Leantime isn't only for work. The same assistant can plan a party, keep track of bills and run a home project.

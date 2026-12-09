@@ -36,4 +36,13 @@ A paper is too big to feel progress on. Split each stage into outcomes small eno
 - **Supervisors and co-authors** who only read along can have the **Commenter** role.
 - **Deadline moved?** Change the milestone's due date. When an unfinished stage is pushed past the end of the period, the Status Report lists it under **Changed this period**. This helps at supervision meetings. Dates moved within the period don't show there (see [Reports](/using-leantime/reports/)).
 
+## Can an AI assistant help with research work?
+
+Yes. Connect Claude, ChatGPT or another assistant to Leantime, and these recipes take on the routine parts:
+
+- [Turn a grant or thesis timeline into milestones](/ai/research-timeline-to-milestones/)
+- [Track research progress with a number](/ai/research-goal-numbers/): papers read, interviews done, words written
+- [Turn advisor or funder meetings into to-dos](/ai/advisor-meeting-to-todos/), with what you promised marked
+- [Draft a research update and post it to the project](/ai/research-update/)
+
 Back to [How should I organize my work in Leantime?](/getting-started/organize-your-work/)
