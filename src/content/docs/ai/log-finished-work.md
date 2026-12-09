@@ -8,6 +8,10 @@ plugin:
   name: "MCP Server"
   url: "https://marketplace.leantime.io/product/mcp-server/"
 checked: "3.17"
+alsoNeeds:
+  - need: gmail
+    for: "to log work from your inbox"
+    without: "list the work yourself"
 glance:
   minutes: 2
   level: "Beginner"
@@ -111,7 +115,7 @@ Break it down by to-do, and by billable and not billable.
 > - Reset the laptop password for a new sales hire: 0.25 h
 > - Gave the design team access to the shared photo drive: 0.17 h
 >
-> 0.75 h is General, not billable. 0.67 h is General, billable.
+> 0.75 h wasn't billable and 0.67 h was.
 
 Leave out the project name to count every project you logged time in. On your phone, **You → Time** in the mobile app shows the same week (see [How do I track my time?](/using-leantime/mobile-app-how-to/#how-do-i-track-my-time)).
 
@@ -127,7 +131,7 @@ Leave out the project name to count every project you logged time in. On your ph
 - **Time tracking needs to be on** in the project. If it's switched off, the assistant can create the to-dos but can't log the time.
 - **The timer always logs billable time.** A chat can't change that yet.
 - **The mobile app's Start Work is a separate timer.** It runs on your phone, and a chat can't see or stop it.
-- **Everything is logged in your name,** as the person signed in to the assistant.
+- **Time goes to the Leantime user the assistant connects as.** If you connected with your own sign-in or personal token, that's you. With a shared API key, it goes to the API user, not your timesheet (see [Running an AI agent as a team member](/installation/leantime-mcp/#running-an-ai-agent-as-a-team-member)).
 - **It can't delete to-dos.** If it created one you don't want, delete it in Leantime.
 - **What you write goes to your AI provider.** Check that this is allowed for your team before you log customer work.
 
