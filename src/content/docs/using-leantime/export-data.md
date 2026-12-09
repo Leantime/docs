@@ -60,7 +60,7 @@ The file has one row per entry, with its date, hours, to-do and project. It also
 
 - **Blueprint boards:** open the board, click **⋮** at the top right and choose **Export**. You get an XML file of the board and its cards (see [Blueprints](/using-leantime/blueprints/)).
 - **Whiteboards:** open the **☰** menu at the top left of the canvas. Save the drawing as an image, or export it as a file you can open again later (see [Can I export a whiteboard?](/using-leantime/whiteboards/#can-i-export-a-whiteboard)).
-- **Milestones:** open the project's **Milestones**, choose **Table** and click **Export**. You get a CSV file with each milestone's status, owner, dates and progress (see [Milestones](/using-leantime/roadmap-planning/)).
+- **Milestones:** open the project's **Milestones** and choose **Table**. Turn off **Group By** if it's on, because with groups the file only has the first group. Then click **Export**. You get a CSV file with each milestone's status, owner, dates and progress (see [Milestones](/using-leantime/roadmap-planning/)).
 - **Your calendar:** open **My Calendar** and click **Export**. Click **Generate iCal URL** and copy the link. Add it to Google Calendar, Outlook or Apple Calendar as a subscription. It stays up to date. It isn't a file (see [How do I see my Leantime calendar in Google, Outlook or Apple Calendar?](/using-leantime/calendars/#how-do-i-see-my-leantime-calendar-in-google-outlook-or-apple-calendar)).
 - **Docs:** there's no export yet. Copy the text of each doc into another tool.
 
