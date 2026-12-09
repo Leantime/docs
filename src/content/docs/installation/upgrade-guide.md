@@ -1,6 +1,6 @@
 ---
 title: "Upgrade Leantime"
-description: "Upgrade self-hosted Leantime and run the database update: with Docker, the command line updater or by hand, plus what changed in each version."
+description: "Upgrade self-hosted Leantime: why it matters, what to check from 3.9, the steps with Docker, the updater or by hand, and what changed in each version."
 head:
   - tag: title
     content: "Upgrade Leantime: new version and database update"
@@ -23,6 +23,16 @@ This guide is for self-hosted Leantime. Leantime Cloud is upgraded for you.
 
 An upgrade has two parts. First you replace Leantime's files with the new version: a new Docker image, the command line updater, or a release package. Then Leantime updates your database. Your projects, files, settings and plugins stay.
 
+## Why should I upgrade?
+
+Most releases fix security or privacy problems, not only add features. An older version keeps those problems open. Since 3.9, the fixes include:
+
+- **3.10:** closes a way for any signed-in user to take over another account, and hardens sign-in, single sign-on and forms.
+- **3.15:** deactivating someone ends their sessions and stops their API keys. Your calendar shows only your own personal events, and comment feeds for AI tools respect project access.
+- **3.17:** to-dos can only be assigned to people who can see the project.
+
+To see everything you'd get, pick your version on [What's new in Leantime](/whats-new/). One upgrade takes you straight to the latest version. You don't need the versions in between.
+
 ## What should I do before I upgrade?
 
 1. **Back up your database and files.** Follow [Backup and restore](/installation/backup-restore/). Some database changes can't be undone, so a backup is the only way back.
@@ -34,6 +44,16 @@ An upgrade has two parts. First you replace Leantime's files with the new versio
 5. **Pick a quiet time.** After an upgrade, people usually have to sign in again.
 
 You don't have to upgrade one version at a time. Leantime runs every database change between your version and the new one. Read the notes for all the versions you skip.
+
+## I'm on 3.9 or older. What do I need to check?
+
+3.10 changed more than any version since. Check these three things before you upgrade, and the rest is the same as any upgrade:
+
+1. **Set `LEAN_APP_URL`** to your public address, like `https://projects.example.com`. Without it, two things can go wrong. If a reverse proxy changes the host name, Leantime refuses forms. And Leantime holds back password reset and invite emails until an owner or admin signs in.
+2. **Expect everyone to sign in again once.** Password reset links sent before the upgrade stop working.
+3. **Check times after the upgrade.** The server now always runs in UTC. People who never chose a time zone get `LEAN_DEFAULT_TIMEZONE`. Times saved before 3.10 in another time zone can show shifted.
+
+If your proxy or CDN connects from a public address, or you sign in with OpenID Connect, see [3.10](#310) for two more settings.
 
 ## What happens during the database update?
 
@@ -144,6 +164,13 @@ Use these steps if you can't use Docker or the updater, for example on shared ho
 On shared hosting, do the same with your control panel's **File Manager** or FTP: upload the new files into a new folder, copy the items from step 4 into it, then rename the folders. See [Shared hosting](/installation/shared-hosting/).
 
 Installed from git? After you pull the new version, run `composer install`. New versions can add dependencies.
+
+## How do I know when a new version is out?
+
+If you set a version number for Docker, or install by hand, Leantime doesn't update by itself. To hear about each release:
+
+- **Follow the [What's new RSS feed](/whats-new/rss.xml)** in a feed reader, Slack or Discord.
+- **Watch the repository on GitHub:** on [Leantime/leantime](https://github.com/Leantime/leantime), click **Watch → Custom → Releases**. GitHub then emails you each release.
 
 ## What changed between versions?
 

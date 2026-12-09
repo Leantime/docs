@@ -36,7 +36,9 @@ function cmp(a: string, b: string) {
 }
 const minor = (v: string) => v.split('.').slice(0, 2).join('.');
 const items = (data.items as Item[]).slice().sort((a, b) => cmp(b.since, a.since));
-const highlights = items.filter((i) => i.highlight);
+const highlights = items.filter((i) => i.highlight && i.theme !== 'security');
+// Fixes lead the page: admins upgrade for what an update fixes more than for what it adds.
+const fixes = items.filter((i) => i.theme === 'security');
 const asked = items.filter((i) => i.requested);
 const steps = [...(data.steps as Step[])].sort((a, b) => cmp(a.since, b.since));
 // "plugins" keeps every plugin release (the RSS feed lists them all); the page shows each plugin's newest.
@@ -45,7 +47,10 @@ const mobile = ((data as { mobile?: MobileEntry[] }).mobile ?? []).slice().sort(
 // As the app's own What's new sheet names it: "Version 1.1.0 update 4".
 const appVersion = (m: MobileEntry) => `App ${m.version}${m.update ? ` update ${m.update}` : ''}`;
 const slug = (s: string) => s.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
-const themes = data.themes
+const rank = (id: string) => (id === 'security' ? 0 : id === 'fixes' ? 1 : 2);
+const themes = [...data.themes]
+	// Security first, then fixes, then the features in their usual order.
+	.sort((a, b) => rank(a.id) - rank(b.id))
 	.map((t) => ({ ...t, slug: slug(t.title), list: items.filter((i) => i.theme === t.id) }))
 	.filter((t) => t.list.length);
 // Text from whats-new.json is plain; `backticks` mark setting names and commands.
@@ -70,8 +75,16 @@ const fmt = (s: string) => esc(s).replace(/`([^`]+)`/g, '<code>$1</code>');
 
 	<section class="lt-wn-sec" aria-labelledby="lt-wn-missing-title">
 		<h2 class="lt-wn-section-title" id="lt-wn-missing-title" data-missing-title>What's new since Leantime {data.oldest}</h2>
-		<p class="lt-wn-lead" aria-live="polite" data-lead>{items.length} improvements. The biggest:</p>
-		<ul class="lt-wn-list lt-wn-short">{highlights.map((i) => <Card item={i} />)}</ul>
+		<p class="lt-wn-lead" aria-live="polite" data-lead>{items.length} improvements, including {fixes.length} security and privacy fixes.</p>
+		<div class="lt-wn-subsec" data-fixes>
+			<h3 class="lt-wn-eyebrow">Security and privacy fixes</h3>
+			<ul class="lt-wn-list lt-wn-fixes">{fixes.map((i) => <Card item={i} />)}</ul>
+		</div>
+		<div class="lt-wn-subsec" data-short>
+			<h3 class="lt-wn-eyebrow">The biggest new features</h3>
+			<ul class="lt-wn-list lt-wn-short">{highlights.map((i) => <Card item={i} />)}</ul>
+		</div>
+		<p class="lt-wn-meta-text lt-wn-how" data-how-link>One upgrade gets you all of it. See <a href="#ready-to-upgrade">how to upgrade</a>.</p>
 	</section>
 
 	<section class="lt-wn-sec" aria-labelledby="lt-wn-asked-title" data-asked>
@@ -239,7 +252,16 @@ const fmt = (s: string) => esc(s).replace(/`([^`]+)`/g, '<code>$1</code>');
 					featured.add(c.dataset.key!);
 				}
 			});
-			$('.lt-wn-short').hidden = shown === 0;
+			$('[data-short]').hidden = shown === 0;
+
+			// Security and privacy fixes the reader doesn't have yet, listed first.
+			let fixCount = 0;
+			$$('.lt-wn-fixes .lt-wn-item').forEach((c) => {
+				const on = isNew(c.dataset.since!, from);
+				c.hidden = !on;
+				if (on) fixCount++;
+			});
+			$('[data-fixes]').hidden = fixCount === 0;
 
 			// You asked for these: requested items the reader doesn't have, not already listed above.
 			let askedCount = 0;
@@ -285,9 +307,11 @@ const fmt = (s: string) => esc(s).replace(/`([^`]+)`/g, '<code>$1</code>');
 				: upToDate
 					? `You're up to date`
 					: `New since Leantime ${from}`;
+			const fixText = fixCount ? `, including ${plural(fixCount, 'security or privacy fix', 'security and privacy fixes')}` : '';
 			$('[data-lead]').textContent = upToDate
 				? `You have Leantime ${latest}, the latest version.`
-				: `${plural(total, 'improvement', 'improvements')}${from ? ` since ${from}` : ''}. The biggest:`;
+				: `${plural(total, 'improvement', 'improvements')}${from ? ` since ${from}` : ''}${fixText}.`;
+			$('[data-how-link]').hidden = upToDate;
 			$('#lt-wn-categories').hidden = total === 0;
 			updateAll();
 		}
@@ -373,12 +397,14 @@ const fmt = (s: string) => esc(s).replace(/`([^`]+)`/g, '<code>$1</code>');
 		color: var(--sl-color-text-accent);
 	}
 	.lt-wn h2.lt-wn-eyebrow,
+	.lt-wn h3.lt-wn-eyebrow,
 	.lt-wn h2.lt-wn-acc-title {
 		margin: 0;
 		padding: 0;
 		border: 0;
 	}
-	.lt-wn h2.lt-wn-eyebrow {
+	.lt-wn h2.lt-wn-eyebrow,
+	.lt-wn h3.lt-wn-eyebrow {
 		font-size: var(--lt-label-size);
 		line-height: 1.5;
 	}
@@ -518,11 +544,15 @@ const fmt = (s: string) => esc(s).replace(/`([^`]+)`/g, '<code>$1</code>');
 	.lt-wn .lt-wn-steps .lt-wn-acc-body {
 		padding-block: 0.25rem 0;
 	}
-	.lt-wn-short {
-		margin-block-start: 1.5rem;
+	/* Fixes first, then the biggest new features: each with a small heading. */
+	.lt-wn-subsec {
+		margin-block-start: 1.25rem;
 	}
-	.lt-wn-short .lt-wn-list {
-		margin-block-start: 0.5rem;
+	.lt-wn-subsec .lt-wn-list {
+		margin-block-start: 0.25rem;
+	}
+	.lt-wn-how {
+		margin-block-start: 1rem !important;
 	}
 
 	/* Lists of changes */
