@@ -11,6 +11,9 @@
 export const MCP_SERVER_URL = 'https://marketplace.leantime.io/product/mcp-server/';
 export const MCP_INSTALL_PATH = '/installation/leantime-mcp/';
 
+/** The first line of every recipe, on the page and in its Markdown copy. */
+export const WORKS_WITH = 'Works with Claude, ChatGPT or any AI assistant that supports MCP, on Leantime Cloud or your own server.';
+
 /** Pages about recipes in general, not a recipe themselves. */
 const HUBS = new Set(['ai/recipes', 'ai/use-leantime-from-your-ai-assistant']);
 

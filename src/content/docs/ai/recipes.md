@@ -101,11 +101,11 @@ These are the tools the assistant uses. You don't need to name them. Ask in plai
 | Change to-dos: status, owner, dates and milestone | `editTask`, `bulkEditTasks`, `bulkScheduleTasks` |
 | List, add and change milestones | `findMilestones`, `getMilestone`, `addMilestone`, `addMilestonesForProject`, `editMilestone` |
 | Find projects with their progress and team | `getAllProjects`, `findProject`, `getProject`, `getFullProjectOverview`, `getProjectsAssignedToUser`, `getUsersAssignedToProject` |
-| Add and change projects and their teams, for Company Managers and above | `addProject`, `editProject`, `patchProject`, `addUserToProject`, `removeUserFromProject` |
+| Add projects and change their teams, for Company Managers and above. For now, change project settings in Leantime itself: `editProject` can reset settings it didn't mention ([known issue](/installation/leantime-mcp/#projects)) | `addProject`, `editProject`, `patchProject`, `addUserToProject`, `removeUserFromProject` |
 | Read goals and how they roll up | `getAllGoals`, `getGoal`, `getGoalsByMilestone`, `getChildGoals`, `getParentKPIs` |
 | Add goals and update their numbers | `createGoalboard`, `createGoal`, `editGoal` |
 | Read your calendar and get its subscribe link | `getCalendar`, `getICalUrl` |
-| Add, change and delete your events | `addEvent`, `bulkAddEvents`, `editEvent`, `bulkEditEvents`, `deleteEvent` |
+| Add and delete your events. For now, change existing events in Leantime itself: an edit from the assistant turns them into all-day events ([known issue](/installation/leantime-mcp/#calendar-and-planning)) | `addEvent`, `bulkAddEvents`, `editEvent`, `bulkEditEvents`, `deleteEvent` |
 | Plan your day: block time for to-dos and split big ones into steps | `scheduleTaskOnCalendar`, `scheduleDay`, `breakdownTask` |
 | See what's coming up and set reminders | `getComingUp`, `setTaskReminder`, `getReminderSettings`, `updateReminderSettings` |
 | Read and add comments, and post project status updates | `getComments`, `pollComments`, `addComment`, `getAllProjectComments`, `addProjectStatusUpdate` |

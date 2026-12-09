@@ -5,13 +5,14 @@
  * you are and what the page is.
  */
 import Default from '@astrojs/starlight/components/MarkdownContent.astro';
-import { isRecipe, mcpServerUrl, MCP_INSTALL_PATH } from '../lib/recipes';
+import { isRecipe, mcpServerUrl, MCP_INSTALL_PATH, WORKS_WITH } from '../lib/recipes';
 
 const { entry, id } = Astro.locals.starlightRoute;
 // Pages outside the docs collection (the search page, pagefind: false) have no Markdown copy.
 const markdownUrl = id && !entry.data.draft && entry.data.pagefind !== false ? `/${id}.md` : undefined;
 // AI recipes name the assistants they work with first, and end with how to set them up
 // (src/lib/recipes.ts). Plain HTML in the page, so search engines and AI assistants read it too.
+// The page's Markdown copy gets the same two parts (src/pages/[...slug].md.ts).
 const recipe = isRecipe(id, entry.data);
 ---
 
@@ -31,7 +32,7 @@ const recipe = isRecipe(id, entry.data);
 }
 
 <Default>
-	{recipe && <p class="lt-recipe-works-with">Works with Claude, ChatGPT or any AI assistant that supports MCP, on Leantime Cloud or your own server.</p>}
+	{recipe && <p class="lt-recipe-works-with">{WORKS_WITH}</p>}
 	<slot />
 	{
 		recipe && (
