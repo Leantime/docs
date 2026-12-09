@@ -91,7 +91,7 @@ Start my timer on the Leantime to-do "Set up the new printer in reception".
 Stop my timer.
 ```
 
-When you stop it, Leantime logs the time on the to-do: 40 minutes of work shows as 0.67 hours. It's the same timer as **Start Work** on the to-do in Leantime, so you can also stop it there.
+When you stop it, Leantime logs the time on the to-do: 40 minutes of work shows as 0.67 hours. It's the same timer as **Start Work** on the to-do in Leantime on the web, so you can also stop it there. On your phone, it shows in the Leantime mobile app under **You → Time**, where **Punch Out** stops it.
 
 Time from the timer is logged as **General, billable**. If the work isn't billable, change the type in your timesheet (see [Time tracking](/using-leantime/timesheets/)). Or log it afterwards with the request above, where you choose the type yourself.
 
@@ -115,7 +115,7 @@ Break it down by to-do, and by billable and not billable.
 
 Leave out the project name to count every project you logged time in.
 
-Away from your desk? The Leantime mobile app tracks time too. It has a timer for a to-do, **Log Time** with **Billable** or **Non-billable**, and your week's hours under **You → Time** (see [How do I track my time?](/using-leantime/mobile-app-how-to/#how-do-i-track-my-time)).
+Away from your desk? The Leantime mobile app shows your week's hours under **You → Time**. There you can also log time as **Billable** or **Non-billable** (see [How do I track my time?](/using-leantime/mobile-app-how-to/#how-do-i-track-my-time)).
 
 ## Tips
 
@@ -128,6 +128,7 @@ Away from your desk? The Leantime mobile app tracks time too. It has a timer for
 
 - **Time tracking needs to be on** in the project. If it's switched off, the assistant can create the to-dos but can't log the time.
 - **The timer logs billable time.** Change the type in your timesheet if the work isn't billable.
+- **The mobile app's Start Work is a different timer.** It runs on your phone, and a chat can't see or stop it. A timer started from a chat shows in the app only under **You → Time**.
 - **Everything is logged in your name,** as the person signed in to the assistant.
 - **It can't delete to-dos.** If it created one you don't want, delete it in Leantime.
 - **What you write goes to your AI provider.** Check that this is allowed for your team before you log customer work.
