@@ -49,7 +49,7 @@ The assistant follows the to-do to its milestone, then to the goals linked to th
 >
 > Is that still why you're doing this?
 
-If you say yes, that's your reason. If the answer has changed, say what it is now. Either way, the next step works the same: ask it to save your answer as "Why this matters to me: …" and to suggest a first step.
+If you say yes, that's your reason. If the answer has changed, say what it is now. Either way, the next step works the same: ask it to save your answer as "Why this matters to me: …", suggest a first step, and add that step as a subtask.
 
 A to-do that isn't under a milestone has no path to a goal. The assistant can still show you what its project is for, from the project's description. If there's nothing there either, it asks you, as below.
 
@@ -61,10 +61,11 @@ two weeks. For each one, ask me how it might connect to something I
 care about, and let me answer first. If I'm stuck, offer one
 possible link as a question I can change or reject. Don't invent a
 link if there isn't one.
-Once I've named the link, suggest a first step that starts from it,
-and add one line to the to-do's description in my words: "Why this
-matters to me: …". Keep the text that's already there.
-Show me before you change anything.
+Once I've named the link, suggest a first step that starts from it.
+When I say yes, add one line to the to-do's description in my words,
+"Why this matters to me: …", keeping the text that's already there,
+and add the first step as a subtask. Show me before you change
+anything.
 ```
 
 The assistant goes through the to-dos you've left alone, one at a time. It goes something like this:
@@ -123,6 +124,7 @@ Not every to-do connects to something you love. For those, other things help:
 - **It can't name the milestone:** to-do searches show it as "Untitled Milestone" with a number. Ask it to look the milestone up by that number.
 - **The new line runs into the text above it in Leantime:** ask the assistant to start the line as a new paragraph.
 - **The assistant changed the to-do's text:** it rewrites the whole description to add the line. Ask it to put back what was there. That's why the request says "keep the text that's already there".
+- **The description has images, links or formatting:** add the line yourself in Leantime, so nothing gets lost when the description is saved again.
 
 ## Related
 
