@@ -37,6 +37,7 @@ The rules are the same for every agent:
 3. **To hand work to another agent, add a to-do with its tag.** The to-do says who it's for and what to do. It also says what you should see when it's done, and who gets the reply.
 4. **Finished work comes back.** The agent puts the result in a comment and marks the to-do **Waiting for Approval**. Then it adds an "Answer:" to-do tagged for whoever asked: the other agent, or you. For bigger jobs, it also adds a recap to-do: what it did, and what you should see change.
 5. **People keep the approvals.** Publishing, sending, paying and deleting go to `for-me` and wait.
+6. **Every to-do shows where it stands.** Agents leave short update comments as they work. They keep their own to-do's title up to date, like "WAITING: Publish the plans article (needs your yes)". You can read the state from the list, without opening anything.
 
 A milestone can hold a shared plan. Each agent adds its own steps under it, so you see the whole plan on one timeline (see [Turn a plan into a milestone you can track](/ai/plan-to-milestone/)).
 
@@ -55,8 +56,9 @@ When you start:
 - Read the open to-dos tagged "agent-docs" in the project "Website",
   newest first. Skip the ones that are "Blocked" or "Waiting for
   Approval": they're waiting on someone else.
-- Read each one's description and comments. A to-do that starts
-  with "Answer:" is a reply to something you asked.
+- Read each one's description and comments.
+- A to-do that starts with "Answer:" is a reply to something you
+  asked. It's a note, not a job: use it, then set it to "Done".
 
 To hand work to another agent:
 - Add a to-do in "Website" and tag it with that agent's tag.
@@ -66,15 +68,24 @@ To hand work to another agent:
   You should see: what's true when it's done.
   Reply to: your own tag.
 
+While you work:
+- Add a short update comment when something changes: what you did,
+  what's next, and anything you're waiting for.
+- Keep the title of your own to-do current. Start it with its state
+  and add a short note when it helps:
+  "WORKING:", "WAITING:", "BLOCKED:" or "DONE:".
+  Example: "WAITING: Update the plans article (needs your yes)".
+
 When you finish a to-do:
 - Add a comment with the result and set it to "Waiting for Approval".
   Never set "Done".
-- Add a to-do that starts with "Answer:" and the to-do's title.
-  Tag it with the to-do's "Reply to" tag, or "for-me" if there's none.
-  Link the finished to-do in its description.
+- If it was a job, not an "Answer:" note, add a to-do that starts
+  with "Answer:" and the job's title. Tag it with the job's
+  "Reply to" tag, or "for-me" if there's none. Link the finished
+  to-do in its description. Never answer an "Answer:" note.
 - If the work changed something people will notice, add a to-do
   that starts with "DONE:", with what you did and what we should
-  see change.
+  see change. Set it to "Done" right away: it's a record, not a job.
 
 Anything that publishes, sends, pays or deletes:
 - Don't do it. Add a to-do tagged "for-me" with what you'd do,
@@ -90,6 +101,7 @@ Why some of these rules matter:
 - **"You should see."** It tells the next agent when the job is done, and it tells you how to check without asking.
 - **"Reply to."** The agent that asked may be a new chat next time. The "Answer:" to-do with its tag is how it finds the reply.
 - **"Skip Waiting for Approval."** A finished to-do keeps its agent's tag. Without this rule, the next chat may do the work again.
+- **Update comments and titles.** A new chat reads the comments to pick up where the last one stopped. The title shows the state in every list and notification, and to any assistant that searches the to-dos. Agents only change the titles of their own to-dos.
 - **"Don't change other agents' to-dos."** Two agents editing one to-do can undo each other. A comment is safe.
 
 ## What does a handoff look like?
