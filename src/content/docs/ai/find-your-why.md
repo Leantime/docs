@@ -32,6 +32,27 @@ people can actually use.
 
 The assistant forgets this when the chat ends. Many assistants let you save instructions or notes they read in every chat. Put this list there, and you only write it once.
 
+## Start from your goals
+
+If you've set [goals](/using-leantime/goals/) or written what a project is for, you already wrote down some of your reasons. The assistant can find them and show them back to you, in your words:
+
+```
+For "Practice French 20 minutes", show me where it leads: its
+milestone, the goal that depends on that milestone, and what the
+project is for. Quote my own words. Then ask me if that's still why
+I'm doing it. Don't add a reason of your own.
+```
+
+The assistant follows the to-do to its milestone, then to the goals linked to that milestone:
+
+> "Practice French 20 minutes" is part of the milestone **Conversational by summer**. Your goal **Spend a month in Lyon and get by in French** depends on it. You're at 2 of 20 conversations in French.
+>
+> Is that still why you're doing this?
+
+If you say yes, that's your reason. If the answer has changed, say what it is now. Either way, the next step works the same: ask it to save your answer as "Why this matters to me: …" and to suggest a first step.
+
+A to-do that isn't under a milestone has no path to a goal. The assistant can still show you what its project is for, from the project's description. If there's nothing there either, it asks you, as below.
+
 ## Find your reason for each stuck to-do
 
 ```
@@ -99,6 +120,7 @@ Not every to-do connects to something you love. For those, other things help:
 ## What if something goes wrong?
 
 - **The assistant tells you the reason instead of asking:** say "Ask me first, and wait for my answer."
+- **It can't name the milestone:** to-do searches show it as "Untitled Milestone" with a number. Ask it to look the milestone up by that number.
 - **The new line runs into the text above it in Leantime:** ask the assistant to start the line as a new paragraph.
 - **The assistant changed the to-do's text:** it rewrites the whole description to add the line. Ask it to put back what was there. That's why the request says "keep the text that's already there".
 
