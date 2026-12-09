@@ -3,7 +3,7 @@ title: "Turn timesheets into an invoice"
 description: "Turn the billable time your team logged in Leantime into an invoice with an AI assistant, per person or per to-do, then mark the time as invoiced."
 head:
   - tag: title
-    content: "Invoice from Leantime timesheets with an AI assistant"
+    content: "Turn timesheets into an invoice with AI in Leantime"
 plugin:
   name: "MCP Server"
   url: "https://marketplace.leantime.io/product/mcp-server/"
@@ -109,6 +109,6 @@ The assistant can't mark time as invoiced for you. See [How do I mark time as in
 
 ## Related
 
-- [Things your AI assistant can do in Leantime](/ai/recipes/): more recipes
+- [How to use AI for the project work you already do](/ai/recipes/): more recipes
 - [Time tracking](/using-leantime/timesheets/)
 - [Use Leantime from your AI assistant](/ai/use-leantime-from-your-ai-assistant/)

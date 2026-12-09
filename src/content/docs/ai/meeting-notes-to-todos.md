@@ -3,7 +3,7 @@ title: "Turn your notes into to-dos"
 description: "Paste a brain dump or meeting notes into Claude or ChatGPT, connected to Leantime over MCP, and get assigned to-dos with due dates, priorities and a tag."
 head:
   - tag: title
-    content: "Turn notes into Leantime to-dos with Claude or ChatGPT"
+    content: "Turn meeting notes into tasks with AI in Leantime"
 plugin:
   name: "MCP Server"
   url: "https://marketplace.leantime.io/product/mcp-server/"
@@ -105,7 +105,7 @@ Use one tag per kind of meeting, like `launch-checkin` or `client-weekly`, rathe
 
 ## Related
 
-- [Things your AI assistant can do in Leantime](/ai/recipes/): more recipes
+- [How to use AI for the project work you already do](/ai/recipes/): more recipes
 - [Turn a photo of your whiteboard or notebook into to-dos](/ai/photo-to-todos/)
 - [Use Leantime from your AI assistant](/ai/use-leantime-from-your-ai-assistant/)
 - [Get a standup report every morning](/ai/standup-report/)

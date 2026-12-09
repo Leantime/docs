@@ -3,7 +3,7 @@ title: "Set up a project for someone else"
 description: "Have Claude or ChatGPT create a Leantime project, add a teammate to its team and assign them their first tasks, in one request you check first."
 head:
   - tag: title
-    content: "Set up a Leantime project for a teammate with AI"
+    content: "Set up a project for a teammate with AI in Leantime"
 plugin:
   name: "MCP Server"
   url: "https://marketplace.leantime.io/product/mcp-server/"
@@ -41,7 +41,7 @@ On older versions, add people on the project's **Team** tab (see [Projects](/usi
 
 ## Related
 
-- [Things your AI assistant can do in Leantime](/ai/recipes/): more recipes
+- [How to use AI for the project work you already do](/ai/recipes/): more recipes
 - [Use Leantime from your AI assistant: start a new project in one message](/ai/use-leantime-from-your-ai-assistant/#start-a-new-project-in-one-message)
 - [Projects](/using-leantime/managing-projects/)
 - [Notifications](/using-leantime/notifications/)

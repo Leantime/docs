@@ -183,6 +183,6 @@ Open the project's to-dos and look at **Waiting for Approval** and **Blocked**, 
 ## Related
 
 - [Hand to-dos to a coding agent](/ai/coding-agent/)
-- [Things your AI assistant can do in Leantime](/ai/recipes/): more recipes
+- [How to use AI for the project work you already do](/ai/recipes/): more recipes
 - [Use Leantime from your AI assistant](/ai/use-leantime-from-your-ai-assistant/)
 - [MCP server: connect your own assistant](/installation/leantime-mcp/)

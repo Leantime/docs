@@ -2,6 +2,7 @@ import type { APIRoute, GetStaticPaths } from 'astro';
 import { getCollection, type CollectionEntry } from 'astro:content';
 import { whatsNewMarkdown } from '../lib/whats-new-markdown';
 import { needLines } from '../lib/recipe-needs';
+import { isRecipe, mcpServerUrl, MCP_INSTALL_PATH, WORKS_WITH } from '../lib/recipes';
 
 const SITE = 'https://docs.leantime.io';
 
@@ -59,7 +60,21 @@ export const GET: APIRoute<{ entry: CollectionEntry<'docs'> }> = ({ props }) => 
 		if (glance.result) header.push(`- At the end: ${glance.result}`);
 		header.push('');
 	}
-	return new Response(absolute(header.join('\n')) + '\n' + body, {
+	// AI recipes: the same first line and "Set it up" links as the page (MarkdownContent.astro).
+	const recipe = isRecipe(entry.id, entry.data);
+	const intro = recipe ? `${WORKS_WITH}\n\n` : '';
+	const setup = recipe
+		? [
+				'',
+				'',
+				'## Set it up',
+				'',
+				`- Leantime Cloud: the MCP server is already on. Connect your assistant: ${SITE}${MCP_INSTALL_PATH}`,
+				`- Your own server: get the MCP Server plugin (${mcpServerUrl(entry.id)}), then follow the install guide: ${SITE}${MCP_INSTALL_PATH}`,
+				'',
+			].join('\n')
+		: '';
+	return new Response(absolute(header.join('\n')) + '\n' + intro + body + setup, {
 		headers: { 'Content-Type': 'text/markdown; charset=utf-8' },
 	});
 };

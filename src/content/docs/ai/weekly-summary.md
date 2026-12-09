@@ -3,7 +3,7 @@ title: "Get a weekly project summary"
 description: "Have an AI assistant write a project's weekly summary from Leantime and post it as a project update: done, blocked, next week, milestones and hours."
 head:
   - tag: title
-    content: "Weekly project summary from Leantime with Claude"
+    content: "Write your weekly status update with AI in Leantime"
 plugin:
   name: "MCP Server"
   url: "https://marketplace.leantime.io/product/mcp-server/"
@@ -92,7 +92,7 @@ Good to know:
 
 ## Related
 
-- [Things your AI assistant can do in Leantime](/ai/recipes/): more recipes
+- [How to use AI for the project work you already do](/ai/recipes/): more recipes
 - [Get a standup report every morning](/ai/standup-report/)
 - [Use Leantime from your AI assistant: routines worth keeping](/ai/use-leantime-from-your-ai-assistant/#routines-worth-keeping)
 - [Projects: what's on the project overview](/using-leantime/managing-projects/#whats-on-the-project-overview)

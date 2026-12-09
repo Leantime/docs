@@ -3,7 +3,7 @@ title: "Plan a party or a wedding"
 description: "Have Claude or ChatGPT plan a birthday, holiday party or wedding in Leantime: milestones, to-dos counted back from the date, and the party on your calendar."
 head:
   - tag: title
-    content: "Plan a party or wedding in Leantime with your AI assistant"
+    content: "Plan a party or wedding with AI in Leantime"
 plugin:
   name: "MCP Server"
   url: "https://marketplace.leantime.io/product/mcp-server/"
@@ -102,7 +102,7 @@ The assistant can't add ideas, whiteboards, Docs pages or pictures yet. Do those
 
 ## Related
 
-- [Things your AI assistant can do in Leantime](/ai/recipes/): more recipes
+- [How to use AI for the project work you already do](/ai/recipes/): more recipes
 - [See your plans in your phone's calendar](/ai/plans-in-your-phone-calendar/)
 - [Run a home project, on your own or with a contractor](/ai/home-project/)
 - [Milestones and the Timeline](/using-leantime/roadmap-planning/)

@@ -3,7 +3,7 @@ title: "Set goals and check in on them every week"
 description: "Have an AI assistant set up goals in Leantime with milestones and to-dos, then update the numbers every week and post a check-in for your team."
 head:
   - tag: title
-    content: "Set and track project goals in Leantime with AI"
+    content: "Set and check in on project goals with AI in Leantime"
 plugin:
   name: "MCP Server"
   url: "https://marketplace.leantime.io/product/mcp-server/"
@@ -98,4 +98,4 @@ Yes. Ask Claude in a chat to run it every week, the same way as the [morning sta
 - [Goals](/using-leantime/goals/)
 - [Milestones](/using-leantime/roadmap-planning/)
 - [Get a standup report every morning](/ai/standup-report/)
-- [Things your AI assistant can do in Leantime](/ai/recipes/)
+- [How to use AI for the project work you already do](/ai/recipes/)

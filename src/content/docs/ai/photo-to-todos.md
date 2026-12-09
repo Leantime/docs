@@ -3,7 +3,7 @@ title: "Turn a photo of your whiteboard or notebook into to-dos"
 description: "Send a photo of your whiteboard, notebook or sticky notes to an AI assistant connected to Leantime and get to-dos with due dates, priorities and reminders."
 head:
   - tag: title
-    content: "Turn a whiteboard or notebook photo into Leantime to-dos"
+    content: "Turn a whiteboard photo into tasks with AI in Leantime"
 plugin:
   name: "MCP Server"
   url: "https://marketplace.leantime.io/product/mcp-server/"
@@ -103,6 +103,6 @@ In one test it also gave a neutral title to a line the writer probably wouldn't 
 
 ## Related
 
-- [Things your AI assistant can do in Leantime](/ai/recipes/): more recipes
+- [How to use AI for the project work you already do](/ai/recipes/): more recipes
 - [Turn your notes into to-dos](/ai/meeting-notes-to-todos/)
 - [To-dos](/using-leantime/task-management/)

@@ -3,7 +3,7 @@ title: "Get a standup report every morning"
 description: "Have an AI assistant write a project's standup from Leantime: done, in progress, waiting, blocked and time logged, on request or every morning."
 head:
   - tag: title
-    content: "Daily standup report from Leantime with Claude"
+    content: "Write your daily standup report with AI in Leantime"
 plugin:
   name: "MCP Server"
   url: "https://marketplace.leantime.io/product/mcp-server/"
@@ -104,7 +104,7 @@ If a to-do appears that wasn't finished recently, ask the assistant to leave it 
 
 ## Related
 
-- [Things your AI assistant can do in Leantime](/ai/recipes/): more recipes
+- [How to use AI for the project work you already do](/ai/recipes/): more recipes
 - [Turn your notes into to-dos](/ai/meeting-notes-to-todos/)
 - [Get a weekly project summary](/ai/weekly-summary/): the same idea, once a week, for the team, your manager or a client
 - [Set goals and check in on them every week](/ai/goals-check-in/)
