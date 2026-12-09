@@ -478,6 +478,7 @@ Each recipe is one job, start to finish: what to ask, what you get back and what
 **For developers and AI agents:**
 - [Hand to-dos to a coding agent](/ai/coding-agent/)
 - [Give each AI agent its own to-do list](/ai/agent-todo-lists/)
+- [Run a team of AI agents that hand work to each other](/ai/agents-hand-off/)
 
 **For life outside work:**
 - [Plan a party or a wedding](/ai/plan-a-party/)
