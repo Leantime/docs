@@ -1,9 +1,9 @@
 ---
 title: "MCP server: connect AI assistants to Leantime"
-description: "Connect Claude, ChatGPT, Cursor, VS Code, Windsurf and Codex to Leantime with the MCP server: sign-in or tokens, client setup, every tool, and security."
+description: "Connect Claude, ChatGPT or another AI assistant to Leantime. Turn notes and emails into tasks and get reports in plain language. Setup takes about 10 minutes."
 head:
   - tag: title
-    content: "Leantime MCP server: connect Claude, ChatGPT and Cursor"
+    content: "Project Management MCP Server: Connect Claude to Leantime"
 plugin:
   name: "MCP Server"
   url: "https://marketplace.leantime.io/product/mcp-server/"
