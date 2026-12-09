@@ -24,7 +24,7 @@ If you tried Leantime Cloud before setting up Leantime on your own server, this 
 Leantime cancels your subscription, so you're not charged again. It deletes the workspace right away: all projects, to-dos, users, files and settings. You land on leantime.io.
 
 :::caution[Warning]
-Deleting can't be undone. Leantime support can't bring a deleted workspace back. Leantime doesn't send out copies of workspace data. Save anything you want to keep before you delete.
+Deleting can't be undone. Leantime support can't bring a deleted workspace back. Save anything you want to keep before you delete. Moving to your own server? Write to us before you delete (see [Can I move from Leantime Cloud to my own server?](/using-leantime/export-data/#can-i-move-from-leantime-cloud-to-my-own-server)).
 :::
 
 To keep a copy, save these before you delete:
@@ -35,7 +35,7 @@ To keep a copy, save these before you delete:
 - **Docs:** copy the text of each doc into another tool.
 - **Draft docs:** only the person who wrote a draft can open it. Ask each person to copy or publish their drafts first (see [Who can see a doc?](/using-leantime/docs/#who-can-see-a-doc)).
 
-There's no single export of the whole workspace.
+There's no single export of the whole workspace. Every export is on one page: [Export your data](/using-leantime/export-data/).
 
 **Shortcut:** sign in, then open `yourteam.leantime.io/billing/deleteAccount` with your workspace's address. On the Leantime phone app, **Settings → Delete Account** opens the same page in your browser.
 

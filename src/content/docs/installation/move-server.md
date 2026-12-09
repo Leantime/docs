@@ -148,7 +148,7 @@ When all of that works, you can shut down the old server. Keep `leantime.sql` an
 
 ## Can I move to Leantime Cloud instead?
 
-Yes. We can migrate a self-hosted instance to [Leantime Cloud](https://leantime.io/pricing/) for a small fee. Ask through the chat on [leantime.io](https://leantime.io/).
+Yes. Send us your Leantime database, and we move it into [Leantime Cloud](https://leantime.io/pricing/) for you. There's a small fee. Write to [support@leantime.io](mailto:support@leantime.io) to ask about it (see [Export your data](/using-leantime/export-data/#can-i-move-from-my-own-server-to-leantime-cloud)).
 
 ## Related
 

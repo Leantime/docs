@@ -155,7 +155,11 @@ Yes, in Amazon S3 or any S3-compatible storage such as DigitalOcean Spaces or Mi
 
 #### Can I move from self-hosted Leantime to Leantime Cloud?
 
-Yes. We can migrate your data for a small fee. Ask through the chat on [leantime.io](https://leantime.io/).
+Yes. Send us your database, and we move it into Leantime Cloud for you. There's a small fee. Write to support@leantime.io to ask about it (see [Export your data](/using-leantime/export-data/#can-i-move-from-my-own-server-to-leantime-cloud)).
+
+#### Can I move from Leantime Cloud to my own server?
+
+Yes. Write to support@leantime.io. We export your workspace's data so you can bring it into your own Leantime. There's a small fee (see [Export your data](/using-leantime/export-data/#can-i-move-from-leantime-cloud-to-my-own-server)).
 
 ### Planning and to-dos
 
@@ -263,7 +267,7 @@ Yes, through a CSV file. Export your data from the other tool as CSV. Then in Le
 
 #### Can I export my data?
 
-Yes. To-do lists and timesheets export to CSV. Blueprint boards export to XML. Reports print to PDF from your browser. For a full copy of a self-hosted instance, [back up](/installation/backup-restore/) both the database and the uploaded files (`userfiles/` and `public/userfiles/`).
+Yes. To-do lists and timesheets export to CSV. Blueprint boards export to XML. Reports print to PDF from your browser (see [Export your data](/using-leantime/export-data/)). For a full copy of a self-hosted instance, [back up](/installation/backup-restore/) both the database and the uploaded files (`userfiles/` and `public/userfiles/`).
 
 #### Does Leantime have an activity log?
 
