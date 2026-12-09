@@ -17,7 +17,7 @@ The app is for your own day, not for setting up projects. Use it to see what's d
 - **iPhone:** [Leantime Mobile on the App Store](https://apps.apple.com/app/leantime-mobile/id6773767264). In the EU, the app isn't in the App Store yet. Join the [TestFlight beta](https://testflight.apple.com/join/nHF3AGwx) instead. Install Apple's free TestFlight app first, then open the link on your iPhone. TestFlight builds expire after 90 days and update as new versions come out.
 - **Android:** [Leantime Mobile on Google Play](https://play.google.com/store/apps/details?id=io.leantime.mobile).
 
-The app is for phones. Tablet layouts come later. It's free. On Leantime Cloud it works with your plan at no extra cost, trials included. On a self-hosted server it needs the [Advanced Authentication](/plugins/advanced-authentication/) plugin. It's a paid plugin from the marketplace.
+The app is for phones. There's no tablet layout yet. It's free. On Leantime Cloud it works with your plan at no extra cost, trials included. On a self-hosted server it needs the [Advanced Authentication](/plugins/advanced-authentication/) plugin. It's a paid plugin from the marketplace.
 
 **Just looking?** Tap **Explore the demo** on the first screen. It opens a sample workspace with a pretend team. You don't need an account, and nothing you do is saved.
 
@@ -71,9 +71,9 @@ No button for your company login? Ask your administrator. What the server needs 
 
 For step-by-step help with each of these, see [Everyday tasks in the Leantime app](/using-leantime/mobile-app-how-to/).
 
-![The Today tab: Choose today's must-do, the task you last worked on with Resume, the schedule, Quick Wins and what's due today](/_images/using-leantime/leantime-mobile-app-today.webp)
+![The Today tab: today's must-do with Start, the task you last worked on with Resume, the schedule, Quick Wins and what's due today](/_images/using-leantime/leantime-mobile-app-today-must-do.webp)
 
-- **Today:** what's due, what you worked on last, quick wins and your schedule for the day.
+- **Today:** your one thing for the day at the top (see [How do I choose my one thing for today?](/using-leantime/mobile-app-how-to/#how-do-i-choose-my-one-thing-for-today)). Below it: what's due, what you worked on last, quick wins and your schedule. **Done Today** at the end lists what you finished.
 - **Tasks:** your to-dos from every project. Add, update and finish them, and log time.
 - **Now:** a timer for one to-do. Count up while you work, or count down a set length (Pomodoro style). Pause and resume. Then stop and log the time to the to-do, even if you only worked for five minutes. It also offers short moments to breathe.
 - **Notes:** your notes, kept with your projects.
@@ -106,6 +106,17 @@ Yes. The app can tell you when someone assigns you a to-do, mentions you, or com
 What you get follows your [notification settings](/using-leantime/notifications/), the same ones as in the browser. Muted projects and kinds of changes you've switched off stay quiet on your phone too. @Mentions and changes to to-dos you're a collaborator on still reach you. Turning **Phone notifications** off only affects that phone.
 
 Don't see **Phone notifications**? Update the app to the latest version.
+
+### What can I do from a notification?
+
+Tap it to open the task. A notification about a project opens the project.
+
+You can also act without opening the app. On iPhone, press and hold the notification to see its buttons. On Android, expand it.
+
+- **On a comment:** **Reply**. Type your answer and send it. It's added as a comment on the task.
+- **On a task:** **Mark done** finishes the task. **Start timer** starts tracking time on it.
+
+Other notifications, like project updates and the morning summary, have no buttons. On iPhone, a button you tap on the lock screen asks you to unlock first.
 
 Your workspace's administrator sets how much a notification shows on your lock screen: everything, names only, or nothing but "New activity in Leantime".
 
@@ -149,6 +160,18 @@ Find the sentence the app showed you. The last column is for your Leantime admin
 | The two-factor code is right but fails | A clock is off: check that your phone sets its time automatically, and ask your administrator to sync the server time (NTP). |
 | The app worked, then stopped after a server change | Advanced Authentication was turned off, its license lapsed, or a proxy setting changed. |
 
+## How do I sign out a lost phone?
+
+Each phone signs in with its own key, called a token. The app never stores your password. If you lose a phone, delete its token:
+
+1. **Open Leantime in a browser.** Click your avatar and open **My Profile**.
+2. **Open the Personal Access Tokens tab.** Each phone you signed in with is listed as **Leantime Mobile**.
+3. **Click the trash icon** next to the phone. It loses access right away.
+
+You don't need to change your password.
+
+Administrators can't remove one phone for someone else. To cut off all of a person's phones, deactivate their account (see [User management](/using-leantime/user-management/)). This needs Leantime 3.15.1 or later. On older versions the phone keeps working, so [update Leantime](/installation/upgrade-guide/) first.
+
 ## How do I delete my account or my data?
 
 Open **You → Settings** and scroll to **Delete Account**. What it offers depends on who you are:
@@ -158,7 +181,17 @@ Open **You → Settings** and scroll to **Delete Account**. What it offers depen
 
 Signing out of the app clears everything it stored on your phone.
 
-**Usage data:** the app collects pseudonymous usage data (which screens and features are used, never your content). Turn it off under **Settings → Privacy & Security → Share Usage Data**, or email support@leantime.io to have it deleted.
+**Usage data:** the app collects pseudonymous usage data (which screens and features are used, never your content). Turn it off under **Settings → Privacy & Security → Share Usage Data**, or email support@leantime.io to have it deleted. The demo collects nothing.
+
+## Does the app support large text and reduced motion?
+
+The app is built to be calm:
+
+- **Large text:** it follows your phone's text size, including the largest sizes.
+- **Less motion:** it follows your phone's setting to reduce motion.
+- **No pressure:** there are no streaks, scores, badges or confetti. **Progress** shows what you did, not a number to chase.
+- **Quiet if you want:** on iPhone, notifications can arrive **Quietly**, with no banner or sound (see [Can I get notifications on my phone?](#can-i-get-notifications-on-my-phone)).
+- **Fewer buzzes:** under **Settings → Sounds & Haptics**, **Only for meaningful moments** keeps vibration for finishing tasks and your one thing.
 
 ## Still stuck?
 
