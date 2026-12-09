@@ -3,7 +3,7 @@ title: "How to use AI for the project work you already do"
 description: "Use Claude, ChatGPT or another AI assistant with Leantime: what it can do, requests to copy, and step-by-step recipes for notes, reports, email and time."
 head:
   - tag: title
-    content: "How to use AI for the project work you already do"
+    content: "How to use AI for the project work you already do in Leantime"
 plugin:
   name: "MCP Server"
   url: "https://marketplace.leantime.io/product/mcp-server/?utm_source=docs&utm_medium=mcp-recipes&utm_campaign=mcp&utm_content=recipes"

@@ -3,7 +3,7 @@ title: "Turn a plan into a milestone you can track"
 description: "Made a plan with your AI assistant? It adds it to Leantime as one milestone, with a to-do for each step: who does it, when, and what you should see change."
 head:
   - tag: title
-    content: "Turn a project plan into tasks and milestones with AI"
+    content: "Turn a project plan into tasks and milestones in Leantime with AI"
 plugin:
   name: "MCP Server"
   url: "https://marketplace.leantime.io/product/mcp-server/"
