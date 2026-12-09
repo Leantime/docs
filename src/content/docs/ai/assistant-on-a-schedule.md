@@ -3,7 +3,7 @@ title: "Have your AI assistant check in on a schedule"
 description: "Ask Claude in a chat to check Leantime every morning or week, and get the answer on its own. What to ask, where results go, and when reminders are enough."
 head:
   - tag: title
-    content: "Schedule your AI assistant to check Leantime for you"
+    content: "Have AI check Leantime for you on a schedule"
 plugin:
   name: "MCP Server"
   url: "https://marketplace.leantime.io/product/mcp-server/"
@@ -86,7 +86,7 @@ Other assistants can run on a schedule too. We haven't tested them with Leantime
 
 ## Related
 
-- [Things your AI assistant can do in Leantime](/ai/recipes/): recipes that use a schedule
+- [How to use AI for the project work you already do](/ai/recipes/): recipes that use a schedule
 - [Get a standup report every morning](/ai/standup-report/)
 - [Get a weekly project summary](/ai/weekly-summary/)
 - [Reminders and your morning summary](/using-leantime/reminders/)

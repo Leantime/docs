@@ -23,7 +23,7 @@ const USE_LEANTIME_GROUPS = [
 	['Above your projects', ['programs', 'strategies']],
 	['Think', ['idea-management|Ideas', 'blueprints', 'whiteboards', 'retrospectives']],
 	['Write and share', ['comments|Comments and @mentions', 'docs', 'files', 'reports']],
-	['Your team and company', ['managing-clients', 'user-management', 'company-settings', 'integrations|Chat tool updates', 'import-csv']],
+	['Your team and company', ['managing-clients', 'user-management', 'company-settings', 'integrations|Chat tool updates', 'import-csv', 'export-data|Export your data']],
 ];
 // using-leantime pages that sit in another menu group instead (the Leantime Cloud group).
 const PLACED_ELSEWHERE = ['delete-cloud-account', 'cloud-billing', 'cloud-security'];
@@ -104,11 +104,13 @@ const AI_RECIPES = [
 	'ai/assistant-on-a-schedule|On a schedule',
 	'ai/meeting-notes-to-todos|Notes to to-dos',
 	'ai/photo-to-todos|A photo of your list to to-dos',
+	'ai/plan-to-milestone|A plan to a milestone',
 	'ai/standup-report|A standup report every morning',
 	'ai/weekly-summary|A weekly project summary',
 	'ai/log-finished-work|Log work you already did',
 	'ai/coding-agent|To-dos for a coding agent',
 	'ai/agent-todo-lists|A to-do list for each agent',
+	'ai/agents-hand-off|Agents that hand off work',
 	'ai/emails-to-tasks|Emails to tasks',
 	'ai/project-for-someone-else|A project for a teammate',
 	'ai/goals-check-in|Goals and a weekly check-in',
@@ -493,12 +495,14 @@ export default defineConfig({
 						'- Roles, from least to most access: Read Only, Commenter, Editor, Manager, Administrator, Owner.',
 						'- Plugins (for example AdvancedAuth, MCP Server, Leantime Strategies, Custom Fields) come from the marketplace at marketplace.leantime.io when you self-host; most are paid and need a license key. Leantime Cloud includes them, except Advanced Authentication, which is self-hosted only. OpenID Connect and LDAP sign-in are also self-hosted only.',
 						'- The AI features inside Leantime are only on Leantime Cloud. Connecting your own AI assistant through the MCP Server works on Cloud and self-hosted.',
+						'- To use an AI assistant (Claude, ChatGPT or any assistant that supports MCP) for project work in Leantime, start at https://docs.leantime.io/ai/recipes/: what the assistant can do, requests to copy, and step-by-step recipes. Setup is at https://docs.leantime.io/installation/leantime-mcp/.',
 						'- Every page is also available as Markdown: add `.md` to the page path, e.g. https://docs.leantime.io/installation/docker.md',
 						'- For bugs, use GitHub issues at https://github.com/Leantime/leantime/issues. Report security issues privately as described at https://docs.leantime.io/development/security/.',
 					].join('\n'),
 					customSets: [
 						{ label: 'Self-hosting', description: 'install, configure, upgrade, back up and troubleshoot self-hosted Leantime', paths: ['installation/**'] },
 						{ label: 'Using Leantime', description: 'user guides, AI and MCP, plugins and project management concepts', paths: ['using-leantime/**', 'getting-started/**', 'knowledge-base/**', 'ai/**', 'plugins/**', 'blueprints/**', 'installation/leantime-mcp', 'installation/using-plugins'] },
+						{ label: 'AI and recipes', description: 'use Claude, ChatGPT or another AI assistant with Leantime: the MCP server, what it can do, and step-by-step recipes', paths: ['ai/**', 'installation/leantime-mcp'] },
 						{ label: 'Developers', description: 'JSON-RPC API, CLI, plugin development and event hooks', paths: ['api', 'api/usage', 'development/**', 'technical/**', 'installation/development'] },
 					],
 					demote: ['api/classes/**', 'technical/hooks'],

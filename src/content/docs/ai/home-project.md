@@ -3,7 +3,7 @@ title: "Run a home project, on your own or with a contractor"
 description: "Plan a renovation or home build in Leantime with Claude or ChatGPT: phases as milestones, steps on your calendar, and a project to share with your contractor."
 head:
   - tag: title
-    content: "Plan a home renovation in Leantime with your AI assistant"
+    content: "Plan a home renovation with AI in Leantime"
 plugin:
   name: "MCP Server"
   url: "https://marketplace.leantime.io/product/mcp-server/"
@@ -81,7 +81,7 @@ The assistant can't add files, Docs pages or whiteboards yet. Do those in Leanti
 
 ## Related
 
-- [Things your AI assistant can do in Leantime](/ai/recipes/): more recipes
+- [How to use AI for the project work you already do](/ai/recipes/): more recipes
 - [Share home plans with your partner](/ai/share-with-your-partner/)
 - [See your plans in your phone's calendar](/ai/plans-in-your-phone-calendar/)
 - [Milestones and the Timeline](/using-leantime/roadmap-planning/)

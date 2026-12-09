@@ -3,7 +3,7 @@ title: "Turn emails into tasks"
 description: "Turn customer emails into Leantime tasks with Claude and Gmail: one task per conversation, with an owner, priority and due date, on request or every morning."
 head:
   - tag: title
-    content: "Turn emails into tasks with Claude and Leantime's MCP server"
+    content: "Turn emails into tasks with AI in Leantime"
 plugin:
   name: "MCP Server"
   url: "https://marketplace.leantime.io/product/mcp-server/"
@@ -132,11 +132,11 @@ The same rules work for both workflows. Put them in your request, or in the sche
 - **Labels are changes to your mailbox.** Until you trust the workflow, ask the assistant to show you what it will change before it adds or removes a label.
 - **It can't delete tasks.** If it created tasks you don't want, delete them in Leantime.
 
-More limits that apply to every recipe are on [Things your AI assistant can do in Leantime](/ai/recipes/#what-are-the-limits).
+More limits that apply to every recipe are on [How to use AI for the project work you already do](/ai/recipes/#what-are-the-limits).
 
 ## Related
 
-- [Things your AI assistant can do in Leantime](/ai/recipes/): more recipes
+- [How to use AI for the project work you already do](/ai/recipes/): more recipes
 - [Turn your notes into to-dos](/ai/meeting-notes-to-todos/)
 - [Task management](/using-leantime/task-management/)
 - [Notifications](/using-leantime/notifications/)

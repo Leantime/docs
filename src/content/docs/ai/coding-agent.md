@@ -3,7 +3,7 @@ title: "Hand to-dos to a coding agent"
 description: "Tag Leantime to-dos for a coding agent like Claude Code: it plans, does the work, links the pull request and hands each to-do back for your review."
 head:
   - tag: title
-    content: "Hand Leantime to-dos to Claude Code or another coding agent"
+    content: "Hand Leantime to-dos to an AI coding agent"
 plugin:
   name: "MCP Server"
   url: "https://marketplace.leantime.io/product/mcp-server/"
@@ -117,6 +117,6 @@ Open the project's to-dos and look at **Waiting for Approval**, or ask your assi
 
 ## Related
 
-- [Things your AI assistant can do in Leantime](/ai/recipes/): more recipes
+- [How to use AI for the project work you already do](/ai/recipes/): more recipes
 - [To-dos](/using-leantime/task-management/)
 - [MCP server: connect your own assistant](/installation/leantime-mcp/)

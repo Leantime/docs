@@ -17,9 +17,15 @@ The app is for your own day, not for setting up projects. Use it to see what's d
 - **iPhone:** [Leantime Mobile on the App Store](https://apps.apple.com/app/leantime-mobile/id6773767264). In the EU, the app isn't in the App Store yet. Join the [TestFlight beta](https://testflight.apple.com/join/nHF3AGwx) instead. Install Apple's free TestFlight app first, then open the link on your iPhone. TestFlight builds expire after 90 days and update as new versions come out.
 - **Android:** [Leantime Mobile on Google Play](https://play.google.com/store/apps/details?id=io.leantime.mobile).
 
-The app is for phones. Tablet layouts come later. It's free. On Leantime Cloud it works with your plan at no extra cost, trials included. On a self-hosted server it needs the [Advanced Authentication](/plugins/advanced-authentication/) plugin. It's a paid plugin from the marketplace.
+The app is for phones. There's no tablet layout yet. It's free. On Leantime Cloud it works with your plan at no extra cost, trials included. On a self-hosted server it needs the [Advanced Authentication](/plugins/advanced-authentication/) plugin. It's a paid plugin from the marketplace.
 
 **Just looking?** Tap **Explore the demo** on the first screen. It opens a sample workspace with a pretend team. You don't need an account, and nothing you do is saved.
+
+## Can I use Leantime in my phone's browser?
+
+Yes. Open your Leantime address in your phone's browser and sign in, as on a computer. The pages fit a phone screen. The menu is hidden behind the **☰** button at the top left. Tap it to open the menu, and tap outside the menu to close it.
+
+The browser has everything, including project setup. The app is quicker for your own day.
 
 ## How do I connect the app to Leantime Cloud?
 
@@ -36,7 +42,7 @@ Everything in the app works on Leantime Cloud, with no plugins or setup.
 
 ## How do I connect the app to my self-hosted Leantime?
 
-Your Leantime administrator sets up the server first: it needs Leantime 3.9.5 or later, the [Advanced Authentication](https://marketplace.leantime.io/product/advanced-auth/) plugin and an HTTPS certificate from a public authority. The details for administrators are in [Set up the mobile app on a self-hosted server](/installation/mobile-app-setup/).
+Your Leantime administrator sets up the server first: it needs Leantime 3.10.2 or later, the [Advanced Authentication](https://marketplace.leantime.io/product/advanced-auth/) plugin and an HTTPS certificate from a public authority. The details for administrators are in [Set up the mobile app on a self-hosted server](/installation/mobile-app-setup/).
 
 Then, in the app:
 
@@ -65,9 +71,9 @@ No button for your company login? Ask your administrator. What the server needs 
 
 For step-by-step help with each of these, see [Everyday tasks in the Leantime app](/using-leantime/mobile-app-how-to/).
 
-![The Today tab: Choose today's must-do, the task you last worked on with Resume, the schedule, Quick Wins and what's due today](/_images/using-leantime/leantime-mobile-app-today.webp)
+![The Today tab: today's must-do with Start, the task you last worked on with Resume, the schedule, Quick Wins and what's due today](/_images/using-leantime/leantime-mobile-app-today-must-do.webp)
 
-- **Today:** what's due, what you worked on last, quick wins and your schedule for the day.
+- **Today:** your one thing for the day at the top (see [How do I choose my one thing for today?](/using-leantime/mobile-app-how-to/#how-do-i-choose-my-one-thing-for-today)). Below it: what's due, what you worked on last, quick wins and your schedule. **Done Today** at the end lists what you finished.
 - **Tasks:** your to-dos from every project. Add, update and finish them, and log time.
 - **Now:** a timer for one to-do. Count up while you work, or count down a set length (Pomodoro style). Pause and resume. Then stop and log the time to the to-do, even if you only worked for five minutes. It also offers short moments to breathe.
 - **Notes:** your notes, kept with your projects.
@@ -101,6 +107,17 @@ What you get follows your [notification settings](/using-leantime/notifications/
 
 Don't see **Phone notifications**? Update the app to the latest version.
 
+### What can I do from a notification?
+
+Tap it to open the task. A notification about a project opens the project.
+
+You can also act without opening the app. On iPhone, press and hold the notification to see its buttons. On Android, expand it.
+
+- **On a comment:** **Reply**. Type your answer and send it. It's added as a comment on the task.
+- **On a task:** **Mark done** finishes the task. **Start timer** starts tracking time on it.
+
+Other notifications, like project updates and the morning summary, have no buttons. On iPhone, a button you tap on the lock screen asks you to unlock first.
+
 Your workspace's administrator sets how much a notification shows on your lock screen: everything, names only, or nothing but "New activity in Leantime".
 
 On Leantime Cloud, that's all. On a self-hosted server, your administrator turns phone notifications on for the server first (see [Set up the mobile app on a self-hosted server](/installation/mobile-app-setup/#how-do-i-turn-on-phone-notifications)). If you've turned them on and nothing arrives, ask them.
@@ -124,8 +141,8 @@ Find the sentence the app showed you. The last column is for your Leantime admin
 
 | The app says | What's usually going on | For your administrator |
 | --- | --- | --- |
-| Mobile sign-in isn't set up on *your server*. Older versions of the app say: Mobile access isn't available on this Leantime instance yet, or: We reached *your server*, but couldn't start mobile sign-in there. | The app reached the server, but mobile sign-in isn't set up there yet. **I'm the admin: show me how** opens the steps, and **Send the steps to my admin** shares them. | Follow [Mobile sign-in isn't set up?](/installation/mobile-app-setup/#mobile-sign-in-isnt-set-up): update to Leantime 3.9.5 or later if needed, and install and enable Advanced Authentication. If it was on before, check it's still enabled and its license is current. |
-| This Leantime instance is older than the app supports. | The server runs a version older than 3.9.5. | [Update Leantime](/installation/upgrade-guide/). |
+| Mobile sign-in isn't set up on *your server*. Older versions of the app say: Mobile access isn't available on this Leantime instance yet, or: We reached *your server*, but couldn't start mobile sign-in there. | The app reached the server, but mobile sign-in isn't set up there yet. **I'm the admin: show me how** opens the steps, and **Send the steps to my admin** shares them. | Follow [Mobile sign-in isn't set up?](/installation/mobile-app-setup/#mobile-sign-in-isnt-set-up): update to Leantime 3.10.2 or later if needed, and install and enable Advanced Authentication. If it was on before, check it's still enabled and its license is current. |
+| This Leantime instance is older than the app supports. | The server runs a version older than 3.9.5. | [Update Leantime](/installation/upgrade-guide/) to 3.10.2 or later, which Advanced Authentication needs. |
 | That URL responded, but it doesn't look like Leantime. | Something else answered: another site, a holding page, or a sign-in wall in front of Leantime. | If a sign-in wall is in front, let everything under `/advancedAuth/`, `/api/`, `/oidc/` and `/status` through to Leantime. If Leantime is in a folder, put the folder in front, for example `/leantime/api/`. |
 | Something in front of your server is asking for a sign-in the app can't complete. | A gatekeeper such as Cloudflare Access, Authelia, basic auth or a bot check answers before Leantime. | Exempt the paths above, or give phones a direct route to Leantime. |
 | Your phone doesn't trust this server's certificate. | The certificate is self-signed or from a private authority. | Use a certificate from a public authority such as Let's Encrypt. If it has to stay private, install your authority's certificate on each phone and trust it. On iPhone, that's under **Settings → General → About → Certificate Trust Settings**. |
@@ -143,6 +160,18 @@ Find the sentence the app showed you. The last column is for your Leantime admin
 | The two-factor code is right but fails | A clock is off: check that your phone sets its time automatically, and ask your administrator to sync the server time (NTP). |
 | The app worked, then stopped after a server change | Advanced Authentication was turned off, its license lapsed, or a proxy setting changed. |
 
+## How do I sign out a lost phone?
+
+Each phone signs in with its own key, called a token. The app never stores your password. If you lose a phone, delete its token:
+
+1. **Open Leantime in a browser.** Click your avatar and open **My Profile**.
+2. **Open the Personal Access Tokens tab.** Each phone you signed in with is listed as **Leantime Mobile**.
+3. **Click the trash icon** next to the phone. It loses access right away.
+
+You don't need to change your password.
+
+Administrators can't remove one phone for someone else. To cut off all of a person's phones, deactivate their account (see [User management](/using-leantime/user-management/)). This needs Leantime 3.15.1 or later. On older versions the phone keeps working, so [update Leantime](/installation/upgrade-guide/) first.
+
 ## How do I delete my account or my data?
 
 Open **You → Settings** and scroll to **Delete Account**. What it offers depends on who you are:
@@ -152,7 +181,17 @@ Open **You → Settings** and scroll to **Delete Account**. What it offers depen
 
 Signing out of the app clears everything it stored on your phone.
 
-**Usage data:** the app collects pseudonymous usage data (which screens and features are used, never your content). Turn it off under **Settings → Privacy & Security → Share Usage Data**, or email support@leantime.io to have it deleted.
+**Usage data:** the app collects pseudonymous usage data (which screens and features are used, never your content). Turn it off under **Settings → Privacy & Security → Share Usage Data**, or email support@leantime.io to have it deleted. The demo collects nothing.
+
+## Does the app support large text and reduced motion?
+
+The app is built to be calm:
+
+- **Large text:** it follows your phone's text size, including the largest sizes.
+- **Less motion:** it follows your phone's setting to reduce motion.
+- **No pressure:** there are no streaks, scores, badges or confetti. **Progress** shows what you did, not a number to chase.
+- **Quiet if you want:** on iPhone, notifications can arrive **Quietly**, with no banner or sound (see [Can I get notifications on my phone?](#can-i-get-notifications-on-my-phone)).
+- **Fewer buzzes:** under **Settings → Sounds & Haptics**, **Only for meaningful moments** keeps vibration for finishing tasks and your one thing.
 
 ## Still stuck?
 

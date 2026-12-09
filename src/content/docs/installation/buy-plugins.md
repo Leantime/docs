@@ -1,11 +1,11 @@
 ---
 title: "Buy a plugin from the Leantime Marketplace"
-description: "Buy a Leantime plugin or bundle: user tiers, which license key to use for bundles, the yearly updates and support plan, upgrades and lost keys."
+description: "Buy a Leantime plugin or bundle: user tiers, bundle keys, the yearly updates plan, cancelling, trying plugins on Cloud first, upgrades and lost keys."
 head:
   - tag: title
     content: "Buy Leantime plugins: licenses, bundles and renewals"
 edition: self-hosted
-checked: "3.15"
+checked: "3.17"
 ---
 
 On your own server, you add paid plugins by buying a license on the [Leantime Marketplace](https://marketplace.leantime.io/) and installing the plugin with its license key. This page explains what you buy, how bundles and their keys work, and what the yearly renewal is for.
@@ -51,6 +51,38 @@ What renews every year is the **updates and support plan**:
 - **Without it,** the plugin keeps working on the Leantime versions it supports. We can't guarantee that it works with Leantime versions released after your plan ends. When you update Leantime, a plugin that doesn't support the new version shows **Not compatible** and stops loading. It stays switched on. It loads again once you install a version that supports your Leantime version (see [What happens to plugins when I update Leantime?](/installation/plugin-licenses/#what-happens-to-plugins-when-i-update-leantime)).
 
 The plan renews automatically. You can cancel the renewal in your marketplace account at any time, even right after you buy. Cancelling doesn't take away your license.
+
+### What happens if I cancel the renewal?
+
+Your updates and support keep running until the end of the year you've paid for. After that, the plugin keeps working on the Leantime versions it supports. Cancel any time before the renewal date, and you won't be charged again. Payments already made aren't refunded.
+
+## Can I try a plugin before I buy it?
+
+Yes, on Leantime Cloud. Leantime Cloud has the plugin features already switched on. Start a [free two-week Cloud trial](https://accounts.leantime.io/accounts/register/) to try them before you buy a license for your own server (see [How does the free trial work?](/using-leantime/cloud-billing/#how-does-the-free-trial-work)).
+
+This is what each plugin adds to Leantime on your own server:
+
+| Plugin | What it adds | On Leantime Cloud |
+| --- | --- | --- |
+| [Strategy Pro](/plugins/strategy-pro/) | Strategies above your programs and projects, with goals you can measure | Yes |
+| [Programs](/plugins/programs/) | Programs: groups of projects that work toward the same result | Yes |
+| [Notes](/plugins/notes/) | A private place for each person's notes | Yes |
+| [Whiteboards](/plugins/whiteboards/) | A blank canvas in every project, for drawing | Yes |
+| [Pomodoro](/plugins/pomodoro/) | A focus timer on the My Work dashboard | Yes |
+| [Custom Fields](/plugins/custom-fields/) | Your own fields on to-dos | Yes |
+| [Recurring Tasks](/plugins/recurring-todos/) | To-dos that repeat | Yes |
+| [MCP Server](/installation/leantime-mcp/) | Connects Claude, ChatGPT and other AI assistants to Leantime | Yes |
+| [Advanced Authentication](/plugins/advanced-authentication/) | Sign-in with Google, Microsoft, SAML and more, and the mobile app on your own server | No. Cloud has its own sign-in. |
+
+Everything else is in the free open source edition (see [Which edition is right for me?](/getting-started/features/#which-edition-is-right-for-me)).
+
+## What license are the plugins under?
+
+Paid plugins are under the Leantime Enterprise License. Leantime itself is open source under the [AGPLv3](https://github.com/Leantime/leantime/blob/master/LICENSE). You get the plugin license text when you buy. If you can't find it, email [support@leantime.io](mailto:support@leantime.io) for a copy.
+
+## Is there a discount for nonprofits?
+
+Email [support@leantime.io](mailto:support@leantime.io) and tell us about your organization.
 
 ## How do I add users or move to a bigger tier?
 

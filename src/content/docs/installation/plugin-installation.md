@@ -364,6 +364,23 @@ This indicates the Plugins folder is not properly mounted as a volume. Without a
 - Lost the key? The [Lost License](https://marketplace.leantime.io/lost-license/) page sends it again.
 - Still stuck? [Contact the marketplace](https://marketplace.leantime.io/contact/).
 
+### "There was an error installing the plugin"
+
+You see this in **Leantime Apps** when the marketplace didn't accept the install and didn't say why. When the marketplace gives a reason, like a wrong key, Leantime shows that reason instead.
+
+1. Check the key and your number of active users (see [License Key Not Recognized](#license-key-not-recognized)).
+2. Check that your server can reach `https://marketplace.leantime.io`. A firewall or proxy can block it.
+3. Look in `storage/logs/leantime-*.log` for the full error.
+4. Still stuck? [Contact the marketplace](https://marketplace.leantime.io/contact/) with the plugin name and your Leantime version.
+
+### "There was a problem enabling the plugin"
+
+You see this in **My Apps** when Leantime can't switch the plugin on. For a marketplace plugin, it usually means Leantime couldn't confirm the license with the marketplace. The key may be wrong, you may have more active users than the license allows, or your server can't reach the marketplace. Check the same things as for [License Key Not Recognized](#license-key-not-recognized).
+
+If the plugin doesn't support your Leantime version, the message says so instead (see [What happens to plugins when I update Leantime?](/installation/plugin-licenses/#what-happens-to-plugins-when-i-update-leantime)).
+
+"There was a problem installing the plugin" in **My Apps** means Leantime couldn't install a plugin you uploaded yourself. Check its folder (see [Plugin Not Appearing After Upload](#plugin-not-appearing-after-upload)) and the log file.
+
 ### Plugin Was Disabled On Its Own
 
 Leantime switches a plugin off when it keeps failing or when your active users go over its license. It stops loading a plugin that doesn't support your Leantime version. In each case, Owners and Administrators get a notification that says why. See [Plugin Licenses, Updates and Problems](/installation/plugin-licenses/).

@@ -38,6 +38,10 @@ Click a to-do's title to open it. The **Details** tab holds everything about it:
 
 Below the form are the to-do's **Subtasks** and the **Discussion**, where your team comments and @mentions each other (see [Comments, @mentions and reactions](/using-leantime/comments/)). The other tabs hold the to-do's **Files** (see [Files](/using-leantime/files/#how-do-i-attach-a-file-to-a-to-do)), its **Time Tracking** and its **History**.
 
+## How do I see what changed on a to-do?
+
+Open the to-do and click its **History** tab. It lists each change, newest first. Each line shows who made the change and when. It also shows the field, with the old value and the new one. For the description, it only says **Description was updated**.
+
 ## Can a to-do have more than one person?
 
 A to-do has one **assignee**, who owns it. That way it's always clear who moves it forward. Anyone else who works on it or needs to follow it goes in **Collaborators**.
@@ -169,6 +173,10 @@ Open the to-do's **⋮** menu. It's on its card on the board or at the top of th
 
 **"Task has timesheets attached":** Leantime doesn't delete a to-do that has time logged on it. This keeps the hours in your timesheets and reports. Either delete its time entries first, or move the to-do to the **Archived** status instead. You can delete your own entries (see [How do I fill in a week at a time?](/using-leantime/timesheets/#how-do-i-fill-in-a-week-at-a-time)). Someone else's entries can only be deleted by them or by a Company Manager, Administrator or Owner. Those roles use **Company → All Timesheets** (see [How do I see everyone's time?](/using-leantime/timesheets/#how-do-i-see-everyones-time)). Archived to-dos are hidden from the board and keep their hours.
 
+### Can I delete several to-dos at once?
+
+No. Leantime deletes one to-do at a time. To clear finished work off the board without deleting it, move each to-do to **Archived**.
+
 ## Can Leantime remind me about a to-do?
 
 Yes, from Leantime 3.17. Your morning summary lists your to-dos that are due soon. To choose how often one to-do reminds you, open its **⋮** menu and choose **Remind me** (see [Reminders and the morning summary](/using-leantime/reminders/)).
@@ -194,7 +202,7 @@ See [User Management](/using-leantime/user-management/) for the roles.
 
 ## Can an AI assistant create and update to-dos?
 
-Yes. Connected to Leantime, an assistant like Claude can turn your notes or a meeting's notes into assigned to-dos, report on what's done and blocked, or work through the to-dos you tag for it. See [Things your AI assistant can do in Leantime](/ai/recipes/), for example [Turn meeting notes into to-dos](/ai/meeting-notes-to-todos/) and [Hand to-dos to a coding agent](/ai/coding-agent/).
+Yes. Connected to Leantime, an assistant like Claude can turn your notes or a meeting's notes into assigned to-dos, report on what's done and blocked, or work through the to-dos you tag for it. See [How to use AI for the project work you already do](/ai/recipes/), for example [Turn meeting notes into to-dos](/ai/meeting-notes-to-todos/) and [Hand to-dos to a coding agent](/ai/coding-agent/).
 
 ## Related
 

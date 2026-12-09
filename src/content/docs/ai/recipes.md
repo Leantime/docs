@@ -1,18 +1,61 @@
 ---
-title: "Things your AI assistant can do in Leantime"
-description: "Complete AI recipes for Leantime: notes to to-dos, a standup report, a coding agent, emails to tasks, and planning a party, bills or a home project."
+title: "How to use AI for the project work you already do"
+description: "Use Claude, ChatGPT or another AI assistant with Leantime: what it can do, requests to copy, and step-by-step recipes for notes, reports, email and time."
 head:
   - tag: title
-    content: "AI recipes for Leantime: Claude, ChatGPT and coding agents"
+    content: "How to use AI for the project work you already do in Leantime"
 plugin:
   name: "MCP Server"
-  url: "https://marketplace.leantime.io/product/mcp-server/"
+  url: "https://marketplace.leantime.io/product/mcp-server/?utm_source=docs&utm_medium=mcp-recipes&utm_campaign=mcp&utm_content=recipes"
 checked: "3.17"
 ---
 
-Connect Leantime to an AI assistant like Claude, and you can hand it whole pieces of work. It does more than answer questions. Each page below is a complete recipe: what to ask, what you get, and what to check. Copy the request and adjust the project names and people to yours.
+You already know your work. This page shows how an AI assistant can take on parts of it: the notes, the reports, the emails and the time sheets. You don't need to know anything about AI.
 
-For shorter examples of what to ask, see [Use Leantime from your AI assistant](/ai/use-leantime-from-your-ai-assistant/). To have a recipe run on its own every morning or week, see [Have your AI assistant check in on a schedule](/ai/assistant-on-a-schedule/).
+It works with Claude, ChatGPT or any AI assistant that supports MCP, the standard way assistants connect to other tools. Once your assistant is connected to Leantime, you ask in plain words. It reads your projects and to-dos, and makes the changes you ask for.
+
+Each recipe below is one job, start to finish: what to ask, what you get back and what to check. Copy the request and change the project names and people to yours.
+
+## What can I ask?
+
+Copy one of these into your assistant. Change the project names to yours.
+
+```
+What's due this week across my projects? Put the overdue ones first.
+```
+
+```
+Turn these meeting notes into to-dos in the project "Website".
+Give each one an owner and a due date. Show me the list first.
+```
+
+```
+Write a short status update for the project "Website": what got done
+this week, what's blocked and what's next.
+```
+
+```
+Plan my day. Block time on my calendar for my three most important to-dos.
+```
+
+```
+Log 45 minutes on #123 for today, billable.
+```
+
+```
+Break the to-do "Launch the newsletter" into steps and add them as subtasks.
+```
+
+```
+Which to-dos in the project "Client Requests" haven't changed in two weeks?
+```
+
+```
+Add a goal to the project "Fundraising": raise 20,000 by March 31.
+We're at 4,500 now.
+```
+
+For more short requests, see [Use Leantime from your AI assistant](/ai/use-leantime-from-your-ai-assistant/). To have a recipe run on its own every morning or week, see [Have your AI assistant check in on a schedule](/ai/assistant-on-a-schedule/).
 
 ## Pick an outcome
 
@@ -22,11 +65,13 @@ Every recipe needs Leantime connected to your AI assistant (see [Connect your as
 | --- | --- | --- |
 | What's on your mind, or a meeting's action items, to become assigned to-dos | [Turn your notes into to-dos](/ai/meeting-notes-to-todos/) <span class="lt-pills"><span class="lt-pill lt-pill-time">About 1 min</span></span> | — |
 | Your whiteboard, notebook page or sticky notes to become to-dos, without typing them again | [Turn a photo of your whiteboard or notebook into to-dos](/ai/photo-to-todos/) <span class="lt-pills"><span class="lt-pill lt-pill-time">About 1 min</span></span> | <span class="lt-pill">Photos</span> |
+| A plan you made in the chat to become one milestone, with an owner, a due date and a "you should see" for each step | [Turn a plan into a milestone you can track](/ai/plan-to-milestone/) <span class="lt-pills"><span class="lt-pill lt-pill-time">About 5 min</span></span> | — |
 | A short report every morning: what got done, what's in progress, what's blocked, and the time logged | [Get a standup report every morning](/ai/standup-report/) <span class="lt-pills"><span class="lt-pill lt-pill-time">About 10 min</span></span> | <span class="lt-pill">Schedule</span> |
 | A weekly summary posted for the team, your manager or a client: done, blocked, coming up, milestones and decisions | [Get a weekly project summary](/ai/weekly-summary/) <span class="lt-pills"><span class="lt-pill lt-pill-time">About 10 min</span></span> | <span class="lt-pill">Schedule</span> |
 | Work you already finished to show up in Leantime, as done to-dos with the time logged | [Log work you already did](/ai/log-finished-work/) <span class="lt-pills"><span class="lt-pill lt-pill-time">About 2 min</span></span> | — |
 | A coding agent to pick up to-dos you tag for it, and hand them back for review | [Hand to-dos to a coding agent](/ai/coding-agent/) <span class="lt-pills"><span class="lt-pill lt-pill-time">About 15 min</span></span> | <span class="lt-pill">Coding agent</span> |
 | Several AI agents, each working through the to-dos tagged for it, in the order you set | [Give each AI agent its own to-do list](/ai/agent-todo-lists/) <span class="lt-pills"><span class="lt-pill lt-pill-time">About 15 min</span></span> | — |
+| Several AI chats or assistants that leave to-dos for each other, write down what they finished and wait for you on approvals | [Run a team of AI agents that hand work to each other](/ai/agents-hand-off/) <span class="lt-pills"><span class="lt-pill lt-pill-time">About 15 min</span></span> | — |
 | Customer emails to become tasks with an owner, a priority and a due date | [Turn emails into tasks](/ai/emails-to-tasks/) <span class="lt-pills"><span class="lt-pill lt-pill-time">About 10 min</span></span> | <span class="lt-pill">Gmail</span> |
 | A project ready for a teammate: the project, its team and their first to-dos | [Set up a project for someone else](/ai/project-for-someone-else/) | — |
 | An invoice from the billable time your team logged, and the time marked as invoiced | [Turn timesheets into an invoice](/ai/invoice-from-timesheets/) <span class="lt-pills"><span class="lt-pill lt-pill-time">About 10 min</span></span> | <span class="lt-pill">Files</span> |
@@ -46,9 +91,43 @@ Leantime isn't only for work. The same assistant can plan a party, keep track of
 | One household project with your partner, the jobs split between you and each of you reminded | [Share home plans with your partner](/ai/share-with-your-partner/) <span class="lt-pills"><span class="lt-pill lt-pill-time">About 5 min</span></span> | — |
 | What you plan in Leantime in Apple Calendar, Google Calendar or on your Android phone | [See your plans in your phone's calendar](/ai/plans-in-your-phone-calendar/) <span class="lt-pills"><span class="lt-pill lt-pill-time">About 10 min</span></span> | <span class="lt-pill">CalDAV</span> |
 
+## What can the assistant do in Leantime?
+
+These are the tools the assistant uses. You don't need to name them. Ask in plain words, and the assistant picks the right one.
+
+| You can ask it to | Tools it uses |
+| --- | --- |
+| Find to-dos by person, status or date, and open one with all its details | `findTasks`, `getTicket` |
+| Count to-dos per status and list a project's statuses | `getTaskStatusSummary`, `getStatusLabels`, `getAllStatusLabelsByUserId` |
+| Add to-dos and subtasks, one at a time or many at once | `addTask`, `bulkAddTasks`, `addSubtask`, `createSubtasksForTask` |
+| Change to-dos: status, owner, dates and milestone | `editTask`, `bulkEditTasks`, `bulkScheduleTasks` |
+| List, add and change milestones | `findMilestones`, `getMilestone`, `addMilestone`, `addMilestonesForProject`, `editMilestone` |
+| Find projects with their progress and team | `getAllProjects`, `findProject`, `getProject`, `getFullProjectOverview`, `getProjectsAssignedToUser`, `getUsersAssignedToProject` |
+| Add projects and change their teams, for Company Managers and above. For now, change project settings in Leantime itself: `editProject` can reset settings it didn't mention ([known issue](/installation/leantime-mcp/#projects)) | `addProject`, `editProject`, `patchProject`, `addUserToProject`, `removeUserFromProject` |
+| Read goals and how they roll up | `getAllGoals`, `getGoal`, `getGoalsByMilestone`, `getChildGoals`, `getParentKPIs` |
+| Add goals and update their numbers | `createGoalboard`, `createGoal`, `editGoal` |
+| Read your calendar and get its subscribe link | `getCalendar`, `getICalUrl` |
+| Add and delete your events. For now, change existing events in Leantime itself: an edit from the assistant turns them into all-day events ([known issue](/installation/leantime-mcp/#calendar-and-planning)) | `addEvent`, `bulkAddEvents`, `editEvent`, `bulkEditEvents`, `deleteEvent` |
+| Plan your day: block time for to-dos and split big ones into steps | `scheduleTaskOnCalendar`, `scheduleDay`, `breakdownTask` |
+| See what's coming up and set reminders | `getComingUp`, `setTaskReminder`, `getReminderSettings`, `updateReminderSettings` |
+| Read and add comments, and post project status updates | `getComments`, `pollComments`, `addComment`, `getAllProjectComments`, `addProjectStatusUpdate` |
+| Track time: start and stop your timer, and log hours | `startTimer`, `stopTimer`, `logTime` |
+| Read timesheets and add up hours | `getUserTimesheets`, `getWeeklyTimesheets`, `getTimesheetSummary`, `getProjectTimesheets` |
+| Search everything, like the search bar in Leantime | `search` |
+| Fill a program's resource plan from its projects, with the Program Management plugin | `seedResourcesFromProjects` |
+
+The assistant can only do what your Leantime account can. The full list, with what each tool reads or changes, is in [What the assistant can do](/installation/leantime-mcp/#what-the-assistant-can-do).
+
+## Do I need a plugin?
+
+- **Leantime Cloud:** no. The MCP server is included and already on.
+- **Your own server:** yes. Install the [MCP Server plugin](https://marketplace.leantime.io/product/mcp-server/?utm_source=docs&utm_medium=mcp-recipes&utm_campaign=mcp&utm_content=recipes) from the Leantime Marketplace (see [Install the plugin](/installation/leantime-mcp/#step-1-install-the-plugin-self-hosted-only)).
+
+Some recipes also use another plugin, like Recurring Tasks. Leantime Cloud includes those too.
+
 ## Connect your assistant
 
-Every recipe uses Leantime's [MCP server](/installation/leantime-mcp/). On Leantime Cloud it's already on. If you host Leantime yourself, install the MCP Server plugin first. Check that your version supports signing in from your assistant (see [Before you start](/installation/leantime-mcp/#before-you-start)).
+Every recipe uses Leantime's [MCP server](/installation/leantime-mcp/). Check that your version supports signing in from your assistant (see [Before you start](/installation/leantime-mcp/#before-you-start)).
 
 With **Claude, ChatGPT and Claude Code**, you connect by signing in: there's nothing to copy. **Cursor, VS Code, Windsurf and Codex** use a token you create in Leantime. The [MCP server page](/installation/leantime-mcp/#step-3-connect-your-ai-assistant) has the steps for each.
 
