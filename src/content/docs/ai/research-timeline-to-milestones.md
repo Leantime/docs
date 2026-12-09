@@ -63,7 +63,7 @@ Add three to five to-dos under "Literature review chapter" for the
 first two weeks. Keep each one small.
 ```
 
-If one of them still won't start, ask the assistant to split it into smaller subtasks.
+If one of them still won't start, see [Get unstuck: find the first step that fits your energy](/ai/get-unstuck/).
 
 ## What if something goes wrong?
 
