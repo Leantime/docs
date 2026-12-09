@@ -474,11 +474,11 @@ Each recipe is one job, start to finish: what to ask, what you get back and what
 - [Turn timesheets into an invoice](/ai/invoice-from-timesheets/)
 - [Set goals and check in on them every week](/ai/goals-check-in/)
 - [Have your AI assistant check in on a schedule](/ai/assistant-on-a-schedule/)
-
-**For developers and AI agents:**
-- [Hand to-dos to a coding agent](/ai/coding-agent/)
-- [Give each AI agent its own to-do list](/ai/agent-todo-lists/)
 - [Run a team of AI agents that hand work to each other](/ai/agents-hand-off/)
+- [Give each AI agent its own to-do list](/ai/agent-todo-lists/)
+
+**For developers:**
+- [Hand to-dos to a coding agent](/ai/coding-agent/)
 
 **For life outside work:**
 - [Plan a party or a wedding](/ai/plan-a-party/)
@@ -507,7 +507,9 @@ You work in the Leantime project "Support Backlog".
 
 For complete recipes where agents pick up to-dos you tag for them, see [Hand to-dos to a coding agent](/ai/coding-agent/) and [Give each AI agent its own to-do list](/ai/agent-todo-lists/).
 
-Leantime doesn't run the agent on a schedule. The agent runs when you (or your automation) start it. Use your agent platform's scheduler if you want a daily digest or a regular check.
+Running more than one agent or chat? See [Run a team of AI agents that hand work to each other](/ai/agents-hand-off/). Each one picks up its own work, hands finished work to the next and sends approvals to you.
+
+Leantime doesn't run the agent on a schedule. The agent runs when you (or your automation) start it. Use your agent platform's scheduler if you want a daily digest or a regular check (see [Have your AI assistant check in on a schedule](/ai/assistant-on-a-schedule/)).
 
 ## Security and privacy
 
