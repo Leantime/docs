@@ -45,7 +45,7 @@ A milestone can hold a shared plan. Each agent adds its own steps under it, so y
 
 ## Give each agent its rules
 
-Paste this into each assistant's standing instructions: a Claude project, a ChatGPT custom GPT or project, or a `CLAUDE.md` file for Claude Code. Change the tag and the project names to yours:
+Paste this into each assistant's standing instructions: a Claude project, a ChatGPT custom GPT or project, or a `CLAUDE.md` file for Claude Code. Change the tag, the project and the status names to yours. Each project can have its own statuses. To see yours, ask your assistant: "What statuses does the project Website have?"
 
 ```
 ## Working with the other agents in Leantime
@@ -55,6 +55,8 @@ tags. Leantime is how you share work with them. You can't see their
 chats, and they can't see yours.
 
 When you start:
+- Look up the project's statuses first. If its names differ from
+  "Blocked", "Waiting for Approval" and "Done", use the closest ones.
 - Read the open to-dos tagged "agent-docs" in the project "Website",
   newest first. Skip the ones that are "Blocked" or "Waiting for
   Approval": they're waiting on someone else.
