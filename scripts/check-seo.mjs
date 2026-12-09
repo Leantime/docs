@@ -73,10 +73,18 @@ for (const [route, page] of pages) {
 	const text = (visible + ' ' + front(page.front, 'title')).toLowerCase();
 	const titleWords = searchTitle.split(':')[0].toLowerCase().replace(/[^a-z0-9 -]/g, ' ').split(/\s+/)
 		.filter((word) => word.length > 2 && !STOP.has(word));
-	// Whole words only. A plural in the title matches the singular on the page and the other way
-	// round (tasks / task), but "plan" doesn't match "planet".
+	// Whole words only, so "plan" doesn't match "planet". Singular and plural count as the same
+	// word in both directions: task/tasks, box/boxes, strategy/strategies, process/processes.
 	const escape = (word) => word.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
-	const missing = titleWords.filter((word) => !new RegExp(`\\b${escape(word.replace(/s$/, ''))}(s|es)?\\b`).test(text));
+	const forms = (word) => {
+		const all = new Set([word, `${word}s`, `${word}es`]);
+		if (word.endsWith('ies')) all.add(`${word.slice(0, -3)}y`);
+		if (word.endsWith('y')) all.add(`${word.slice(0, -1)}ies`);
+		if (word.endsWith('es')) all.add(word.slice(0, -2));
+		if (word.endsWith('s') && !word.endsWith('ss')) all.add(word.slice(0, -1));
+		return [...all];
+	};
+	const missing = titleWords.filter((word) => !new RegExp(`\\b(${forms(word).map(escape).join('|')})\\b`).test(text));
 	if (missing.length) notes.push(`${page.rel}: search title word${missing.length > 1 ? 's' : ''} not on the page: ${missing.join(', ')}`);
 	const linked = new Set();
 	for (const [, target] of body.matchAll(/\]\((\/[^)\s#]*)/g)) {
