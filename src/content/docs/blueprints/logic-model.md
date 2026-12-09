@@ -137,3 +137,4 @@ The Logic Model follows the same permissions as other [Blueprints](/using-leanti
 - [Strategy Pro](/plugins/strategy-pro/)
 - [Goals](/using-leantime/goals/)
 - [Blueprints](/using-leantime/blueprints/)
+- [Lean Project Management Software: Optimizing the Work Not the Headcount](https://leantime.io/lean-project-management-software/) on the Leantime blog: lean thinking for nonprofits and research teams
