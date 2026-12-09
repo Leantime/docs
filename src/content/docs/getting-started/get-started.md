@@ -14,11 +14,11 @@ There are two ways to use Leantime. Only the first step differs. On Leantime Clo
 2. **Sign in and look around.** Cloud includes the marketplace plugins and the AI features inside Leantime. The exception is [Advanced Authentication](/plugins/advanced-authentication/), which is for self-hosted servers only. It adds SAML and sign-in with Google, Microsoft, GitHub and others. To see which features are core and which come from a plugin, see [What can Leantime do?](/getting-started/features/)
 3. **Invite your team** from **Company → User Management** (see [User Management](/using-leantime/user-management/)).
 
-To keep going after the trial, choose a plan under **Company → Billing** (see [Billing on Leantime Cloud](/using-leantime/cloud-billing/)). If you don't, your workspace is paused and kept for 180 days, so you can come back to it. To pick it up again, email support@leantime.io. To remove it sooner, delete it yourself (see [Delete your Leantime Cloud account](/using-leantime/delete-cloud-account/)). The [privacy policy](https://leantime.io/privacy/) has the details.
+If you added a card, your plan starts when the free month ends, and your card is charged. Without a card, choose a plan under **Company → Billing** before the two weeks end (see [Billing on Leantime Cloud](/using-leantime/cloud-billing/)). If you don't, your workspace is paused and kept for 180 days, so you can come back to it. To pick it up again, email support@leantime.io. To remove it sooner, delete it yourself (see [Delete your Leantime Cloud account](/using-leantime/delete-cloud-account/)). The [privacy policy](https://leantime.io/privacy/) has the details.
 
 ## Is there a free plan?
 
-Leantime Cloud has no free plan. It starts with a free two-week trial, or a full month if you add a card. Then you choose a paid plan. Plans don't limit projects or to-dos (see [Billing on Leantime Cloud](/using-leantime/cloud-billing/)).
+Leantime Cloud has no free plan. It starts with a free two-week trial. Add a card and you get a full month free, then your paid plan starts on its own. Without a card, you choose a plan when the trial ends. Plans don't limit projects or to-dos (see [Billing on Leantime Cloud](/using-leantime/cloud-billing/)).
 
 The open source edition is free: you can host it yourself at no cost, for as many people as you like. Paid plugins and support are optional.
 

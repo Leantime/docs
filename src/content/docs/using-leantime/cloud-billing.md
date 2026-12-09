@@ -34,7 +34,7 @@ Add a card during the trial and you get two more weeks free: a full month in tot
 
 During the trial you can use L.E.O. (Leantime's AI), the API and the plugins Strategy Pro, Programs, Notes, Whiteboards, Pomodoro and Custom Fields. There's no limit on projects or to-dos, during the trial or after.
 
-To keep going after the trial, choose a plan (see [How do I choose or change my plan?](#how-do-i-choose-or-change-my-plan)). If the trial ends without one, see [What happens to an inactive workspace?](#what-happens-to-an-inactive-workspace)
+Without a card, choose a plan to keep going after the trial (see [How do I choose or change my plan?](#how-do-i-choose-or-change-my-plan)). If the trial ends without one, see [What happens to an inactive workspace?](#what-happens-to-an-inactive-workspace)
 
 ## How do I choose or change my plan?
 
@@ -71,7 +71,7 @@ Leantime checks your plan's status about once an hour. If it still shows the old
 
 ## Why does Leantime say I've exceeded my plan's limits?
 
-"You have exceeded the limits of your subscription. Please purchase more credits or remove users." means your workspace has more users than your plan pays for. **Usage Metrics** on the Billing page shows which. Until it's fixed, Leantime sends people to the Billing page instead of their work.
+"You have exceeded the limits of your subscription. Please purchase more credits or remove users." means your workspace has more users than your plan pays for. **Usage Metrics** on the Billing page shows how many users you have. Until it's fixed, Leantime sends people to the Billing page instead of their work.
 
 The Owner can fix it in one of these ways:
 
