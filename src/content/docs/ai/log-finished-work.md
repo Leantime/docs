@@ -1,9 +1,9 @@
 ---
-title: "Log work you already did"
-description: "Tell your AI assistant what you finished today, and it adds each piece of work to Leantime as a done to-do, with the time logged and a tag."
+title: "Log your time, and the work you already did"
+description: "Tell your AI assistant what you finished, or start and stop a timer from the chat. It logs the time in Leantime and adds up your hours for the week."
 head:
   - tag: title
-    content: "Log finished work in Leantime with Claude or ChatGPT"
+    content: "Log your time with AI in Leantime"
 plugin:
   name: "MCP Server"
   url: "https://marketplace.leantime.io/product/mcp-server/"
@@ -14,12 +14,14 @@ glance:
   needs:
     - "Claude or ChatGPT connected to Leantime"
     - "Time tracking switched on in the project, to log the time"
-  result: "Done to-dos for the work you finished, each with its time logged and a tag"
+  result: "Your time logged in Leantime: done to-dos for finished work, a timer for work in progress, and your hours for the week when you ask"
 ---
 
 A lot of work is done before anyone writes it down. Someone asks for help, you fix it, and you move on. That work never becomes a to-do. So it doesn't show in Leantime, in your timesheet or in a weekly summary. It still happened, and it still took your time.
 
 Tell your assistant what you finished. It adds each piece of work as a to-do that's already **Done**, logs the time on it and tags it. Do it at the end of the day, or right after a busy hour.
+
+You can also log time as you work. Start a timer on a to-do from the chat and stop it when you're done. Then ask how many hours you logged this week.
 
 ## Ask at the end of the day
 
@@ -60,6 +62,8 @@ You don't need a neat list. "This morning I fixed Dana's printer, about 20 minut
 - **The time,** in your timesheet for today (see [Time tracking](/using-leantime/timesheets/)).
 - **In summaries:** a [standup report](/ai/standup-report/) or [weekly summary](/ai/weekly-summary/) counts this work like any other finished to-do.
 
+![The IT Help to-dos in the Table view: three Done to-dos and one In Progress, each with a tag and its logged hours](/_images/ai/leantime-ai-log-time-todos.webp)
+
 ## Log it from your inbox or support tool
 
 If the work happened in emails or support conversations, the assistant can read them instead of your list. It needs that tool connected, for example the Gmail connector in Claude (see [Turn emails into tasks](/ai/emails-to-tasks/)).
@@ -75,6 +79,42 @@ Only read emails: never send, reply to or forward one.
 
 Check the times it suggests. It can only guess how long something took.
 
+## How do I time work as I go?
+
+Start a timer on a to-do from the chat, and stop it when you're done:
+
+```
+Start my timer on the Leantime to-do "Set up the new printer in reception".
+```
+
+```
+Stop my timer.
+```
+
+When you stop it, Leantime logs the time on the to-do: 40 minutes of work shows as 0.67 hours. It's the same timer as **Start Work** on the to-do in Leantime, so you can also stop it there.
+
+Time from the timer is logged as **General, billable**. If the work isn't billable, change the type in your timesheet (see [Time tracking](/using-leantime/timesheets/)). Or log it afterwards with the request above, where you choose the type yourself.
+
+## How many hours did I log this week?
+
+Ask for a total, and how it splits:
+
+```
+How many hours did I log this week in the Leantime project "IT Help"?
+Break it down by to-do, and by billable and not billable.
+```
+
+> **Assistant:** You logged **1.42 hours** in IT Help this week:
+>
+> - Set up the new printer in reception: 0.67 h
+> - Got the 2nd floor printer printing again (paper jam): 0.33 h
+> - Reset the laptop password for a new sales hire: 0.25 h
+> - Gave the design team access to the shared photo drive: 0.17 h
+>
+> 0.75 h is General, not billable. 0.67 h is General, billable.
+
+Leave out the project name to count every project you logged time in.
+
 ## Tips
 
 - **One to-do per piece of work,** not one for the whole day. Then each one can be counted and tagged.
@@ -85,15 +125,16 @@ Check the times it suggests. It can only guess how long something took.
 ## What are the limits?
 
 - **Time tracking needs to be on** in the project. If it's switched off, the assistant can create the to-dos but can't log the time.
+- **The timer logs billable time.** Change the type in your timesheet if the work isn't billable.
 - **Everything is logged in your name,** as the person signed in to the assistant.
 - **It can't delete to-dos.** If it created one you don't want, delete it in Leantime.
 - **What you write goes to your AI provider.** Check that this is allowed for your team before you log customer work.
 
-More limits that apply to every recipe are on [Things your AI assistant can do in Leantime](/ai/recipes/#what-are-the-limits).
+More limits that apply to every recipe are on [How to use AI for the project work you already do](/ai/recipes/#what-are-the-limits).
 
 ## Related
 
-- [Things your AI assistant can do in Leantime](/ai/recipes/): more recipes
+- [How to use AI for the project work you already do](/ai/recipes/): more recipes
 - [Turn your notes into to-dos](/ai/meeting-notes-to-todos/)
 - [Time tracking](/using-leantime/timesheets/)
 - [Tags](/using-leantime/tags/)

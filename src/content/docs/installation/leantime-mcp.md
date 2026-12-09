@@ -471,6 +471,7 @@ Each recipe is one job, start to finish: what to ask, what you get back and what
 - [Get a weekly project summary](/ai/weekly-summary/)
 - [Turn emails into tasks](/ai/emails-to-tasks/)
 - [Set up a project for someone else](/ai/project-for-someone-else/)
+- [Log your time, and the work you already did](/ai/log-finished-work/)
 - [Turn timesheets into an invoice](/ai/invoice-from-timesheets/)
 - [Set goals and check in on them every week](/ai/goals-check-in/)
 - [Have your AI assistant check in on a schedule](/ai/assistant-on-a-schedule/)

@@ -104,4 +104,4 @@ On your phone, the Leantime app tracks time too: **Start Work** on a to-do, the 
 - [To-Dos](/using-leantime/task-management/)
 - [Projects](/using-leantime/managing-projects/#how-do-i-switch-features-on-or-off-for-a-project)
 - [Organize client work](/getting-started/client-work/)
-- [Log work you already did](/ai/log-finished-work/): your AI assistant adds finished work as done to-dos, with the time logged
+- [Log your time, and the work you already did](/ai/log-finished-work/): your AI assistant logs time from the chat, starts and stops timers and adds up your week
