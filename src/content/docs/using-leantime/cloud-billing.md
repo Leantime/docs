@@ -8,7 +8,7 @@ edition: cloud
 checked: "3.15"
 ---
 
-On Leantime Cloud, your workspace's Owner manages its plan, payment and invoices on one page: **Subscription & Billing**. This page explains what's on it, how the free trial works, and what to do when a payment fails or Leantime says you've reached your plan's limits. For plans and prices, see [Leantime pricing](https://leantime.io/pricing/).
+On Leantime Cloud, your workspace's Owner manages its plan, payment and invoices on one page: **Subscription & Billing**. This page explains what's on it, how the free trial works, and what to do when a payment fails or Leantime sends you to the Billing page. For plans and prices, see [Leantime pricing](https://leantime.io/pricing/).
 
 ## Where do I find billing?
 
@@ -20,9 +20,9 @@ Only the Owner sees **Billing** in the menu. If you started the trial, you're th
 
 | Section | What it shows |
 | --- | --- |
-| **Your Current Plan** | Your plan, its status (**Active**, **Past Due** or **Payment Failed**), how many users you pay for, and the price. **Change Plan** and **Cancel Subscription** are here. |
+| **Your Current Plan** | Your plan, its status (**Active**, **Past Due** or **Payment Failed**), how many users you pay for, and the price. **Change Plan** and **Cancel Subscription** are here. Without a plan, it shows **No plan** and a **Pick a Plan** button. |
 | **AI Credit Add-Ons** | Extra AI credits you buy every month, on top of your plan's |
-| **Usage Metrics** | **Users**: how many you have, out of how many you pay for. **Tasks**: how many to-dos you have. Plans don't limit projects or to-dos. **AI Credits**: how many are left this month. |
+| **Usage Metrics** | **Users**: how many you have, out of how many you pay for. **To-dos**: how many you have. Plans don't limit projects or to-dos. **AI Credits**: how many are left this month. |
 | **Billing Information** | Your card, **Update Payment Method**, your last payment and your invoices |
 | **Danger Zone** | **Delete Account**, which deletes the whole workspace |
 
@@ -38,7 +38,7 @@ Without a card, choose a plan to keep going after the trial (see [How do I choos
 
 ## How do I choose or change my plan?
 
-1. On the Billing page, click **Change Plan**.
+1. On the Billing page, click **Pick a Plan**. If you already have a plan, the button says **Change Plan**.
 2. **How big is your team?** Choose the number of users.
 3. **Choose your plan,** and **Monthly** or **Yearly**. Yearly billing costs less.
 4. Check the **Change Summary**. It shows your current plan next to the new one. Then confirm. You enter or confirm your card on a secure Stripe page.
@@ -69,19 +69,19 @@ To fix it, open the Billing page and click **Pay Now**. To use another card, cli
 
 Leantime checks your plan's status about once an hour. If it still shows the old status after you've paid, sign out and sign in again.
 
-## Why does Leantime say I've exceeded my plan's limits?
+## Why does Leantime send me to the Billing page?
 
-"You have exceeded the limits of your subscription. Please purchase more credits or remove users." means your workspace has more users than your plan pays for. **Usage Metrics** on the Billing page shows how many users you have. Until it's fixed, Leantime sends people to the Billing page instead of their work.
+Your workspace needs a plan, or it has more users than its plan includes. Until that's fixed, Leantime sends people to the Billing page instead of their work. A message at the top says which it is:
 
-The Owner can fix it in one of these ways:
+- **"Your free trial has ended, and your workspace needs a plan to continue."** The trial ended without a card. Click **Pick a Plan**.
+- **"Your workspace needs a plan to continue."** A cancelled plan ran out, or the workspace hasn't had a plan yet. Click **Pick a Plan**.
+- **"Your workspace has more users than your plan includes."** Click **Change Plan** and raise the number of users. Or remove people who no longer need access, in **Company → User Management** (see [How do I deactivate or delete someone?](/using-leantime/user-management/#how-do-i-deactivate-or-delete-someone)). **Usage Metrics** shows how many users you have.
 
-- **Pay for more users:** click **Change Plan** and raise the number of users.
-- **Remove people** who no longer need access, in **Company → User Management** (see [How do I deactivate or delete someone?](/using-leantime/user-management/#how-do-i-deactivate-or-delete-someone)).
-- **Choose a plan,** if the trial ended.
+If a payment failed, see [What happens when a payment fails?](#what-happens-when-a-payment-fails)
 
 ## I'm on the team, and Leantime only shows Billing or an error
 
-Your workspace's plan needs attention: a payment failed, or the workspace has more users than its plan pays for. Only the Owner can fix that, so ask them. They can follow [What happens when a payment fails?](#what-happens-when-a-payment-fails) or [Why does Leantime say I've exceeded my plan's limits?](#why-does-leantime-say-ive-exceeded-my-plans-limits) If you can't reach the Owner, email [support@leantime.io](mailto:support@leantime.io) with your workspace's address, like `yourteam.leantime.io`.
+Your workspace's plan needs attention: it needs a plan, a payment failed, or it has more users than its plan includes. Only the Owner can fix that, so ask them. They can follow [Why does Leantime send me to the Billing page?](#why-does-leantime-send-me-to-the-billing-page) or [What happens when a payment fails?](#what-happens-when-a-payment-fails) If you can't reach the Owner, email [support@leantime.io](mailto:support@leantime.io) with your workspace's address, like `yourteam.leantime.io`.
 
 ## How do I cancel?
 
