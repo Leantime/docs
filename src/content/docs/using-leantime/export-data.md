@@ -25,11 +25,12 @@ To move a whole workspace between Leantime Cloud and your own server, write to u
 | What | Where | You get |
 | --- | --- | --- |
 | A project's to-dos | **To-Dos → Table → Export** | A CSV file |
+| A project's milestones | **Milestones → Table → Export** | A CSV file |
 | Your own time | **My Timesheets → List View → Export** | A CSV file |
 | Everyone's time | **Company → All Timesheets → Export** | A CSV file |
 | A Blueprint board, like a Lean Canvas or SWOT | The board's **⋮** menu → **Export** | An XML file |
 | A whiteboard | The **☰** menu on the canvas | An image or a whiteboard file |
-| Your calendar | **My Calendar → Export** | A link your calendar app reads |
+| Your calendar | **My Calendar → Export → Generate iCal URL** | A link your calendar app reads |
 | A report | Your browser's **Print**, then **Save as PDF** | A PDF file |
 
 CSV files open in Excel, Google Sheets and Numbers.
@@ -55,11 +56,12 @@ Both lists start at the current week. The file has only what the list shows, so 
 
 The file has one row per entry, with its date, hours, to-do and project. It also says whether the time is invoiced, approved and paid (see [Time tracking](/using-leantime/timesheets/)).
 
-## How do I export boards, whiteboards and my calendar?
+## How do I export milestones, boards and my calendar?
 
 - **Blueprint boards:** open the board, click **⋮** at the top right and choose **Export**. You get an XML file of the board and its cards (see [Blueprints](/using-leantime/blueprints/)).
 - **Whiteboards:** open the **☰** menu at the top left of the canvas. Save the drawing as an image, or export it as a file you can open again later (see [Can I export a whiteboard?](/using-leantime/whiteboards/#can-i-export-a-whiteboard)).
-- **Your calendar:** open **My Calendar** and click **Export**. You get an iCal link for Google Calendar, Outlook or Apple Calendar. It stays up to date. It isn't a file (see [Calendars](/using-leantime/calendars/)).
+- **Milestones:** open the project's **Milestones**, choose **Table** and click **Export**. You get a CSV file with each milestone's status, owner, dates and progress (see [Milestones](/using-leantime/roadmap-planning/)).
+- **Your calendar:** open **My Calendar** and click **Export**. Click **Generate iCal URL** and copy the link. Add it to Google Calendar, Outlook or Apple Calendar as a subscription. It stays up to date. It isn't a file (see [How do I see my Leantime calendar in Google, Outlook or Apple Calendar?](/using-leantime/calendars/#how-do-i-see-my-leantime-calendar-in-google-outlook-or-apple-calendar)).
 - **Docs:** there's no export yet. Copy the text of each doc into another tool.
 
 ## Can I move from Leantime Cloud to my own server?
