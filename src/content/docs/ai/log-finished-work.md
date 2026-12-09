@@ -115,6 +115,8 @@ Break it down by to-do, and by billable and not billable.
 
 Leave out the project name to count every project you logged time in.
 
+Away from your desk? The Leantime mobile app tracks time too. It has a timer for a to-do, **Log Time** with **Billable** or **Non-billable**, and your week's hours under **You → Time** (see [How do I track my time?](/using-leantime/mobile-app-how-to/#how-do-i-track-my-time)).
+
 ## Tips
 
 - **One to-do per piece of work,** not one for the whole day. Then each one can be counted and tagged.
@@ -137,4 +139,5 @@ More limits that apply to every recipe are on [How to use AI for the project wor
 - [How to use AI for the project work you already do](/ai/recipes/): more recipes
 - [Turn your notes into to-dos](/ai/meeting-notes-to-todos/)
 - [Time tracking](/using-leantime/timesheets/)
+- [Leantime mobile app: how to](/using-leantime/mobile-app-how-to/)
 - [Tags](/using-leantime/tags/)
