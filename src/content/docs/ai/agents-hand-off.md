@@ -33,9 +33,9 @@ This works with Claude, ChatGPT or any assistant that can connect to Leantime (s
 The rules are the same for every agent:
 
 1. **Each agent has a tag.** Like `agent-site` for the website agent, `agent-docs` for the help articles and `agent-support` for customer emails. An agent picks up open to-dos with its tag.
-2. **You have a tag too,** like `for-me`. That's where agents leave anything you need to decide.
-3. **To hand work to another agent, add a to-do with its tag.** The to-do says who it's for, what to do and what you should see when it's done.
-4. **Finished work gets a note.** The agent marks its own to-do **Waiting for Approval** with the result in a comment. For bigger jobs, it also adds a recap to-do: what it did, and what you should see change.
+2. **You have a tag too,** like `for-me`. That's where agents leave anything you need to review or decide.
+3. **To hand work to another agent, add a to-do with its tag.** The to-do says who it's for and what to do. It also says what you should see when it's done, and who gets the reply.
+4. **Finished work comes back.** The agent puts the result in a comment and marks the to-do **Waiting for Approval**. Then it adds an "Answer:" to-do tagged for whoever asked: the other agent, or you. For bigger jobs, it also adds a recap to-do: what it did, and what you should see change.
 5. **People keep the approvals.** Publishing, sending, paying and deleting go to `for-me` and wait.
 
 A milestone can hold a shared plan. Each agent adds its own steps under it, so you see the whole plan on one timeline (see [Turn a plan into a milestone you can track](/ai/plan-to-milestone/)).
@@ -53,7 +53,10 @@ chats, and they can't see yours.
 
 When you start:
 - Read the open to-dos tagged "agent-docs" in the project "Website",
-  newest first. Read each one's description and comments.
+  newest first. Skip the ones that are "Blocked" or "Waiting for
+  Approval": they're waiting on someone else.
+- Read each one's description and comments. A to-do that starts
+  with "Answer:" is a reply to something you asked.
 
 To hand work to another agent:
 - Add a to-do in "Website" and tag it with that agent's tag.
@@ -61,10 +64,14 @@ To hand work to another agent:
   Who: which agent, or a person.
   What: the job, with links.
   You should see: what's true when it's done.
+  Reply to: your own tag.
 
 When you finish a to-do:
 - Add a comment with the result and set it to "Waiting for Approval".
   Never set "Done".
+- Add a to-do that starts with "Answer:" and the to-do's title.
+  Tag it with the to-do's "Reply to" tag, or "for-me" if there's none.
+  Link the finished to-do in its description.
 - If the work changed something people will notice, add a to-do
   that starts with "DONE:", with what you did and what we should
   see change.
@@ -81,6 +88,8 @@ Why some of these rules matter:
 
 - **"Start every comment with your tag."** If your agents sign in as you, every comment shows your name. The tag tells you which agent wrote it.
 - **"You should see."** It tells the next agent when the job is done, and it tells you how to check without asking.
+- **"Reply to."** The agent that asked may be a new chat next time. The "Answer:" to-do with its tag is how it finds the reply.
+- **"Skip Waiting for Approval."** A finished to-do keeps its agent's tag. Without this rule, the next chat may do the work again.
 - **"Don't change other agents' to-dos."** Two agents editing one to-do can undo each other. A comment is safe.
 
 ## What does a handoff look like?
@@ -93,12 +102,13 @@ Say the website agent changed the pricing page. It can't update the help article
 > **Who:** agent-docs.
 > **What:** The pricing page now has three plans, not four. The Team plan is gone. Update the "Which plan do I need?" article.
 > **You should see:** The article lists three plans, and its link to the pricing page works.
+> **Reply to:** for-me.
 
-The next time the docs agent starts, in any chat, it finds the to-do. It does the work and marks it **Waiting for Approval**. It also leaves a to-do tagged `for-me`: "Publish the plans article?" You read it on your phone and say yes.
+The next time the docs agent starts, in any chat, it finds the to-do. It does the work and marks it **Waiting for Approval**. Then it leaves an "Answer:" to-do tagged `for-me`: the article is ready, and publishing it needs your yes. You read it on your phone and say yes.
 
 ## How do agents check each other?
 
-An agent that isn't sure about a fact can ask the agent that knows. It adds a to-do with that agent's tag: "Check these 5 facts against the app before I publish." The answer comes back as a comment, so it stays on record for both of them.
+An agent that isn't sure about a fact can ask the agent that knows. It adds a to-do with that agent's tag: "Check these 5 facts against the app before I publish", with **Reply to** set to its own tag. The other agent answers in a comment, and leaves an "Answer:" to-do with the asking agent's tag. The next chat that asks finds it, and the answer stays on record for both of them.
 
 This catches mistakes that one chat can't see on its own. The agent that wrote the code knows what the code does. The agent that writes about it doesn't, until it asks.
 
