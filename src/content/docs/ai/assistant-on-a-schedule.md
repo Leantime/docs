@@ -86,7 +86,7 @@ Other assistants can run on a schedule too. We haven't tested them with Leantime
 
 ## Related
 
-- [How to use AI for the project work you already do](/ai/recipes/): recipes that use a schedule
+- [How to use AI for project management](/ai/recipes/): recipes that use a schedule
 - [Get a standup report every morning](/ai/standup-report/)
 - [Get a weekly project summary](/ai/weekly-summary/)
 - [Reminders and your morning summary](/using-leantime/reminders/)

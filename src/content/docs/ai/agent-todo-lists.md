@@ -185,6 +185,6 @@ Open the project's to-dos and look at **Waiting for Approval** and **Blocked**, 
 - [Run a team of AI agents that hand work to each other](/ai/agents-hand-off/): agents leave work for each other
 - [Keep a decision log your AI assistant can read](/ai/decision-log/): agents read and write the why
 - [Hand to-dos to a coding agent](/ai/coding-agent/)
-- [How to use AI for the project work you already do](/ai/recipes/): more recipes
+- [How to use AI for project management](/ai/recipes/): more recipes
 - [Use Leantime from your AI assistant](/ai/use-leantime-from-your-ai-assistant/)
 - [MCP server: connect your own assistant](/installation/leantime-mcp/)

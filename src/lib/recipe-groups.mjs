@@ -1,17 +1,20 @@
 // The AI recipes, in the groups the menu shows them in. One list for the menu (astro.config.mjs)
 // and the breadcrumbs (src/routeData.ts), so the two always agree.
-// Each group matches a section of the All recipes page (`anchor` is that section's heading id).
-// Group names follow "By type of work" in Start here where they overlap.
+// Each group matches a section of the AI for project management page (ai/recipes; `anchor` is that
+// section's heading id). Labels are "AI for …" in the words people search for.
 // A group's `overview` page, if it has one, comes first in the menu and is the group's breadcrumb.
 // "page|Label" sets a shorter menu label; otherwise the page title is used.
 
 export const AI_RECIPES_PAGE = 'ai/recipes';
 
+/** The label of the AI recipes page in the menu and the breadcrumbs. */
+export const AI_RECIPES_LABEL = 'AI for project management';
+
 /** @type {Array<{ label: string; anchor: string; overview?: string; items: string[] }>} */
 export const AI_RECIPE_GROUPS = [
 	{
-		label: 'Everyday project work',
-		anchor: 'everyday-project-work',
+		label: 'AI for teams',
+		anchor: 'ai-for-teams',
 		items: [
 			'ai/meeting-notes-to-todos|Notes to to-dos',
 			'ai/photo-to-todos|A photo of your list to to-dos',
@@ -27,8 +30,8 @@ export const AI_RECIPE_GROUPS = [
 		],
 	},
 	{
-		label: 'AI agents',
-		anchor: 'work-with-ai-agents',
+		label: 'AI agent orchestration',
+		anchor: 'ai-agent-orchestration',
 		items: [
 			'ai/coding-agent|To-dos for a coding agent',
 			'ai/agent-todo-lists|A to-do list for each agent',
@@ -37,8 +40,8 @@ export const AI_RECIPE_GROUPS = [
 		],
 	},
 	{
-		label: 'When starting is hard',
-		anchor: 'when-getting-started-is-the-hard-part',
+		label: 'AI for neurodivergent minds',
+		anchor: 'ai-for-neurodivergent-minds',
 		items: [
 			'ai/brain-dump-to-project|A brain dump to a project',
 			'ai/get-unstuck|Get unstuck',
@@ -47,39 +50,45 @@ export const AI_RECIPE_GROUPS = [
 		],
 	},
 	{
-		label: 'Non-profits and NGOs',
-		anchor: 'for-nonprofits-and-grant-funded-programs',
+		label: 'AI for nonprofits',
+		anchor: 'ai-for-nonprofits',
 		overview: 'ai/ai-for-nonprofits',
 		items: [
 			'ai/ai-for-nonprofits|AI for nonprofits: overview',
 			'ai/impact-report|An impact report',
 			'ai/board-report|A quarterly board report',
-			'ai/grant-progress-report|A grant progress report',
-			'ai/grant-budget-from-hours|A grant budget from hours',
-			'ai/grant-tracking|Track every grant',
-			'ai/time-and-effort-reporting|Time and effort reporting',
-			'ai/logic-model-from-grant-proposal|A logic model from a proposal',
 			'ai/theory-of-change-to-work-plan|A theory of change to a plan',
-			'ai/evaluation-plan|An evaluation plan',
 			'ai/strategic-plan-goals|Strategic plan goals',
 			'ai/staff-and-volunteer-hours|Staff and volunteer hours',
 		],
 	},
 	{
-		label: 'Research and academic work',
-		anchor: 'for-research-and-grant-work',
+		label: 'AI for grant writing',
+		anchor: 'ai-for-grant-writing',
+		items: [
+			'ai/logic-model-from-grant-proposal|A logic model from a proposal',
+			'ai/evaluation-plan|An evaluation plan',
+			'ai/specific-aims-to-milestones|Specific aims to milestones',
+			'ai/grant-budget-from-hours|A grant budget from hours',
+			'ai/grant-progress-report|A grant progress report',
+			'ai/grant-tracking|Track every grant',
+			'ai/time-and-effort-reporting|Time and effort reporting',
+			'ai/projects-under-one-grant|Several projects, one grant',
+		],
+	},
+	{
+		label: 'AI for research',
+		anchor: 'ai-for-research',
 		items: [
 			'ai/research-timeline-to-milestones|A thesis or grant timeline',
-			'ai/specific-aims-to-milestones|Specific aims to milestones',
-			'ai/projects-under-one-grant|Several projects, one grant',
 			'ai/research-goal-numbers|Research progress as a number',
 			'ai/advisor-meeting-to-todos|Advisor meetings to to-dos',
 			'ai/research-update|A research update',
 		],
 	},
 	{
-		label: 'Your own work and life',
-		anchor: 'for-your-life-outside-work',
+		label: 'AI for personal use',
+		anchor: 'ai-for-personal-use',
 		items: [
 			'ai/plan-a-party|A party or a wedding',
 			'ai/bills-and-money-dates|Bills and money dates',

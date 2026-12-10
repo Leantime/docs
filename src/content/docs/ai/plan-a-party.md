@@ -102,7 +102,7 @@ The assistant can't add ideas, whiteboards, Docs pages or pictures yet. Do those
 
 ## Related
 
-- [How to use AI for the project work you already do](/ai/recipes/): more recipes
+- [How to use AI for project management](/ai/recipes/): more recipes
 - [See your plans in your phone's calendar](/ai/plans-in-your-phone-calendar/)
 - [Run a home project, on your own or with a contractor](/ai/home-project/)
 - [Milestones and the Timeline](/using-leantime/roadmap-planning/)

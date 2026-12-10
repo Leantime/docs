@@ -7,7 +7,7 @@ import starlightLinksValidator from 'starlight-links-validator';
 import starlightLlmsTxt from 'starlight-llms-txt';
 import imageSize from './src/lib/image-size.mjs';
 import noTranslateCode from './src/lib/no-translate.mjs';
-import { AI_RECIPE_GROUPS, AI_RECIPES_PAGE } from './src/lib/recipe-groups.mjs';
+import { AI_RECIPE_GROUPS, AI_RECIPES_PAGE, AI_RECIPES_LABEL as AI_RECIPES_PAGE_LABEL } from './src/lib/recipe-groups.mjs';
 
 const SITE = 'https://docs.leantime.io';
 
@@ -99,7 +99,7 @@ const useLeantimeGroups = USE_LEANTIME_GROUPS.map(([label, pages]) => ({
 
 // AI, plugins and project management concepts, in reading order. Pages appear once their file exists.
 // The AI recipes sit in their own group inside AI with Leantime, at AI_RECIPES_LABEL's place:
-// All recipes, then one collapsed group per section of that page (src/lib/recipe-groups.mjs, which the
+// AI for project management (ai/recipes), then one collapsed group per section of that page (src/lib/recipe-groups.mjs, which the
 // breadcrumbs in src/routeData.ts read too). Every page in ai/ must be in a group or in AI_PAGES.
 const AI_RECIPES_LABEL = 'What your AI assistant can do';
 const AI_PAGES = [
@@ -112,7 +112,7 @@ const AI_PAGES = [
 	'ai/glossary|Glossary',
 ];
 const aiRecipeItems = [
-	...menuEntries([`${AI_RECIPES_PAGE}|All recipes`]),
+	...menuEntries([`${AI_RECIPES_PAGE}|${AI_RECIPES_PAGE_LABEL}`]),
 	...AI_RECIPE_GROUPS.map((group) => ({ label: group.label, collapsed: true, items: menuEntries(group.items) })).filter(
 		(group) => group.items.length > 0,
 	),

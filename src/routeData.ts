@@ -1,7 +1,7 @@
 import { getCollection } from 'astro:content';
 import { defineRouteMiddleware } from '@astrojs/starlight/route-data';
 import { SITE, cardImage, pageImage } from './lib/preview-image';
-import { AI_RECIPES_PAGE, recipeGroupOf } from './lib/recipe-groups.mjs';
+import { AI_RECIPES_LABEL, AI_RECIPES_PAGE, recipeGroupOf } from './lib/recipe-groups.mjs';
 
 /** Section names for breadcrumbs and articleSection, keyed by the first URL segment. They match the menu's group names. */
 const SECTIONS: Record<string, string> = {
@@ -126,11 +126,11 @@ export const onRequest = defineRouteMiddleware(async (context) => {
 			breadcrumbs.push({ name: path === segments[0] && section ? section : segment, item: `${SITE}/${path}/` });
 		}
 	});
-	// AI recipes follow the menu: AI with Leantime > All recipes > the recipe's group (its overview page,
-	// or its section of All recipes) > this page. Groups live in src/lib/recipe-groups.mjs.
+	// AI recipes follow the menu: AI with Leantime > AI for project management > the recipe's group (its
+	// overview page, or its section of ai/recipes) > this page. Groups live in src/lib/recipe-groups.mjs.
 	const group = recipeGroupOf(id);
 	if (id !== AI_RECIPES_PAGE && group && pages.has(AI_RECIPES_PAGE)) {
-		breadcrumbs.push({ name: 'All recipes', item: `${SITE}/${AI_RECIPES_PAGE}/` });
+		breadcrumbs.push({ name: AI_RECIPES_LABEL, item: `${SITE}/${AI_RECIPES_PAGE}/` });
 		if (group && group.overview !== id) {
 			const groupUrl = group.overview && pages.has(group.overview) ? `${SITE}/${group.overview}/` : `${SITE}/${AI_RECIPES_PAGE}/#${group.anchor}`;
 			breadcrumbs.push({ name: group.label, item: groupUrl });
