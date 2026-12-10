@@ -266,6 +266,9 @@ const versionsOf = (p: Plugin) => p.releases.map((r) => r.version).join(',');
 			const value = id ? from : from === '' ? 'all' : '';
 			if (value) url.searchParams.set('from', value);
 			else url.searchParams.delete('from');
+			// A #plugin fragment follows the picker: it names the chosen plugin, or goes with All plugins,
+			// so a reloaded or shared address shows the same view.
+			if (isPlugin(url.hash.slice(1)) && url.hash.slice(1) !== id) url.hash = id ? `#${id}` : '';
 			history.replaceState(null, '', url);
 		}
 
