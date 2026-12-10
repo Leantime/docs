@@ -19,6 +19,7 @@ glance:
   needs:
     - "An AI assistant connected to Leantime"
     - "A strategy with goals, programs and status updates"
+    - "The Company Manager role or higher, for the team's hours"
   result: "A one-page board report drafted from the quarter's real progress, with the strategy report attached as a PDF"
 ---
 
@@ -73,6 +74,7 @@ See [What's in a program or strategy report?](/using-leantime/reports/#whats-in-
 
 - **A program is missing:** it's not under the strategy. Connect it (see [How do I connect a project or program to my strategy?](/using-leantime/strategies/#how-do-i-connect-a-project-or-program-to-my-strategy)).
 - **"What the team said" is empty:** nobody posted a status update this quarter. Post one on each program before the next report.
+- **The hours are only yours:** reading the whole team's hours needs the Company Manager role or higher. Without it, leave hours out or take them from the strategy's **Report**.
 - **It's too long for the board:** say "One page. Lead with what we need from them."
 
 ## Questions people ask
