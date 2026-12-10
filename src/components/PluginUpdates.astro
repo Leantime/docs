@@ -280,11 +280,48 @@ const versionsOf = (p: Plugin) => p.releases.map((r) => r.version).join(',');
 			updateAll();
 		});
 
-		const params = new URLSearchParams(location.search);
-		const startId = sections.some((s) => s.dataset.plugin === params.get('plugin')) ? params.get('plugin')! : '';
-		pluginSelect.value = startId;
-		fillVersions(startId, params.get('from') ?? '');
-		show(startId, fromSelect.value);
+		const isPlugin = (id: string | null) => !!id && sections.some((s) => s.dataset.plugin === id);
+
+		// A link to one plugin's history (#programs, from the lists above, the RSS feed or another page)
+		// picks that plugin with every release, so its older releases aren't left hidden by the default
+		// "Latest versions", and opens and scrolls to its section.
+		function focusPlugin(id: string) {
+			pluginSelect.value = id;
+			fillVersions(id, '');
+			show(id, fromSelect.value);
+			setUrl(id, fromSelect.value);
+			const section = sections.find((s) => s.dataset.plugin === id)!;
+			section.open = true;
+			section.scrollIntoView();
+		}
+
+		root.addEventListener('click', (e) => {
+			const a = (e.target as Element).closest<HTMLAnchorElement>('a[href^="#"]');
+			const id = a?.getAttribute('href')!.slice(1) ?? '';
+			if (!isPlugin(id)) return;
+			e.preventDefault();
+			history.pushState(null, '', `#${id}`);
+			focusPlugin(id);
+		});
+		window.addEventListener('hashchange', () => {
+			const id = location.hash.slice(1);
+			if (isPlugin(id)) focusPlugin(id);
+		});
+
+		// From the address: an explicit ?plugin=…&from=… wins; otherwise a #plugin link picks that plugin.
+		// Runs on load and again when Back or Forward changes the address.
+		function fromAddress() {
+			const params = new URLSearchParams(location.search);
+			const hash = location.hash.slice(1);
+			const id = isPlugin(params.get('plugin')) ? params.get('plugin')! : isPlugin(hash) ? hash : '';
+			pluginSelect.value = id;
+			fillVersions(id, params.get('plugin') === id ? (params.get('from') ?? '') : (params.get('from') === 'all' ? 'all' : ''));
+			show(id, fromSelect.value);
+			return id;
+		}
+		const startId = fromAddress();
+		if (startId && startId === hashId) sections.find((s) => s.dataset.plugin === startId)!.scrollIntoView();
+		window.addEventListener('popstate', fromAddress);
 
 		pluginSelect.addEventListener('change', () => {
 			fillVersions(pluginSelect.value, '');
