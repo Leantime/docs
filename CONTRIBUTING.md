@@ -79,7 +79,7 @@ Every AI recipe needs Leantime connected to an assistant. For anything else it n
 
 ```yaml
 alsoNeeds:
-  - need: recurring-tasks            # photos, schedule, files, gmail, coding-agent, recurring-tasks or caldav
+  - need: recurring-tasks            # photos, schedule, files, gmail, coding-agent, recurring-tasks, caldav, strategy-pro or programs
     for: "for bills that repeat"     # optional: when the recipe works without it
     without: "add each bill as its own to-do"   # optional: what to do without it
 ```

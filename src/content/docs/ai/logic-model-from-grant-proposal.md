@@ -20,6 +20,7 @@ glance:
     - "An AI assistant connected to Leantime"
     - "Your grant proposal or funder application as a file or pasted text"
     - "A strategy for the work"
+    - "The Company Manager role or higher, to add projects and put programs under the strategy"
   result: "A logic model drafted from your proposal, its outcomes set up as goals with targets, and a Logic Model board you can show your funder"
 ---
 

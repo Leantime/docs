@@ -9,6 +9,8 @@ plugin:
   url: "https://marketplace.leantime.io/product/mcp-server/"
 checked: "3.17"
 alsoNeeds:
+  - need: files
+    without: "ask for the rows as a table, and paste them into your sheet"
   - need: programs
     for: "for the Budget tab"
     without: "keep the budget in your sheet only"
