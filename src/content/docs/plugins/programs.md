@@ -18,7 +18,7 @@ On the Leantime Marketplace it's called **Program Plans**. Some screens say "Pla
 ## What does it add?
 
 - **Programs** with their own dashboard, every project's to-dos on one board, every milestone on one timeline, and shared goals and sprints. See [Programs](/using-leantime/programs/).
-- **Resources** (in beta): plan who works on which project and for how many hours a week, and see who's booked past their hours. See [How do I plan people's time with Resources?](/using-leantime/programs/#how-do-i-plan-peoples-time-with-resources)
+- **Resources** (in beta): plan who works on which project and for how many hours a week, and see who's booked past their hours. Track the program's [budget](/using-leantime/programs/#how-do-i-track-the-programs-budget) and the [partners](/using-leantime/programs/#how-do-i-keep-track-of-partners-the-program-relies-on) it relies on. See [How do I plan people's time with Resources?](/using-leantime/programs/#how-do-i-plan-peoples-time-with-resources)
 - **A program report** across all its projects, including people and capacity. See [What's in a program or strategy report?](/using-leantime/reports/#whats-in-a-program-or-strategy-report)
 
 ## Do I have it on Leantime Cloud?

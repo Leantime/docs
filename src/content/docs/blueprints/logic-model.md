@@ -67,10 +67,10 @@ The first time you open the Logic Model of a strategy that already has work unde
 
    | Stage | What Leantime suggests |
    | --- | --- |
-   | **Inputs** | The people in your programs' **Resources** plans |
+   | **Inputs** | The people, budget lines and partners in your programs' **Resources** plans |
    | **Activities** | The programs and projects under the strategy. You can also type new ones, one per line. They're created for real. |
    | **Outputs** | Completed milestones |
-   | **Outcomes** | The goals of the strategy |
+   | **Outcomes** | The goals of the strategy and of its programs |
    | **Impact** | Nothing: you write it yourself |
 
    ![The Activities stage of the Logic Model wizard: two programs picked, with boxes to add new programs or projects](/_images/blueprints/leantime-logic-model-wizard-activities.webp)

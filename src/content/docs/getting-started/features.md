@@ -46,7 +46,8 @@ Trying Leantime Cloud? The marketplace plugins are switched on there, so a Cloud
 | Milestones on a timeline (Gantt), with dependencies between milestones | Core | Yes |
 | Sprints and backlog | Core | Yes |
 | Goals and goal tracking | Core | Yes |
-| Ideas board, Retrospectives, and Blueprints (Lean Canvas, SWOT and more) | Core | Yes |
+| [Weekly hours and employment type](/using-leantime/user-management/#how-do-i-set-how-many-hours-someone-works) on each person, for planning their time | Core | Yes |
+| Ideas board, Retrospectives, and Blueprints (Lean Canvas, SWOT, [Logic Model](/blueprints/logic-model/) and more) | Core | Yes |
 | Docs (project wiki) | Core | Yes |
 | Reports (project status, burndown, cumulative flow) | Core | Yes |
 | My Work dashboard and My Calendar | Core | Yes |
@@ -56,8 +57,8 @@ Trying Leantime Cloud? The marketplace plugins are switched on there, so a Cloud
 | [Notes](https://marketplace.leantime.io/product/leantime-notes/): private notes on your dashboard | Plugin | Yes |
 | [Pomodoro Timer](https://marketplace.leantime.io/product/leantime-pomodoro/): focus sessions with breaks | Plugin | Yes |
 | [Daily Intentions](/plugins/daily-intentions/): plan when you'll start a to-do and what the first step is | No, Leantime Cloud only | Yes |
-| [Programs](/plugins/programs/): coordinate several projects as one program | Plugin | Yes |
-| [Strategy Pro](/plugins/strategy-pro/): connect projects to long-term strategy | Plugin | Yes |
+| [Programs](/plugins/programs/): coordinate several projects as one program, and plan its people's hours, budget and partners | Plugin | Yes |
+| [Strategy Pro](/plugins/strategy-pro/): connect projects to long-term strategy, with a Logic Model built from your work and a report for funders | Plugin | Yes |
 
 ### Time and calendars
 
@@ -210,6 +211,18 @@ Yes, with the [Whiteboards](https://marketplace.leantime.io/product/leantime-whi
 #### Can I manage several projects together?
 
 Yes. **My Work** shows your to-dos across all projects. To run several projects as one program, use the [Programs](/plugins/programs/) plugin. It puts their to-dos on one board and their milestones on one timeline.
+
+#### Can Leantime plan people's time across projects?
+
+Yes. Give each person their **Weekly hours** on their profile in **User Management** (see [How do I set how many hours someone works?](/using-leantime/user-management/#how-do-i-set-how-many-hours-someone-works)). With the [Programs](/plugins/programs/) plugin, a program's **Resources** page books those hours on each project and flags anyone booked past them. See [How do I plan people's time with Resources?](/using-leantime/programs/#how-do-i-plan-peoples-time-with-resources)
+
+#### Can Leantime track a grant or program budget?
+
+Yes, with the [Programs](/plugins/programs/) plugin. The **Budget** tab on a program's **Resources** page has a line for each cost, with what's budgeted and what's spent. Lines that are almost used up are flagged. You enter the amounts yourself. Leantime isn't accounting software. See [How do I track the program's budget?](/using-leantime/programs/#how-do-i-track-the-programs-budget)
+
+#### Can Leantime make a logic model?
+
+Yes. Every project has a [Logic Model](/blueprints/logic-model/) board for inputs, activities, outputs, outcomes and impact. With the [Strategy Pro](/plugins/strategy-pro/) plugin, a strategy's Logic Model is built from your programs, milestones and goals. It can also turn into new work.
 
 #### Can I search across all my projects?
 

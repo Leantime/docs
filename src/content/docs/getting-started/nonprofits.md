@@ -35,11 +35,12 @@ How to fill one out, step by step: [Logic Model](/blueprints/logic-model/). New 
 
 - **Turn outcomes into goals with a number:** families served each month, volunteers trained, pantries open. Link each goal to the milestones that are meant to move it (see [Goals](/using-leantime/goals/)).
 - **Use milestones for the stages a funder cares about,** like "Site agreed", "Volunteers trained" and "Pantry open", with the dates from your grant.
+- **Track the grant's money and partners:** with [Programs](/using-leantime/programs/), a program's **Resources** page has a budget line for each cost, with what's spent. It also lists the partners you rely on, like a venue or a funder. Each one is marked locked in or tentative. See [How do I track the program's budget?](/using-leantime/programs/#how-do-i-track-the-programs-budget)
 - **Post a project update** when something changes, so the board and funders' reports start from the same picture (see [Reports](/using-leantime/reports/)).
 
 ## How do volunteers, partners and funders get access?
 
-- **Volunteers** who do the work need the **Editor** role on the projects they help with.
+- **Volunteers** who do the work need the **Editor** role on the projects they help with. Set their **Employment type** to **Volunteer** and the hours they can give on their profile, so programs plan with them (see [How do I set how many hours someone works?](/using-leantime/user-management/#how-do-i-set-how-many-hours-someone-works)).
 - **Partners or funders** who only follow along can be **Read Only** or **Commenter**. Add them to a [client](/using-leantime/managing-clients/) for their organization. Then set their projects to **Everyone assigned to this client**, so they see only what's theirs.
 
 ## Tips for non-profits
