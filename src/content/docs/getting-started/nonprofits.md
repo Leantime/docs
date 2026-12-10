@@ -43,6 +43,16 @@ How to fill one out, step by step: [Logic Model](/blueprints/logic-model/). New 
 - **Volunteers** who do the work need the **Editor** role on the projects they help with. Set their **Employment type** to **Volunteer** and the hours they can give on their profile, so programs plan with them (see [How do I set how many hours someone works?](/using-leantime/user-management/#how-do-i-set-how-many-hours-someone-works)).
 - **Partners or funders** who only follow along can be **Read Only** or **Commenter**. Add them to a [client](/using-leantime/managing-clients/) for their organization. Then set their projects to **Everyone assigned to this client**, so they see only what's theirs.
 
+## How can AI help with grant reports and plans?
+
+Leantime connects Claude, ChatGPT or another AI assistant to your real goals, hours and milestones. The assistant then drafts the reports and plans funders ask for from what actually happened. These recipes walk through each one:
+
+- [Build your impact report from the year's work](/ai/impact-report/)
+- [Prepare a quarterly board report](/ai/board-report/)
+- [Fill your grant budget template from logged hours](/ai/grant-budget-from-hours/)
+- [Fill in a logic model from your grant proposal](/ai/logic-model-from-grant-proposal/)
+- [Turn your theory of change into a work plan](/ai/theory-of-change-to-work-plan/)
+
 ## Tips for non-profits
 
 - **Keep grant reports simple:** for the quarter you pick, the Status Report shows the milestones finished, what's in progress and the project updates. It prints to PDF. Its goals show where each one stands today, even for a past quarter. To show a funder how a goal moved, post a project update with the goal's number at each reporting date. The report for that period includes it.

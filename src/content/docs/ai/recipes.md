@@ -90,6 +90,18 @@ For when you work on your own, or a to-do is too big to start. Each one ends wit
 | Your week planned around the three things that matter most, with time blocked and room to breathe | [Plan your week with your AI assistant](/ai/set-up-my-week/) <span class="lt-pills"><span class="lt-pill lt-pill-time">About 5 min</span></span> | — |
 | A reason of your own to start the to-dos you keep avoiding, found by answering a few questions | [Find a reason to start a to-do you keep putting off](/ai/find-your-why/) <span class="lt-pills"><span class="lt-pill lt-pill-time">About 5 min</span></span> | — |
 
+## For nonprofits and grant-funded programs
+
+For reports, budgets and plans that funders and boards ask for. Most of these use strategies and programs, which come with the Strategy Pro and Programs plugins. Both are on in Leantime Cloud.
+
+| You want | Recipe | Also needs |
+| --- | --- | --- |
+| Your impact or annual report drafted from the goals you reached, the milestones you finished and your team's own updates | [Build your impact report from the year's work](/ai/impact-report/) <span class="lt-pills"><span class="lt-pill lt-pill-time">About 10 min</span></span> | <span class="lt-pill">Strategy Pro</span> |
+| A logic model drafted from your grant proposal, its outcomes set up as goals with targets | [Fill in a logic model from your grant proposal](/ai/logic-model-from-grant-proposal/) <span class="lt-pills"><span class="lt-pill lt-pill-time">About 15 min</span></span> | <span class="lt-pill">Strategy Pro</span> <span class="lt-pill">Programs</span> |
+| The personnel rows of your funder's budget template filled from the hours your team logged | [Fill your grant budget template from logged hours](/ai/grant-budget-from-hours/) <span class="lt-pills"><span class="lt-pill lt-pill-time">About 10 min</span></span> | <span class="lt-pill">Files</span> <span class="lt-pill">Programs</span> |
+| A one-page board report for the quarter, with the strategy report attached as a PDF | [Prepare a quarterly board report](/ai/board-report/) <span class="lt-pills"><span class="lt-pill lt-pill-time">About 10 min</span></span> | <span class="lt-pill">Strategy Pro</span> <span class="lt-pill">Programs</span> |
+| Your theory of change as real work: milestones for outputs, to-dos for activities and goals for outcomes | [Turn your theory of change into a work plan](/ai/theory-of-change-to-work-plan/) <span class="lt-pills"><span class="lt-pill lt-pill-time">About 10 min</span></span> | <span class="lt-pill">Programs</span> |
+
 ## For research and grant work
 
 For theses, research projects and grant-funded studies, often run by one person with a deadline far away.
@@ -145,7 +157,7 @@ The assistant can only do what your Leantime account can. The full list, with wh
 - **Leantime Cloud:** no. The MCP server is included and already on.
 - **Your own server:** yes. Install the [MCP Server plugin](https://marketplace.leantime.io/product/mcp-server/?utm_source=docs&utm_medium=mcp-recipes&utm_campaign=mcp&utm_content=recipes) from the Leantime Marketplace (see [Install the plugin](/installation/leantime-mcp/#step-1-install-the-plugin-self-hosted-only)).
 
-Some recipes also use another plugin, like Recurring Tasks. Leantime Cloud includes those too.
+Some recipes also use another plugin, like Recurring Tasks, Programs or Strategy Pro. Leantime Cloud includes those too.
 
 ## Connect your assistant
 

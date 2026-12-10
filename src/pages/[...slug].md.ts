@@ -40,7 +40,8 @@ export const GET: APIRoute<{ entry: CollectionEntry<'docs'> }> = ({ props }) => 
 	const source = entry.body ?? '';
 	const absolute = (text: string) => text.replace(/(\]\(|src=["'])\//g, `$1${SITE}/`);
 	const text = entry.id === 'whats-new' ? whatsNewMarkdown() : entry.id === 'plugins/whats-new' ? pluginUpdatesMarkdown() : entry.filePath?.endsWith('.mdx') ? plainMarkdown(source) : source;
-	const body = absolute(text);
+	// Notes for editors, like <!-- by-hand: 14582 --> on a recipe step, stay out of the copy AI tools read.
+	const body = absolute(text.replace(/[ \t]*<!--[\s\S]*?-->/g, '').replace(/\n{3,}/g, '\n\n'));
 	const header = [`# ${entry.data.title}`, ''];
 	if (entry.data.description) header.push(`> ${entry.data.description}`, '');
 	header.push(`Source: ${url}`, '');
