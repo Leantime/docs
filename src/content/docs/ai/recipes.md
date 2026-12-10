@@ -57,7 +57,7 @@ We're at 4,500 now.
 
 For more short requests, see [Use Leantime from your AI assistant](/ai/use-leantime-from-your-ai-assistant/). To have a recipe run on its own every morning or week, see [Have your AI assistant check in on a schedule](/ai/assistant-on-a-schedule/).
 
-## Pick an outcome
+## Everyday project work
 
 Every recipe needs Leantime connected to your AI assistant (see [Connect your assistant](#connect-your-assistant)). **Also needs** says what else it needs.
 
@@ -69,16 +69,23 @@ Every recipe needs Leantime connected to your AI assistant (see [Connect your as
 | A short report every morning: what got done, what's in progress, what's blocked, and the time logged | [Get a standup report every morning](/ai/standup-report/) <span class="lt-pills"><span class="lt-pill lt-pill-time">About 10 min</span></span> | <span class="lt-pill">Schedule</span> |
 | A weekly summary posted for the team, your manager or a client: done, blocked, coming up, milestones and decisions | [Get a weekly project summary](/ai/weekly-summary/) <span class="lt-pills"><span class="lt-pill lt-pill-time">About 10 min</span></span> | <span class="lt-pill">Schedule</span> |
 | To log your time from a chat: work you already finished, a timer while you work, and your hours for the week | [Log your time and the work you already did](/ai/log-finished-work/) <span class="lt-pills"><span class="lt-pill lt-pill-time">About 2 min</span></span> | <span class="lt-pill">Gmail</span> |
-| A coding agent to pick up to-dos you tag for it, and hand them back for review | [Hand to-dos to a coding agent](/ai/coding-agent/) <span class="lt-pills"><span class="lt-pill lt-pill-time">About 15 min</span></span> | <span class="lt-pill">Coding agent</span> |
-| Several AI agents, each working through the to-dos tagged for it, in the order you set | [Give each AI agent its own to-do list](/ai/agent-todo-lists/) <span class="lt-pills"><span class="lt-pill lt-pill-time">About 15 min</span></span> | — |
-| Several AI chats or assistants that leave to-dos for each other, write down what they finished and wait for you on approvals | [Run a team of AI agents that hand work to each other](/ai/agents-hand-off/) <span class="lt-pills"><span class="lt-pill lt-pill-time">About 15 min</span></span> | — |
-| Each decision written on the to-do it changed, with the why, and read back before new work starts | [Keep a decision log your AI assistant can read](/ai/decision-log/) <span class="lt-pills"><span class="lt-pill lt-pill-time">About 2 min</span></span> | — |
 | Customer emails to become tasks with an owner, a priority and a due date | [Turn emails into tasks](/ai/emails-to-tasks/) <span class="lt-pills"><span class="lt-pill lt-pill-time">About 10 min</span></span> | <span class="lt-pill">Gmail</span> |
 | A project ready for a teammate: the project, its team and their first to-dos | [Set up a project for someone else](/ai/project-for-someone-else/) | — |
 | An invoice from the billable time your team logged, and the time marked as invoiced | [Turn timesheets into an invoice](/ai/invoice-from-timesheets/) <span class="lt-pills"><span class="lt-pill lt-pill-time">About 10 min</span></span> | <span class="lt-pill">Files</span> |
 | Goals with a number to move, the milestones behind them, and a check-in every week | [Set goals and check in on them every week](/ai/goals-check-in/) <span class="lt-pills"><span class="lt-pill lt-pill-time">About 5 min</span></span> | <span class="lt-pill">Schedule</span> |
 
 **Photos**, **Schedule** and **Files**: an assistant that can do that (see [Which assistant can do what?](#which-assistant-can-do-what)). **Gmail**: Gmail connected to your assistant. **Coding agent**: Claude Code or another coding agent. **Recurring Tasks** and **CalDAV** are plugins. Leantime Cloud includes them. If you host Leantime yourself, get them from the Marketplace (CalDAV is free). Each recipe says what to do without them.
+
+## Work with AI agents
+
+For when AI agents do some of the work. They pick up the to-dos you tag for them, hand work to each other and leave a record of what they decided.
+
+| You want | Recipe | Also needs |
+| --- | --- | --- |
+| A coding agent to pick up to-dos you tag for it, and hand them back for review | [Hand to-dos to a coding agent](/ai/coding-agent/) <span class="lt-pills"><span class="lt-pill lt-pill-time">About 15 min</span></span> | <span class="lt-pill">Coding agent</span> |
+| Several AI agents, each working through the to-dos tagged for it, in the order you set | [Give each AI agent its own to-do list](/ai/agent-todo-lists/) <span class="lt-pills"><span class="lt-pill lt-pill-time">About 15 min</span></span> | — |
+| Several AI chats or assistants that leave to-dos for each other, write down what they finished and wait for you on approvals | [Run a team of AI agents that hand work to each other](/ai/agents-hand-off/) <span class="lt-pills"><span class="lt-pill lt-pill-time">About 15 min</span></span> | — |
+| Each decision written on the to-do it changed, with the why, and read back before new work starts | [Keep a decision log your AI assistant can read](/ai/decision-log/) <span class="lt-pills"><span class="lt-pill lt-pill-time">About 2 min</span></span> | — |
 
 ## When getting started is the hard part
 

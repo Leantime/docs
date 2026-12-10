@@ -7,6 +7,7 @@ import starlightLinksValidator from 'starlight-links-validator';
 import starlightLlmsTxt from 'starlight-llms-txt';
 import imageSize from './src/lib/image-size.mjs';
 import noTranslateCode from './src/lib/no-translate.mjs';
+import { AI_RECIPE_GROUPS, AI_RECIPES_PAGE } from './src/lib/recipe-groups.mjs';
 
 const SITE = 'https://docs.leantime.io';
 
@@ -97,53 +98,10 @@ const useLeantimeGroups = USE_LEANTIME_GROUPS.map(([label, pages]) => ({
 })).filter((group) => group.items.length > 0);
 
 // AI, plugins and project management concepts, in reading order. Pages appear once their file exists.
-// The AI recipes sit in their own group inside AI with Leantime, at AI_RECIPES_LABEL's place.
+// The AI recipes sit in their own group inside AI with Leantime, at AI_RECIPES_LABEL's place:
+// All recipes, then one collapsed group per section of that page (src/lib/recipe-groups.mjs, which the
+// breadcrumbs in src/routeData.ts read too). Every page in ai/ must be in a group or in AI_PAGES.
 const AI_RECIPES_LABEL = 'What your AI assistant can do';
-const AI_RECIPES = [
-	'ai/recipes|All recipes',
-	'ai/ai-for-nonprofits|AI for nonprofits',
-	'ai/assistant-on-a-schedule|On a schedule',
-	'ai/meeting-notes-to-todos|Notes to to-dos',
-	'ai/photo-to-todos|A photo of your list to to-dos',
-	'ai/plan-to-milestone|A plan to a milestone',
-	'ai/standup-report|A standup report every morning',
-	'ai/weekly-summary|A weekly project summary',
-	'ai/log-finished-work|Log your time',
-	'ai/coding-agent|To-dos for a coding agent',
-	'ai/agent-todo-lists|A to-do list for each agent',
-	'ai/agents-hand-off|Agents that hand off work',
-	'ai/decision-log|A decision log',
-	'ai/emails-to-tasks|Emails to tasks',
-	'ai/project-for-someone-else|A project for a teammate',
-	'ai/goals-check-in|Goals and a weekly check-in',
-	'ai/brain-dump-to-project|A brain dump to a project',
-	'ai/get-unstuck|Get unstuck',
-	'ai/set-up-my-week|Plan your week',
-	'ai/find-your-why|Find a reason to start',
-	'ai/impact-report|An impact report',
-	'ai/logic-model-from-grant-proposal|A logic model from a proposal',
-	'ai/grant-budget-from-hours|A grant budget from hours',
-	'ai/board-report|A quarterly board report',
-	'ai/theory-of-change-to-work-plan|A theory of change to a plan',
-	'ai/grant-tracking|Track every grant',
-	'ai/grant-progress-report|A grant progress report',
-	'ai/strategic-plan-goals|Strategic plan goals',
-	'ai/evaluation-plan|An evaluation plan',
-	'ai/time-and-effort-reporting|Time and effort reporting',
-	'ai/staff-and-volunteer-hours|Staff and volunteer hours',
-	'ai/research-timeline-to-milestones|A thesis or grant timeline',
-	'ai/research-goal-numbers|Research progress as a number',
-	'ai/advisor-meeting-to-todos|Advisor meetings to to-dos',
-	'ai/research-update|A research update',
-	'ai/specific-aims-to-milestones|Specific aims to milestones',
-	'ai/projects-under-one-grant|Several projects, one grant',
-	'ai/invoice-from-timesheets|An invoice from timesheets',
-	'ai/plan-a-party|A party or a wedding',
-	'ai/bills-and-money-dates|Bills and money dates',
-	'ai/home-project|A home project',
-	'ai/share-with-your-partner|Home plans with your partner',
-	'ai/plans-in-your-phone-calendar|Plans in your phone calendar',
-];
 const AI_PAGES = [
 	'ai|Overview',
 	'ai/use-leantime-from-your-ai-assistant',
@@ -153,7 +111,24 @@ const AI_PAGES = [
 	'ai/working-with-ai',
 	'ai/glossary|Glossary',
 ];
-const aiRecipeItems = menuEntries(AI_RECIPES);
+const aiRecipeItems = [
+	...menuEntries([`${AI_RECIPES_PAGE}|All recipes`]),
+	...AI_RECIPE_GROUPS.map((group) => ({ label: group.label, collapsed: true, items: menuEntries(group.items) })).filter(
+		(group) => group.items.length > 0,
+	),
+];
+const placedAiPages = new Set([
+	AI_RECIPES_PAGE,
+	...AI_PAGES.map((entry) => entry.split('|')[0]),
+	...AI_RECIPE_GROUPS.flatMap((group) => group.items.map((entry) => entry.split('|')[0])),
+]);
+const unplacedAiPages = readdirSync(new URL('ai/', DOCS_DIR))
+	.filter((file) => /\.mdx?$/.test(file) && !/^index\.mdx?$/.test(file))
+	.map((file) => `ai/${file.replace(/\.mdx?$/, '')}`)
+	.filter((page) => !placedAiPages.has(page));
+if (unplacedAiPages.length) {
+	throw new Error(`Add ${unplacedAiPages.join(', ')} to a group in src/lib/recipe-groups.mjs (or to AI_PAGES in astro.config.mjs).`);
+}
 const aiItems = AI_PAGES.flatMap((entry) => {
 	if (entry !== AI_RECIPES_LABEL) return menuEntries([entry]);
 	return aiRecipeItems.length ? [{ label: AI_RECIPES_LABEL, items: aiRecipeItems }] : [];
