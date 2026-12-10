@@ -46,7 +46,7 @@ The assistant reads the hours on the grant's projects and each person's hours ac
 | Jordan Lee | November | 120 | 152 | 79% |
 | Sam Rivera | October | 52 | 80 | 65% |
 
-<!-- by-hand: 4203 -->
+<!-- by-hand: 14598 -->
 Ask for the hours by person or by project, as above. Grouped by kind of work, the totals show codes like `label.general_billable` for now instead of names.
 
 ![All Timesheets in Leantime: everyone's entries with hours, to-do, project, client and milestone, and the Filter and Export buttons](/_images/using-leantime/leantime-timesheets-all.webp)

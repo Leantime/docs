@@ -31,7 +31,7 @@ For each goal: the indicator, data source, how often we measure and
 who owns it. Add a row for each assumption I paste below.
 ```
 
-<!-- by-hand: 14580 -->
+<!-- by-hand: 14596 -->
 The assistant can't read the Logic Model board yet. That's why you paste the assumptions in. They are the weak links a good evaluation plan tests.
 
 The assistant reads the goals of the strategy and its programs, with their metrics and owners. It writes something like:

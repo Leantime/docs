@@ -43,12 +43,12 @@ The assistant reads each program and its projects. It writes something like:
 | City Youth Grant (After-School Tutoring) | 3 of 5 | End-of-term assessments, Dec 18 | 412 | Spring recruitment not started |
 | Library Foundation grant (Family Reading) | 2 of 4 | December reading packs, Dec 20 | 198 | — |
 
-<!-- by-hand: 4205 -->
+<!-- by-hand: 14597 -->
 To count finished to-dos, the assistant searches the to-dos themselves. The project overview's summary can count milestones as to-dos, so its count runs high.
 
 ## Add the money
 
-<!-- by-hand: 14578 -->
+<!-- by-hand: 14593 -->
 The assistant can't read or change a program's budget lines yet. Check them yourself on each program's **Budget** tab (open **Resources** in the program's menu, then **Budget**). A line turns **at-risk** once 90% of it is spent. See [How do I track the program's budget?](/using-leantime/programs/#how-do-i-track-the-programs-budget)
 
 ![A program's Budget tab in Leantime: $32K spent of $46K, the City Youth Grant tutor stipends line at 66%, and tutor training at 92% marked at-risk](/_images/ai/leantime-ai-grant-budget-tab.webp)

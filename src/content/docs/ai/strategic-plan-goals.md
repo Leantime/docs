@@ -50,7 +50,7 @@ Say "Go ahead" when it's right. The assistant creates the focus area and the goa
 
 ## Link the goals so they add up
 
-<!-- by-hand: 14582 -->
+<!-- by-hand: 14592 -->
 The links you set yourself in Leantime. The assistant can't set them yet.
 
 1. **Let the strategy goals add up.** Open each strategy goal and set **Dependency Reporting** to **Link & Report**. Its **Current Value** becomes the sum of the goals linked to it.
