@@ -117,6 +117,6 @@ Open the project's to-dos and look at **Waiting for Approval**, or ask your assi
 
 ## Related
 
-- [How to use AI for the project work you already do](/ai/recipes/): more recipes
+- [How to use AI for project management](/ai/recipes/): more recipes
 - [To-dos](/using-leantime/task-management/)
 - [MCP server: connect your own assistant](/installation/leantime-mcp/)

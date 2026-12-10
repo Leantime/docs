@@ -82,7 +82,7 @@ Once your calendar is connected, plan in plain words and check your phone:
 
 ## Related
 
-- [How to use AI for the project work you already do](/ai/recipes/): more recipes
+- [How to use AI for project management](/ai/recipes/): more recipes
 - [Calendars](/using-leantime/calendars/)
 - [CalDAV Calendar Sync](/plugins/caldav/)
 - [Plan a party or a wedding](/ai/plan-a-party/)

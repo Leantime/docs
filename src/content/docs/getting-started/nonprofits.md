@@ -45,11 +45,16 @@ How to fill one out, step by step: [Logic Model](/blueprints/logic-model/). New 
 
 ## How can AI help with grant reports and plans?
 
-Leantime connects Claude, ChatGPT or another AI assistant to your real goals, hours and milestones. The assistant then drafts the reports and plans funders ask for from what actually happened. These recipes walk through each one:
+Leantime connects Claude, ChatGPT or another AI assistant to your real goals, hours and milestones. The assistant then drafts the reports and plans funders ask for from what actually happened. See [How to use AI for nonprofit work with Leantime](/ai/ai-for-nonprofits/), or go straight to a recipe:
 
 - [Build your impact report from the year's work](/ai/impact-report/)
 - [Prepare a quarterly board report](/ai/board-report/)
 - [Fill your grant budget template from logged hours](/ai/grant-budget-from-hours/)
+- [Track every grant across your programs](/ai/grant-tracking/)
+- [Write a grant progress report from your program](/ai/grant-progress-report/)
+- [Set strategic plan goals that add up](/ai/strategic-plan-goals/)
+- [Draft an evaluation plan from your logic model](/ai/evaluation-plan/)
+- [Plan staff and volunteer hours across programs](/ai/staff-and-volunteer-hours/)
 - [Fill in a logic model from your grant proposal](/ai/logic-model-from-grant-proposal/)
 - [Turn your theory of change into a work plan](/ai/theory-of-change-to-work-plan/)
 

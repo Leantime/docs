@@ -1,0 +1,97 @@
+---
+title: "Plan staff and volunteer hours across programs"
+description: "See who works on which program and how many hours they logged. Your AI assistant plans each person's week so nobody is booked past their hours."
+head:
+  - tag: title
+    content: "Volunteer schedule and staff hours across programs"
+plugin:
+  name: "MCP Server"
+  url: "https://marketplace.leantime.io/product/mcp-server/"
+checked: "3.17"
+alsoNeeds:
+  - need: programs
+    for: "for each program's people and capacity warnings"
+    without: "plan from the projects' teams instead"
+glance:
+  minutes: 10
+  level: "Beginner"
+  needs:
+    - "An AI assistant connected to Leantime"
+    - "Each person's weekly hours set on their profile"
+    - "The Company Manager role or higher, to read your team's hours"
+  result: "Who's on each program, the hours they logged last week, and next week's to-dos spread out so nobody goes past their hours"
+---
+
+You can plan staff and volunteer hours with an AI assistant like Claude in Leantime. The assistant reads who's on each program and how many hours they logged last week. Then it spreads next week's to-dos across the days so nobody is booked past the hours they can give.
+
+Small teams and volunteers often work on several programs at once. That's how people end up booked for 30 hours when they can give 20. Leantime connects your AI assistant to your real goals, hours and milestones, so it plans from what's really on each person's plate.
+
+## Set each person's hours once
+
+<!-- by-hand: 14594 -->
+Each person's weekly hours live on their profile in Leantime. An administrator sets them once under **Company → User Management** (see [How do I set how many hours someone works?](/using-leantime/user-management/#how-do-i-set-how-many-hours-someone-works)). For volunteers, set the **Employment type** to **Volunteer** too.
+
+The assistant can't read those hours yet. Tell it in your request, as below.
+
+## How do I plan my team's week with AI?
+
+Copy this into your assistant. Change the programs, people and hours to yours.
+
+```
+Who is working on After-School Tutoring and Family Reading next
+week, and how many hours did each person log last week? Sam can
+give 20 hours a week. Spread Sam's open to-dos over next week so
+he stays under 20, and show me before you change anything.
+```
+
+The assistant reads each program's team, last week's hours and Sam's open to-dos. It writes something like:
+
+| Person | Programs | Hours last week | Can give |
+| --- | --- | --- | --- |
+| Jordan Lee | After-School Tutoring | 38 | 40 |
+| Priya Shah | Family Reading | 30 | 32 |
+| Sam Rivera | Both | 24 | 20 |
+
+> Sam went over last week. Next week I've put 18 hours of his to-dos on Monday to Thursday. "Ask current tutors to bring a friend" moves to the week after.
+
+Say "Go ahead" and the assistant sets the planned dates on each to-do. Sam sees them on his calendar in Leantime.
+
+## See it per program
+
+<!-- by-hand: 14593 -->
+With the Programs plugin (Program Plans on the marketplace), each program's **Resources** page books each person's hours per project. It warns you about anyone booked past their hours. The assistant can't read or change that plan yet, so check it in Leantime. See [How do I plan people's time with Resources?](/using-leantime/programs/#how-do-i-plan-peoples-time-with-resources)
+
+![A program report's Resources & Coverage tab in Leantime: people at 71% of capacity, weekly hours per project, and a capacity gap](/_images/plugins/leantime-program-report-resources.webp)
+
+## What should I check?
+
+- **Hours that were logged.** "Hours last week" counts time people logged in Leantime. Volunteers often forget. A quick reminder on Friday helps.
+- **Each to-do's size.** The assistant plans from the hours planned on each to-do. Give big to-dos a number first, or tell the assistant how long they take.
+- **Ask first.** Moving someone's work changes their week. Check with them before you say "Go ahead."
+
+## What if something goes wrong?
+
+- **The assistant only sees your own hours:** reading your team's hours needs the Company Manager role or higher.
+- **Someone is missing:** they're not on the program's team. Add them to the team first.
+- **Sam asks where his week is:** the planned times show on his **My Calendar** as "Planned Edit:" items (see [What's on my calendar?](/using-leantime/calendars/#whats-on-my-calendar)).
+
+## Questions people ask
+
+### How do I make a volunteer schedule?
+
+Start from the hours each volunteer can give and the work each program needs. In Leantime each person's hours are on their profile, and an AI assistant spreads their to-dos over the week to fit.
+
+### How do I keep staff from being overbooked?
+
+Set each person's weekly hours once, then plan against them. Leantime's Programs plugin warns about anyone booked past their hours. An AI assistant can move to-dos to the next week when someone is full.
+
+### Can I use ChatGPT for this?
+
+Yes. Leantime works with Claude, ChatGPT or any AI assistant that supports MCP. Connect it once (see [Connect your AI assistant](/installation/leantime-mcp/)), then use the same request.
+
+## Related
+
+- [Plan your week with your AI assistant](/ai/set-up-my-week/)
+- [Track every grant across your programs](/ai/grant-tracking/)
+- [Programs](/using-leantime/programs/)
+- [Leantime for non-profits](/getting-started/nonprofits/)

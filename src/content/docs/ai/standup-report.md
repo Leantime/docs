@@ -104,7 +104,7 @@ If a to-do appears that wasn't finished recently, ask the assistant to leave it 
 
 ## Related
 
-- [How to use AI for the project work you already do](/ai/recipes/): more recipes
+- [How to use AI for project management](/ai/recipes/): more recipes
 - [Turn your notes into to-dos](/ai/meeting-notes-to-todos/)
 - [Get a weekly project summary](/ai/weekly-summary/): the same idea, once a week, for the team, your manager or a client
 - [Set goals and check in on them every week](/ai/goals-check-in/)

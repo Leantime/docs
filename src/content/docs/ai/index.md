@@ -17,7 +17,8 @@ There are three ways to use AI with Leantime:
 If you already use an AI assistant at work, connect it to Leantime. Then you can ask it "what's due this week?", "turn these meeting notes into to-dos" or "log 2 hours on #456" without leaving it. It answers from your real projects. It works on Leantime Cloud and self-hosted. It only sees what you can see.
 
 - [Use Leantime from your AI assistant](/ai/use-leantime-from-your-ai-assistant/): connect the assistant you already use, which assistants work today, and what to ask it.
-- [How to use AI for the project work you already do](/ai/recipes/): complete recipes to copy, like turning meeting notes into to-dos, a standup report every morning, and handing to-dos to a coding agent.
+- [How to use AI for project management](/ai/recipes/): complete recipes to copy, like turning meeting notes into to-dos, a standup report every morning, and handing to-dos to a coding agent.
+- [How to use AI for nonprofit work with Leantime](/ai/ai-for-nonprofits/): impact and board reports, grant budgets, logic models and plans.
 - [MCP server: connect your own AI assistant](/installation/leantime-mcp/): how to connect Claude, ChatGPT, Cursor, VS Code, Windsurf or Codex, and everything the assistant can do. Uses the [MCP Server](https://marketplace.leantime.io/product/mcp-server/) plugin. It's already on in Leantime Cloud.
 - [AI in Leantime Cloud (L.E.O.)](/ai/leantime-cloud-ai/): the built-in assistant. Ask it questions, let it sort your to-dos, break a to-do into steps, or help you write.
 

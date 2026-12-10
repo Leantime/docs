@@ -146,11 +146,12 @@ This catches mistakes that one chat can't see on its own. The agent that wrote t
 - **Overlapping tags cause double work.** If two agents share a tag, both may pick up the same to-do. Give each agent its own tag.
 - **Everything the agents read goes to their AI providers.** With several assistants, that's several providers. Check that this is allowed for your team.
 
-More limits that apply to every recipe are on [How to use AI for the project work you already do](/ai/recipes/#what-are-the-limits).
+More limits that apply to every recipe are on [How to use AI for project management](/ai/recipes/#what-are-the-limits).
 
 ## Related
 
-- [How to use AI for the project work you already do](/ai/recipes/): more recipes
+- [How to use AI for project management](/ai/recipes/): more recipes
 - [Give each AI agent its own to-do list](/ai/agent-todo-lists/): you hand work to agents
+- [Keep a decision log your AI assistant can read](/ai/decision-log/)
 - [Turn a plan into a milestone you can track](/ai/plan-to-milestone/)
 - [MCP server: connect your own assistant](/installation/leantime-mcp/)

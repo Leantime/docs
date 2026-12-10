@@ -157,6 +157,6 @@ The assistant works with your account and your permissions. Everything it does s
 ## Related
 
 - [MCP server: connect your own assistant](/installation/leantime-mcp/): setup, and the full list of what the assistant can do
-- [How to use AI for the project work you already do](/ai/recipes/): complete recipes, like meeting notes to to-dos and a daily standup report
+- [How to use AI for project management](/ai/recipes/): complete recipes, like meeting notes to to-dos and a daily standup report
 - [AI in Leantime Cloud (L.E.O.)](/ai/leantime-cloud-ai/)
 - [AI with Leantime](/ai/)

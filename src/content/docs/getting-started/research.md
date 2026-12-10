@@ -44,7 +44,7 @@ Once the grant is funded, a [strategy](/using-leantime/strategies/) can hold the
 
 ## Can an AI assistant help with research work?
 
-Yes. Connect Claude, ChatGPT or another assistant to Leantime, and these recipes take on the routine parts:
+Yes. Connect Claude, ChatGPT or another assistant to Leantime, and these recipes take on the routine parts. For grant-funded programs, see also [How to use AI for nonprofit work with Leantime](/ai/ai-for-nonprofits/).
 
 - [Turn a grant or thesis timeline into milestones](/ai/research-timeline-to-milestones/)
 - [Track research progress with a number](/ai/research-goal-numbers/): papers read, interviews done, words written
@@ -52,5 +52,10 @@ Yes. Connect Claude, ChatGPT or another assistant to Leantime, and these recipes
 - [Draft a research update and post it to the project](/ai/research-update/)
 - [Fill in a logic model from your grant proposal](/ai/logic-model-from-grant-proposal/)
 - [Fill your grant budget template from logged hours](/ai/grant-budget-from-hours/)
+- [Write a grant progress report from your program](/ai/grant-progress-report/)
+- [Draft an evaluation plan from your logic model](/ai/evaluation-plan/)
+- [Report time and effort on a grant](/ai/time-and-effort-reporting/)
+- [Turn your specific aims into milestones](/ai/specific-aims-to-milestones/)
+- [Set up several projects under one grant](/ai/projects-under-one-grant/)
 
 Back to [How should I organize my work in Leantime?](/getting-started/organize-your-work/)

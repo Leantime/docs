@@ -101,7 +101,7 @@ What you tell the assistant goes to your AI provider. Leave out account numbers,
 
 ## Related
 
-- [How to use AI for the project work you already do](/ai/recipes/): more recipes
+- [How to use AI for project management](/ai/recipes/): more recipes
 - [Share home plans with your partner](/ai/share-with-your-partner/): split the bills between you
 - [See your plans in your phone's calendar](/ai/plans-in-your-phone-calendar/)
 - [Turn timesheets into an invoice](/ai/invoice-from-timesheets/): for money you're owed for work

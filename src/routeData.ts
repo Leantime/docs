@@ -1,6 +1,7 @@
 import { getCollection } from 'astro:content';
 import { defineRouteMiddleware } from '@astrojs/starlight/route-data';
 import { SITE, cardImage, pageImage } from './lib/preview-image';
+import { AI_RECIPES_LABEL, AI_RECIPES_PAGE, recipeGroupOf } from './lib/recipe-groups.mjs';
 
 /** Section names for breadcrumbs and articleSection, keyed by the first URL segment. They match the menu's group names. */
 const SECTIONS: Record<string, string> = {
@@ -125,6 +126,20 @@ export const onRequest = defineRouteMiddleware(async (context) => {
 			breadcrumbs.push({ name: path === segments[0] && section ? section : segment, item: `${SITE}/${path}/` });
 		}
 	});
+	// AI recipes: a short trail that names the recipe's group, Docs > AI for grant writing > this page.
+	// Search results cut long trails off, and "AI with Leantime > AI for project management" said AI twice.
+	// The group links to its overview page, or to its section of ai/recipes. A group's overview page sits
+	// under AI for project management instead. Groups live in src/lib/recipe-groups.mjs.
+	const group = recipeGroupOf(id);
+	if (group && pages.has(AI_RECIPES_PAGE)) {
+		breadcrumbs.splice(1);
+		if (group.overview === id) {
+			breadcrumbs.push({ name: AI_RECIPES_LABEL, item: `${SITE}/${AI_RECIPES_PAGE}/` });
+		} else {
+			const groupUrl = group.overview && pages.has(group.overview) ? `${SITE}/${group.overview}/` : `${SITE}/${AI_RECIPES_PAGE}/#${group.anchor}`;
+			breadcrumbs.push({ name: group.label, item: groupUrl });
+		}
+	}
 	breadcrumbs.push({ name: title, item: url });
 
 	const isApiReference = id === 'api' || id.startsWith('api/classes/');

@@ -103,6 +103,6 @@ In one test it also gave a neutral title to a line the writer probably wouldn't 
 
 ## Related
 
-- [How to use AI for the project work you already do](/ai/recipes/): more recipes
+- [How to use AI for project management](/ai/recipes/): more recipes
 - [Turn your notes into to-dos](/ai/meeting-notes-to-todos/)
 - [To-dos](/using-leantime/task-management/)

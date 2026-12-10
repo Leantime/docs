@@ -135,11 +135,11 @@ Leave out the project name to count every project you logged time in. On your ph
 - **It can't delete to-dos.** If it created one you don't want, delete it in Leantime.
 - **What you write goes to your AI provider.** Check that this is allowed for your team before you log customer work.
 
-More limits that apply to every recipe are on [How to use AI for the project work you already do](/ai/recipes/#what-are-the-limits).
+More limits that apply to every recipe are on [How to use AI for project management](/ai/recipes/#what-are-the-limits).
 
 ## Related
 
-- [How to use AI for the project work you already do](/ai/recipes/): more recipes
+- [How to use AI for project management](/ai/recipes/): more recipes
 - [Turn your notes into to-dos](/ai/meeting-notes-to-todos/)
 - [Time tracking](/using-leantime/timesheets/)
 - [Leantime mobile app: how to](/using-leantime/mobile-app-how-to/)

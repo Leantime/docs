@@ -68,4 +68,5 @@ Ask for an update every two weeks, or have your assistant draft one on a schedul
 - [Track research progress with a number](/ai/research-goal-numbers/)
 - [Turn advisor or funder meetings into to-dos](/ai/advisor-meeting-to-todos/)
 - [Get a weekly project summary](/ai/weekly-summary/)
+- [Write a grant progress report from your program](/ai/grant-progress-report/): the same idea for a whole program
 - [Organize research and academic work in Leantime](/getting-started/research/)
