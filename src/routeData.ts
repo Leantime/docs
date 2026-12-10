@@ -126,12 +126,16 @@ export const onRequest = defineRouteMiddleware(async (context) => {
 			breadcrumbs.push({ name: path === segments[0] && section ? section : segment, item: `${SITE}/${path}/` });
 		}
 	});
-	// AI recipes follow the menu: AI with Leantime > AI for project management > the recipe's group (its
-	// overview page, or its section of ai/recipes) > this page. Groups live in src/lib/recipe-groups.mjs.
+	// AI recipes: a short trail that names the recipe's group, Docs > AI for grant writing > this page.
+	// Search results cut long trails off, and "AI with Leantime > AI for project management" said AI twice.
+	// The group links to its overview page, or to its section of ai/recipes. A group's overview page sits
+	// under AI for project management instead. Groups live in src/lib/recipe-groups.mjs.
 	const group = recipeGroupOf(id);
-	if (id !== AI_RECIPES_PAGE && group && pages.has(AI_RECIPES_PAGE)) {
-		breadcrumbs.push({ name: AI_RECIPES_LABEL, item: `${SITE}/${AI_RECIPES_PAGE}/` });
-		if (group && group.overview !== id) {
+	if (group && pages.has(AI_RECIPES_PAGE)) {
+		breadcrumbs.splice(1);
+		if (group.overview === id) {
+			breadcrumbs.push({ name: AI_RECIPES_LABEL, item: `${SITE}/${AI_RECIPES_PAGE}/` });
+		} else {
 			const groupUrl = group.overview && pages.has(group.overview) ? `${SITE}/${group.overview}/` : `${SITE}/${AI_RECIPES_PAGE}/#${group.anchor}`;
 			breadcrumbs.push({ name: group.label, item: groupUrl });
 		}
