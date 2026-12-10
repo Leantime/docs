@@ -72,6 +72,7 @@ Every recipe needs Leantime connected to your AI assistant (see [Connect your as
 | A coding agent to pick up to-dos you tag for it, and hand them back for review | [Hand to-dos to a coding agent](/ai/coding-agent/) <span class="lt-pills"><span class="lt-pill lt-pill-time">About 15 min</span></span> | <span class="lt-pill">Coding agent</span> |
 | Several AI agents, each working through the to-dos tagged for it, in the order you set | [Give each AI agent its own to-do list](/ai/agent-todo-lists/) <span class="lt-pills"><span class="lt-pill lt-pill-time">About 15 min</span></span> | — |
 | Several AI chats or assistants that leave to-dos for each other, write down what they finished and wait for you on approvals | [Run a team of AI agents that hand work to each other](/ai/agents-hand-off/) <span class="lt-pills"><span class="lt-pill lt-pill-time">About 15 min</span></span> | — |
+| Each decision written on the to-do it changed, with the why, and read back before new work starts | [Keep a decision log your AI assistant can read](/ai/decision-log/) <span class="lt-pills"><span class="lt-pill lt-pill-time">About 2 min</span></span> | — |
 | Customer emails to become tasks with an owner, a priority and a due date | [Turn emails into tasks](/ai/emails-to-tasks/) <span class="lt-pills"><span class="lt-pill lt-pill-time">About 10 min</span></span> | <span class="lt-pill">Gmail</span> |
 | A project ready for a teammate: the project, its team and their first to-dos | [Set up a project for someone else](/ai/project-for-someone-else/) | — |
 | An invoice from the billable time your team logged, and the time marked as invoiced | [Turn timesheets into an invoice](/ai/invoice-from-timesheets/) <span class="lt-pills"><span class="lt-pill lt-pill-time">About 10 min</span></span> | <span class="lt-pill">Files</span> |
@@ -92,7 +93,7 @@ For when you work on your own, or a to-do is too big to start. Each one ends wit
 
 ## For nonprofits and grant-funded programs
 
-For reports, budgets and plans that funders and boards ask for. Most of these use strategies and programs, which come with the Strategy Pro and Programs plugins. Both are on in Leantime Cloud.
+For reports, budgets and plans that funders and boards ask for. Most of these use strategies and programs, which come with the Strategy Pro and Programs plugins. Both are on in Leantime Cloud. For an overview, see [How to use AI for nonprofit work with Leantime](/ai/ai-for-nonprofits/).
 
 | You want | Recipe | Also needs |
 | --- | --- | --- |
@@ -104,6 +105,7 @@ For reports, budgets and plans that funders and boards ask for. Most of these us
 | Your strategic plan's goals on a strategy, with program goals that add up into them | [Set strategic plan goals that add up](/ai/strategic-plan-goals/) <span class="lt-pills"><span class="lt-pill lt-pill-time">About 15 min</span></span> | <span class="lt-pill">Strategy Pro</span> |
 | An evaluation plan: each outcome's indicator, data source, timing and owner, plus rows that test your assumptions | [Draft an evaluation plan from your logic model](/ai/evaluation-plan/) <span class="lt-pills"><span class="lt-pill lt-pill-time">About 10 min</span></span> | — |
 | Each person's hours on a grant by month, and their share of all their hours, for effort reporting | [Report time and effort on a grant](/ai/time-and-effort-reporting/) <span class="lt-pills"><span class="lt-pill lt-pill-time">About 10 min</span></span> | <span class="lt-pill">Files</span> |
+| Who works on which program, last week's hours, and next week's to-dos spread so nobody goes past their hours | [Plan staff and volunteer hours across programs](/ai/staff-and-volunteer-hours/) <span class="lt-pills"><span class="lt-pill lt-pill-time">About 10 min</span></span> | <span class="lt-pill">Programs</span> |
 | A one-page board report for the quarter, with the strategy report attached as a PDF | [Prepare a quarterly board report](/ai/board-report/) <span class="lt-pills"><span class="lt-pill lt-pill-time">About 10 min</span></span> | <span class="lt-pill">Strategy Pro</span> <span class="lt-pill">Programs</span> |
 | Your theory of change as real work: milestones for outputs, to-dos for activities and goals for outcomes | [Turn your theory of change into a work plan](/ai/theory-of-change-to-work-plan/) <span class="lt-pills"><span class="lt-pill lt-pill-time">About 10 min</span></span> | <span class="lt-pill">Programs</span> |
 
@@ -117,6 +119,8 @@ For theses, research projects and grant-funded studies, often run by one person 
 | A number for your progress, like papers read or words written, updated from a chat | [Track research progress with a number](/ai/research-goal-numbers/) <span class="lt-pills"><span class="lt-pill lt-pill-time">About 5 min</span></span> | — |
 | Your advisor or funder meeting notes as to-dos, with what you promised marked and easy to find | [Turn advisor or funder meetings into to-dos](/ai/advisor-meeting-to-todos/) <span class="lt-pills"><span class="lt-pill lt-pill-time">About 2 min</span></span> | — |
 | A short research update drafted from your own work, and posted on the project | [Draft a research update and post it to the project](/ai/research-update/) <span class="lt-pills"><span class="lt-pill lt-pill-time">About 5 min</span></span> | — |
+| Your specific aims as goals with a number, milestones for each year and the first to-dos | [Turn your specific aims into milestones](/ai/specific-aims-to-milestones/) <span class="lt-pills"><span class="lt-pill lt-pill-time">About 10 min</span></span> | — |
+| A grant with several work streams set up as one program, with a project, milestones and goals for each | [Set up several projects under one grant](/ai/projects-under-one-grant/) <span class="lt-pills"><span class="lt-pill lt-pill-time">About 15 min</span></span> | <span class="lt-pill">Programs</span> |
 
 ## For your life outside work
 

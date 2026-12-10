@@ -55,5 +55,7 @@ Yes. Connect Claude, ChatGPT or another assistant to Leantime, and these recipes
 - [Write a grant progress report from your program](/ai/grant-progress-report/)
 - [Draft an evaluation plan from your logic model](/ai/evaluation-plan/)
 - [Report time and effort on a grant](/ai/time-and-effort-reporting/)
+- [Turn your specific aims into milestones](/ai/specific-aims-to-milestones/)
+- [Set up several projects under one grant](/ai/projects-under-one-grant/)
 
 Back to [How should I organize my work in Leantime?](/getting-started/organize-your-work/)
