@@ -12,6 +12,8 @@ const TAGS = {
 	'coding-agent': 'Coding agent',
 	'recurring-tasks': 'Recurring Tasks',
 	caldav: 'CalDAV',
+	'strategy-pro': 'Strategy Pro',
+	programs: 'Programs',
 };
 
 const fromFrontMatter = {};
