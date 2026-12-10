@@ -1,0 +1,339 @@
+---
+/**
+ * "What's new in Leantime plugins": every plugin release in src/data/plugin-updates.json, built like
+ * "What's new in Leantime" (WhatsNew.astro) and sharing its styles (src/styles/whats-new.css).
+ *
+ * Security and privacy fixes lead, then the latest version of each plugin, then one accordion per
+ * plugin with every release. Each release has one plain sentence (`text`), and where it matters a
+ * technical line (`details`) and a security line (`security`) for admins. `updateBefore` marks a
+ * release you must install before updating Leantime to that version.
+ *
+ * Everything renders on the server, so search engines, AI tools and readers without JavaScript see
+ * every release. The script adds a picker: with All plugins it shows each plugin's latest version
+ * (the default) or every release (?from=all); choose a plugin and the version you have, and the page
+ * shows only what's newer (/plugins/whats-new/?plugin=programs&from=1.5.1).
+ *
+ * Each plugin release: add it at the top of that plugin's "releases" with its date. The What's new
+ * page's plugin box and the RSS feed (src/pages/whats-new/rss.xml.ts) read the same file.
+ */
+import { pluginHistory, featuredLine, isSecurityRelease as isSecurity, marketplaceUrl, MARKETPLACE_HOME, type PluginHistory as Plugin } from '../lib/plugin-updates';
+import '../styles/whats-new.css';
+
+const plugins = pluginHistory();
+const total = plugins.reduce((n, p) => n + p.releases.length, 0);
+const oldest = plugins.flatMap((p) => p.releases.map((r) => r.released)).sort()[0];
+// Security and privacy fixes lead, newest first: admins update for what an update fixes.
+const fixes = plugins
+	.flatMap((p) => p.releases.filter(isSecurity).map((r) => ({ p, r })))
+	.sort((a, b) => b.r.released.localeCompare(a.r.released) || a.p.name.localeCompare(b.p.name));
+// Releases to install before updating Leantime past a version (shown in "Before you start").
+const mustGoFirst = plugins.flatMap((p) => p.releases.filter((r) => r.updateBefore).map((r) => ({ p, r })));
+const date = (d: string) => new Date(`${d}T12:00:00Z`).toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric', timeZone: 'UTC' });
+const monthYear = (d: string) => new Date(`${d}T12:00:00Z`).toLocaleDateString('en-US', { month: 'long', year: 'numeric', timeZone: 'UTC' });
+// Text in plugin-updates.json is plain; `backticks` mark settings, tools and commands, **bold** a UI name.
+const esc = (s: string) => s.replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]!);
+const fmt = (s: string) => esc(s).replace(/`([^`]+)`/g, '<code>$1</code>').replace(/\*\*([^*]+)\*\*/g, '<strong>$1</strong>');
+const versionsOf = (p: Plugin) => p.releases.map((r) => r.version).join(',');
+---
+
+<div class="lt-wn lt-pu not-content" data-total={total}>
+	<div class="lt-wn-pick" hidden>
+		<label for="lt-pu-plugin">Plugin:</label>
+		<select id="lt-pu-plugin">
+			<option value="">All plugins</option>
+			{plugins.map((p) => <option value={p.id} data-versions={versionsOf(p)}>{p.name}</option>)}
+		</select>
+		<label for="lt-pu-from">My version:</label>
+		<select id="lt-pu-from">
+			<option value="latest">Latest versions</option>
+			<option value="">All releases</option>
+		</select>
+		<button type="button" class="lt-wn-info" aria-expanded="false" aria-controls="lt-pu-where" aria-label="Where do I find a plugin's version?">
+			<svg aria-hidden="true" viewBox="0 0 16 16" width="18" height="18"><circle cx="8" cy="8" r="7" fill="none" stroke="currentColor" stroke-width="1.5" /><path d="M8 7v4.5M8 4.6v.1" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" /></svg>
+		</button>
+		<span class="lt-wn-where" id="lt-pu-where" role="status" hidden>In Leantime, open <strong>Company → Leantime Apps → My Apps</strong>. Each plugin shows its version.</span>
+	</div>
+
+	<section class="lt-wn-sec" aria-labelledby="lt-pu-title">
+		<h2 class="lt-wn-section-title" id="lt-pu-title" data-title>Plugin updates since {monthYear(oldest)}</h2>
+		<p class="lt-wn-lead" aria-live="polite" data-lead>{total} releases across {plugins.length} plugins, {fixes.length} of them with security or privacy fixes.</p>
+		<div class="lt-wn-subsec" data-fixes>
+			<h3 class="lt-wn-eyebrow">Security and privacy fixes</h3>
+			<ul class="lt-wn-list lt-wn-fixes">
+				{fixes.map(({ p, r }) => (
+					<li class="lt-wn-item" data-plugin={p.id} data-version={r.version}>
+						<strong class="lt-wn-name"><a href={`#${p.id}`}>{p.name} {r.version}</a></strong>: <span set:html={fmt(r.security ?? r.text)} />
+						<span class="lt-wn-labels">
+							<span class="lt-wn-label">{date(r.released)}</span>
+							{r.needs && <span class="lt-wn-label">Needs Leantime {r.needs}</span>}
+						</span>
+					</li>
+				))}
+			</ul>
+		</div>
+		<div class="lt-wn-subsec" data-latest>
+			<h3 class="lt-wn-eyebrow">The latest version of each plugin, and what it can do</h3>
+			<ul class="lt-wn-list lt-wn-plugins">
+				{plugins.map((p) => {
+					// The newest version to update to, with the feature that shows what the plugin can do now.
+					const r = p.releases[0];
+					const f = featuredLine(p);
+					return (
+						<li class="lt-wn-item" data-plugin={p.id}>
+							<strong class="lt-wn-name"><a href={`#${p.id}`}>{p.name} {r.version}</a></strong>: <span set:html={fmt(f.text)} />
+							<span class="lt-wn-labels">
+								{f.newIn && <span class="lt-wn-label" data-tone="plugin">New in {f.newIn}</span>}
+								<span class="lt-wn-label">{date(r.released)}</span>
+								{r.needs && <span class="lt-wn-label">Needs Leantime {r.needs}</span>}
+								<a class="lt-wn-meta-text" href={marketplaceUrl(p.marketplace, p.id)}>Get it on the marketplace</a>
+							</span>
+						</li>
+					);
+				})}
+			</ul>
+		</div>
+		<p class="lt-wn-meta-text lt-wn-how">Update plugins in <strong>My Apps</strong> (see <a href="#how-to-update">how to update a plugin</a>). On Leantime Cloud, plugins are always up to date.</p>
+	</section>
+
+	<div class="lt-wn-allhead" id="lt-pu-all">
+		<h2 class="lt-wn-section-title"><span data-all-title>Every release</span> <span class="lt-wn-count" data-count-total>{total}</span></h2>
+		<button type="button" class="lt-wn-all" data-all hidden>Open all</button>
+	</div>
+
+	{plugins.map((p) => (
+		<details class="lt-wn-acc lt-wn-theme" id={p.id} data-plugin={p.id} open>
+			<summary>
+				<h2 class="lt-wn-acc-title">{p.name}</h2>
+				<span class="lt-wn-count" data-count>{p.releases.length}</span>
+			</summary>
+			<div class="lt-wn-acc-body">
+				<p class="lt-wn-meta-text">
+					{p.marketplaceName && <>Called {p.marketplaceName} on the marketplace. </>}
+					<a href={p.link}>About {p.name}</a> <span aria-hidden="true">·</span> <a href={marketplaceUrl(p.marketplace, p.id)}>{p.name} on the Leantime Marketplace</a>
+				</p>
+				<ul class="lt-wn-list">
+					{p.releases.map((r, i) => (
+						<li class="lt-wn-item" data-version={r.version} data-newest={i === 0 ? '' : undefined}>
+							<strong class="lt-wn-name">{p.name} {r.version}</strong>: <span set:html={fmt(r.text)} />
+							{r.details && <span class="lt-wn-block lt-wn-meta-text" set:html={fmt(r.details)} />}
+							{r.security && <span class="lt-wn-block lt-wn-meta-text" set:html={'<strong>Security:</strong> ' + fmt(r.security)} />}
+							<span class="lt-wn-labels">
+								<span class="lt-wn-label">{date(r.released)}</span>
+								{r.needs && <span class="lt-wn-label">Needs Leantime {r.needs}</span>}
+								{isSecurity(r) && <span class="lt-wn-label" data-tone="danger">Security fix</span>}
+								{r.updateBefore && <span class="lt-wn-label" data-tone="warning">Update before Leantime {r.updateBefore}</span>}
+							</span>
+						</li>
+					))}
+				</ul>
+			</div>
+		</details>
+	))}
+
+
+	<section class="lt-wn-upgrade" id="how-to-update" aria-labelledby="lt-pu-update-title">
+		<h2 class="lt-wn-section-title" id="lt-pu-update-title">How do I update a plugin?</h2>
+		<p>On Leantime Cloud, plugins update for you. On your own server:</p>
+		<ol class="lt-wn-easy">
+			<li><strong>Check the Leantime version it needs.</strong> It's the label next to each release. If your Leantime is older, update Leantime first (see <a href="/installation/upgrade-guide/">Upgrade Leantime</a>).</li>
+			<li><strong>Open Company → Leantime Apps → My Apps</strong> and click <strong>Update</strong> next to the plugin. Leantime keeps the version you had and puts it back if the new one doesn't load.</li>
+			<li><strong>Or let Leantime do it.</strong> Turn on <strong>Update plugins automatically</strong> in My Apps. Minor and patch updates then install by themselves. A new major version waits for you.</li>
+		</ol>
+		<details class="lt-wn-steps" open>
+			<summary>Before you start</summary>
+			<div class="lt-wn-acc-body">
+				<ol class="lt-wn-steplist">
+					{mustGoFirst.map(({ p, r }) => (
+						<li>
+							<span class="lt-wn-labels">
+								<span class="lt-wn-label">{p.name} {r.version}</span>
+								<span class="lt-wn-label" data-tone="warning">Update before Leantime {r.updateBefore}</span>
+							</span>
+							<span class="lt-wn-block" set:html={fmt(r.text)} />
+						</li>
+					))}
+					<li>
+						<span class="lt-wn-block">Your license includes one year of updates. After that the plugin keeps working on the versions it supports, and you can renew on the <a href={marketplaceUrl(MARKETPLACE_HOME, 'renew')}>Leantime Marketplace</a> for newer ones (see <a href="/installation/buy-plugins/#do-i-have-to-pay-every-year">Do I have to pay every year?</a>).</span>
+					</li>
+				</ol>
+			</div>
+		</details>
+		<p class="lt-wn-meta-text">More detail: <a href="/installation/plugin-licenses/#how-do-plugin-updates-work">How do plugin updates work?</a> and <a href="/installation/plugin-licenses/#can-plugins-update-automatically">Can plugins update automatically?</a></p>
+	</section>
+
+	<p class="lt-wn-meta-text lt-wn-more">Each new plugin release also goes out on the <a href="/whats-new/rss.xml">What's new RSS feed</a>, which you can follow in a feed reader, Slack or Discord. Releases before {monthYear(oldest)} are listed on each plugin's marketplace page. For Leantime itself, see <a href="/whats-new/">What's new in Leantime</a>.</p>
+</div>
+
+<script>
+	const root = document.querySelector<HTMLElement>('.lt-pu');
+	if (root) {
+		const $ = <T extends Element = HTMLElement>(s: string) => root.querySelector<T>(s)!;
+		const $$ = <T extends Element = HTMLElement>(s: string) => [...root.querySelectorAll<T>(s)];
+		const pluginSelect = $<HTMLSelectElement>('#lt-pu-plugin');
+		const fromSelect = $<HTMLSelectElement>('#lt-pu-from');
+		const sections = $$<HTMLDetailsElement>('.lt-wn-theme');
+		const allButton = $<HTMLButtonElement>('[data-all]');
+		const total = Number(root.dataset.total);
+		const lead = $('[data-lead]');
+		const defaultLead = lead.textContent;
+		$('.lt-wn-pick').hidden = false;
+
+		const info = $<HTMLButtonElement>('.lt-wn-info');
+		info.addEventListener('click', () => {
+			const open = info.getAttribute('aria-expanded') !== 'true';
+			info.setAttribute('aria-expanded', String(open));
+			$('#lt-pu-where').hidden = !open;
+		});
+
+		const parts = (v: string) => v.split('.').map((n) => parseInt(n, 10) || 0);
+		const cmp = (a: string, b: string) => {
+			const x = parts(a), y = parts(b);
+			for (let i = 0; i < 3; i++) if ((x[i] ?? 0) !== (y[i] ?? 0)) return (x[i] ?? 0) - (y[i] ?? 0);
+			return 0;
+		};
+		const plural = (n: number, one: string, many: string) => `${n} ${n === 1 ? one : many}`;
+		const isNew = (version: string, from: string) => !from || cmp(version, from) > 0;
+
+		const updateAll = () => {
+			const anyClosed = sections.some((s) => !s.hidden && !s.open);
+			allButton.textContent = anyClosed ? 'Open all' : 'Close all';
+		};
+
+		// All plugins: latest versions (the default) or every release. One plugin: every release, or
+		// the version the reader has, to see only what's newer.
+		function fillVersions(id: string, from: string) {
+			const option = pluginSelect.querySelector<HTMLOptionElement>(`option[value="${id}"]`);
+			const versions = id ? (option?.dataset.versions?.split(',') ?? []) : [];
+			fromSelect.innerHTML = '';
+			const add = (value: string, label: string) => {
+				const o = document.createElement('option');
+				o.value = value;
+				o.textContent = label;
+				fromSelect.append(o);
+			};
+			if (!id) add('latest', 'Latest versions');
+			add('', 'All releases');
+			versions.forEach((v, i) => add(v, i === 0 ? `${v} (the latest)` : v));
+			if (!id) fromSelect.value = from === 'all' ? '' : 'latest';
+			else fromSelect.value = versions.includes(from) ? from : '';
+		}
+
+		function show(id: string, from: string) {
+			let count = 0;
+			let securityCount = 0;
+			sections.forEach((s) => {
+				const mine = !id || s.dataset.plugin === id;
+				let n = 0;
+				s.querySelectorAll<HTMLElement>('.lt-wn-item').forEach((c) => {
+					const on = mine && (id ? isNew(c.dataset.version!, from) : from !== 'latest' || c.dataset.newest !== undefined);
+					c.hidden = !on;
+					if (on) {
+						n++;
+						if (c.querySelector('[data-tone="danger"]')) securityCount++;
+					}
+				});
+				count += n;
+				s.hidden = n === 0;
+				s.querySelector<HTMLElement>('[data-count]')!.textContent = String(n);
+				if (id && mine) s.open = true;
+			});
+			$('[data-count-total]').textContent = String(count);
+
+			let fixCount = 0;
+			$$('.lt-wn-fixes .lt-wn-item').forEach((c) => {
+				const on = (!id || c.dataset.plugin === id) && (!id || isNew(c.dataset.version!, from));
+				c.hidden = !on;
+				if (on) fixCount++;
+			});
+			$('[data-fixes]').hidden = fixCount === 0;
+			$$('.lt-wn-plugins .lt-wn-item').forEach((c) => (c.hidden = !!id && c.dataset.plugin !== id));
+
+			const name = id ? pluginSelect.selectedOptions[0].textContent : '';
+			$('[data-all-title]').textContent = !id && from === 'latest' ? 'Latest releases' : 'Every release';
+			if (!id) lead.textContent = defaultLead;
+			else if (from && count === 0) lead.textContent = `You have the latest ${name}.`;
+			else if (from) lead.textContent = `${plural(count, 'release', 'releases')} of ${name} since ${from}${securityCount ? `, ${securityCount} with security fixes` : ''}.`;
+			else lead.textContent = `${plural(count, 'release', 'releases')} of ${name}${securityCount ? `, ${securityCount} with security fixes` : ''}.`;
+			allButton.hidden = !!id || total === 0;
+			updateAll();
+		}
+
+		function setUrl(id: string, from: string) {
+			const url = new URL(location.href);
+			if (id) url.searchParams.set('plugin', id);
+			else url.searchParams.delete('plugin');
+			// All plugins shows the latest versions unless the address says ?from=all.
+			const value = id ? from : from === '' ? 'all' : '';
+			if (value) url.searchParams.set('from', value);
+			else url.searchParams.delete('from');
+			// A #plugin fragment follows the picker: it names the chosen plugin, or goes with All plugins,
+			// so a reloaded or shared address shows the same view.
+			if (isPlugin(url.hash.slice(1)) && url.hash.slice(1) !== id) url.hash = id ? `#${id}` : '';
+			history.replaceState(null, '', url);
+		}
+
+		// Plugins are closed until opened, except a plugin someone links to (#programs).
+		const hashId = location.hash.slice(1);
+		sections.forEach((s) => (s.open = s.id === hashId));
+		sections.forEach((s) => s.addEventListener('toggle', updateAll));
+		allButton.hidden = false;
+		allButton.addEventListener('click', () => {
+			const open = allButton.textContent === 'Open all';
+			sections.forEach((s) => !s.hidden && (s.open = open));
+			updateAll();
+		});
+
+		const isPlugin = (id: string | null) => !!id && sections.some((s) => s.dataset.plugin === id);
+
+		// A link to one plugin's history (#programs, from the lists above, the RSS feed or another page)
+		// picks that plugin with every release, so its older releases aren't left hidden by the default
+		// "Latest versions", and opens and scrolls to its section.
+		function focusPlugin(id: string) {
+			pluginSelect.value = id;
+			fillVersions(id, '');
+			show(id, fromSelect.value);
+			setUrl(id, fromSelect.value);
+			const section = sections.find((s) => s.dataset.plugin === id)!;
+			section.open = true;
+			section.scrollIntoView();
+		}
+
+		root.addEventListener('click', (e) => {
+			const a = (e.target as Element).closest<HTMLAnchorElement>('a[href^="#"]');
+			const id = a?.getAttribute('href')!.slice(1) ?? '';
+			if (!isPlugin(id)) return;
+			e.preventDefault();
+			history.pushState(null, '', `#${id}`);
+			focusPlugin(id);
+		});
+		window.addEventListener('hashchange', () => {
+			const id = location.hash.slice(1);
+			if (isPlugin(id)) focusPlugin(id);
+		});
+
+		// From the address: an explicit ?plugin=…&from=… wins; otherwise a #plugin link picks that plugin.
+		// Runs on load and again when Back or Forward changes the address.
+		function fromAddress() {
+			const params = new URLSearchParams(location.search);
+			const hash = location.hash.slice(1);
+			const id = isPlugin(params.get('plugin')) ? params.get('plugin')! : isPlugin(hash) ? hash : '';
+			pluginSelect.value = id;
+			fillVersions(id, params.get('plugin') === id ? (params.get('from') ?? '') : (params.get('from') === 'all' ? 'all' : ''));
+			show(id, fromSelect.value);
+			return id;
+		}
+		const startId = fromAddress();
+		if (startId && startId === hashId) sections.find((s) => s.dataset.plugin === startId)!.scrollIntoView();
+		window.addEventListener('popstate', fromAddress);
+
+		pluginSelect.addEventListener('change', () => {
+			fillVersions(pluginSelect.value, '');
+			show(pluginSelect.value, fromSelect.value);
+			setUrl(pluginSelect.value, fromSelect.value);
+		});
+		fromSelect.addEventListener('change', () => {
+			show(pluginSelect.value, fromSelect.value);
+			setUrl(pluginSelect.value, fromSelect.value);
+		});
+	}
+</script>

@@ -79,7 +79,7 @@ Before you update, the command line updater (`php bin/leantime system:update`) l
 
 Leantime asks the marketplace for new plugin versions once a day. You can also click **Check for updates** in **My Apps**. Only versions that support your Leantime version are offered.
 
-When there's an update, **My Apps** shows it next to the plugin (for example, "v1.4.0 available"). Owners and Administrators get a notification. Click **Update** to install it. Leantime uses the license key the plugin was installed with.
+When there's an update, **My Apps** shows it next to the plugin (for example, "v1.4.0 available"). Owners and Administrators get a notification. Click **Update** to install it. Leantime uses the license key the plugin was installed with. What each version changes, with security fixes first: [What's new in Leantime plugins](/plugins/whats-new/).
 
 Before updating, Leantime keeps a copy of the current version. If the new version doesn't load, Leantime puts the previous version back and tells you.
 

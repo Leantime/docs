@@ -1,10 +1,12 @@
 import type { APIRoute } from 'astro';
 import data from '../../data/whats-new.json';
+import { pluginHistory, isSecurityRelease, marketplaceUrl, PLUGIN_UPDATES_PATH } from '../../lib/plugin-updates';
 
 /**
  * The What's new feed, /whats-new/rss.xml: one entry per Leantime release, plugin release and mobile
  * app release or update, newest first, built from
- * the same data as the What's new page (src/data/whats-new.json), so it needs no upkeep of its own.
+ * the same data as the What's new pages (src/data/whats-new.json and src/data/plugin-updates.json),
+ * so it needs no upkeep of its own.
  * Chat tools (Discord, Slack) and feed readers can follow it to hear about each release.
  *
  * Release dates are in whats-new.json under "released". A release that isn't listed there yet takes
@@ -16,7 +18,6 @@ const PAGE = `${SITE}/whats-new/`;
 
 type Item = { since: string; theme: string; title: string; text: string; link?: string; plugin?: string };
 type Step = { since: string; text: string; kind?: 'database' | 'security'; plugins?: string };
-type Plugin = { name: string; version: string; released?: string; needs: string | null; text: string; link?: string };
 type MobileEntry = { version: string; update?: number; released: string; requires?: string; items: { title: string; text: string; link?: string }[] };
 
 const cmp = (a: string, b: string) => {
@@ -29,7 +30,7 @@ const xml = (s: string) => s.replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&
 // The description is HTML inside the XML: escape for HTML first (no &apos;, which older readers
 // show as text), then the whole description once more for the XML. `backticks` mark setting names.
 const esc = (s: string) => s.replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]!);
-const html = (s: string) => esc(s).replace(/`([^`]+)`/g, '<code>$1</code>');
+const html = (s: string) => esc(s).replace(/`([^`]+)`/g, '<code>$1</code>').replace(/\*\*([^*]+)\*\*/g, '<strong>$1</strong>');
 const absolute = (link: string) => (link.startsWith('/') ? SITE + link : link);
 const short = (v: string) => v.replace(/\.0$/, '');
 
@@ -106,26 +107,35 @@ export const GET: APIRoute = async () => {
 		};
 	});
 
-	// Plugin releases: each row in "plugins" that has a release date.
-	const plugins: Entry[] = (data.plugins as Plugin[])
-		.filter((p) => p.released)
-		.map((p) => {
-			const link = p.link ? absolute(p.link) : `${PAGE}#plugin-updates`;
-			return {
-				date: p.released!,
-				order: 1,
-				title: `Plugin · ${p.name} ${p.version}`,
-				category: 'Plugin',
-				guid: `plugin-${p.name.toLowerCase().replace(/[^a-z0-9]+/g, '-')}-${p.version}`,
-				link,
-				parts: [
-					`<p><strong>Plugin update</strong>${p.needs ? ` · needs Leantime ${esc(p.needs)} or later` : ''}</p>`,
-					`<p>${html(p.text)}</p>`,
-					// No blanket "update after Leantime": some releases must go first (see the text above).
-					`<p><a href="${esc(link)}">${esc(p.name)}</a> · Update it in <strong>My Apps</strong> (see <a href="${SITE}/installation/plugin-licenses/#how-do-plugin-updates-work">How do plugin updates work?</a>)</p>`,
-				],
-			};
-		});
+	// Plugin releases from src/data/plugin-updates.json, from the day plugin releases first went out on
+	// this feed. Older history is on the Plugin updates page only: adding it here would post every old
+	// release to the Discord and Slack channels that follow the feed. Guids stay as first published.
+	const PLUGIN_FEED_FROM = '2026-11-20';
+	const pluginPage = `${SITE}${PLUGIN_UPDATES_PATH}`;
+	const plugins: Entry[] = pluginHistory().flatMap((p) =>
+		p.releases
+			.filter((r) => r.released >= PLUGIN_FEED_FROM)
+			.map((r) => {
+				const link = `${pluginPage}#${p.id}`;
+				const security = isSecurityRelease(r);
+				return {
+					date: r.released,
+					order: 1,
+					title: `Plugin · ${p.name} ${r.version}${security ? ': security fix' : ''}`,
+					category: 'Plugin',
+					guid: `plugin-${p.feedKey ?? p.id}-${r.version}`,
+					link,
+					parts: [
+						`<p><strong>Plugin update</strong>${r.needs ? ` · needs Leantime ${esc(r.needs)} or later` : ''}${r.updateBefore ? ` · update it before Leantime ${esc(r.updateBefore)}` : ''}</p>`,
+						`<p>${html(r.text)}</p>`,
+						...(r.details ? [`<p>${html(r.details)}</p>`] : []),
+						...(r.security ? [`<p><strong>Security:</strong> ${html(r.security)}</p>`] : []),
+						// No blanket "update after Leantime": some releases must go first (see the text above).
+						`<p><a href="${esc(link)}">Every ${esc(p.name)} release</a> · <a href="${esc(marketplaceUrl(p.marketplace, p.id, 'plugin-updates-rss'))}">${esc(p.name)} on the marketplace</a> · Update it in <strong>My Apps</strong> (see <a href="${SITE}/installation/plugin-licenses/#how-do-plugin-updates-work">How do plugin updates work?</a>)</p>`,
+					],
+				};
+			}),
+	);
 
 	// Mobile app releases and updates, as the app's own What's new names them ("1.1.0 update 4").
 	const mobile: Entry[] = ((data as { mobile?: MobileEntry[] }).mobile ?? []).map((m) => {

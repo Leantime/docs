@@ -1,4 +1,5 @@
 import data from '../data/whats-new.json';
+import { pluginHistory, PLUGIN_UPDATES_PATH } from './plugin-updates';
 
 /**
  * The What's new page as plain Markdown, for /whats-new.md and "Copy page for AI". The page itself
@@ -8,7 +9,6 @@ import data from '../data/whats-new.json';
  */
 type Item = { since: string; theme: string; title: string; text: string; link?: string; plugin?: string; requested?: unknown; highlight?: boolean };
 type Step = { since: string; text: string; kind?: 'database' | 'security'; plugins?: string };
-type Plugin = { name: string; version: string; released?: string; needs: string | null; text: string; link?: string };
 type MobileEntry = { version: string; update?: number; released: string; requires?: string; items: { title: string; text: string; link?: string }[] };
 
 function cmp(a: string, b: string) {
@@ -29,7 +29,7 @@ export function whatsNewMarkdown(): string {
 	const items = (data.items as Item[]).slice().sort((a, b) => cmp(b.since, a.since));
 	const steps = (data.steps as Step[]).slice().sort((a, b) => cmp(a.since, b.since));
 	// Each plugin's newest release, as on the page.
-	const plugins = [...new Map((data.plugins as Plugin[]).slice().sort((a, b) => cmp(a.version, b.version)).map((p) => [p.name, p])).values()].sort((a, b) => a.name.localeCompare(b.name));
+	const plugins = pluginHistory().map((p) => ({ name: p.name, link: p.link, ...p.releases[0] }));
 	const mobile = ((data as { mobile?: MobileEntry[] }).mobile ?? []).slice().sort((a, b) => b.released.localeCompare(a.released) || (b.update ?? 0) - (a.update ?? 0));
 	const out: string[] = [];
 
@@ -80,7 +80,7 @@ export function whatsNewMarkdown(): string {
 	out.push(
 		'## Plugin updates',
 		'',
-		'Plugins have their own versions. Update them in **My Apps** after you update Leantime (see [How do plugin updates work?](/installation/plugin-licenses/#how-do-plugin-updates-work)). The latest version of each plugin:',
+		`Plugins have their own versions. Update them in **My Apps** after you update Leantime (see [How do plugin updates work?](/installation/plugin-licenses/#how-do-plugin-updates-work)). Every release: [What's new in Leantime plugins](${PLUGIN_UPDATES_PATH}). The latest version of each plugin:`,
 		'',
 		...plugins.map((p) => `- **${p.link ? `[${p.name}](${p.link})` : p.name} ${p.version}**${p.needs ? ` (needs Leantime ${p.needs})` : ''}: ${p.text}`),
 	);
