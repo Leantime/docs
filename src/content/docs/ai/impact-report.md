@@ -57,7 +57,7 @@ Add a line on hours: how many hours our team and volunteers logged
 on this strategy's programs in 2026.
 ```
 
-The assistant adds up the time logged in Leantime for the year. Only time that was logged counts, so ask your team to log their hours as they go.
+The assistant adds up the time logged in Leantime for the year. Only time that was logged counts, so ask your team to log their hours as they go. Reading the whole team's hours needs the Company Manager role or higher.
 
 ## What should I check before I send it?
 
