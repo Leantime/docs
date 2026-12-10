@@ -9,7 +9,7 @@ import { pluginHistory, PLUGIN_UPDATES_PATH } from './plugin-updates';
  */
 type Item = { since: string; theme: string; title: string; text: string; link?: string; plugin?: string; requested?: unknown; highlight?: boolean };
 type Step = { since: string; text: string; kind?: 'database' | 'security'; plugins?: string };
-type MobileEntry = { version: string; update?: number; released: string; requires?: string; items: { title: string; text: string; link?: string }[] };
+type MobileEntry = { version: string; update?: number; released: string; requires?: string; items: { title: string; text: string; link?: string; platform?: string }[] };
 
 function cmp(a: string, b: string) {
 	const x = a.split('.').map(Number);
@@ -92,7 +92,7 @@ export function whatsNewMarkdown(): string {
 			'The Leantime app for iPhone and Android has its own versions. Some updates arrive by themselves the next time you open the app; new versions come from the App Store or Google Play (see [Leantime on your phone](/using-leantime/mobile-app/)).',
 			'',
 			...mobile.flatMap((m) =>
-				m.items.map((i) => `- **${i.link ? `[${i.title}](${i.link})` : i.title}** (app ${m.version}${m.update ? ` update ${m.update}` : ''}${m.requires ? `, needs Leantime ${m.requires}` : ''}): ${i.text}`),
+				m.items.map((i) => `- **${i.link ? `[${i.title}](${i.link})` : i.title}** (app ${m.version}${m.update ? ` update ${m.update}` : ''}${m.requires ? `, needs Leantime ${m.requires}` : ''}${i.platform ? `, ${i.platform} only` : ''}): ${i.text}`),
 			),
 		);
 	}

@@ -18,7 +18,7 @@ const PAGE = `${SITE}/whats-new/`;
 
 type Item = { since: string; theme: string; title: string; text: string; link?: string; plugin?: string };
 type Step = { since: string; text: string; kind?: 'database' | 'security'; plugins?: string };
-type MobileEntry = { version: string; update?: number; released: string; requires?: string; items: { title: string; text: string; link?: string }[] };
+type MobileEntry = { version: string; update?: number; released: string; requires?: string; items: { title: string; text: string; link?: string; platform?: string }[] };
 
 const cmp = (a: string, b: string) => {
 	const x = a.split('.').map(Number);
@@ -151,7 +151,7 @@ export const GET: APIRoute = async () => {
 			parts: [
 				`<p><strong>Leantime app for iPhone and Android</strong> · ${how}${m.requires ? ` · needs Leantime ${esc(m.requires)} or later on your server (Leantime Cloud has it)` : ''}</p>`,
 				`<ul>${m.items
-					.map((i) => `<li><strong>${i.link ? `<a href="${esc(absolute(i.link))}">${esc(i.title)}</a>` : esc(i.title)}</strong>: ${html(i.text)}</li>`)
+					.map((i) => `<li><strong>${i.link ? `<a href="${esc(absolute(i.link))}">${esc(i.title)}</a>` : esc(i.title)}</strong>${i.platform ? ` (${esc(i.platform)} only)` : ''}: ${html(i.text)}</li>`)
 					.join('')}</ul>`,
 				`<p><a href="${PAGE}#mobile-app-updates">What's new in the app</a> · <a href="${SITE}/using-leantime/mobile-app-how-to/">Everyday tasks in the app</a></p>`,
 			],
