@@ -57,7 +57,7 @@ Many organizations write a theory of change first, then a logic model for each p
 - **The Logic Model board** has the five columns. Each card has room for evidence, assumptions and why it matters. See [Logic Model](/blueprints/logic-model/).
 - **With the [Strategy Pro](/plugins/strategy-pro/) plugin,** the Logic Model of a [strategy](/using-leantime/strategies/) connects to the real work. It can be built from your programs, milestones and goals. It can rate how strong each link between columns is. It can also turn into milestones, to-dos and goals. Its outcomes become [goals](/using-leantime/goals/) with a number you can track, so the model shows real progress.
 - **Without the plugin,** add a goal for each outcome yourself on the [Goals](/using-leantime/goals/) page to track its progress.
-- **With an AI assistant,** Leantime can draft a logic model from your grant proposal and set up its outcomes as goals. See [Fill in a logic model from your grant proposal](/ai/logic-model-from-grant-proposal/). To turn one into milestones and to-dos, see [Turn your theory of change into a work plan](/ai/theory-of-change-to-work-plan/).
+- **With an AI assistant,** Leantime can draft a logic model from your grant proposal and set up its outcomes as goals. See [Fill in a logic model from your grant proposal](/ai/logic-model-from-grant-proposal/). To turn one into milestones and to-dos, see [Turn your theory of change into a work plan](/ai/theory-of-change-to-work-plan/). More: [How to use AI for nonprofit work with Leantime](/ai/ai-for-nonprofits/).
 - **For non-profit programs,** see [Project management for non-profits](/getting-started/nonprofits/).
 
 ## Sources and further reading

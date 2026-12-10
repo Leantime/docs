@@ -44,7 +44,7 @@ Once the grant is funded, a [strategy](/using-leantime/strategies/) can hold the
 
 ## Can an AI assistant help with research work?
 
-Yes. Connect Claude, ChatGPT or another assistant to Leantime, and these recipes take on the routine parts:
+Yes. Connect Claude, ChatGPT or another assistant to Leantime, and these recipes take on the routine parts. For grant-funded programs, see also [How to use AI for nonprofit work with Leantime](/ai/ai-for-nonprofits/).
 
 - [Turn a grant or thesis timeline into milestones](/ai/research-timeline-to-milestones/)
 - [Track research progress with a number](/ai/research-goal-numbers/): papers read, interviews done, words written
