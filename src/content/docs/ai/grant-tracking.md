@@ -1,9 +1,9 @@
 ---
 title: "Track every grant across your programs"
-description: "See every grant's work, hours and budget in one place. Your AI assistant pulls the numbers from Leantime each month, so your grant tracking never goes stale."
+description: "Grant tracking for every grant in one place: your AI assistant pulls the work and hours each month, and you add the budget from each program's Budget tab."
 head:
   - tag: title
-    content: "Grant tracking: budgets and spending for every grant"
+    content: "Grant tracking: work, hours and budget for every grant"
 plugin:
   name: "MCP Server"
   url: "https://marketplace.leantime.io/product/mcp-server/"
@@ -18,7 +18,7 @@ glance:
     - "An AI assistant connected to Leantime"
     - "A program for each grant, with its projects"
     - "The Company Manager role or higher, to read your team's hours"
-  result: "A monthly grant tracker: each grant's progress, hours and milestones, with the budget lines that need a look"
+  result: "A monthly grant tracker: each grant's progress, hours and milestones, next to the budget you check on each program"
 ---
 
 You can track all your grants with an AI assistant like Claude in Leantime. Set up a program for each grant. Once a month, the assistant reads each program's progress, hours and milestones and writes them up in one table. You add the money from each program's **Budget** tab.

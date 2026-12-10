@@ -82,6 +82,8 @@ The reports above cover one project. A [program](/using-leantime/programs/) and 
 | **Resources & Coverage** | People and capacity from the programs' [Resources](/using-leantime/programs/#how-do-i-plan-peoples-time-with-resources) plans: how much of everyone's time is booked, a row per project (or per program, in a strategy), the work still to do against the time available, and gaps to discuss, like someone booked past their hours. **Show in** switches between hours and days. |
 | **Impact Journey** | Where things stood before the work, how far each outcome has come against its target, and the change you're working toward. |
 
+A strategy's report works as your impact report on screen. To turn it into a written impact report for donors, see [Build your impact report from the year's work](/ai/impact-report/).
+
 ![A strategy report's Overview: milestones completed, goals on track, hours logged, projects that need an update, and theory health](/_images/plugins/leantime-strategy-report-overview.webp)
 
 ![A program report's Resources & Coverage tab: people at 71% of capacity, weekly hours per project, and a capacity gap](/_images/plugins/leantime-program-report-resources.webp)

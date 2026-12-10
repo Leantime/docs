@@ -1,6 +1,6 @@
 ---
 title: "Prepare a quarterly board report"
-description: "Build a quarterly board report from goals, milestones, budget and status updates in Leantime. Your AI assistant drafts it and the strategy report backs it up."
+description: "Build a quarterly board report from goals, milestones, budget and status updates. Your AI assistant drafts it, and the strategy report backs it up."
 head:
   - tag: title
     content: "Board report template: a quarterly report from real progress"
