@@ -650,6 +650,29 @@
   "mobile": [
     {
       "version": "1.1.0",
+      "update": 5,
+      "released": "2026-12-10",
+      "items": [
+        {
+          "title": "This week, by project",
+          "text": "Progress now shows one card for each project you worked in this week: what you finished, what's in progress, and the next milestone. In You → Progress, under This week.",
+          "link": "/using-leantime/mobile-app-how-to/#how-do-i-see-what-i-did-this-week"
+        },
+        {
+          "title": "Your timer in your notifications",
+          "text": "A running timer shows in your notifications. Pause or resume it there, or tap Stop & log to finish it in the app. Start one on the Now tab.",
+          "link": "/using-leantime/mobile-app-how-to/#how-do-i-track-my-time",
+          "platform": "Android"
+        },
+        {
+          "title": "Timer done",
+          "text": "When a countdown ends, the alert says how long it was and which task it was for. It stays in your notifications until you clear it. On the Now tab, under Timer.",
+          "link": "/using-leantime/mobile-app-how-to/#how-do-i-track-my-time"
+        }
+      ]
+    },
+    {
+      "version": "1.1.0",
       "update": 4,
       "released": "2026-12-04",
       "items": [
