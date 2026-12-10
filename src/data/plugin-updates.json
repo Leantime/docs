@@ -166,7 +166,7 @@
           "released": "2026-11-23",
           "needs": "3.13",
           "kind": "feature",
-          "text": "Your AI assistant can add and remove people on a project, read your morning summary and set reminders.",
+          "text": "Your AI assistant can add and remove people on a project (Leantime 3.16 or later), read your morning summary and set reminders (Leantime 3.17 or later).",
           "details": "New tools `addUserToProject` and `removeUserFromProject` (managers and up) need Leantime 3.16.0 or later. New tools `getComingUp`, `setTaskReminder`, `getReminderSettings` and `updateReminderSettings` need Leantime 3.17.0 or later. On older Leantime versions these tools are left out."
         },
         {
@@ -365,7 +365,7 @@
           "released": "2026-11-23",
           "needs": "3.10.2",
           "kind": "feature",
-          "text": "A new copy of a recurring to-do keeps each person's Remind me choice.",
+          "text": "A new copy of a recurring to-do keeps each person's Remind me choice (reminders need Leantime 3.17).",
           "details": "If saving one person's choice fails, the others are still copied. Reminders need Leantime 3.17.0 or later."
         },
         {
