@@ -54,7 +54,7 @@ The hours are only as good as your team's time logs. If someone forgot to log a 
 
 ## Update the program's budget in Leantime
 
-<!-- by-hand: 14578 -->
+<!-- by-hand: 14593 -->
 If you track the grant on the program's **Budget** tab, update **spent** there yourself. The assistant can't change budget lines yet.
 
 1. **Open Resources** in the program's menu and click **Budget**.

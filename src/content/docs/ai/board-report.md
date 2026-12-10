@@ -53,7 +53,7 @@ Change anything that's wrong, and add what only you know: the conversations behi
 
 ## Attach the strategy report
 
-<!-- by-hand: 14579 -->
+<!-- by-hand: 14595 -->
 The strategy's **Report** shows the same quarter with charts. It covers milestones, goals on track and hours. It also shows what needs attention and how strong your logic model is. Save it as a PDF yourself and attach it to the board pack. The assistant can't read the report's verdict or its risks yet.
 
 1. **Click Report** in the strategy's menu.
@@ -68,7 +68,7 @@ See [What's in a program or strategy report?](/using-leantime/reports/#whats-in-
 
 - **The quarter's dates.** Ask for the dates your board uses. A fiscal quarter may not match the calendar.
 - **At-risk goals.** The assistant reads the status set on each goal. If a goal is behind but still marked **On Track**, change it first.
-- **The budget.** If you track budgets on your programs, mention the lines near 90%. The assistant can't read the **Budget** tab yet, so add them yourself. <!-- by-hand: 14578 -->
+- **The budget.** If you track budgets on your programs, mention the lines near 90%. The assistant can't read the **Budget** tab yet, so add them yourself. <!-- by-hand: 14593 -->
 
 ## What if something goes wrong?
 
