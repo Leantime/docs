@@ -56,6 +56,19 @@ export function pluginUpdatesMarkdown(): string {
 		.flatMap((p) => p.releases.filter(isSecurityRelease).map((r) => ({ p, r })))
 		.sort((a, b) => b.r.released.localeCompare(a.r.released))
 		.forEach(({ p, r }) => out.push(`- **${p.name} ${r.version}** (${r.released}${r.needs ? `, needs Leantime ${r.needs}` : ''}): ${r.security ?? r.text}`));
+	out.push(
+		'',
+		'## How do I update a plugin?',
+		'',
+		'On Leantime Cloud, plugins update for you. On your own server:',
+		'',
+		"1. **Check the Leantime version it needs.** If your Leantime is older, update Leantime first (see [Upgrade Leantime](/installation/upgrade-guide/)).",
+		"2. **Open Company → Leantime Apps → My Apps** and click **Update** next to the plugin. Leantime keeps the version you had and puts it back if the new one doesn't load.",
+		'3. **Or let Leantime do it.** Turn on **Update plugins automatically** in My Apps. Minor and patch updates then install by themselves. A new major version waits for you.',
+		'',
+		...plugins.flatMap((p) => p.releases.filter((r) => r.updateBefore).map((r) => `- **${p.name} ${r.version}**: update before Leantime ${r.updateBefore}. ${r.text}`)),
+		'- Your license includes one year of updates. After that you can renew on the marketplace for newer versions.',
+	);
 	out.push('', '## The latest version of each plugin', '');
 	plugins.forEach((p) => out.push(`- **[${p.name}](${p.link}) ${p.releases[0].version}** (${p.releases[0].released}): ${p.releases[0].text}`));
 	for (const p of plugins) {
