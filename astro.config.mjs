@@ -112,6 +112,7 @@ const AI_RECIPES = [
 	'ai/agent-todo-lists|A to-do list for each agent',
 	'ai/agents-hand-off|Agents that hand off work',
 	'ai/emails-to-tasks|Emails to tasks',
+	'ai/draft-reply|A reply when a to-do is done',
 	'ai/project-for-someone-else|A project for a teammate',
 	'ai/goals-check-in|Goals and a weekly check-in',
 	'ai/brain-dump-to-project|A brain dump to a project',
