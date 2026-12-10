@@ -16,7 +16,7 @@
  * Each plugin release: add it at the top of that plugin's "releases" with its date. The What's new
  * page's plugin box and the RSS feed (src/pages/whats-new/rss.xml.ts) read the same file.
  */
-import { pluginHistory, isSecurityRelease as isSecurity, marketplaceUrl, MARKETPLACE_HOME, type PluginHistory as Plugin } from '../lib/plugin-updates';
+import { pluginHistory, featuredLine, isSecurityRelease as isSecurity, marketplaceUrl, MARKETPLACE_HOME, type PluginHistory as Plugin } from '../lib/plugin-updates';
 import '../styles/whats-new.css';
 
 const plugins = pluginHistory();
@@ -72,14 +72,17 @@ const versionsOf = (p: Plugin) => p.releases.map((r) => r.version).join(',');
 			</ul>
 		</div>
 		<div class="lt-wn-subsec" data-latest>
-			<h3 class="lt-wn-eyebrow">The latest version of each plugin</h3>
+			<h3 class="lt-wn-eyebrow">The latest version of each plugin, and what it can do</h3>
 			<ul class="lt-wn-list lt-wn-plugins">
 				{plugins.map((p) => {
+					// The newest version to update to, with the feature that shows what the plugin can do now.
 					const r = p.releases[0];
+					const f = featuredLine(p);
 					return (
 						<li class="lt-wn-item" data-plugin={p.id}>
-							<strong class="lt-wn-name"><a href={`#${p.id}`}>{p.name} {r.version}</a></strong>: <span set:html={fmt(r.text)} />
+							<strong class="lt-wn-name"><a href={`#${p.id}`}>{p.name} {r.version}</a></strong>: <span set:html={fmt(f.text)} />
 							<span class="lt-wn-labels">
+								{f.newIn && <span class="lt-wn-label" data-tone="plugin">New in {f.newIn}</span>}
 								<span class="lt-wn-label">{date(r.released)}</span>
 								{r.needs && <span class="lt-wn-label">Needs Leantime {r.needs}</span>}
 								<a class="lt-wn-meta-text" href={marketplaceUrl(p.marketplace, p.id)}>Get it on the marketplace</a>

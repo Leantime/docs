@@ -18,6 +18,10 @@ export type PluginHistory = {
 	id: string;
 	name: string;
 	marketplaceName?: string;
+	/** What the plugin does, for the latest-versions list when no release since May 2026 adds a feature. */
+	about?: string;
+	/** The release to feature in "The latest version of each plugin", when it isn't the newest feature release. */
+	highlight?: string;
 	/** The RSS guid key, when it differs from id (items already published keep their guid). */
 	feedKey?: string;
 	link: string;
@@ -54,6 +58,21 @@ export function pluginHistory(): PluginHistory[] {
 
 export const isSecurityRelease = (r: PluginRelease) => r.kind === 'security' || !!r.security;
 
+/**
+ * The release that shows what a plugin can do now: the one named in `highlight`, else the newest
+ * feature release, else the newest release. "Dialogs look like the rest of Leantime" doesn't sell a plugin.
+ */
+export function featuredRelease(p: PluginHistory): PluginRelease | undefined {
+	return p.releases.find((r) => r.version === p.highlight) ?? p.releases.find((r) => r.kind === 'feature');
+}
+
+/** The line for a plugin in the latest-versions list: its featured release, else what it does, else its newest release. */
+export function featuredLine(p: PluginHistory): { text: string; newIn?: string } {
+	const f = featuredRelease(p);
+	if (f) return { text: f.text, newIn: f.version !== p.releases[0].version ? f.version : undefined };
+	return { text: p.about ?? p.releases[0].text };
+}
+
 /** The page as plain Markdown, for /plugins/whats-new.md and "Copy page for AI". */
 export function pluginUpdatesMarkdown(): string {
 	const plugins = pluginHistory();
@@ -80,8 +99,11 @@ export function pluginUpdatesMarkdown(): string {
 		...plugins.flatMap((p) => p.releases.filter((r) => r.updateBefore).map((r) => `- **${p.name} ${r.version}**: update before Leantime ${r.updateBefore}. ${r.text}`)),
 		'- Your license includes one year of updates. After that you can renew on the marketplace for newer versions.',
 	);
-	out.push('', '## The latest version of each plugin', '');
-	plugins.forEach((p) => out.push(`- **[${p.name}](${p.link}) ${p.releases[0].version}** (${p.releases[0].released}): ${p.releases[0].text} [Get it on the marketplace](${marketplaceUrl(p.marketplace, p.id)})`));
+	out.push('', '## The latest version of each plugin, and what it can do', '');
+	plugins.forEach((p) => {
+		const f = featuredLine(p);
+		out.push(`- **[${p.name}](${p.link}) ${p.releases[0].version}** (${p.releases[0].released}):${f.newIn ? ` New in ${f.newIn}:` : ''} ${f.text} [Get it on the marketplace](${marketplaceUrl(p.marketplace, p.id)})`);
+	});
 	for (const p of plugins) {
 		out.push('', `## ${p.name}`, '');
 		out.push(`${p.marketplaceName ? `Called ${p.marketplaceName} on the marketplace. ` : ''}[About ${p.name}](${p.link}) · [${p.name} on the Leantime Marketplace](${marketplaceUrl(p.marketplace, p.id)})`, '');
