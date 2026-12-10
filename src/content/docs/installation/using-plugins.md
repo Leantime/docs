@@ -15,8 +15,8 @@ Plugins add features to Leantime. Each one does one job, like planning a strateg
 
 ### Plan above your projects
 
-- **[Strategy Pro](/plugins/strategy-pro/):** set out what your organization is working toward, with focus areas and measurable goals. See which programs and projects serve them. [How to use strategies](/using-leantime/strategies/).
-- **[Programs](/plugins/programs/):** group related projects into a program, and see their to-dos, milestones and people in one place. [How to use programs](/using-leantime/programs/).
+- **[Strategy Pro](/plugins/strategy-pro/):** set out what your organization is working toward, with focus areas and measurable goals. See which programs and projects serve them. Build a [Logic Model](/blueprints/logic-model/) from that work, and share a report with your board or funders. [How to use strategies](/using-leantime/strategies/).
+- **[Programs](/plugins/programs/):** group related projects into a program, and see their to-dos, milestones and people in one place. Plan people's hours, the program's budget and the partners it relies on under **Resources**. [How to use programs](/using-leantime/programs/).
 
 ### Think it through and take notes
 
