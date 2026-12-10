@@ -26,6 +26,17 @@ export type PluginHistory = {
 };
 
 export const PLUGIN_UPDATES_PATH = '/plugins/whats-new/';
+export const MARKETPLACE_HOME = 'https://marketplace.leantime.io/';
+
+/**
+ * A marketplace link tagged like the recipes' links (src/lib/recipes.ts), so PostHog (leantime-oss)
+ * shows which plugin and which place on the page or feed sent the visit:
+ * utm_source=docs, utm_medium=plugin-updates or plugin-updates-rss, utm_content=<plugin id>.
+ */
+export function marketplaceUrl(url: string, content: string, medium: 'plugin-updates' | 'plugin-updates-rss' = 'plugin-updates'): string {
+	const params = new URLSearchParams({ utm_source: 'docs', utm_medium: medium, utm_campaign: 'plugins', utm_content: content });
+	return `${url}?${params.toString()}`;
+}
 
 export function cmpVersion(a: string, b: string): number {
 	const x = a.split('.').map(Number);
@@ -70,10 +81,10 @@ export function pluginUpdatesMarkdown(): string {
 		'- Your license includes one year of updates. After that you can renew on the marketplace for newer versions.',
 	);
 	out.push('', '## The latest version of each plugin', '');
-	plugins.forEach((p) => out.push(`- **[${p.name}](${p.link}) ${p.releases[0].version}** (${p.releases[0].released}): ${p.releases[0].text}`));
+	plugins.forEach((p) => out.push(`- **[${p.name}](${p.link}) ${p.releases[0].version}** (${p.releases[0].released}): ${p.releases[0].text} [Get it on the marketplace](${marketplaceUrl(p.marketplace, p.id)})`));
 	for (const p of plugins) {
 		out.push('', `## ${p.name}`, '');
-		if (p.marketplaceName) out.push(`Called ${p.marketplaceName} on the marketplace. [About ${p.name}](${p.link}) · [Marketplace](${p.marketplace})`, '');
+		out.push(`${p.marketplaceName ? `Called ${p.marketplaceName} on the marketplace. ` : ''}[About ${p.name}](${p.link}) · [${p.name} on the Leantime Marketplace](${marketplaceUrl(p.marketplace, p.id)})`, '');
 		for (const r of p.releases) {
 			const labels = [r.released, ...(r.needs ? [`needs Leantime ${r.needs}`] : []), ...(isSecurityRelease(r) ? ['security fix'] : []), ...(r.updateBefore ? [`update before Leantime ${r.updateBefore}`] : [])];
 			out.push(`- **${r.version}** (${labels.join(', ')}): ${r.text}${r.details ? ` ${r.details}` : ''}${r.security ? ` Security: ${r.security}` : ''}`);

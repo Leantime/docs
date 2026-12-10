@@ -16,7 +16,7 @@
  * Each plugin release: add it at the top of that plugin's "releases" with its date. The What's new
  * page's plugin box and the RSS feed (src/pages/whats-new/rss.xml.ts) read the same file.
  */
-import { pluginHistory, isSecurityRelease as isSecurity, type PluginHistory as Plugin } from '../lib/plugin-updates';
+import { pluginHistory, isSecurityRelease as isSecurity, marketplaceUrl, MARKETPLACE_HOME, type PluginHistory as Plugin } from '../lib/plugin-updates';
 import '../styles/whats-new.css';
 
 const plugins = pluginHistory();
@@ -82,6 +82,7 @@ const versionsOf = (p: Plugin) => p.releases.map((r) => r.version).join(',');
 							<span class="lt-wn-labels">
 								<span class="lt-wn-label">{date(r.released)}</span>
 								{r.needs && <span class="lt-wn-label">Needs Leantime {r.needs}</span>}
+								<a class="lt-wn-meta-text" href={marketplaceUrl(p.marketplace, p.id)}>Get it on the marketplace</a>
 							</span>
 						</li>
 					);
@@ -105,7 +106,7 @@ const versionsOf = (p: Plugin) => p.releases.map((r) => r.version).join(',');
 			<div class="lt-wn-acc-body">
 				<p class="lt-wn-meta-text">
 					{p.marketplaceName && <>Called {p.marketplaceName} on the marketplace. </>}
-					<a href={p.link}>About {p.name}</a> <span aria-hidden="true">·</span> <a href={p.marketplace}>{p.name} on the Leantime Marketplace</a>
+					<a href={p.link}>About {p.name}</a> <span aria-hidden="true">·</span> <a href={marketplaceUrl(p.marketplace, p.id)}>{p.name} on the Leantime Marketplace</a>
 				</p>
 				<ul class="lt-wn-list">
 					{p.releases.map((r, i) => (
@@ -149,7 +150,7 @@ const versionsOf = (p: Plugin) => p.releases.map((r) => r.version).join(',');
 						</li>
 					))}
 					<li>
-						<span class="lt-wn-block">Your license includes one year of updates. After that the plugin keeps working on the versions it supports, and you can renew on the marketplace for newer ones (see <a href="/installation/buy-plugins/#do-i-have-to-pay-every-year">Do I have to pay every year?</a>).</span>
+						<span class="lt-wn-block">Your license includes one year of updates. After that the plugin keeps working on the versions it supports, and you can renew on the <a href={marketplaceUrl(MARKETPLACE_HOME, 'renew')}>Leantime Marketplace</a> for newer ones (see <a href="/installation/buy-plugins/#do-i-have-to-pay-every-year">Do I have to pay every year?</a>).</span>
 					</li>
 				</ol>
 			</div>

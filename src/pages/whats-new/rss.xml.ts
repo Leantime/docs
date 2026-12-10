@@ -1,6 +1,6 @@
 import type { APIRoute } from 'astro';
 import data from '../../data/whats-new.json';
-import { pluginHistory, isSecurityRelease, PLUGIN_UPDATES_PATH } from '../../lib/plugin-updates';
+import { pluginHistory, isSecurityRelease, marketplaceUrl, PLUGIN_UPDATES_PATH } from '../../lib/plugin-updates';
 
 /**
  * The What's new feed, /whats-new/rss.xml: one entry per Leantime release, plugin release and mobile
@@ -131,7 +131,7 @@ export const GET: APIRoute = async () => {
 						...(r.details ? [`<p>${html(r.details)}</p>`] : []),
 						...(r.security ? [`<p><strong>Security:</strong> ${html(r.security)}</p>`] : []),
 						// No blanket "update after Leantime": some releases must go first (see the text above).
-						`<p><a href="${esc(link)}">Every ${esc(p.name)} release</a> · Update it in <strong>My Apps</strong> (see <a href="${SITE}/installation/plugin-licenses/#how-do-plugin-updates-work">How do plugin updates work?</a>)</p>`,
+						`<p><a href="${esc(link)}">Every ${esc(p.name)} release</a> · <a href="${esc(marketplaceUrl(p.marketplace, p.id, 'plugin-updates-rss'))}">${esc(p.name)} on the marketplace</a> · Update it in <strong>My Apps</strong> (see <a href="${SITE}/installation/plugin-licenses/#how-do-plugin-updates-work">How do plugin updates work?</a>)</p>`,
 					],
 				};
 			}),
