@@ -1,0 +1,517 @@
+{
+  "plugins": [
+    {
+      "id": "advanced-authentication",
+      "name": "Advanced Authentication",
+      "link": "/plugins/advanced-authentication/",
+      "marketplace": "https://marketplace.leantime.io/product/advanced-auth/",
+      "releases": [
+        {
+          "version": "1.5.0",
+          "released": "2026-11-22",
+          "needs": "3.10.2",
+          "kind": "feature",
+          "text": "The mobile app can tell whether your server sends phone notifications, and sign-in provider fixes.",
+          "details": "The server status reports `features.sendsPush`. The on/off switch for each provider is enforced. A provider error no longer returns a 500. List-type environment variables are read correctly. **Automatically create user accounts** works. MCP OAuth sign-in returns to the consent screen after a social sign-in."
+        },
+        {
+          "version": "1.4.1",
+          "released": "2026-10-30",
+          "needs": "3.10.2",
+          "kind": "maintenance",
+          "text": "Signed with SHA-256, so it installs on servers that refuse SHA-1 signatures, such as RHEL 9. No code changes."
+        },
+        {
+          "version": "1.4.0",
+          "released": "2026-10-30",
+          "needs": "3.10.2",
+          "kind": "feature",
+          "text": "Sign in to the Leantime mobile app with your sign-in providers, like Google, Microsoft or GitHub. The two-factor check works there too."
+        },
+        {
+          "version": "1.3.1",
+          "released": "2026-10-04",
+          "needs": "3.10.2",
+          "kind": "security",
+          "text": "Security release: stricter checks on sign-in and access tokens.",
+          "security": "TLS certificates are verified on OAuth and SAML exchanges. Personal access tokens need a completed two-factor check. Managing access tokens follows Leantime's role limits."
+        },
+        {
+          "version": "1.3.0",
+          "released": "2026-08-03",
+          "needs": null,
+          "kind": "fix",
+          "text": "More SAML 2.0 single sign-on fixes."
+        },
+        {
+          "version": "1.2.1",
+          "released": "2026-08-03",
+          "needs": null,
+          "kind": "fix",
+          "text": "SAML 2.0 single sign-on works with identity providers again.",
+          "details": "The assertion consumer service is a registered route (it failed with \"Could not initialize saml2 auth driver\"). The SAML 2.0 tile shows an enable switch once it's configured. Saving the Authentication settings no longer turns off providers enabled outside the settings. `SAML2_METADATA`, `SAML2_CERTIFICATE`, `SAML2_SP_CERTIFICATE` and `SAML2_SP_PRIVATE_KEY` accept a file path. `SAML2_SP_DEFAULT_BINDING_METHOD` (`post` or `redirect`) is read. `SAML2_SP_TECH_CONTACT_GTIVENNAME` is renamed `SAML2_SP_TECH_CONTACT_GIVENNAME`."
+        },
+        {
+          "version": "1.2.0",
+          "released": "2026-07-06",
+          "needs": null,
+          "kind": "security",
+          "text": "Security release: API bearer tokens check two-factor authentication.",
+          "security": "Requests with a bearer token check the account's two-factor state too."
+        },
+        {
+          "version": "1.1.4",
+          "released": "2026-07-05",
+          "needs": null,
+          "kind": "fix",
+          "text": "More reliable sign-in with bearer tokens."
+        },
+        {
+          "version": "1.1.3",
+          "released": "2026-07-05",
+          "needs": null,
+          "kind": "maintenance",
+          "text": "Personal access tokens are managed by Leantime itself. The plugin's old copy of that screen is removed."
+        },
+        {
+          "version": "1.1.2",
+          "released": "2026-05-28",
+          "needs": "3.7.3",
+          "kind": "compatibility",
+          "text": "Works with Leantime 3.7.3 and later."
+        }
+      ]
+    },
+    {
+      "id": "caldav-calendar-sync",
+      "name": "CalDAV Calendar Sync",
+      "link": "/plugins/caldav/",
+      "marketplace": "https://marketplace.leantime.io/product/caldav-calendar-sync/",
+      "releases": [
+        {
+          "version": "1.1.0",
+          "released": "2026-11-23",
+          "needs": "3.14",
+          "kind": "feature",
+          "text": "Two-way sync works end to end. Calendar apps can add, change and delete Leantime events, and app passwords let people with two-factor or single sign-on connect.",
+          "details": "App passwords are under Calendar Settings → App passwords, one per app, each revocable. Repeating events keep their repeat rule. Every occurrence from 60 days back to a year ahead syncs, and editing one occurrence changes only that one. Events keep alarms, location and attendees. ETags and CTags change when events do, so apps see Leantime edits. Writes from apps no longer end in a 502 behind nginx. All-day events use the user's timezone. With Leantime 3.17.0: `/.well-known/caldav` discovery, and servers on your own network through `LEAN_OUTBOUND_ALLOWED_HOSTS`.",
+          "security": "A calendar app only sees its own user: other users' email addresses are no longer listed under `/principals/` or `/calendars/`."
+        },
+        {
+          "version": "1.0.0",
+          "released": "2026-11-11",
+          "needs": "3.14",
+          "kind": "feature",
+          "text": "First release: two-way calendar sync with Nextcloud, ownCloud, Baikal and Radicale. Leantime also works as a calendar server for Apple Calendar, Thunderbird and DAVx5."
+        }
+      ]
+    },
+    {
+      "id": "custom-fields",
+      "name": "Custom Fields",
+      "link": "/plugins/custom-fields/",
+      "marketplace": "https://marketplace.leantime.io/product/leantime-customfields/",
+      "releases": [
+        {
+          "version": "1.6.0",
+          "released": "2026-10-31",
+          "needs": "3.13",
+          "kind": "compatibility",
+          "text": "Update to this version before you update Leantime past 3.13.2. The field editor uses Leantime's current accordion.",
+          "details": "Leantime removes the old accordion after 3.13.2. Fields keep their saved open or closed state.",
+          "updateBefore": "3.14"
+        },
+        {
+          "version": "1.5.1",
+          "released": "2026-10-30",
+          "needs": "3.13",
+          "kind": "maintenance",
+          "text": "Signed with SHA-256, so it installs on servers that refuse SHA-1 signatures, such as RHEL 9. No code changes."
+        },
+        {
+          "version": "1.5.0",
+          "released": "2026-10-30",
+          "needs": "3.13",
+          "kind": "feature",
+          "text": "Dropdown fields use searchable selects.",
+          "details": "Cards and content boxes use Leantime's own components."
+        },
+        {
+          "version": "1.4.1",
+          "released": "2026-10-04",
+          "needs": "3.10.2",
+          "kind": "security",
+          "text": "Security release: only admins manage fields, and changing a value needs edit rights on the to-do.",
+          "details": "The delete action follows Leantime 3.10.2's request rules.",
+          "security": "Field values are read safely (no unsafe deserialization). Managing fields is admin-only. Changing a value needs edit rights on the to-do."
+        },
+        {
+          "version": "1.4.0",
+          "released": "2026-05-28",
+          "needs": "3.7.3",
+          "kind": "compatibility",
+          "text": "Works with Leantime 3.7.3 and later."
+        }
+      ]
+    },
+    {
+      "id": "mcp-server",
+      "name": "MCP Server",
+      "link": "/installation/leantime-mcp/",
+      "marketplace": "https://marketplace.leantime.io/product/mcp-server/",
+      "releases": [
+        {
+          "version": "2.1.0",
+          "released": "2026-11-23",
+          "needs": "3.13",
+          "kind": "feature",
+          "text": "Your AI assistant can add and remove people on a project, read your morning summary and set reminders.",
+          "details": "New tools `addUserToProject` and `removeUserFromProject` (managers and up) need Leantime 3.16.0 or later. New tools `getComingUp`, `setTaskReminder`, `getReminderSettings` and `updateReminderSettings` need Leantime 3.17.0 or later. On older Leantime versions these tools are left out."
+        },
+        {
+          "version": "2.0.1",
+          "released": "2026-10-30",
+          "needs": "3.13",
+          "kind": "maintenance",
+          "text": "Signed with SHA-256, so it installs on servers that refuse SHA-1 signatures, such as RHEL 9. No code changes."
+        },
+        {
+          "version": "2.0.0",
+          "released": "2026-10-30",
+          "needs": "3.13",
+          "kind": "feature",
+          "text": "Works with the newest MCP protocol. A new search tool finds to-dos, projects, goals and more.",
+          "details": "Built on laravel/mcp 1.x with the MCP 2026-07-28 protocol (stateless requests, `server/discover`, header validation). The `initialize` handshake still works for 2025-03-26 to 2025-11-25 clients. All tools come back in one `tools/list` page with a private 15-minute cache hint, and every tool has a title and destructive/idempotent hints."
+        },
+        {
+          "version": "1.1.1",
+          "released": "2026-10-04",
+          "needs": "3.10.2",
+          "kind": "fix",
+          "text": "Works with Codex and other strict MCP clients, and fixes for goal and time tools.",
+          "details": "MCP notifications get a 202 response. `editGoal` and the timesheet tools are fixed. The task status summary tool is registered on Leantime 3.10.3 or later.",
+          "security": "Tools that work on a project check that you can access that project."
+        },
+        {
+          "version": "1.1.0",
+          "released": "2026-07-05",
+          "needs": "3.9.7",
+          "kind": "feature",
+          "text": "Updated to the current MCP protocol, on laravel/mcp."
+        },
+        {
+          "version": "0.10.0",
+          "released": "2026-05-28",
+          "needs": "3.7.3",
+          "kind": "compatibility",
+          "text": "Works with Leantime 3.7.3 and later."
+        }
+      ]
+    },
+    {
+      "id": "notes",
+      "name": "Notes",
+      "link": "/plugins/notes/",
+      "marketplace": "https://marketplace.leantime.io/product/leantime-notes/",
+      "releases": [
+        {
+          "version": "1.5.2",
+          "released": "2026-11-23",
+          "needs": "3.13",
+          "kind": "fix",
+          "text": "Dialogs look like the rest of Leantime."
+        },
+        {
+          "version": "1.5.1",
+          "released": "2026-10-30",
+          "needs": "3.13",
+          "kind": "maintenance",
+          "text": "Signed with SHA-256, so it installs on servers that refuse SHA-1 signatures, such as RHEL 9. No code changes."
+        },
+        {
+          "version": "1.5.0",
+          "released": "2026-10-30",
+          "needs": "3.13",
+          "kind": "feature",
+          "text": "Personal notes show up in search, and note tags use Leantime's tags field.",
+          "details": "Cards and content boxes use Leantime's own components."
+        },
+        {
+          "version": "1.4.5",
+          "released": "2026-10-04",
+          "needs": "3.10.2",
+          "kind": "fix",
+          "text": "Editing and deleting notes from the list works again.",
+          "security": "Edits are limited to notes you can access."
+        },
+        {
+          "version": "1.4.4",
+          "released": "2026-07-05",
+          "needs": null,
+          "kind": "fix",
+          "text": "Bug fixes and small design improvements."
+        },
+        {
+          "version": "1.4.3",
+          "released": "2026-05-29",
+          "needs": "3.7.3",
+          "kind": "fix",
+          "text": "No more crash when a notebook can't be found."
+        },
+        {
+          "version": "1.4.2",
+          "released": "2026-05-28",
+          "needs": "3.8.0",
+          "kind": "maintenance",
+          "text": "Rebuilt with the correct signing keys."
+        }
+      ]
+    },
+    {
+      "id": "pomodoro-timer",
+      "name": "Pomodoro Timer",
+      "link": "/plugins/pomodoro/",
+      "marketplace": "https://marketplace.leantime.io/product/leantime-pomodoro/",
+      "releases": [
+        {
+          "version": "1.3.1",
+          "released": "2026-10-30",
+          "needs": "3.7.3",
+          "kind": "maintenance",
+          "text": "Signed with SHA-256, so it installs on servers that refuse SHA-1 signatures, such as RHEL 9. No code changes."
+        },
+        {
+          "version": "1.3.0",
+          "released": "2026-05-28",
+          "needs": "3.7.3",
+          "kind": "compatibility",
+          "text": "Works with Leantime 3.7.3 and later."
+        }
+      ]
+    },
+    {
+      "id": "programs",
+      "name": "Programs",
+      "marketplaceName": "Program Plans",
+      "link": "/plugins/programs/",
+      "marketplace": "https://marketplace.leantime.io/product/leantime-program-plans/",
+      "releases": [
+        {
+          "version": "1.6.2",
+          "released": "2026-11-23",
+          "needs": "3.13",
+          "kind": "fix",
+          "text": "The dialogs for adding people, users, projects and dependencies on Resources look like the rest of Leantime."
+        },
+        {
+          "version": "1.6.1",
+          "released": "2026-10-30",
+          "needs": "3.13",
+          "kind": "maintenance",
+          "text": "Signed with SHA-256, so it installs on servers that refuse SHA-1 signatures, such as RHEL 9. No code changes."
+        },
+        {
+          "version": "1.6.0",
+          "released": "2026-10-30",
+          "needs": "3.13",
+          "kind": "feature",
+          "text": "Resources is marked Beta in the menu, and Programs works with MCP Server 2.0.",
+          "details": "The `seedResourcesFromProjects` MCP tool works with MCP Server 2.0. Cards and content boxes use Leantime's own components. The retired project `menuType` column isn't used."
+        },
+        {
+          "version": "1.5.2",
+          "released": "2026-10-05",
+          "needs": "3.10.4",
+          "kind": "fix",
+          "text": "Report numbers show correctly on servers without the PHP intl extension."
+        },
+        {
+          "version": "1.5.1",
+          "released": "2026-10-04",
+          "needs": "3.10.2",
+          "kind": "security",
+          "text": "Security release: program reports, deletes and comments check access against the program.",
+          "details": "Notifications go to the right project. Team pictures refresh. Creating a project without permission shows a clear message.",
+          "security": "Program reports, deletes and comments are authorized against the program itself."
+        },
+        {
+          "version": "1.5.0",
+          "released": "2026-06-18",
+          "needs": null,
+          "kind": "feature",
+          "text": "One board for every to-do in the program, and sprints the whole program shares.",
+          "details": "Table, Kanban and List views can filter and group by project. Search covers all the program's projects. Kanban columns group statuses into To Do, In Progress and Done. Moving a card sets a status the to-do's own project has. Quick add asks for the project. Program sprints show up in every project: project teams assign to-dos, program managers edit and delete the sprints."
+        },
+        {
+          "version": "1.4.0",
+          "released": "2026-05-28",
+          "needs": "3.7.3",
+          "kind": "compatibility",
+          "text": "Works with Leantime 3.7.3 and later."
+        }
+      ]
+    },
+    {
+      "id": "recurring-tasks",
+      "name": "Recurring Tasks",
+      "link": "/plugins/recurring-todos/",
+      "marketplace": "https://marketplace.leantime.io/product/recurring-tasks/",
+      "releases": [
+        {
+          "version": "1.4.0",
+          "released": "2026-11-23",
+          "needs": "3.10.2",
+          "kind": "feature",
+          "text": "A new copy of a recurring to-do keeps each person's Remind me choice.",
+          "details": "If saving one person's choice fails, the others are still copied. Reminders need Leantime 3.17.0 or later."
+        },
+        {
+          "version": "1.3.3",
+          "released": "2026-10-30",
+          "needs": "3.10.2",
+          "kind": "maintenance",
+          "text": "Signed with SHA-256, so it installs on servers that refuse SHA-1 signatures, such as RHEL 9. No code changes."
+        },
+        {
+          "version": "1.3.2",
+          "released": "2026-10-30",
+          "needs": "3.10.2",
+          "kind": "fix",
+          "text": "A reset that fails is no longer retried every minute, and deleted to-dos stop repeating."
+        },
+        {
+          "version": "1.3.1",
+          "released": "2026-10-04",
+          "needs": "3.10.2",
+          "kind": "feature",
+          "text": "Set the repeat when you create a to-do.",
+          "details": "Fixes a crash on the repeat button. Scheduled repeats need Leantime 3.10.3 (plugins load for scheduled jobs).",
+          "security": "Only people who can edit a to-do can change its repeat settings, and the settings are validated."
+        },
+        {
+          "version": "1.3.0",
+          "released": "2026-05-28",
+          "needs": "3.7.3",
+          "kind": "compatibility",
+          "text": "Works with Leantime 3.7.3 and later."
+        }
+      ]
+    },
+    {
+      "id": "strategy-pro",
+      "name": "Strategy Pro",
+      "marketplaceName": "Leantime Strategies",
+      "link": "/plugins/strategy-pro/",
+      "marketplace": "https://marketplace.leantime.io/product/leantime-strategies/",
+      "releases": [
+        {
+          "version": "1.6.2",
+          "released": "2026-11-23",
+          "needs": "3.13",
+          "kind": "fix",
+          "text": "Logic Model fixes, and dialogs look like the rest of Leantime.",
+          "details": "Linked goals, milestones and to-dos show their names. The Build from what's already here dialog no longer opens under the header. Activities say whether they're a program or a project. The stage button updates as you pick rows. Clearer review text and wider name fields when creating work. The goal dialog's Delete and Copy URL move into its menu."
+        },
+        {
+          "version": "1.6.1",
+          "released": "2026-10-30",
+          "needs": "3.13",
+          "kind": "maintenance",
+          "text": "Signed with SHA-256, so it installs on servers that refuse SHA-1 signatures, such as RHEL 9. No code changes."
+        },
+        {
+          "version": "1.6.0",
+          "released": "2026-10-30",
+          "needs": "3.13",
+          "kind": "feature",
+          "text": "The strategy report is marked Beta, and goal pickers use searchable selects.",
+          "details": "Generated to-dos record the Logic Model item they came from. The plugin updates its own tables when it updates. Cards and content boxes use Leantime's own components. The retired project `menuType` column isn't used."
+        },
+        {
+          "version": "1.5.3",
+          "released": "2026-10-05",
+          "needs": "3.10.4",
+          "kind": "fix",
+          "text": "Re-release of 1.5.2."
+        },
+        {
+          "version": "1.5.2",
+          "released": "2026-10-05",
+          "needs": "3.10.4",
+          "kind": "fix",
+          "text": "Report numbers show correctly on servers without the PHP intl extension."
+        },
+        {
+          "version": "1.5.1",
+          "released": "2026-10-04",
+          "needs": "3.10.2",
+          "kind": "security",
+          "text": "Security release, and creating a new strategy works again.",
+          "details": "Notifications go to the right project. Creating a project without permission shows a clear message.",
+          "security": "Logic Model, goal and board actions check access."
+        },
+        {
+          "version": "1.5.0",
+          "released": "2026-06-18",
+          "needs": "3.9.4",
+          "kind": "feature",
+          "text": "The Logic Model, connected to your strategy's programs, goals and milestones."
+        },
+        {
+          "version": "1.4.0",
+          "released": "2026-05-28",
+          "needs": "3.7.3",
+          "kind": "compatibility",
+          "text": "Works with Leantime 3.7.3 and later."
+        }
+      ],
+      "feedKey": "strategy"
+    },
+    {
+      "id": "whiteboards",
+      "name": "Whiteboards",
+      "link": "/plugins/whiteboards/",
+      "marketplace": "https://marketplace.leantime.io/product/leantime-whiteboards/",
+      "releases": [
+        {
+          "version": "1.5.2",
+          "released": "2026-11-23",
+          "needs": "3.13",
+          "kind": "fix",
+          "text": "Whiteboard and group dialogs look like the rest of Leantime."
+        },
+        {
+          "version": "1.5.1",
+          "released": "2026-10-30",
+          "needs": "3.13",
+          "kind": "maintenance",
+          "text": "Signed with SHA-256, so it installs on servers that refuse SHA-1 signatures, such as RHEL 9. No code changes."
+        },
+        {
+          "version": "1.5.0",
+          "released": "2026-10-30",
+          "needs": "3.13",
+          "kind": "feature",
+          "text": "Switch whiteboards on or off for each project.",
+          "details": "A project module under Project Settings → Modules. Cards and content boxes use Leantime's own components."
+        },
+        {
+          "version": "1.4.1",
+          "released": "2026-10-04",
+          "needs": "3.10.2",
+          "kind": "security",
+          "text": "Security release: whiteboards and their items check access against their own project.",
+          "details": "Email links use the trusted app address on Leantime 3.10.3 or later. Renaming in the dialog saves.",
+          "security": "Whiteboards and items are authorized against the project they belong to."
+        },
+        {
+          "version": "1.4.0",
+          "released": "2026-05-28",
+          "needs": "3.7.3",
+          "kind": "compatibility",
+          "text": "Works with Leantime 3.7.3 and later."
+        }
+      ]
+    }
+  ]
+}

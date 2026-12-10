@@ -1,0 +1,70 @@
+import data from '../data/plugin-updates.json';
+
+/**
+ * Plugin release history (src/data/plugin-updates.json), shared by the Plugin updates page, the
+ * What's new page's plugin box, the RSS feed and the Markdown copies.
+ */
+export type PluginRelease = {
+	version: string;
+	released: string;
+	needs: string | null;
+	kind: 'feature' | 'fix' | 'security' | 'compatibility' | 'maintenance';
+	text: string;
+	details?: string;
+	security?: string;
+	updateBefore?: string;
+};
+export type PluginHistory = {
+	id: string;
+	name: string;
+	marketplaceName?: string;
+	/** The RSS guid key, when it differs from id (items already published keep their guid). */
+	feedKey?: string;
+	link: string;
+	marketplace: string;
+	releases: PluginRelease[];
+};
+
+export const PLUGIN_UPDATES_PATH = '/plugins/whats-new/';
+
+export function cmpVersion(a: string, b: string): number {
+	const x = a.split('.').map(Number);
+	const y = b.split('.').map(Number);
+	for (let i = 0; i < 3; i++) if ((x[i] ?? 0) !== (y[i] ?? 0)) return (x[i] ?? 0) - (y[i] ?? 0);
+	return 0;
+}
+
+/** Every plugin, A to Z, with its releases newest first. */
+export function pluginHistory(): PluginHistory[] {
+	return (data.plugins as PluginHistory[])
+		.map((p) => ({ ...p, releases: p.releases.slice().sort((a, b) => cmpVersion(b.version, a.version)) }))
+		.sort((a, b) => a.name.localeCompare(b.name));
+}
+
+export const isSecurityRelease = (r: PluginRelease) => r.kind === 'security' || !!r.security;
+
+/** The page as plain Markdown, for /plugins/whats-new.md and "Copy page for AI". */
+export function pluginUpdatesMarkdown(): string {
+	const plugins = pluginHistory();
+	const out: string[] = [
+		'Every plugin release, newest first, with the Leantime version it needs. Update plugins in **My Apps** (see [How do plugin updates work?](/installation/plugin-licenses/#how-do-plugin-updates-work)). To see only what is newer than your version, open https://docs.leantime.io/plugins/whats-new/?plugin=programs&from=1.5.1 with your plugin and version.',
+		'',
+		'## Security and privacy fixes',
+		'',
+	];
+	plugins
+		.flatMap((p) => p.releases.filter(isSecurityRelease).map((r) => ({ p, r })))
+		.sort((a, b) => b.r.released.localeCompare(a.r.released))
+		.forEach(({ p, r }) => out.push(`- **${p.name} ${r.version}** (${r.released}${r.needs ? `, needs Leantime ${r.needs}` : ''}): ${r.security ?? r.text}`));
+	out.push('', '## The latest version of each plugin', '');
+	plugins.forEach((p) => out.push(`- **[${p.name}](${p.link}) ${p.releases[0].version}** (${p.releases[0].released}): ${p.releases[0].text}`));
+	for (const p of plugins) {
+		out.push('', `## ${p.name}`, '');
+		if (p.marketplaceName) out.push(`Called ${p.marketplaceName} on the marketplace. [About ${p.name}](${p.link}) · [Marketplace](${p.marketplace})`, '');
+		for (const r of p.releases) {
+			const labels = [r.released, ...(r.needs ? [`needs Leantime ${r.needs}`] : []), ...(isSecurityRelease(r) ? ['security fix'] : []), ...(r.updateBefore ? [`update before Leantime ${r.updateBefore}`] : [])];
+			out.push(`- **${r.version}** (${labels.join(', ')}): ${r.text}${r.details ? ` ${r.details}` : ''}${r.security ? ` Security: ${r.security}` : ''}`);
+		}
+	}
+	return out.join('\n') + '\n';
+}

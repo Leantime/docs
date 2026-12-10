@@ -10,6 +10,7 @@ Plugins add features to Leantime. Each one does one job, like planning a strateg
 
 - **In Leantime Cloud,** the marketplace plugins are already switched on. The exception is Advanced Authentication, which is for self-hosted servers.
 - **On your own server,** buy a plugin on the [Leantime Marketplace](https://marketplace.leantime.io/) and install it with its license key. See [Buy a plugin](/installation/buy-plugins/), [Installing plugins](/installation/plugin-installation/) and [Plugin licenses and updates](/installation/plugin-licenses/).
+- **What changed in each version:** see [What's new in Leantime plugins](/plugins/whats-new/).
 
 ## Which plugin do I need?
 

@@ -1,6 +1,7 @@
 import type { APIRoute, GetStaticPaths } from 'astro';
 import { getCollection, type CollectionEntry } from 'astro:content';
 import { whatsNewMarkdown } from '../lib/whats-new-markdown';
+import { pluginUpdatesMarkdown } from '../lib/plugin-updates';
 import { needLines } from '../lib/recipe-needs';
 import { isRecipe, mcpServerUrl, MCP_INSTALL_PATH, WORKS_WITH } from '../lib/recipes';
 
@@ -9,8 +10,8 @@ const SITE = 'https://docs.leantime.io';
 /**
  * A plain Markdown copy of every page at /path/to/page.md, for AI assistants, agents and
  * tools that read Markdown better than HTML. Pages link to it with <link rel="alternate">.
- * The MDX homepage is skipped because its body is components, not text. What's new is one
- * component too, so its Markdown is written from the page's data (whatsNewMarkdown).
+ * The MDX homepage is skipped because its body is components, not text. What's new and Plugin
+ * updates are one component each too, so their Markdown is written from the pages' data.
  */
 export const getStaticPaths: GetStaticPaths = async () => {
 	// The home page's id is '' (and 'index' in some Starlight versions); skip both.
@@ -38,7 +39,7 @@ export const GET: APIRoute<{ entry: CollectionEntry<'docs'> }> = ({ props }) => 
 	// Root-relative links and images become absolute, so the file still works when copied elsewhere.
 	const source = entry.body ?? '';
 	const absolute = (text: string) => text.replace(/(\]\(|src=["'])\//g, `$1${SITE}/`);
-	const text = entry.id === 'whats-new' ? whatsNewMarkdown() : entry.filePath?.endsWith('.mdx') ? plainMarkdown(source) : source;
+	const text = entry.id === 'whats-new' ? whatsNewMarkdown() : entry.id === 'plugins/whats-new' ? pluginUpdatesMarkdown() : entry.filePath?.endsWith('.mdx') ? plainMarkdown(source) : source;
 	const body = absolute(text);
 	const header = [`# ${entry.data.title}`, ''];
 	if (entry.data.description) header.push(`> ${entry.data.description}`, '');

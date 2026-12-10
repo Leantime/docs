@@ -37,6 +37,7 @@ const DEFAULTS: Array<[string, Omit<Availability, 'plugin' | 'checked'>]> = [
 	['installation/', { edition: 'self-hosted', showFeature: false }],
 	['using-leantime/', { edition: 'both', showFeature: true }],
 	['blueprints/', { edition: 'both', showFeature: true }],
+	['plugins/whats-new', { showFeature: false }], // release notes for every plugin, like /whats-new/
 	['plugins/', { edition: 'both', showFeature: true }], // each page sets its `plugin`
 	['ai/', { edition: 'both', showFeature: false }], // guides and the glossary, not features; plugin pages set `plugin`
 	['getting-started/', { edition: 'both', showFeature: false }],

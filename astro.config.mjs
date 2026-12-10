@@ -145,6 +145,7 @@ const aiItems = AI_PAGES.flatMap((entry) => {
 });
 const PLUGIN_PAGES = [
 	'installation/using-plugins|Overview',
+	'plugins/whats-new|Plugin updates',
 	'plugins/strategy-pro',
 	'plugins/programs',
 	'plugins/whiteboards',
