@@ -50,6 +50,10 @@ Leantime connects Claude, ChatGPT or another AI assistant to your real goals, ho
 - [Build your impact report from the year's work](/ai/impact-report/)
 - [Prepare a quarterly board report](/ai/board-report/)
 - [Fill your grant budget template from logged hours](/ai/grant-budget-from-hours/)
+- [Track every grant across your programs](/ai/grant-tracking/)
+- [Write a grant progress report from your program](/ai/grant-progress-report/)
+- [Set strategic plan goals that add up](/ai/strategic-plan-goals/)
+- [Draft an evaluation plan from your logic model](/ai/evaluation-plan/)
 - [Fill in a logic model from your grant proposal](/ai/logic-model-from-grant-proposal/)
 - [Turn your theory of change into a work plan](/ai/theory-of-change-to-work-plan/)
 
