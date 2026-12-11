@@ -3,7 +3,7 @@ title: "Fill in a logic model from your grant proposal"
 description: "Turn a grant proposal into a logic model. Your AI assistant pulls out inputs, activities, outputs, outcomes and impact, then sets up goals in Leantime."
 head:
   - tag: title
-    content: "Logic model example: build one from your grant proposal"
+    content: "Logic model from a grant proposal with AI"
 plugin:
   name: "MCP Server"
   url: "https://marketplace.leantime.io/product/mcp-server/"
