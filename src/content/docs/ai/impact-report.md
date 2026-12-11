@@ -89,5 +89,6 @@ Yes. Leantime works with Claude, ChatGPT or any AI assistant that supports MCP. 
 
 - [Prepare a quarterly board report](/ai/board-report/)
 - [Fill in a logic model from your grant proposal](/ai/logic-model-from-grant-proposal/)
+- [Free logic model template, with filled-in examples](https://leantime.io/logic-model-template/)
 - [What's in a program or strategy report?](/using-leantime/reports/#whats-in-a-program-or-strategy-report)
 - [Leantime for non-profits](/getting-started/nonprofits/)

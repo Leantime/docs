@@ -54,6 +54,7 @@ Many organizations write a theory of change first, then a logic model for each p
 
 ## Doing it in Leantime
 
+- **On paper first?** The [free logic model template](https://leantime.io/logic-model-template/) comes in Word, Google Docs and PDF, with filled-in examples.
 - **The Logic Model board** has the five columns. Each card has room for evidence, assumptions and why it matters. See [Logic Model](/blueprints/logic-model/).
 - **With the [Strategy Pro](/plugins/strategy-pro/) plugin,** the Logic Model of a [strategy](/using-leantime/strategies/) connects to the real work. It can be built from your programs, milestones and goals. It can rate how strong each link between columns is. It can also turn into milestones, to-dos and goals. Its outcomes become [goals](/using-leantime/goals/) with a number you can track, so the model shows real progress.
 - **Without the plugin,** add a goal for each outcome yourself on the [Goals](/using-leantime/goals/) page to track its progress.

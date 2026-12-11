@@ -103,4 +103,5 @@ Yes. Leantime works with Claude, ChatGPT or any AI assistant that supports MCP. 
 - [Turn a plan into a milestone you can track](/ai/plan-to-milestone/)
 - [Set goals and check in on them every week](/ai/goals-check-in/)
 - [What is a logic model?](/knowledge-base/logic-model/)
+- [Free logic model template, with filled-in examples](https://leantime.io/logic-model-template/)
 - [Leantime for non-profits](/getting-started/nonprofits/)
