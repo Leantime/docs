@@ -54,9 +54,8 @@ Put the rules where the agent reads them every time. For Claude Code, that's the
 
 You pick up work from the Leantime project "Website Redesign".
 
-1. Find the open to-dos whose tags include exactly "agent" (not
-   "agent-done" or "agent-question"). Check each to-do's tags before
-   you start. Work on one at a time, oldest first.
+1. Find the open to-dos tagged exactly "agent" (not "agent-done" or
+   "agent-question"). Work on one at a time, oldest first.
 2. Read the to-do's description and all its comments before you start.
 3. Set it to "In Progress", and add a comment with your plan.
 4. Do the work on a new branch, and open a pull request.
@@ -68,16 +67,14 @@ You pick up work from the Leantime project "Website Redesign".
    "agent" with "agent-question", and go on to the next to-do.
 
 Never set a to-do to "Done", and don't change who it's assigned to.
-Start every comment with "Claude:". Write comments in HTML, with
-paragraphs and lists.
+Start every comment with "Claude:".
 ```
 
 Why some of these rules matter:
 
-- **"Exactly agent."** Leantime's search also matches parts of words. A search for `agent` finds to-dos tagged `agent-done` or `agent-question` too, and any to-do that mentions an agent. Checking the tags keeps the agent from picking up finished or blocked work again.
+- **"Exactly agent."** So the agent skips to-dos it already finished (`agent-done`) or has a question on (`agent-question`).
 - **"Start every comment with Claude:"** The agent signs in as you, so its comments show your name. The prefix tells the team which comments the agent wrote.
-- **"Keep the to-do's other tags."** When the agent changes tags, it sends the whole list. Without this rule, it can drop tags like `accessibility` that someone else added.
-- **"Write comments in HTML."** Line breaks in plain text can run together into one paragraph in Leantime.
+- **"Keep the to-do's other tags."** So tags someone else added, like `accessibility`, stay on the to-do.
 - **"Never set Done."** Done is your call, after you've reviewed the work.
 
 ## Step 3: Start the agent
