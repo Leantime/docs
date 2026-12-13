@@ -94,11 +94,11 @@ The assistant reads each to-do and its description, and tells you where the plan
 - **It can't delete to-dos.** If it added one you don't want, delete it in Leantime.
 - **What you write goes to your AI provider.** Check that this is allowed for your team before you paste in client plans.
 
-More limits that apply to every recipe are on [How to use AI for the project work you already do](/ai/recipes/#what-are-the-limits).
+More limits that apply to every recipe are on [How to use AI for project management](/ai/recipes/#what-are-the-limits).
 
 ## Related
 
-- [How to use AI for the project work you already do](/ai/recipes/): more recipes
+- [How to use AI for project management](/ai/recipes/): more recipes
 - [Turn your notes into to-dos](/ai/meeting-notes-to-todos/)
 - [Get a weekly project summary](/ai/weekly-summary/)
 - [Milestones](/using-leantime/roadmap-planning/)
