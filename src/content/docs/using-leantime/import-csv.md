@@ -238,5 +238,5 @@ Yes, with the [MCP Server](/installation/leantime-mcp/). Ask your assistant to m
 - [Export your data](/using-leantime/export-data/)
 - [Move Leantime to a new server](/installation/move-server/)
 - [Custom fields](/using-leantime/custom-fields/#can-i-import-custom-field-values): bring extra columns into fields of your own, with the [Custom Fields plugin](https://marketplace.leantime.io/product/leantime-customfields/).
-- [Leantime vs Jira](https://leantime.io/leantime-vs-jira-which-is-the-best-project-management-tool-for-you/): how the two compare, before you switch.
+- [Leantime as a Jira alternative](https://leantime.io/jira-data-center-alternative/): how Leantime compares, before you switch.
 - [Asana alternatives](https://leantime.io/asana-alternatives/): where Leantime fits if you're leaving Asana.
