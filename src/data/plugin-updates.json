@@ -3,6 +3,7 @@
     {
       "id": "advanced-authentication",
       "name": "Advanced Authentication",
+      "about": "Sign in with Google, Microsoft, GitHub, Okta, SAML 2.0 and more, set up on the screen, and sign in from the mobile app.",
       "link": "/plugins/advanced-authentication/",
       "marketplace": "https://marketplace.leantime.io/product/advanced-auth/",
       "releases": [
@@ -88,12 +89,12 @@
           "kind": "compatibility",
           "text": "Works with Leantime 3.7.3 and later."
         }
-      ],
-      "highlight": "1.4.0"
+      ]
     },
     {
       "id": "caldav-calendar-sync",
       "name": "CalDAV Calendar Sync",
+      "about": "Sync your Leantime calendar both ways with Apple Calendar, Thunderbird, DAVx5 and Nextcloud.",
       "link": "/plugins/caldav/",
       "marketplace": "https://marketplace.leantime.io/product/caldav-calendar-sync/",
       "releases": [
@@ -125,6 +126,7 @@
     {
       "id": "custom-fields",
       "name": "Custom Fields",
+      "about": "Add your own fields to to-dos, like a budget code or a client contact, and fill them in from an import.",
       "link": "/plugins/custom-fields/",
       "marketplace": "https://marketplace.leantime.io/product/leantime-customfields/",
       "releases": [
@@ -180,6 +182,7 @@
     {
       "id": "custom-roles",
       "name": "Custom Roles",
+      "about": "Make your own roles and choose exactly what each one can do.",
       "link": "/plugins/custom-roles/",
       "marketplace": "https://marketplace.leantime.io/product/custom-roles/",
       "releases": [
@@ -196,6 +199,7 @@
     {
       "id": "mcp-server",
       "name": "MCP Server",
+      "about": "Let Claude, ChatGPT or another AI assistant work in your Leantime: plan your week, turn notes into to-dos, log time and more.",
       "link": "/installation/leantime-mcp/",
       "marketplace": "https://marketplace.leantime.io/product/mcp-server/",
       "releases": [
@@ -258,6 +262,7 @@
     {
       "id": "notes",
       "name": "Notes",
+      "about": "A private place for notes that don't belong in a project yet.",
       "link": "/plugins/notes/",
       "marketplace": "https://marketplace.leantime.io/product/leantime-notes/",
       "releases": [
@@ -317,6 +322,7 @@
     {
       "id": "pomodoro-timer",
       "name": "Pomodoro Timer",
+      "about": "Work in focused blocks with short breaks in between, with a timer on your dashboard.",
       "link": "/plugins/pomodoro/",
       "marketplace": "https://marketplace.leantime.io/product/leantime-pomodoro/",
       "releases": [
@@ -334,13 +340,13 @@
           "kind": "compatibility",
           "text": "Works with Leantime 3.7.3 and later."
         }
-      ],
-      "about": "Work in focused blocks with short breaks in between, with a timer on your dashboard."
+      ]
     },
     {
       "id": "programs",
       "name": "Programs",
       "marketplaceName": "Program Plans",
+      "about": "Group the projects that work toward the same result, with their budget, people and partners in one place.",
       "link": "/plugins/programs/",
       "marketplace": "https://marketplace.leantime.io/product/leantime-program-plans/",
       "releases": [
@@ -405,12 +411,12 @@
           "kind": "compatibility",
           "text": "Works with Leantime 3.7.3 and later."
         }
-      ],
-      "highlight": "1.5.0"
+      ]
     },
     {
       "id": "recurring-tasks",
       "name": "Recurring Tasks",
+      "about": "Repeat a to-do on a schedule, like every Monday or at the end of each month.",
       "link": "/plugins/recurring-todos/",
       "marketplace": "https://marketplace.leantime.io/product/recurring-tasks/",
       "releases": [
@@ -466,6 +472,8 @@
       "id": "strategy-pro",
       "name": "Strategy Pro",
       "marketplaceName": "Leantime Strategies",
+      "about": "Strategies above your programs and projects, with goals you can measure, a Logic Model and a strategy report.",
+      "feedKey": "strategy",
       "link": "/plugins/strategy-pro/",
       "marketplace": "https://marketplace.leantime.io/product/leantime-strategies/",
       "releases": [
@@ -537,16 +545,22 @@
           "kind": "compatibility",
           "text": "Works with Leantime 3.7.3 and later."
         }
-      ],
-      "feedKey": "strategy",
-      "highlight": "1.5.0"
+      ]
     },
     {
       "id": "weekly-planner",
       "name": "Weekly Planner",
+      "about": "Plan the days you'll work on your to-dos, this week or next, without changing due dates.",
       "link": "/plugins/weekly-planner/",
       "marketplace": "https://marketplace.leantime.io/product/weekly-planner/",
       "releases": [
+        {
+          "version": "1.0.1",
+          "released": "2026-12-13",
+          "needs": "3.17",
+          "kind": "fix",
+          "text": "On Leantime Cloud, the Weekly Planner opens for everyone instead of a Premium Feature page. Self-hosted installs are unchanged."
+        },
         {
           "version": "1.0.0",
           "released": "2026-12-13",
@@ -560,6 +574,7 @@
     {
       "id": "whiteboards",
       "name": "Whiteboards",
+      "about": "A blank canvas in every project for floor plans, processes and sketches.",
       "link": "/plugins/whiteboards/",
       "marketplace": "https://marketplace.leantime.io/product/leantime-whiteboards/",
       "releases": [
