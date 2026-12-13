@@ -18,6 +18,7 @@ glance:
     - "Your AI assistant's connector or MCP settings"
     - "Leantime, under **My Profile → Personal Access Tokens**, for assistants that use a token"
   result: "An AI assistant that lists your Leantime projects and can find and update to-dos, log time and more, with your permissions."
+checked: "3.18"
 ---
 
 Leantime is open source project management for non-project managers. Its MCP Server lets AI assistants such as Claude, ChatGPT, Cursor, VS Code Copilot, Windsurf and Codex work directly in your Leantime. Instead of copying to-do lists into a chat, you ask the assistant. It reads and updates your to-dos, projects and time tracking for you:
@@ -319,125 +320,212 @@ curl https://your-leantime-url/mcp \
 
 ## What the assistant can do
 
-You don't call these tools yourself. The assistant picks them based on what you ask. The list helps you know what's possible and what the assistant will ask permission for.
+You don't call these tools yourself. The assistant picks them from what you ask. The list shows what's possible, and what each tool can change in your Leantime.
 
-**Reads** only looks at data. **Adds** creates new data. **Changes** edits existing data.
+**Type** says what a tool does to your data. **Reads** only looks. **Adds** creates something new. **Changes** edits something that exists. **Deletes** removes it.
 
-### Tasks
+Leantime has 91 tools. Four plugins add 22 more, 113 in all. Tools marked **(3.18)** need Leantime Cloud, or Leantime 3.18 or later with MCP Server plugin 2.2.0 or later. The plugin tools are new in 3.18 too, except `seedResourcesFromProjects`. They also need the latest version of their plugin.
 
-| Tool | What it does | Effect |
+A tool can only do what your role allows in that project. For example, a Read Only user can use the "Reads" tools but can't change to-dos.
+
+A few tools need more than a role in the project. By default:
+
+- **Creating or changing projects** needs the Company Manager role or higher.
+- **Inviting people** needs the Company Manager role or higher.
+- **Adding or renaming statuses** needs the Company Manager role or higher.
+- **Listing clients** needs the Administrator role or higher.
+- **Reading a whole project's time** needs a manager role in that project, or the Company Manager role or higher. Your own time needs no extra role.
+
+### Leantime
+
+#### To-dos
+
+| Tool | What it does | Type |
 |---|---|---|
-| `findTasks` | Finds tasks across your projects by assignee, status or last change | Reads |
-| `getTicket` | Shows one task with all its details | Reads |
-| `getTaskStatusSummary` | Counts tasks per status in a project | Reads |
-| `getStatusLabels` | Lists the statuses a project uses | Reads |
-| `getAllStatusLabelsByUserId` | Lists statuses for all your projects | Reads |
-| `addTask` | Creates a task | Adds |
-| `bulkAddTasks` | Creates many tasks in one go | Adds |
-| `addSubtask` | Creates a subtask under a task | Adds |
-| `createSubtasksForTask` | Creates several subtasks under a task | Adds |
-| `editTask` | Changes a task: status, assignee, dates, milestone, description… | Changes |
-| `bulkEditTasks` | Changes many tasks in one go | Changes |
-| `bulkScheduleTasks` | Sets the planned start and end of many tasks | Changes |
+| `findTasks` | Finds to-dos across your projects | Reads |
+| `getTicket` | Shows one to-do | Reads |
+| `getTaskStatusSummary` | Counts a project's to-dos by status | Reads |
+| `getNextWork` | Lists open to-dos in the order to work on them, for you or anyone (3.18) | Reads |
+| `getStatusLabels` | Lists a project's statuses | Reads |
+| `getAllStatusLabelsByUserId` | Lists the statuses of all your projects | Reads |
+| `addTask` | Creates a to-do | Adds |
+| `bulkAddTasks` | Creates several to-dos at once | Adds |
+| `addSubtask`, `createSubtasksForTask` | Adds subtasks to a to-do | Adds |
+| `editTask` | Changes a to-do | Changes |
+| `bulkEditTasks` | Changes several to-dos at once | Changes |
+| `bulkScheduleTasks` | Sets when several to-dos are planned | Changes |
+| `changeTaskTags` | Adds or removes a to-do's tags (3.18) | Changes |
+| `addStatus`, `renameStatus` | Adds or renames a project status (3.18) | Adds, Changes |
+| `attachFile` | Attaches a file to a to-do or project (3.18) | Adds |
+| `archiveTask` | Archives a to-do (3.18) | Changes |
+| `deleteTask` | Deletes a to-do, after you confirm (3.18) | **Deletes** |
 
-### Milestones
+#### Milestones
 
-| Tool | What it does | Effect |
+| Tool | What it does | Type |
 |---|---|---|
 | `findMilestones` | Lists a project's milestones | Reads |
 | `getMilestone` | Shows one milestone | Reads |
 | `addMilestone` | Creates a milestone | Adds |
-| `addMilestonesForProject` | Creates several milestones in one go | Adds |
+| `addMilestonesForProject` | Creates several milestones at once | Adds |
 | `editMilestone` | Changes a milestone | Changes |
 
-### Projects
+#### Projects
 
-| Tool | What it does | Effect |
+| Tool | What it does | Type |
 |---|---|---|
-| `getAllProjects` | Lists your projects with progress | Reads |
+| `getAllProjects` | Lists your projects | Reads |
 | `findProject` | Finds a project by name | Reads |
 | `getProject` | Shows one project | Reads |
-| `getFullProjectOverview` | Project details, progress, tasks, status updates and time in one answer | Reads |
-| `getProjectsAssignedToUser` | Lists the projects you're assigned to | Reads |
+| `getFullProjectOverview` | Shows a project's overview | Reads |
+| `getProjectsAssignedToUser` | Lists the projects you're on | Reads |
 | `getUsersAssignedToProject` | Lists a project's team | Reads |
-| `addProject` | Creates a project (Company Managers and above) | Adds |
-| `addUserToProject` | Adds someone to a project's team and tells them (Company Managers and above; Leantime Cloud, or Leantime 3.16.0 or later with MCP Server plugin 2.1.0 or later) | Changes |
-| `removeUserFromProject` | Removes someone from a project's team (Company Managers and above; Leantime Cloud, or Leantime 3.16.0 or later with MCP Server plugin 2.1.0 or later) | Changes |
-| `editProject`, `patchProject` | Changes a project (Company Managers and above) | Changes |
+| `getClients` | Lists your clients (3.18) | Reads |
+| `addProject` | Creates a project | Adds |
+| `editProject`, `patchProject` | Changes a project | Changes |
+| `addUserToProject` | Adds someone to a project's team | Changes |
+| `removeUserFromProject` | Takes someone off a project's team | Changes |
+| `inviteUser` | Invites someone to Leantime, after you confirm (3.18) | Adds |
 
-> **Known issue:** in the current version, `editProject` also resets the project fields you don't mention (access, client, budget, dates, program). Until this is fixed, change project settings in Leantime itself, not through the assistant.
+#### Standups and summaries
 
-### Goals
+| Tool | What it does | Type |
+|---|---|---|
+| `getStandup` | Gets a project's standup (3.18) | Reads |
+| `getProjectUpdates` | Lists the project updates from a period (3.18) | Reads |
+| `getWeekAhead` | Shows your week ahead (3.18) | Reads |
 
-| Tool | What it does | Effect |
+There are also two ready-made prompts: **standup** and **weekly-summary** (3.18). In Claude Code, type `/mcp__leantime__standup` or `/mcp__leantime__weekly-summary`. Other assistants show them in their prompt or attachment menu.
+
+#### Goals
+
+| Tool | What it does | Type |
 |---|---|---|
 | `getAllGoals` | Lists a project's goals | Reads |
-| `getGoal` | Shows one goal with its progress | Reads |
-| `getGoalsByMilestone` | Lists goals linked to a milestone | Reads |
-| `getChildGoals`, `getParentKPIs` | Shows how goals roll up into each other | Reads |
+| `getGoal` | Shows one goal | Reads |
+| `getGoalsByMilestone` | Lists the goals linked to a milestone | Reads |
+| `getChildGoals`, `getParentKPIs` | Shows how goals roll up | Reads |
 | `createGoalboard` | Creates a goal board | Adds |
-| `createGoal` | Creates a goal with start, current and target values | Adds |
-| `editGoal` | Updates a goal, for example its current value | Changes |
+| `createGoal` | Creates a goal | Adds |
+| `editGoal` | Changes a goal | Changes |
+| `linkGoalToMilestone`, `unlinkGoalFromMilestone` | Links a goal to a milestone, or unlinks it (3.18) | Changes |
 
-### Calendar and planning
+#### Ideas and docs
+
+| Tool | What it does | Type |
+|---|---|---|
+| `getIdeaBoards`, `getIdeas` | Lists idea boards, or the ideas on one (3.18) | Reads |
+| `createIdeaBoard`, `createIdea` | Creates an idea board, or an idea (3.18) | Adds |
+| `editIdea` | Changes an idea (3.18) | Changes |
+| `getDocs`, `getDoc` | Lists a project's docs, or reads one (3.18) | Reads |
+| `createDoc` | Creates a doc (3.18) | Adds |
+| `appendToDoc` | Adds to the end of a doc (3.18) | Changes |
+
+#### Calendar and planning
 
 These work on **your own** calendar.
 
-| Tool | What it does | Effect |
+| Tool | What it does | Type |
 |---|---|---|
-| `getCalendar` | Shows your events and scheduled tasks for a date range | Reads |
-| `getICalUrl` | Gives you the address to subscribe to your Leantime calendar | Reads |
+| `getCalendar` | Shows your calendar | Reads |
+| `getICalUrl` | Gives your calendar's subscription address | Reads |
 | `addEvent`, `bulkAddEvents` | Creates calendar events | Adds |
 | `editEvent`, `bulkEditEvents` | Changes calendar events | Changes |
 | `deleteEvent` | Deletes a calendar event | **Deletes** |
-| `scheduleTaskOnCalendar` | Blocks time for a task | Changes |
-| `scheduleDay` | Places events into the free slots of a day, and reschedules the tasks you name | Adds and changes |
-| `breakdownTask` | Splits a task into subtasks and schedules them | Adds |
+| `scheduleTaskOnCalendar` | Blocks time for a to-do | Changes |
+| `scheduleDay` | Plans your day | Adds, Changes |
+| `breakdownTask` | Breaks a to-do into scheduled steps | Adds |
 
-> **Known issue:** in the current version, editing an event with `editEvent` or `bulkEditEvents` turns it into an all-day event. Until this is fixed, change existing events in Leantime itself. Creating and deleting events works as expected.
+#### Reminders
 
-### Reminders
+These work on **your own** summaries and reminders. They need Leantime Cloud, or Leantime 3.17 or later with MCP Server plugin 2.1.0 or later.
 
-These work on **your own** morning summary and reminders. They need Leantime Cloud, or Leantime 3.17 or later with MCP Server plugin 2.1.0 or later.
-
-| Tool | What it does | Effect |
+| Tool | What it does | Type |
 |---|---|---|
-| `getComingUp` | Shows what's coming up for you: due to-dos, milestones and projects ending soon, the same list as your morning summary | Reads |
-| `setTaskReminder` | Chooses how often one to-do reminds you: the day before, every morning, only the morning it's due, or never | Changes |
-| `getReminderSettings` | Shows your morning summary settings: on or off, the time, and your default for to-dos | Reads |
-| `updateReminderSettings` | Changes your morning summary settings | Changes |
+| `getComingUp` | Shows what's coming up for you | Reads |
+| `setTaskReminder` | Sets how often a to-do reminds you | Changes |
+| `getReminderSettings` | Shows your summary settings | Reads |
+| `updateReminderSettings` | Changes your summary settings | Changes |
 
-### Comments and status updates
+#### Comments, updates and decisions
 
-| Tool | What it does | Effect |
+| Tool | What it does | Type |
 |---|---|---|
-| `getComments` | Shows comments on a task, goal, idea or doc | Reads |
+| `getComments` | Shows the comments on something | Reads |
 | `getAllProjectComments` | Shows a project's status updates | Reads |
 | `pollComments` | Shows recent comments across your projects | Reads |
-| `addComment` | Adds a comment | Adds |
-| `addProjectStatusUpdate` | Posts a project status update (green, yellow or red) | Adds |
+| `addComment` | Adds a comment, or a reply to one (replies: 3.18) | Adds |
+| `addProjectStatusUpdate` | Posts a project status update | Adds |
+| `logDecision` | Records a decision (3.18) | Adds |
+| `logWorkSummary` | Records a summary of finished work (3.18) | Adds |
+| `getDecisionLog` | Shows a project's decisions (3.18) | Reads |
 
-### Time tracking
+#### Time tracking
 
-| Tool | What it does | Effect |
+| Tool | What it does | Type |
 |---|---|---|
-| `startTimer`, `stopTimer` | Starts and stops your timer on a task | Changes |
-| `logTime` | Logs hours to a task | Adds |
+| `startTimer`, `stopTimer` | Starts or stops your timer | Changes |
+| `logTime` | Logs time on a to-do | Adds, Changes |
 | `getUserTimesheets` | Shows your time entries | Reads |
 | `getWeeklyTimesheets` | Shows a week of time entries | Reads |
-| `getTimesheetSummary` | Totals hours by project, task, user or day | Reads |
-| `getProjectTimesheets` | Shows everyone's time on a project (needs permission to manage timesheets) | Reads |
+| `getTimesheetSummary` | Totals hours | Reads |
+| `getProjectTimesheets` | Shows a project's time entries | Reads |
 
-### Search and help
+#### Imports
 
-| Tool | What it does | Effect |
+For Administrators and Owners (see [Import from Jira, Trello, Asana, Excel or CSV](/using-leantime/import-csv/)).
+
+| Tool | What it does | Type |
 |---|---|---|
-| `search` | Searches tasks, projects, goals, milestones, docs and more, like the search bar in Leantime | Reads |
-| `seedResourcesFromProjects` | Fills a program's resource plan from its projects (only with the Program Management plugin) | Adds |
+| `previewImport` | Previews an import (3.18) | Reads |
+| `importRows` | Imports, after you agree (3.18) | Adds, Changes |
+
+#### Search
+
+| Tool | What it does | Type |
+|---|---|---|
+| `search` | Searches your Leantime | Reads |
 
 For questions about Leantime itself, point your assistant to these docs. [`docs.leantime.io/llms.txt`](https://docs.leantime.io/llms.txt) lists them in a form it can read.
 
-Whether a tool works also depends on your role and the project. For example, a Read Only user can use the "Reads" tools but not change tasks. Goals tools don't work in a project that has Goals switched off.
+### Programs plugin
+
+| Tool | What it does | Type |
+|---|---|---|
+| `createProgram` | Creates a program | Adds |
+| `getProgramResources` | Shows a program's resources | Reads |
+| `addBudgetLine`, `updateBudgetLine` | Adds or changes a budget line | Adds, Changes |
+| `setPersonAllocation` | Sets someone's hours on a program | Changes |
+| `addDependency`, `updateDependency` | Adds or changes a dependency | Adds, Changes |
+| `removeResourceItem` | Removes a resource | **Deletes** |
+| `seedResourcesFromProjects` | Fills a program's resources from its projects | Adds |
+| `getProgramReport` | Gets the program report | Reads |
+
+### Strategy Pro plugin
+
+| Tool | What it does | Type |
+|---|---|---|
+| `createStrategy` | Creates a strategy | Adds |
+| `getLogicModel` | Shows a strategy's Logic Model | Reads |
+| `addLogicModelItems` | Adds items to the Logic Model | Adds |
+| `linkLogicModelItem` | Links a Logic Model item to work in Leantime | Changes |
+| `rateLogicModelLink` | Rates a link between stages | Changes |
+| `getStrategyReport` | Gets the strategy report | Reads |
+
+### Whiteboards plugin
+
+| Tool | What it does | Type |
+|---|---|---|
+| `getWhiteboards`, `getWhiteboardText` | Lists whiteboards, or reads one | Reads |
+| `createWhiteboard` | Creates a whiteboard | Adds |
+| `addWhiteboardNotes` | Adds sticky notes to a whiteboard | Adds |
+
+### Recurring to-dos plugin
+
+| Tool | What it does | Type |
+|---|---|---|
+| `getTaskRecurrence` | Shows how a to-do repeats | Reads |
+| `setTaskRecurrence` | Sets how a to-do repeats | Changes |
 
 ## Getting good results
 
@@ -449,7 +537,7 @@ The assistant works best when you are specific about **which project** and **wha
 
 **Ask for a plan before big changes.** For anything that changes many tasks, say "show me what you'd change first". Most assistants ask for approval before each change. Keep that switched on until you trust the setup.
 
-**Use the bulk tools for big jobs.** "Create these 20 tasks" uses one `bulkAddTasks` call instead of 20 separate calls. One call is faster and stays under the rate limit.
+**Ask for big jobs in one go.** "Create these 20 tasks" is faster than asking 20 times.
 
 **Status names are per project.** Each project can have its own statuses. If "move to In Review" doesn't work, ask "what statuses does this project have?" first.
 
@@ -459,9 +547,9 @@ For examples and routines, see [Use Leantime from your AI assistant](/ai/use-lea
 
 For complete recipes, see [AI guides for Leantime](/ai/guides/). They include turning meeting notes into to-dos, a standup report every morning and handing to-dos to a coding agent.
 
-## Recipes
+## Step-by-step guides
 
-Each recipe is one job, start to finish: what to ask, what you get back and what to check. They work with Claude, ChatGPT or any assistant that supports MCP. All of them are on [AI guides for Leantime](/ai/guides/).
+Each guide is one job, start to finish: what to ask, what you get back and what to check. They work with Claude, ChatGPT or any assistant that supports MCP. All of them are on [AI guides for Leantime](/ai/guides/).
 
 **For work:**
 - [Turn your notes into to-dos](/ai/meeting-notes-to-todos/)
@@ -510,11 +598,13 @@ Then give the agent clear working rules in its instructions, for example:
 You work in the Leantime project "Support Backlog".
 1. Find tasks assigned to you with status "New".
 2. Before starting a task, set it to "In Progress" and add a comment saying what you plan to do.
-3. When done, add a comment with the result and set the status to "Review". Never set "Done" yourself.
+3. When done, add a comment with the result and set the status to "Review".
 4. If something is unclear, add a comment with your question and assign the task back to its creator.
 ```
 
-For complete recipes where agents pick up to-dos you tag for them, see [Hand to-dos to a coding agent](/ai/coding-agent/) and [Give each AI agent its own to-do list](/ai/agent-todo-lists/).
+"Review" lets you check the work first. Want the agent to finish its own to-dos? Change it to "Done".
+
+For step-by-step guides where agents pick up to-dos you tag for them, see [Hand to-dos to a coding agent](/ai/coding-agent/) and [Give each AI agent its own to-do list](/ai/agent-todo-lists/).
 
 Running more than one agent or chat? See [Run a team of AI agents that hand work to each other](/ai/agents-hand-off/). Each one picks up its own work, hands finished work to the next and sends approvals to you.
 
@@ -525,7 +615,7 @@ Leantime doesn't run the agent on a schedule. The agent runs when you (or your a
 - **Same permissions as the app.** Every request runs as the user who signed in or owns the token, with that user's role and project access. Tools are built to return only the projects, tasks and entries that user can access. If you find a tool returning something the user can't open in Leantime, please [report it](https://github.com/Leantime/leantime/security/policy) privately.
 - **Tokens are full-access keys.** A token can do everything its user can. There are no read-only tokens yet. Treat tokens like passwords. Never paste them into a chat or commit them to a repository. Use a separate, limited user (see above) for agents.
 - **Apps you sign in to act as you.** When Claude or ChatGPT connects, Leantime shows the app's name and asks you to allow access. Only allow it if you just started connecting from that app. Its access renews itself every hour. It ends when you click **Disconnect**, change your password, or your account is deactivated.
-- **Keep approvals on.** Most assistants ask before running a tool that changes data. Leantime marks its tools as read-only, adding data, or changing data, so your assistant can tell them apart. `deleteEvent` is the only tool that deletes.
+- **Keep approvals on.** Most assistants ask before running a tool that changes data. Leantime marks each tool as reading, adding or changing data. That's how your assistant tells them apart. Three tools delete: `deleteTask` (it asks you first), `deleteEvent` and `removeResourceItem`.
 - **Data goes to your AI provider.** The results of every tool call (task titles, descriptions, comments, time entries) become part of the conversation with the AI provider you use.
 - **Use HTTPS.** The token is sent with every request.
 - **Rate limits.** Each user and IP can make 300 MCP requests per minute by default.
@@ -554,7 +644,7 @@ Also make sure the proxy doesn't buffer or time out short requests to `/mcp`. Re
 
 **Sign-in keys.** `php bin/leantime oauth:keys` shows the key Leantime signs sign-in tokens with. `--rotate` replaces it. This disconnects every connected app. `--export` prints the key as `LEAN_OAUTH_*` lines, for example to use the same key on several servers.
 
-**Updates.** After updating Leantime, finish the database update in the browser before using MCP again.
+**Updates.** After updating Leantime, finish the database update in the browser before using MCP again (see [The connector signed out or stopped working after a Leantime update](#troubleshooting)).
 
 ## Troubleshooting
 
@@ -589,8 +679,19 @@ Also make sure the proxy doesn't buffer or time out short requests to `/mcp`. Re
 **`429 Too Many Requests`**
 - Wait a minute. Ask the assistant to use the bulk tools for large jobs, or (self-hosted) raise `LEAN_RATELIMIT_MCP`.
 
+**The connector signed out or stopped working after a Leantime update**
+- Leantime has a database update to finish. Until it's done, every request goes to Leantime's update page. The assistant can't connect.
+- Open your Leantime address in the browser and select **Update Now!**. It shows before you sign in, on Leantime Cloud and self-hosted alike.
+- Then connect the assistant again. In Claude or ChatGPT, that can mean removing the connector and adding it again.
+
 **The assistant doesn't see new tools after an update**
+- Finish the database update first (see above).
 - Assistants may keep the tool list for up to 15 minutes. Restart the assistant or reconnect the server.
+
+**Project or event edits go wrong on an older Leantime**
+- Before Leantime 3.18, editing a project through the assistant also resets the settings you don't mention. Change project settings in Leantime itself.
+- Before Leantime 3.18, editing a calendar event makes it an all-day event.
+- Adding or removing people on a project's team needs Leantime 3.16 and MCP Server plugin 2.1.0 or later.
 
 **Claude Desktop shows "Server disconnected"**
 - Check that Node.js 18+ is installed (`node -v`).
@@ -616,7 +717,11 @@ Not with a token setting yet. Use your assistant's tool approval settings to all
 
 ### Can the assistant delete my to-dos or projects?
 
-No. The only tool that deletes anything is `deleteEvent`, for calendar events. The assistant can still change to-dos (status, assignee, dates), so keep approvals on for changes.
+To-dos yes, from Leantime 3.18. Projects no.
+
+`deleteTask` deletes a to-do for good. The assistant has to ask you first, and you have to confirm. It can't delete a to-do with logged time. For a to-do you no longer need, `archiveTask` is safer. The to-do leaves boards and lists but is kept, with its time and comments.
+
+Two other tools delete things: `deleteEvent` for your calendar events and `removeResourceItem` for a program's resources. The assistant can also change a to-do's status, owner or dates. So keep approvals on for changes.
 
 ### I used the `leantime-mcp` npm package before. Do I need to change anything?
 
@@ -629,6 +734,8 @@ Yes. The npm bridge is deprecated. Replace it with one of the configurations in 
 ## Resources
 
 - [MCP Server plugin](https://marketplace.leantime.io/product/mcp-server/) on the Leantime Marketplace
+- [Introducing the Leantime MCP server](https://leantime.io/introducing-the-leantime-mcp-server-what-should-i-work-on-next/) on the Leantime blog
+- [AI in project management](https://leantime.io/ai-in-project-management/): what an AI assistant can take on
 - [Model Context Protocol](https://modelcontextprotocol.io/) specification
 - [Leantime JSON-RPC API](/api/usage/)
 - [Report a bug](https://github.com/Leantime/leantime/issues/new)
