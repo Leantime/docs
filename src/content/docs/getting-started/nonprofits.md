@@ -31,6 +31,8 @@ A Logic Model shows how your work leads to change: the **Inputs** you invest, th
 
 How to fill one out, step by step: [Logic Model](/blueprints/logic-model/). New to logic models? See [What is a logic model?](/knowledge-base/logic-model/)
 
+Need one on paper for a grant? Get the [free logic model template](https://leantime.io/logic-model-template/) in Word, Google Docs or PDF.
+
 ## How do I track outcomes for funders?
 
 - **Turn outcomes into goals with a number:** families served each month, volunteers trained, pantries open. Link each goal to the milestones that are meant to move it (see [Goals](/using-leantime/goals/)).
