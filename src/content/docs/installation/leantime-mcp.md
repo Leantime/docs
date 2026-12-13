@@ -615,7 +615,7 @@ Leantime doesn't run the agent on a schedule. The agent runs when you (or your a
 - **Same permissions as the app.** Every request runs as the user who signed in or owns the token, with that user's role and project access. Tools are built to return only the projects, tasks and entries that user can access. If you find a tool returning something the user can't open in Leantime, please [report it](https://github.com/Leantime/leantime/security/policy) privately.
 - **Tokens are full-access keys.** A token can do everything its user can. There are no read-only tokens yet. Treat tokens like passwords. Never paste them into a chat or commit them to a repository. Use a separate, limited user (see above) for agents.
 - **Apps you sign in to act as you.** When Claude or ChatGPT connects, Leantime shows the app's name and asks you to allow access. Only allow it if you just started connecting from that app. Its access renews itself every hour. It ends when you click **Disconnect**, change your password, or your account is deactivated.
-- **Keep approvals on.** Most assistants ask before running a tool that changes data. Leantime marks each tool as reading, adding or changing data, so your assistant can tell them apart. Three tools delete: `deleteTask` (it asks you first), `deleteEvent` and `removeResourceItem`.
+- **Keep approvals on.** Most assistants ask before running a tool that changes data. Leantime marks each tool as reading, adding or changing data. That's how your assistant tells them apart. Three tools delete: `deleteTask` (it asks you first), `deleteEvent` and `removeResourceItem`.
 - **Data goes to your AI provider.** The results of every tool call (task titles, descriptions, comments, time entries) become part of the conversation with the AI provider you use.
 - **Use HTTPS.** The token is sent with every request.
 - **Rate limits.** Each user and IP can make 300 MCP requests per minute by default.
@@ -691,7 +691,7 @@ Also make sure the proxy doesn't buffer or time out short requests to `/mcp`. Re
 **Project or event edits go wrong on an older Leantime**
 - Before Leantime 3.18, editing a project through the assistant also resets the settings you don't mention. Change project settings in Leantime itself.
 - Before Leantime 3.18, editing a calendar event makes it an all-day event.
-- Adding or removing people on a project's team needs Leantime 3.16 or later, with MCP Server plugin 2.1.0 or later.
+- Adding or removing people on a project's team needs Leantime 3.16 and MCP Server plugin 2.1.0 or later.
 
 **Claude Desktop shows "Server disconnected"**
 - Check that Node.js 18+ is installed (`node -v`).
@@ -721,7 +721,7 @@ To-dos yes, from Leantime 3.18. Projects no.
 
 `deleteTask` deletes a to-do for good. The assistant has to ask you first, and you have to confirm. It can't delete a to-do with logged time. For a to-do you no longer need, `archiveTask` is safer. The to-do leaves boards and lists but is kept, with its time and comments.
 
-Two other tools delete things: `deleteEvent` for your calendar events and `removeResourceItem` for a program's resources. The assistant can also change to-dos, like their status, owner or dates. So keep approvals on for changes.
+Two other tools delete things: `deleteEvent` for your calendar events and `removeResourceItem` for a program's resources. The assistant can also change a to-do's status, owner or dates. So keep approvals on for changes.
 
 ### I used the `leantime-mcp` npm package before. Do I need to change anything?
 

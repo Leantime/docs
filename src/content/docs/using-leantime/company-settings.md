@@ -18,7 +18,7 @@ Click **Company** at the top, then **Company Settings** under **Administration**
 
 ## What can I set on the Details tab?
 
-The company's name and language, notification defaults, and a few company-wide switches:
+The company's name and language, notification defaults and a few company-wide switches:
 
 | Setting | What it does |
 | --- | --- |
