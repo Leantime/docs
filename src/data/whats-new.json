@@ -100,7 +100,7 @@
       "title": "Weekly summary",
       "highlight": true,
       "text": "One calm message a week: what's coming up in the next seven days and what you finished last week. On for everyone, Monday at 08:00, and only when there's something to show.",
-      "link": "/using-leantime/reminders/"
+      "link": "/using-leantime/reminders/#whats-in-my-weekly-summary"
     },
     {
       "since": "3.18.0",
@@ -151,6 +151,12 @@
       "theme": "security",
       "title": "The same permission checks everywhere",
       "text": "Every action checks its permission the same way, whether it comes from the screen, the API or an AI assistant."
+    },
+    {
+      "since": "3.18.0",
+      "theme": "fixes",
+      "title": "Fixes you'll notice",
+      "text": "Planned hours keep fractions of an hour, to-do totals show two decimals, and milestone cards show whole percents. \"Closed today\" counts only your own work."
     },
     {
       "since": "3.17.0",
