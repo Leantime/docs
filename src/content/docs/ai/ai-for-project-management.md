@@ -101,7 +101,7 @@ For when AI agents do some of the work. They pick up the to-dos you tag for them
 
 ## AI for ADHD and neurodivergent minds
 
-For ADHD brains, other neurodivergent minds, and anyone who finds starting hard: when you work on your own, or a to-do is too big to start. Each one ends with a single step you can take today.
+For ADHD and other neurodivergent minds, and for anyone who finds starting hard. Use them when you work alone or a to-do feels too big to start. Each one ends with a single step you can take today.
 
 | You want | Guide | Also needs |
 | --- | --- | --- |
@@ -124,7 +124,7 @@ For the reports and plans boards and funders ask for. Most of these use strategi
 
 ## AI for grant writing
 
-For grant writing and grant management, the parts that take the longest: the logic model, the evaluation plan and the budget in the application, then the progress reports, tracking and effort reporting once it's funded.
+For grant writing and grant management. These guides take on the slow parts. In the application, that's the logic model, the evaluation plan and the budget. Once you're funded, it's the progress reports, tracking and effort reporting.
 
 | You want | Guide | Also needs |
 | --- | --- | --- |
@@ -150,7 +150,7 @@ For theses, research projects and grant-funded studies, often run by one person 
 
 ## AI as your personal assistant
 
-Leantime isn't only for work. The same assistant can be your personal assistant at home: plan a party, keep track of bills and run a home project.
+Leantime isn't only for work. At home, the same assistant can be your personal assistant. Plan a party, keep track of bills or run a home project.
 
 | You want | Guide | Also needs |
 | --- | --- | --- |
