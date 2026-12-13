@@ -25,7 +25,7 @@ Open it from **Company → Roles & Permissions**, under **Administration**.
 
 ![Leantime's Roles & Permissions page: the built-in roles and three custom roles with what they're based on and who has them, and Recent changes on the right](/_images/using-leantime/leantime-custom-roles.webp)
 
-On your own server it's a plugin (see [Custom Roles plugin](/plugins/custom-roles/)).
+On Leantime Cloud it's already on. On your own server it's a plugin (see [Custom Roles plugin](/plugins/custom-roles/)).
 
 ## When do I need a custom role?
 

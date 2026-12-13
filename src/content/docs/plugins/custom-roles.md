@@ -1,6 +1,6 @@
 ---
 title: "Custom Roles"
-description: "What the Custom Roles plugin adds to Leantime, how to install it on your own server, and what happens to your custom roles if the plugin is switched off."
+description: "What the Custom Roles plugin adds to Leantime, whether you have it on Leantime Cloud, and how to install it on your own server from the marketplace."
 head:
   - tag: title
     content: "Custom Roles plugin: install it on self-hosted Leantime"
@@ -34,6 +34,10 @@ Roles you design yourself, and the tools to manage them safely:
 - **Safe deletes** that move a role's people to another role first. See [How do I delete a role?](/using-leantime/custom-roles/#how-do-i-delete-a-role)
 - **A full change history,** with who changed what and when. See [Where do I see what changed?](/using-leantime/custom-roles/#where-do-i-see-what-changed)
 - **Safeguards,** so nobody grants what they don't hold. See [What can't I do?](/using-leantime/custom-roles/#what-cant-i-do)
+
+## Do I have it on Leantime Cloud?
+
+Yes. Custom Roles is included in the Leantime Cloud trial and stays on with a paid plan. To start, see [How do I create a role?](/using-leantime/custom-roles/#how-do-i-create-a-role)
 
 ## How do I install it on my own server?
 
