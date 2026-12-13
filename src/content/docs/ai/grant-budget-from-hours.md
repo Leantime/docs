@@ -54,11 +54,14 @@ The hours are only as good as your team's time logs. If someone forgot to log a 
 
 ## Update the program's budget in Leantime
 
-<!-- by-hand: 14593 -->
-If you track the grant on the program's **Budget** tab, update **spent** there yourself. The assistant can't change budget lines yet.
+If you track the grant on the program's **Budget** tab, the assistant can update **spent** for you:
 
-1. **Open Resources** in the program's menu and click **Budget**.
-2. **Click the spent amount** on the grant's line and type the new total. It saves when you leave the field.
+```
+Set spent on the City Youth Grant tutor stipends line to the total
+from this report.
+```
+
+Changing a program's budget needs edit rights in the program. You can also click the spent amount on the **Budget** tab and type the new total (open **Resources** in the program's menu, then **Budget**).
 
 ![A program's Budget tab in Leantime: $32K spent of $46K, the City Youth Grant tutor stipends line at 66%, and tutor training at 92% marked at-risk](/_images/ai/leantime-ai-grant-budget-tab.webp)
 

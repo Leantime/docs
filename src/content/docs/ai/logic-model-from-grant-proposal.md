@@ -52,11 +52,15 @@ Fix anything that's off before you go on. The proposal is the promise, and you k
 
 ## Set up the programs
 
-<!-- by-hand: 14591 -->
-Create a program for each activity in Leantime yourself, and put it under your strategy. The assistant can't create programs yet.
+The assistant creates the strategy and a program for each activity, and puts the programs under the strategy:
 
-1. **Open the project menu** and click **Start something new**, then **Create a Program** (see [How do I create a program?](/using-leantime/programs/#how-do-i-create-a-program)).
-2. **Put it under the strategy:** open **Plan Settings** and choose the strategy under **Part of Plan or Strategy**.
+```
+Create a strategy called "Riverside Reading" for this proposal. Then
+create a program under it for each activity in the table, for the
+client Riverside Literacy Center.
+```
+
+Creating strategies and programs needs the Company Manager role or higher, as in Leantime.
 
 ## Create the outcomes as goals
 
@@ -71,13 +75,18 @@ The assistant creates the focus area and a goal for each outcome, with its start
 
 ## Build the Logic Model board
 
-<!-- by-hand: 14596 -->
-The board itself you fill in Leantime. The assistant can't write Logic Model cards yet.
+Open the strategy's **Logic Model** in Leantime once, so the board exists. Then ask:
 
-1. **Open the strategy's Logic Model** and click **Build from what's already here** (see [Build it from the work you already have](/blueprints/logic-model/#build-it-from-the-work-you-already-have)).
-2. **Go through the five stages.** Leantime offers the programs as **Activities** and the goals as **Outcomes**. For **Inputs** and **Outputs**, type the ones from your table.
-3. **Write the Impact** yourself, and click **Add to canvas**.
-4. **Rate each link:** click the circle at the top right of a column and choose **Strong**, **Needs work** or **Gap**.
+```
+Fill the Logic Model board of "Riverside Reading" from the table:
+inputs, activities, outputs, outcomes and impact. Link each activity
+to its program and each outcome to its goal. Then rate each link and
+write down the assumption behind it.
+```
+
+The assistant adds the items to the board, links them to the work that shows them happening, and rates each link. Check the ratings: you know which assumptions are weakest.
+
+You can also build the board in Leantime with **Build from what's already here** (see [Build it from the work you already have](/blueprints/logic-model/#build-it-from-the-work-you-already-have)).
 
 ![A Logic Model board in Leantime: inputs, activities, outputs, outcomes and impact, with the theory of change written out across the top](/_images/blueprints/leantime-logic-model-board.webp)
 

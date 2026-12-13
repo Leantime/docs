@@ -50,11 +50,14 @@ Say "Go ahead" when it's right. The assistant creates the focus area and the goa
 
 ## Link the goals so they add up
 
-<!-- by-hand: 14592 -->
-The links you set yourself in Leantime. The assistant can't set them yet.
+Ask the assistant to link them:
 
-1. **Let the strategy goals add up.** Open each strategy goal and set **Dependency Reporting** to **Link & Report**. Its **Current Value** becomes the sum of the goals linked to it.
-2. **Link each program goal.** Open the goal on the program. Under **Which goal will this report into?**, pick the strategy goal, then click **Save**.
+```
+Let each strategy goal add up the program goals under it. Then link
+each program goal to the strategy goal it reports into.
+```
+
+The assistant sets each strategy goal to **Link & Report**, so its **Current Value** becomes the sum of the goals linked to it. Then it links each program goal. In Leantime, the same settings are **Dependency Reporting** on the strategy goal and **Which goal will this report into?** on the program goal.
 
 ![A project goal in Leantime with Which goal will this report into? set to a strategy goal](/_images/plugins/leantime-goal-reports-into.webp)
 

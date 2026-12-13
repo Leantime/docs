@@ -27,13 +27,14 @@ A grant with field work, analysis and outreach is three projects that answer to 
 
 ## Create the program
 
-<!-- by-hand: 14591 -->
-Create the program for the grant yourself in Leantime. The assistant can't create programs yet.
+Ask the assistant to create the program for the grant:
 
-1. **Open the project menu** and click **Start something new**, then **Create a Program**.
-2. **Name it after the grant,** like "NSF Urban Heat grant 2027–2030", and give it the grant's start and end dates.
+```
+Create a program called "NSF Urban Heat grant 2027–2030" for the
+client City University, from January 2027 to December 2030.
+```
 
-See [How do I create a program?](/using-leantime/programs/#how-do-i-create-a-program)
+Creating programs needs the Company Manager role or higher, as in Leantime. You can also create it yourself (see [How do I create a program?](/using-leantime/programs/#how-do-i-create-a-program)).
 
 ## How do I set up a multi-part grant with AI?
 

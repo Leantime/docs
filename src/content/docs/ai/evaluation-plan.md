@@ -23,16 +23,16 @@ An evaluation plan answers one question for a funder: how will you know it worke
 
 ## How do I write an evaluation plan with AI?
 
-Open your [Logic Model](/blueprints/logic-model/) first and copy the key assumptions you wrote on its connections. Then copy this into your assistant, with the assumptions under it. Change the strategy name to yours.
+Copy this into your assistant. Change the strategy name to yours.
 
 ```
 Draft an evaluation plan for the strategy "Every child reads by 10".
 For each goal: the indicator, data source, how often we measure and
-who owns it. Add a row for each assumption I paste below.
+who owns it. Add a row for each assumption on the strategy's Logic
+Model links.
 ```
 
-<!-- by-hand: 14596 -->
-The assistant can't read the Logic Model board yet. That's why you paste the assumptions in. They are the weak links a good evaluation plan tests.
+The assistant reads the assumptions from your [Logic Model](/blueprints/logic-model/) board, with how you rated each link. They are the weak links a good evaluation plan tests.
 
 The assistant reads the goals of the strategy and its programs, with their metrics and owners. It writes something like:
 

@@ -28,10 +28,9 @@ Small teams and volunteers often work on several programs at once. That's how pe
 
 ## Set each person's hours once
 
-<!-- by-hand: 14594 -->
 Each person's weekly hours live on their profile in Leantime. An administrator sets them once under **Company → User Management** (see [How do I set how many hours someone works?](/using-leantime/user-management/#how-do-i-set-how-many-hours-someone-works)). For volunteers, set the **Employment type** to **Volunteer** too.
 
-The assistant can't read those hours yet. Tell it in your request, as below.
+With the Programs plugin, the assistant can also read how many hours each person has on a program, and change them. Otherwise, tell it the hours in your request, as below.
 
 ## How do I plan my team's week with AI?
 
@@ -58,8 +57,16 @@ Say "Go ahead" and the assistant sets the planned dates on each to-do. Sam sees 
 
 ## See it per program
 
-<!-- by-hand: 14593 -->
-With the Programs plugin (Program Plans on the marketplace), each program's **Resources** page books each person's hours per project. It warns you about anyone booked past their hours. The assistant can't read or change that plan yet, so check it in Leantime. See [How do I plan people's time with Resources?](/using-leantime/programs/#how-do-i-plan-peoples-time-with-resources)
+With the Programs plugin (Program Plans on the marketplace), each program's **Resources** page books each person's hours per project. The assistant can read and change that plan too:
+
+```
+Book Sam Rivera for 12 hours a week on After-School Tutoring and 8
+on Family Reading. Then tell me anyone booked past their hours.
+```
+
+It shows each person's hours available and planned, so you see who's booked past their hours. The **Resources** page in Leantime marks them too. See [How do I plan people's time with Resources?](/using-leantime/programs/#how-do-i-plan-peoples-time-with-resources)
+
+A person also needs to be on a project's team to log time there. The assistant tells you when someone isn't.
 
 ![A program report's Resources & Coverage tab in Leantime: people at 71% of capacity, weekly hours per project, and a capacity gap](/_images/plugins/leantime-program-report-resources.webp)
 
