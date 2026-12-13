@@ -81,7 +81,7 @@ The assistant can't add files, Docs pages or whiteboards yet. Do those in Leanti
 
 ## Related
 
-- [How to use AI for the project work you already do](/ai/recipes/): more recipes
+- [How to use AI for project management](/ai/recipes/): more recipes
 - [Share home plans with your partner](/ai/share-with-your-partner/)
 - [See your plans in your phone's calendar](/ai/plans-in-your-phone-calendar/)
 - [Milestones and the Timeline](/using-leantime/roadmap-planning/)

@@ -41,7 +41,7 @@ On older versions, add people on the project's **Team** tab (see [Projects](/usi
 
 ## Related
 
-- [How to use AI for the project work you already do](/ai/recipes/): more recipes
+- [How to use AI for project management](/ai/recipes/): more recipes
 - [Use Leantime from your AI assistant: start a new project in one message](/ai/use-leantime-from-your-ai-assistant/#start-a-new-project-in-one-message)
 - [Projects](/using-leantime/managing-projects/)
 - [Notifications](/using-leantime/notifications/)

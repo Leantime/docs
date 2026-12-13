@@ -23,7 +23,8 @@ Leantime does some of its work in the background: it sends notification emails a
 | `queue:emails` | Every minute | Sends notification emails, following each person's **Email frequency** |
 | `queue:webhooks` | Every minute | Delivers personal webhooks (see [Notifications](/using-leantime/notifications/)) |
 | `queue:httprequests` and `queue:default` | Every 5 minutes | Work that plugins put in the queue |
-| `reminders:dispatch` | Every 5 minutes | Sends each person's morning summary once it's their chosen time. If a run is missed, the next run within 3 hours of the chosen time on the same day sends it. Otherwise that day's summary is skipped. Leantime 3.17 and later |
+| `queue:work` | Every minute | Works through Leantime's job queue, like the morning and weekly summaries, until it's empty or for up to four minutes. Leantime 3.18 and later |
+| `reminders:dispatch` | Every 5 minutes | Sends each person's morning summary once it's their chosen time, and their weekly summary on its day (Leantime 3.18). If a run is missed, the next run within 3 hours of the chosen time on the same day sends it. Otherwise that day's summary is skipped. Leantime 3.17 and later |
 | `reports:dailyIngestion` | Once a day | Takes the daily snapshot of every project for reports and the sprint burndown |
 | `reports:goalValueSnapshot` | Once a day | Records goal values for the trend in [Goals](/using-leantime/goals/) |
 | `plugins:checkLicense` | Once a day | Checks marketplace plugin licenses |
@@ -75,7 +76,7 @@ LEAN_POOR_MANS_CRON = false
 
 ## Do I need a queue worker?
 
-No. Leantime keeps its queue (notification emails and webhooks) in its own database. The scheduled jobs send what's in it. You don't need `queue:work`, Supervisor workers for the queue, or Redis for the queue.
+No. Leantime keeps its queue (notification emails and webhooks) in its own database. The scheduled jobs send what's in it. From Leantime 3.18, they also run the job queue for the summaries themselves (`queue:work` above). You don't need a separate `queue:work` process, Supervisor workers for the queue, or Redis for the queue. A separate `queue:work` process can still share the work.
 
 ## How do I check that the jobs run?
 

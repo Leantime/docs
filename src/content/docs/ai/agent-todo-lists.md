@@ -64,34 +64,29 @@ You are the agent for the tag "agent-site" in the Leantime project
 "Website Redesign".
 
 Finding your to-dos:
-- Look up the project's statuses first: the to-do list shows them
-  as numbers.
 - Your to-dos are the open ones tagged "agent-site". Leave every
   other to-do alone.
 - Skip the ones that are "Blocked" or "Waiting for Approval".
-- Work in this order: highest priority first, then the earliest due
-  date, then the oldest.
+- Start with the most urgent.
 
 Working on a to-do:
 1. Read its description and all its comments first.
 2. Set it to "In Progress", and add a comment with your plan.
 3. Do the work. Put the result in a comment: the text, a summary,
    or a link.
-4. Set it to "Waiting for Approval". Never set "Done".
+4. Set it to "Waiting for Approval".
 5. If you can't do it, or something is unclear, add a comment with
    your question, set it to "Blocked", and go on to the next one.
 
 Don't change who a to-do is assigned to, its tags or its description.
-Start every comment with "Claude:". Write comments in HTML, with
-paragraphs and lists.
+Start every comment with "Claude:".
 ```
 
 Why some of these rules matter:
 
 - **"Start every comment with Claude:"** The agent signs in as you, so its comments show your name. Use the agent's name, so the team can tell its comments apart.
-- **"Don't change its tags or its description."** When an agent changes tags, it sends the whole list. It can drop tags someone else added. Comments keep the agent's work separate from what you wrote.
-- **"Write comments in HTML."** Line breaks in plain text can run together into one paragraph in Leantime.
-- **"Never set Done."** Done is your call, after you've reviewed the work.
+- **"Don't change its tags or its description."** Comments keep the agent's work separate from what you and your team wrote.
+- **"Waiting for Approval."** You look at the work before it counts as done. Rather let the agent close its own to-dos? Change "Waiting for Approval" to "Done" in the rules.
 
 ## Step 3: Set it up on your platform
 
@@ -183,7 +178,8 @@ Open the project's to-dos and look at **Waiting for Approval** and **Blocked**, 
 ## Related
 
 - [Run a team of AI agents that hand work to each other](/ai/agents-hand-off/): agents leave work for each other
+- [Keep a decision log your AI assistant can read](/ai/decision-log/): agents read and write the why
 - [Hand to-dos to a coding agent](/ai/coding-agent/)
-- [How to use AI for the project work you already do](/ai/recipes/): more recipes
+- [How to use AI for project management](/ai/recipes/): more recipes
 - [Use Leantime from your AI assistant](/ai/use-leantime-from-your-ai-assistant/)
 - [MCP server: connect your own assistant](/installation/leantime-mcp/)
