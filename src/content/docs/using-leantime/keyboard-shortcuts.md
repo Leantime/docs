@@ -60,7 +60,7 @@ In Docs pages and in the description of a to-do, project or idea:
 | --- | --- |
 | **/** on a new line | Opens a list of blocks to add, like headings, lists, tables and checklists |
 | **@** | Lists people to mention. They get a [notification](/using-leantime/notifications/) |
-| **:** and a word, like `:smile` | Lists matching emoji |
+| **:** and a word, like `:smile` | Lists matching emoji, unless an administrator switched off **Emoji suggestions** |
 
 In each list, **↑** / **↓** move, **Enter** or **Tab** picks, and **Esc** closes it.
 

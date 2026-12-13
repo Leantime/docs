@@ -5,7 +5,7 @@ head:
   - tag: title
     content: "Upgrade Leantime: new version and database update"
 edition: self-hosted
-checked: "3.17"
+checked: "3.18"
 glance:
   minutes: 15
   maxMinutes: 45
@@ -30,10 +30,13 @@ Most releases fix security or privacy problems, not only add features. An older 
 - **3.10:** closes a way for any signed-in user to take over another account, and hardens sign-in, single sign-on and forms.
 - **3.15:** deactivating someone ends their sessions and stops their API keys. Your calendar shows only your own personal events, and comment feeds for AI tools respect project access.
 - **3.17:** to-dos can only be assigned to people who can see the project.
+- **3.18:** the API and AI assistants check permissions in one shared place, the same way for both.
 
 To see everything you'd get, pick your version on [What's new in Leantime](/whats-new/). One upgrade takes you straight to the latest version. You don't need the versions in between.
 
 ## What should I do before I upgrade?
+
+Make a backup and note your current version first:
 
 1. **Back up your database and files.** Follow [Backup and restore](/installation/backup-restore/). Some database changes can't be undone, so a backup is the only way back.
 2. **Find the version you run now.** In Leantime, open the help menu (the question mark icon at the top right). The version is under **System**, for example **Leantime V3.12.0**.
@@ -71,7 +74,7 @@ These steps are for the [Docker Compose setup](/installation/docker/). Your data
 
 1. Go to the folder with your `docker-compose.yml` and `.env` files.
 2. Choose the version. The image is `leantime/leantime:${LEAN_VERSION:-latest}`:
-   - To get a specific version, set it in `.env`, for example `LEAN_VERSION=3.17.0`.
+   - To get a specific version, set it in `.env`, for example `LEAN_VERSION=3.18.0`.
    - Without `LEAN_VERSION`, Docker uses `latest`.
 3. Download the new image and replace the container:
 
@@ -134,7 +137,7 @@ Use these steps if you can't use Docker or the updater, for example on shared ho
 2. Unzip it into a new, empty folder. The zip has no folder of its own, so name one:
 
    ```bash
-   unzip Leantime-v3.17.0.zip -d /var/www/leantime-new
+   unzip Leantime-v3.18.0.zip -d /var/www/leantime-new
    ```
 
 3. Stop changes to your data while you copy it. Stop the web server, and pause the [cron job](/installation/configuration/#cron-jobs) that runs Leantime's scheduled jobs. Otherwise a file someone uploads now stays behind in the old folder. You can't stop the web server on shared hosting. There, upgrade when nobody is using Leantime.
@@ -175,6 +178,16 @@ If you set a version number for Docker, or install by hand, Leantime doesn't upd
 ## What changed between versions?
 
 The notes below are the changes that affect an upgrade. Changes for plugin developers are in the [release notes](https://github.com/Leantime/leantime/releases).
+
+### 3.18
+
+- **The database changes.** Open Leantime and click **Update Now!**, or run `php bin/leantime db:migrate`. The command line updater doesn't run this update. Until it's done, AI assistants connected through MCP and the mobile app can't reach Leantime.
+- **Weekly summaries start for everyone.** Each person gets one message a week, on Monday at 08:00 in their time zone, when there's something to show. People change the day or turn it off under **My Profile → Notifications** (see [Reminders](/using-leantime/reminders/#whats-in-my-weekly-summary)). The **Send morning summaries** switch in **Company Settings** turns both off.
+- **The scheduled jobs also run Leantime's job queue.** Every minute, they work through queued jobs, like the summaries, for up to four minutes. Keep the cron job running `php bin/leantime schedule:run`, or run `schedule:work` (see [Scheduled jobs](/installation/scheduled-jobs-and-redis/)). The official Docker image does this for you.
+- **CalDAV Calendar Sync:** update to 1.1.1 if you installed it from the marketplace. Earlier marketplace packages didn't load.
+- **MCP Server:** update to 2.2.0 for the new tools and prompts (see [What the assistant can do](/installation/leantime-mcp/#what-the-assistant-can-do)).
+- **Programs and Strategy Pro 1.7.0:** creating a program or strategy needs the right to create projects. That's Company Manager and up, unless you change it with the Custom Roles plugin.
+- **Advanced Authentication 1.6.0** needs Leantime 3.18.
 
 ### 3.17
 
@@ -282,6 +295,8 @@ Only use `db:migrate` for database updates. The `migrate:` commands that Leantim
 :::
 
 ## How do I go back to the old version?
+
+Restore your backup and run the old version again:
 
 1. **Stop Leantime,** so nobody changes data while you restore it.
    - **Docker:** `docker compose stop leantime`. The database container keeps running.
