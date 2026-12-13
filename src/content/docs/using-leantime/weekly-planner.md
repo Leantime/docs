@@ -113,6 +113,19 @@ A planned to-do shows its day on its card, like **Mon, Dec 14**. Click it to cha
 
 A to-do with a time on **Work Start** is time-boxed. It shows on its day with a clock and the time, like **10:00 AM**. The planner doesn't move it, so you can't drag it to another day. To change it, open the to-do and change the time under **Schedule**.
 
+## How does it work with my one thing from the phone?
+
+If you use the [Leantime mobile app](/using-leantime/mobile-app/), the one thing you choose each morning also shows in the Weekly Planner. It sits first in today's column, marked **⭐ Your one thing**.
+
+![Today's column in the Weekly Planner, marked Not one of your days, with Check the weekend sales report as Your one thing, due today](/_images/using-leantime/leantime-weekly-planner-one-thing.webp)
+
+- **It shows even if it isn't planned for today.**
+- **It stays at the top.** You can't drag it. To change it, choose another one at the top of **Today** in the app (see [How do I choose my one thing for today?](/using-leantime/mobile-app-how-to/#how-do-i-choose-my-one-thing-for-today)).
+- **Today's column always shows,** even when today isn't one of your days.
+- **It needs Leantime 3.18 or later** and the latest app.
+
+Choosing your one thing in the app makes it due today. The Weekly Planner itself never changes due dates.
+
 ## How do I change the look and the order?
 
 Click the gear at the top right. Every change saves right away.
@@ -129,7 +142,7 @@ Click the gear at the top right. Every change saves right away.
 
 ### Does the Weekly Planner change due dates?
 
-No. It only sets and clears the **Work Start** date. Due dates stay as they are.
+No. It only sets and clears the **Work Start** date. Due dates stay as they are. Only the mobile app changes one: choosing your one thing there makes it due today.
 
 ### Can my team see my plan?
 
