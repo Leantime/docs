@@ -20,11 +20,13 @@ glance:
   result: The Weekly Planner under **My Work** for everyone in your Leantime.
 ---
 
-The Weekly Planner plugin gives everyone in Leantime their own plan for the week. Each person picks the to-dos they'd like to get to and puts each one on the day they plan to work on it. Due dates never change.
+The Weekly Planner plugin gives everyone in Leantime their own plan for the week. Each person picks the to-dos they'd like to get to. Then they put each one on the day they plan to work on it. Due dates never change.
 
 ![Leantime's Weekly Planner: next week with to-dos on Monday to Friday, two with a set time, and three under Any time](/_images/plugins/leantime-weekly-planner-plugin.webp)
 
 ## What does it add?
+
+A planning page for each person, and a Plan menu on to-dos:
 
 - **A Weekly Planner page under My Work.** A column for each day of the week, plus **Any time** for to-dos without a day. See [How do I plan my week?](/using-leantime/weekly-planner/#how-do-i-plan-my-week)
 - **Ideas for the week.** Quick wins, to-dos due this week and to-dos left from last week. They come from each person's own to-dos. See [Where do the ideas come from?](/using-leantime/weekly-planner/#where-do-the-ideas-come-from)
@@ -38,6 +40,8 @@ Planning a day sets the to-do's **Work Start** date. The due date stays as it is
 Yes. The Weekly Planner is included in the Leantime Cloud trial and stays on with a paid plan. To start, see [How do I plan my week?](/using-leantime/weekly-planner/#how-do-i-plan-my-week)
 
 ## How do I install it on my own server?
+
+Get a license on the Leantime Marketplace, then install it with the key:
 
 - **Leantime version:** 3.17 or later. Leantime 3.18 adds a few touches: arrows to switch weeks and a highlighted today (see [What's different on Leantime 3.17?](/using-leantime/weekly-planner/#whats-different-on-leantime-317)). To check your version, click the **?** (help) icon at the top right. The version is under **System**.
 - **Get a license:** on the Leantime Marketplace it's called [Weekly Planner](https://marketplace.leantime.io/product/weekly-planner/). The license is sized by the number of users in your Leantime (see [What counts as a user?](/installation/plugin-licenses/#what-counts-as-a-user-for-a-plugin-license)).
@@ -59,9 +63,11 @@ Everyone can open the Weekly Planner. It shows only the to-dos each person can s
 
 ## What if something goes wrong?
 
-- **There's no Weekly Planner under My Work:** check that the plugin is on in **My Apps**, and that your Leantime is 3.17 or later.
+Most problems come from the plugin being off or Leantime being too old:
+
+- **There's no Weekly Planner under My Work:** check that the plugin is on in **My Apps**. Your Leantime needs to be 3.17 or later.
 - **The plugin shows "Not compatible":** your Leantime is older than 3.17. Update Leantime first (see [Upgrade guide](/installation/upgrade-guide/)).
-- **The plugin switched itself off:** your Leantime has more users than the license allows, or the plugin kept causing errors. See [Plugin licenses, updates and problems](/installation/plugin-licenses/).
+- **The plugin switched itself off:** your Leantime has more users than the license allows. Or the plugin kept causing errors. See [Plugin licenses, updates and problems](/installation/plugin-licenses/).
 
 ## Related
 

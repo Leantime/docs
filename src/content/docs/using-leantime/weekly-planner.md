@@ -28,6 +28,8 @@ On Leantime Cloud it's already on. On your own server it's a plugin (see [Weekly
 
 ## What's on the planner?
 
+The planner shows your week. There's a column for each day, a row for to-dos without a day, and ideas to pick from.
+
 - **A column for each of your days.** Monday to Friday unless you choose others. Each day shows the to-dos planned for it.
 - **Any time,** under the days. These are to-dos you picked for the week but haven't put on a day yet.
 - **Ideas for this week,** on the left. Suggestions from your to-dos, in groups (see [Where do the ideas come from?](#where-do-the-ideas-come-from)).
@@ -41,13 +43,15 @@ Finished to-dos stay on their day, crossed through. That way you can look back a
 
 ## What does putting a to-do on a day change?
 
-It sets the to-do's **Work Start** date to that day. That makes it a planned to-do (see [What do planned and time-boxed mean?](/using-leantime/task-management/#what-do-planned-and-time-boxed-mean)). Anyone who can open the to-do sees that date. It also shows as an all-day **Planned:** item on the calendars of the people assigned to it or collaborating on it, unless they hid planned days (see [Why do some to-dos show as "Planned:"?](/using-leantime/calendars/#why-do-some-to-dos-show-as-planned)).
+It sets the to-do's **Work Start** date to that day. That makes it a planned to-do (see [What do planned and time-boxed mean?](/using-leantime/task-management/#what-do-planned-and-time-boxed-mean)). Anyone who can open the to-do sees that date. It also shows as an all-day **Planned:** item on the calendars of the people assigned to it or collaborating on it. Each person can hide those items (see [Why do some to-dos show as "Planned:"?](/using-leantime/calendars/#why-do-some-to-dos-show-as-planned)).
 
 The due date stays as it is. Planning Wednesday for a to-do due Friday leaves Friday as the due date.
 
 Which to-dos you picked for the week is only yours. Nobody else sees your list.
 
 ## How do I plan my week?
+
+Pick a few to-dos, then put each one on a day. It takes four steps:
 
 1. **Open the week.** Go to **My Work → Weekly Planner**. To plan ahead, click the arrow at the top right to see next week.
 2. **Pick to-dos.** Under **Ideas for this week**, click **+** next to a to-do. It moves to **Any time**. **Add all** adds a whole group.
@@ -86,6 +90,8 @@ Click the **⋮** next to **Ideas for this week**. Turn a group off to hide it. 
 
 ## How do I add a new to-do to a day?
 
+Use the **+** next to the day's name:
+
 1. **Click + next to the day's name.**
 2. **Type the to-do's title.**
 3. **Choose the project** under it.
@@ -105,7 +111,7 @@ You don't have to open the planner. In the **My ToDos** widget on [My Work](/usi
 - **Clear the plan:** remove its **Work Start** date
 - **Take out of this week:** remove it from your week
 
-A planned to-do shows its day on its card, like **Mon, Dec 14**. Click it to change the plan.
+A planned to-do shows its day on its card. For example: **Mon, Dec 14**. Click it to change the plan.
 
 ![The Plan menu on a to-do in My ToDos: Today, Tomorrow, Pick a day with a date field, and This week](/_images/using-leantime/leantime-weekly-planner-plan-menu.webp)
 
@@ -120,7 +126,7 @@ If you use the [Leantime mobile app](/using-leantime/mobile-app/), the one thing
 ![Today's column in the Weekly Planner, marked Not one of your days, with Check the weekend sales report as Your one thing, due today](/_images/using-leantime/leantime-weekly-planner-one-thing.webp)
 
 - **It shows even if it isn't planned for today.**
-- **It stays at the top.** You can't drag it. To change it, choose another one at the top of **Today** in the app (see [How do I choose my one thing for today?](/using-leantime/mobile-app-how-to/#how-do-i-choose-my-one-thing-for-today)).
+- **It stays at the top.** You can't drag it. To change it, pick another one at the top of **Today** in the app (see [How do I choose my one thing for today?](/using-leantime/mobile-app-how-to/#how-do-i-choose-my-one-thing-for-today)).
 - **Today's column always shows,** even when today isn't one of your days.
 - **It needs Leantime 3.18 or later** and the latest app.
 
@@ -154,6 +160,8 @@ A day that isn't one of your days still shows when something is planned on it. I
 
 ### Why can't I drag a to-do onto a day?
 
+Either the to-do has a set time, or you can't edit to-dos in its project.
+
 - **It has a set time.** Change the time in the to-do instead.
 - **You can't edit to-dos in its project.** Planning a day needs edit rights. People with the Read Only or Commenter role can still add to-dos to **Any time** and order them.
 
@@ -175,8 +183,10 @@ The planner works the same. A few things look simpler:
 
 ## What if something goes wrong?
 
-- **There's no Weekly Planner in the menu:** on your own server, the plugin isn't installed or switched on (see [Weekly Planner plugin](/plugins/weekly-planner/)).
-- **A to-do is missing from the ideas:** the ideas only show your open to-dos that aren't on the week yet. Look under **Plan more for this week**.
+Most problems have a quick fix:
+
+- **There's no Weekly Planner in the menu:** on your own server, the plugin is off. Install it or switch it on (see [Weekly Planner plugin](/plugins/weekly-planner/)).
+- **A to-do is missing from the ideas:** the ideas only show open to-dos that aren't on the week yet. Look under **Plan more for this week**.
 - **A to-do won't move:** see [Why can't I drag a to-do onto a day?](#why-cant-i-drag-a-to-do-onto-a-day)
 
 ## Related
