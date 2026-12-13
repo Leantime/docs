@@ -59,6 +59,8 @@ Each person has one role for all of Leantime. Every role can do everything the r
 | **Administrator** | Also see every project, manage all users and clients, install plugins, and change company settings |
 | **Owner** | Everything |
 
+The built-in roles can't be changed. Need a role that can do more or less? Use [custom roles](/using-leantime/custom-roles/).
+
 ### Can someone have a different role on one project?
 
 Yes, for people whose company role is Editor or below. On the project's **Team** tab, pick their role for this project from the dropdown on their card. **Inherit** (the default) keeps their company role.

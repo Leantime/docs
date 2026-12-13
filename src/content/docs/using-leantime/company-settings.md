@@ -31,6 +31,7 @@ The company's name and language, notification defaults, and a few company-wide s
 | **Default notification types for new users** | Which kinds of changes people hear about until they save their own choice: Tasks & Milestones, Comments, Goals, Ideas, Project Updates, and Boards & Whiteboards |
 | **Default notification level** | **All Activity** or **My Work Only**, for people who haven't chosen their own |
 | **Mobile push notifications** | On your own server only: send notifications to the Leantime mobile app through Leantime's relay (see [Set up the mobile app](/installation/mobile-app-setup/#how-do-i-turn-on-phone-notifications)) |
+| **Emoji suggestions** (under **Text editor**) | Typing **:** in the editor opens a list of emojis. Switch it off to stop that for everyone. Leantime 3.18 and later |
 
 Click **Save** at the bottom. **Company Name** and **Language** both need a value, or the other settings aren't saved.
 

@@ -19,12 +19,12 @@ const DOCS_DIR = new URL('./src/content/docs/', import.meta.url);
 const pageExists = (slug) =>
 	['.md', '.mdx', '/index.md', '/index.mdx'].some((ext) => existsSync(new URL(slug + ext, DOCS_DIR)));
 const USE_LEANTIME_GROUPS = [
-	['Your day', ['my-work-dashboard', 'search', 'calendars', 'timesheets|Time tracking', 'notes', 'notifications', 'reminders', 'account-settings|Your account', 'keyboard-shortcuts', 'accessibility', 'mobile-app|On your phone', 'mobile-app-how-to|Everyday tasks in the app']],
+	['Your day', ['my-work-dashboard', 'weekly-planner', 'search', 'calendars', 'timesheets|Time tracking', 'notes', 'notifications', 'reminders', 'account-settings|Your account', 'keyboard-shortcuts', 'accessibility', 'mobile-app|On your phone', 'mobile-app-how-to|Everyday tasks in the app']],
 	['Plan and track', ['managing-projects', 'task-management|To-Dos', 'swimlanes|Kanban swimlanes', 'tags', 'custom-fields|Custom Fields', 'roadmap-planning|Milestones', 'sprints', 'goals']],
 	['Above your projects', ['programs', 'strategies']],
 	['Think', ['idea-management|Ideas', 'blueprints', 'whiteboards', 'retrospectives']],
 	['Write and share', ['comments|Comments and @mentions', 'docs', 'files', 'reports']],
-	['Your team and company', ['managing-clients', 'user-management', 'company-settings', 'integrations|Chat tool updates', 'import-csv', 'export-data|Export your data']],
+	['Your team and company', ['managing-clients', 'user-management', 'custom-roles', 'company-settings', 'integrations|Chat tool updates', 'import-csv', 'export-data|Export your data']],
 ];
 // using-leantime pages that sit in another menu group instead (the Leantime Cloud group).
 const PLACED_ELSEWHERE = ['delete-cloud-account', 'cloud-billing', 'cloud-security'];
@@ -144,7 +144,9 @@ const PLUGIN_PAGES = [
 	'plugins/notes',
 	'plugins/pomodoro',
 	'plugins/daily-intentions',
+	'plugins/weekly-planner',
 	'plugins/advanced-authentication',
+	'plugins/custom-roles',
 	'plugins/caldav|CalDAV Calendar Sync',
 ];
 const CONCEPT_PAGES = [
