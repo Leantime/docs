@@ -115,7 +115,7 @@
       "theme": "ai",
       "title": "Your assistant does much more",
       "highlight": true,
-      "text": "Nearly double the tools: 113, up from 65. That's 91 in Leantime plus 22 from plugins. Delete and archive to-dos, read and write docs and ideas, attach files, invite people, keep a decision log, and write standups and weekly summaries.",
+      "text": "Nearly doubled: 113 tools, up from 65. Delete and archive to-dos, read and write docs and ideas, attach files, invite people, keep a decision log, and write standups and weekly summaries.",
       "plugin": "MCP Server 2.2.0",
       "link": "/installation/leantime-mcp/#what-the-assistant-can-do"
     },
