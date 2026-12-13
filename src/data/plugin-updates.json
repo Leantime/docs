@@ -126,7 +126,7 @@
     {
       "id": "custom-fields",
       "name": "Custom Fields",
-      "about": "Add your own fields to to-dos, like a budget code. Imports can fill them in.",
+      "about": "Add your own fields to to-dos, like a budget code. From Leantime 3.18, imports can fill them in.",
       "link": "/plugins/custom-fields/",
       "marketplace": "https://marketplace.leantime.io/product/leantime-customfields/",
       "releases": [
