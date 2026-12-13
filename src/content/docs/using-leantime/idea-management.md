@@ -29,7 +29,7 @@ Each idea has a status, shown as a column in the **Kanban** view:
 | **Accepted** | It worked, and it's part of how you do things now |
 | **Deferred** | Not now, maybe later |
 
-Drag a card to another column, or change the status from the chip on the card. A Company Manager can rename the columns with the pencil next to each name.
+Drag a card to another column, or change the status from the chip on the card. From Leantime 3.18, click a column's name to highlight that column. A Company Manager can rename the columns with the pencil next to each name.
 
 ## How do I turn an idea into work?
 

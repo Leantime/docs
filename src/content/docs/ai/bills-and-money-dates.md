@@ -63,7 +63,7 @@ Ask the assistant to make a bill repeat:
 Make the electricity bill repeat every month on the 9th.
 ```
 
-It needs Leantime Cloud, or Leantime 3.18 with MCP Server 2.2.0 or later, and the Recurring Tasks plugin. You can also set it up in Leantime:
+It needs the Recurring Tasks plugin. It also needs Leantime Cloud or Leantime 3.18 with MCP Server 2.2.0. You can also set it up in Leantime:
 
 1. **Open the bill's to-do** and click **Recurring** (↻) next to **Due Date**.
 2. **Switch on Repeat Task.**

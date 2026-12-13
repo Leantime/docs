@@ -27,7 +27,7 @@ Running a home together means a lot of small jobs that are easy to drop: the den
    Create a Leantime project called "Home".
    ```
 
-2. **Invite your partner.** Ask the assistant: "Invite Sam, sam@example.com, to the Home project as an Editor." It tells you what an invite means first. Then it asks you to confirm. Sam gets an email to set a password. Inviting from chat needs Leantime Cloud, or Leantime 3.18 with MCP Server 2.2.0 or later. You can also invite from the project's **Team** tab: click **Create new user** (see [How do I add someone to a project?](/using-leantime/user-management/#how-do-i-add-someone-to-a-project)).
+2. **Invite your partner.** The assistant explains what an invite means first. Then it asks you to confirm, and Sam gets an email to set a password. Ask it: "Invite sam@example.com to the Home project as an Editor." Inviting from chat needs Leantime Cloud or Leantime 3.18 with MCP Server 2.2.0. Or use **Create new user** on the project's **Team** tab (see [How do I add someone to a project?](/using-leantime/user-management/#how-do-i-add-someone-to-a-project)).
 
    Already in Leantime? Ask the assistant instead: "Add Sam to the Home project." Sam is told they were added.
 

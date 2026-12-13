@@ -84,11 +84,11 @@ Two places in Leantime work well for the look and feel of the party:
   Put this recipe in its description: [paste the recipe]
   ```
 
-On Leantime Cloud, or Leantime 3.18 with MCP Server 2.2.0 or later, the assistant can keep the rest of the party together too:
+On Leantime Cloud or 3.18 with MCP Server 2.2.0, the assistant can also do these:
 
-- **A guest list or packing list** in a Docs page: "Make a Docs page 'Guest list' in the Party project, and add Maria and Tom."
+- **A guest list** in a Docs page: "Make a Docs page 'Guest list' with Maria and Tom."
 - **Ideas** on an idea board: "Add these three venue ideas to the Party project."
-- **A floor plan** on a whiteboard, as sticky notes (Whiteboards plugin): "Make a whiteboard with a note for each table."
+- **A floor plan** on a whiteboard (Whiteboards plugin): "Make a whiteboard with a note for each table."
 - **A photo or a quote** on a to-do: send it and ask "Attach this to the cake to-do."
 
 ## Tips
@@ -103,7 +103,7 @@ On Leantime Cloud, or Leantime 3.18 with MCP Server 2.2.0 or later, the assistan
 - **The party event is only on your calendar.** Each person's calendar shows their own events and their own to-dos. Your partner sees the to-dos they're given, not the party event.
 - **The party turned into an all-day event:** before Leantime 3.18, changing an event through the assistant does that. Change the party's time in Leantime itself.
 - **The assistant made to-dos you don't want:** ask it to archive or delete them. It asks you before it deletes, and it can't delete a to-do with logged time. That needs Leantime Cloud, or Leantime 3.18 with MCP Server 2.2.0 or later. On older versions, delete them in Leantime.
-- **The assistant asks for a client:** say "none". The project then goes under the default client from **Company Settings**. With no default client set, it has no client. Before Leantime 3.18, every project needs a client, so pick any one. To have a "Personal" client, ask an administrator to create it under **Company → All Clients** (see [Clients](/using-leantime/managing-clients/)).
+- **The assistant asks for a client:** say "none". The project then goes under the default client from **Company Settings**. With no default client set, it has no client. Before Leantime 3.18, every project needs a client. Pick any one. To have a "Personal" client, ask an administrator to create it under **Company → All Clients** (see [Clients](/using-leantime/managing-clients/)).
 
 ## Related
 
