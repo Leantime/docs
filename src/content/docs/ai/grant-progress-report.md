@@ -19,6 +19,7 @@ glance:
     - "An AI assistant connected to Leantime"
     - "A program for the grant, with goals, milestones and status updates"
     - "The Company Manager role or higher, for the team's hours"
+    - "Leantime Cloud, or Leantime 3.18 or later with MCP Server plugin 2.2.0 or later, to read program budgets"
   result: "A grant progress report drafted from the program's real work, and posted as a status update once you approve it"
 ---
 
@@ -75,7 +76,7 @@ Most problems come down to one of these:
 
 ### How do I write a grant progress report?
 
-Report what changed (outcomes against targets), what you did, what you spent and what's next. In Leantime that's on the grant's program, so an AI assistant can draft it in minutes. With the Programs plugin it also reads the budget lines for what you spent. Otherwise, give it the spending figures.
+Report what changed (outcomes against targets), what you did, what you spent and what's next. In Leantime that's on the grant's program, so an AI assistant can draft it in minutes. With the Programs plugin, on Leantime Cloud or Leantime 3.18 or later, it also reads the budget lines for what you spent. Otherwise, give it the spending figures.
 
 ### Can AI write my grant report?
 

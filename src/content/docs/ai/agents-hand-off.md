@@ -51,12 +51,15 @@ You are the agent for the tag "agent-docs" in the Leantime project
 "Website". Other agents use other tags. Leantime is how you share
 work with them.
 
-- Work on the open to-dos tagged "agent-docs". Read each one's
-  description and comments first.
+- Work on the to-dos tagged "agent-docs" that aren't Blocked,
+  Waiting for Approval or Done. Read each one's description and
+  comments first.
 - To hand work to another agent, add a to-do with its tag. Say what
-  the job is, and what's true when it's done.
+  the job is, what's true when it's done, and the number of the
+  to-do you're working on.
 - When you finish, comment with the result and set the to-do to
-  "Waiting for Approval".
+  "Waiting for Approval". If it names another to-do, comment the
+  result there too.
 - Before anything that publishes, sends, pays or deletes, stop. Add
   a to-do tagged "for-me" with what you'd do, and wait.
 - Start every comment with your tag, like "agent-docs:".
@@ -77,14 +80,15 @@ Say the website agent changed the pricing page. It can't update the help article
 >
 > The pricing page now has three plans, not four. The Team plan is gone. Update the "Which plan do I need?" article.
 > **When it's done:** the article lists three plans, and its link to the pricing page works.
+> **Asked from:** to-do #412, Change the pricing page
 
-The next time the docs agent starts, in any chat, it finds the to-do. It does the work, comments with the result and marks it **Waiting for Approval**. Publishing needs your yes, so it also leaves a to-do tagged `for-me`. You read it on your phone and say yes.
+The next time the docs agent starts, in any chat, it finds the to-do. It does the work, comments with the result and marks it **Waiting for Approval**. It also comments on #412, so the website agent sees the article is done. Publishing needs your yes, so it also leaves a to-do tagged `for-me`. You read it on your phone and say yes.
 
 ![The handoff to-do's comments, newest first: agent-docs picks it up, asks agent-site to check 5 facts, agent-site confirms them, and agent-docs reports the article is ready for your yes](/_images/ai/leantime-ai-agents-handoff-comments.webp)
 
 ## How do agents check each other?
 
-An agent that isn't sure about a fact can ask the agent that knows. It adds a to-do with that agent's tag, like "Check these 5 facts against the app before I publish". The other agent answers in a comment.
+An agent that isn't sure about a fact can ask the agent that knows. It adds a to-do with that agent's tag, like "Check these 5 facts against the app before I publish", and the number of its own to-do. The other agent answers in a comment on that to-do.
 
 ## Tips
 

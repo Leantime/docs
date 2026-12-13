@@ -21,6 +21,7 @@ glance:
     - "Your grant proposal or funder application as a file or pasted text"
     - "A strategy for the work"
     - "The Company Manager role or higher, to add projects and put programs under the strategy"
+    - "Leantime Cloud, or Leantime 3.18 or later with MCP Server plugin 2.2.0 or later, to create the strategy and fill its Logic Model"
   result: "A logic model drafted from your proposal, its outcomes set up as goals with targets, and a Logic Model board you can show your funder"
 ---
 
@@ -65,8 +66,8 @@ Creating strategies and programs needs the Company Manager role or higher, as in
 ## Create the outcomes as goals
 
 ```
-Now create the outcomes as goals on the strategy "Every child reads
-by 10", in a focus area called "Children and families". Use the
+Now create the outcomes as goals on the strategy "Riverside Reading",
+in a focus area called "Children and families". Use the
 numbers from the table as start and target. Then add a project under
 each program for this school year. Show me the list first.
 ```

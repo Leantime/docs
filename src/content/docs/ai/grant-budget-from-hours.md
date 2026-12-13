@@ -22,6 +22,7 @@ glance:
     - "Your funder's budget template as a spreadsheet, with an hourly rate for each person"
     - "Time logged in Leantime on the grant's projects"
     - "The Company Manager role or higher, to read your team's hours"
+    - "Leantime Cloud, or Leantime 3.18 or later with MCP Server plugin 2.2.0 or later, to update a program's budget"
   result: "The personnel rows of your grant budget filled from real hours, and a list of what changed"
 ---
 
