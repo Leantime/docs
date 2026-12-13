@@ -538,9 +538,9 @@ For examples and routines, see [Use Leantime from your AI assistant](/ai/use-lea
 
 For complete recipes, see [How to use AI for the project work you already do](/ai/recipes/). They include turning meeting notes into to-dos, a standup report every morning and handing to-dos to a coding agent.
 
-## Recipes
+## Step-by-step guides
 
-Each recipe is one job, start to finish: what to ask, what you get back and what to check. They work with Claude, ChatGPT or any assistant that supports MCP. All of them are on [How to use AI for the project work you already do](/ai/recipes/).
+Each guide is one job, start to finish: what to ask, what you get back and what to check. They work with Claude, ChatGPT or any assistant that supports MCP. All of them are on [How to use AI for the project work you already do](/ai/recipes/).
 
 **For work:**
 - [Turn your notes into to-dos](/ai/meeting-notes-to-todos/)
