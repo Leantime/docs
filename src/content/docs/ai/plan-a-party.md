@@ -101,8 +101,9 @@ On Leantime Cloud, or Leantime 3.18 with MCP Server 2.2.0 or later, the assistan
 ## What can go wrong?
 
 - **The party event is only on your calendar.** Each person's calendar shows their own events and their own to-dos. Your partner sees the to-dos they're given, not the party event.
+- **The party turned into an all-day event:** before Leantime 3.18, changing an event through the assistant does that. Change the party's time in Leantime itself.
 - **The assistant made to-dos you don't want:** ask it to archive or delete them. It asks you before it deletes, and it can't delete a to-do with logged time. That needs Leantime Cloud, or Leantime 3.18 with MCP Server 2.2.0 or later. On older versions, delete them in Leantime.
-- **The assistant asks for a client:** say "none". The project then goes under your default client. If an administrator didn't set one in **Company Settings**, it has no client. Before Leantime 3.18, every project needs a client, so pick any one. To have a "Personal" client, ask an administrator to create it under **Company → All Clients** (see [Clients](/using-leantime/managing-clients/)).
+- **The assistant asks for a client:** say "none". The project then goes under the default client from **Company Settings**. With no default client set, it has no client. Before Leantime 3.18, every project needs a client, so pick any one. To have a "Personal" client, ask an administrator to create it under **Company → All Clients** (see [Clients](/using-leantime/managing-clients/)).
 
 ## Related
 
