@@ -323,7 +323,7 @@ You don't call these tools yourself. The assistant picks them based on what you 
 
 **Reads** only looks at data. **Adds** creates new data. **Changes** edits existing data. **Deletes** removes something.
 
-Leantime has 91 tools. The Programs, Strategy Pro, Whiteboards and Recurring to-dos plugins add 22 more, 113 in all. Tools marked **(3.18)** need Leantime Cloud, or Leantime 3.18 or later with MCP Server plugin 2.2.0 or later.
+Leantime has 91 tools. Four plugins add 22 more: Programs, Strategy Pro, Whiteboards and Recurring to-dos. That's 113 in all. Tools marked **(3.18)** need Leantime Cloud, or Leantime 3.18 or later with MCP Server plugin 2.2.0 or later.
 
 ### To-dos
 
@@ -469,7 +469,7 @@ These work on **your own** morning and weekly summaries and reminders. They need
 
 ### Imports
 
-These need the Administrator or Owner role, like the import page (see [Import from Jira, Trello, Asana, Excel or CSV](/using-leantime/import-csv/)).
+They need the Administrator or Owner role, as the import page does (see [Import from Jira, Trello, Asana, Excel or CSV](/using-leantime/import-csv/)).
 
 | Tool | What it does | Effect |
 |---|---|---|
@@ -663,7 +663,7 @@ Also make sure the proxy doesn't buffer or time out short requests to `/mcp`. Re
 - Wait a minute. Ask the assistant to use the bulk tools for large jobs, or (self-hosted) raise `LEAN_RATELIMIT_MCP`.
 
 **The connector signed out or stopped working after a Leantime update**
-- Leantime has a database update to finish. Until it's done, every request goes to Leantime's update page, so the assistant can't connect.
+- Leantime has a database update to finish. Until it's done, every request goes to Leantime's update page. The assistant can't connect.
 - Open your Leantime address in the browser and select **Update Now!**. It shows before you sign in, on Leantime Cloud and self-hosted alike.
 - Then connect the assistant again. In Claude or ChatGPT, that can mean removing the connector and adding it again.
 
@@ -695,9 +695,11 @@ Not with a token setting yet. Use your assistant's tool approval settings to all
 
 ### Can the assistant delete my to-dos or projects?
 
-To-dos, yes, from Leantime 3.18. `deleteTask` deletes a to-do for good, but only after the assistant asks you and you confirm, and never a to-do with logged time. For a to-do you no longer need, `archiveTask` is the safer choice: the to-do leaves boards and lists but is kept, with its time and comments.
+To-dos yes, from Leantime 3.18. Projects no.
 
-Projects, no. The other tools that delete are `deleteEvent` for your calendar events and `removeResourceItem` for a program's resources. The assistant can also change to-dos (status, assignee, dates), so keep approvals on for changes.
+`deleteTask` deletes a to-do for good. The assistant has to ask you first, and you have to confirm. It can't delete a to-do with logged time. For a to-do you no longer need, `archiveTask` is safer. The to-do leaves boards and lists but is kept, with its time and comments.
+
+Two other tools delete things: `deleteEvent` for your calendar events and `removeResourceItem` for a program's resources. The assistant can also change to-dos, like their status, owner or dates. So keep approvals on for changes.
 
 ### I used the `leantime-mcp` npm package before. Do I need to change anything?
 

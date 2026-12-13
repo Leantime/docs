@@ -18,6 +18,8 @@ Click **Company** at the top, then **Company Settings** under **Administration**
 
 ## What can I set on the Details tab?
 
+The company's name and language, notification defaults, and a few company-wide switches:
+
 | Setting | What it does |
 | --- | --- |
 | **Language** | The language for everyone who hasn't chosen their own under **My Profile → Settings** |
