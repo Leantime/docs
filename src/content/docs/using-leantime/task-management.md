@@ -82,6 +82,7 @@ Leantime links to-dos in one way: a subtask belongs to its parent (**Related To*
 
 - **A time-boxed to-do is planned too.** Both kinds put the to-do on your calendar for the days they cover.
 - **The Due Date is separate.** It's when the to-do has to be done, not when you'll work on it.
+- **To plan a whole week at once,** use the [Weekly Planner](/using-leantime/weekly-planner/). Putting a to-do on a day there sets its **Work Start** date.
 - **Only time-boxed to-dos count** toward **Time boxed tasks completed** on [My Work](/using-leantime/my-work-dashboard/). To time-box a to-do quickly, drag it from **My ToDos** onto a time in the calendar there.
 - **All-day "Planned:" items are new in Leantime 3.17.** Before 3.17, every planned to-do showed as "Planned Edit:". To hide them, open **My Calendar**, then **Calendar Settings**. Under **Planned days**, clear **Show planned days on my calendar**.
 

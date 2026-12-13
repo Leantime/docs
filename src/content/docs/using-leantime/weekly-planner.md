@@ -1,0 +1,174 @@
+---
+title: "Weekly Planner"
+description: "Plan your week in Leantime: pick the to-dos you want to get to, put each one on the day you plan to work on it, and keep due dates as they are."
+head:
+  - tag: title
+    content: "Weekly Planner in Leantime: plan the days you'll work on to-dos"
+plugin:
+  name: "Weekly Planner"
+  url: "https://marketplace.leantime.io/product/weekly-planner/"
+checked: "3.18"
+glance:
+  minutes: 5
+  level: Beginner
+  needs:
+    - To-dos assigned to you, in any project
+  where:
+    - Leantime, under **My Work → Weekly Planner**
+  result: Your week laid out by day, with each to-do on the day you plan to work on it.
+---
+
+The Weekly Planner in Leantime is your own plan for the week. You pick the to-dos you'd like to get to. Then you put each one on the day you plan to work on it. Due dates never change.
+
+Open it from **My Work → Weekly Planner** in the left menu.
+
+![Leantime's Weekly Planner: next week with to-dos on Monday to Friday, two with a set time, and three under Any time](/_images/using-leantime/leantime-weekly-planner.webp)
+
+On Leantime Cloud it's already on. On your own server it's a plugin (see [Weekly Planner plugin](/plugins/weekly-planner/)).
+
+## What's on the planner?
+
+- **A column for each of your days.** Monday to Friday unless you choose others. Each day shows the to-dos planned for it.
+- **Any time,** under the days. These are to-dos you picked for the week but haven't put on a day yet.
+- **Ideas for this week,** on the left. Suggestions from your to-dos, in groups (see [Where do the ideas come from?](#where-do-the-ideas-come-from)).
+- **The week,** at the top right. Use the arrows to switch between this week and next week. The number next to it says how many to-dos are on the week.
+
+Today's column is highlighted. Click another day's name to highlight that day instead.
+
+Finished to-dos stay on their day, crossed through. That way you can look back at your week on Friday.
+
+![This week in the Weekly Planner: most to-dos crossed through as done, two still open, and two under Any time](/_images/using-leantime/leantime-weekly-planner-this-week.webp)
+
+## What does putting a to-do on a day change?
+
+It sets the to-do's **Work Start** date to that day. That makes it a planned to-do (see [What do planned and time-boxed mean?](/using-leantime/task-management/#what-do-planned-and-time-boxed-mean)). Your team sees that date on the to-do and on calendars, as an all-day item.
+
+The due date stays as it is. Planning Wednesday for a to-do due Friday leaves Friday as the due date.
+
+Which to-dos you picked for the week is only yours. Nobody else sees your list.
+
+## How do I plan my week?
+
+1. **Open the week.** Go to **My Work → Weekly Planner**. To plan ahead, click the arrow at the top right to see next week.
+2. **Pick to-dos.** Under **Ideas for this week**, click **+** next to a to-do. It moves to **Any time**. **Add all** adds a whole group.
+3. **Put each one on a day.** Drag it from **Any time** onto the day you plan to work on it.
+4. **Order the day.** Drag to-dos up or down within a day.
+
+To move a to-do to another day, drag it there. To keep it for the week without a day, drag it back to **Any time**. That clears its **Work Start** date.
+
+:::tip
+Working on a smaller screen? Click **‹** at the top of the ideas to hide them. The whole week then fits. Click **›** to show them again.
+:::
+
+## Where do the ideas come from?
+
+The ideas are your own open to-dos, sorted into groups. A to-do shows in one group only.
+
+| Group | What's in it |
+|---|---|
+| **Quick wins** | Small to-dos (effort XS) due this week, or already past due |
+| **Due this week** | To-dos due between today and the end of the week |
+| **Tasks to consider** | Recent or high-priority to-dos without a due date |
+| **Left from last week** | To-dos you picked last week and haven't finished |
+| **Overdue** | To-dos past their due date |
+
+On next week, the groups read **Due next week** and **Left from this week**.
+
+**Plan more for this week** at the bottom lists your other open to-dos, soonest due first. It includes to-dos without a due date.
+
+![Ideas for next week: Quick wins, Due next week, Tasks to consider and Left from this week, each with a + to add a to-do](/_images/using-leantime/leantime-weekly-planner-ideas.webp)
+
+### How do I choose which groups show?
+
+Click the **⋮** next to **Ideas for this week**. Turn a group off to hide it. Use the arrows to change the order. **Reset to the default** brings back all groups in the first order.
+
+![Customize suggestions: a switch for each group, arrows to move it up or down, and Reset to the default](/_images/using-leantime/leantime-weekly-planner-customize-ideas.webp)
+
+## How do I add a new to-do to a day?
+
+1. **Click + next to the day's name.**
+2. **Type the to-do's title.**
+3. **Choose the project** under it.
+4. **Press Enter.**
+
+The new to-do is planned for that day. It has no due date. The **+** next to **Any time** adds a to-do to the week without a day.
+
+![Adding a to-do to Tuesday: the title field and the project picker under Tuesday's name](/_images/using-leantime/leantime-weekly-planner-add-todo.webp)
+
+## How do I plan a to-do from My ToDos?
+
+You don't have to open the planner. In the **My ToDos** widget on [My Work](/using-leantime/my-work-dashboard/), open a to-do's **⋮** menu and choose **Plan**:
+
+- **Today** or **Tomorrow**
+- **Pick a day:** choose a date
+- **This week:** add it to the week without a day
+- **Clear the plan:** remove its **Work Start** date
+- **Take out of this week:** remove it from your week
+
+A planned to-do shows its day on its card, like **Mon, Dec 14**. Click it to change the plan.
+
+![The Plan menu on a to-do in My ToDos: Today, Tomorrow, Pick a day with a date field, and This week](/_images/using-leantime/leantime-weekly-planner-plan-menu.webp)
+
+## What about to-dos with a set time?
+
+A to-do with a time on **Work Start** is time-boxed. It shows on its day with a clock and the time, like **10:00 AM**. The planner doesn't move it, so you can't drag it to another day. To change it, open the to-do and change the time under **Schedule**.
+
+## How do I change the look and the order?
+
+Click the gear at the top right. Every change saves right away.
+
+- **Show as:** **Simple** lists to-dos as rows. **Cards** shows each to-do as a card, with its priority as a colored edge.
+- **Order each day by:** **My order**, **Priority**, **Effort (smallest first)** or **Due date**. **My order** puts set times first. Then comes the order you dragged. To-dos without an effort come last when you order by effort.
+- **Your days:** the days you work on. Each one is a column.
+
+![Board settings: Show as Simple or Cards, Order each day by, and Your days with Monday to Friday ticked](/_images/using-leantime/leantime-weekly-planner-settings.webp)
+
+![The same week in Cards view, each to-do a card with a colored edge for its priority](/_images/using-leantime/leantime-weekly-planner-cards.webp)
+
+## Frequently asked questions
+
+### Does the Weekly Planner change due dates?
+
+No. It only sets and clears the **Work Start** date. Due dates stay as they are.
+
+### Can my team see my plan?
+
+They see the **Work Start** date on each to-do you planned, and the all-day item on calendars. They don't see your week's list or the to-dos you keep under **Any time**.
+
+### Why is Saturday showing when I only work weekdays?
+
+A day that isn't one of your days still shows when something is planned on it. It says **Not one of your days**. It goes away when nothing is planned on it.
+
+### Why can't I drag a to-do onto a day?
+
+- **It has a set time.** Change the time in the to-do instead.
+- **You can't edit to-dos in its project.** Planning a day needs edit rights. People with the Read Only or Commenter role can still add to-dos to **Any time** and order them.
+
+### Can I plan further ahead than next week?
+
+The planner shows this week and next week. To plan a later day, use **Plan → Pick a day** in My ToDos.
+
+### What happens to to-dos I don't finish?
+
+They keep their **Work Start** date. Next week, they show under **Left from last week**. Add them again from there.
+
+### What's different on Leantime 3.17?
+
+The planner works the same. A few things look simpler:
+
+- **The week:** instead of arrows, a **Next week** link (or **This week** when you're on next week).
+- **No highlighted day:** today isn't highlighted, and clicking a day's name doesn't highlight its column.
+- **Bigger groups:** the idea groups and **Any time** use the larger size.
+
+## What if something goes wrong?
+
+- **There's no Weekly Planner in the menu:** on your own server, the plugin isn't installed or switched on (see [Weekly Planner plugin](/plugins/weekly-planner/)).
+- **A to-do is missing from the ideas:** the ideas only show your open to-dos that aren't on the week yet. Look under **Plan more for this week**.
+- **A to-do won't move:** see [Why can't I drag a to-do onto a day?](#why-cant-i-drag-a-to-do-onto-a-day)
+
+## Related
+
+- [My Work dashboard](/using-leantime/my-work-dashboard/)
+- [What do planned and time-boxed mean?](/using-leantime/task-management/#what-do-planned-and-time-boxed-mean)
+- [Calendars](/using-leantime/calendars/)
+- [Weekly Planner plugin](/plugins/weekly-planner/)

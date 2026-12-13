@@ -101,6 +101,7 @@ Yesterday's card says "I worked on", so you can look back at what you planned.
 
 The left menu has your other personal pages:
 
+- **Weekly Planner:** your plan for the week, with each to-do on the day you plan to work on it, with the Weekly Planner plugin (see [Weekly Planner](/using-leantime/weekly-planner/)).
 - **Project Hub:** your projects as cards, with progress and status, and your favorites at the top (see [What's on the Project Hub?](/using-leantime/managing-projects/#whats-on-the-project-hub)).
 - **Timesheets:** the time you've logged, a week at a time (see [Time tracking](/using-leantime/timesheets/)).
 - **Calendar:** your full calendar.
