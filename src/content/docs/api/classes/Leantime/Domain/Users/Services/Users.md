@@ -1364,4 +1364,67 @@ Role names keyed by role level.
 
 
 ---
+### `leantime.rpc.Users.Users.inviteUser`
 
+Invites a new person to Leantime.
+
+```json
+{
+    "method": "leantime.rpc.Users.Users.inviteUser",
+    "jsonrpc": "2.0",
+    "id": 1,
+    "params": {
+        "values": array,
+    }
+}
+```
+
+**Parameters:**
+
+| Parameter | Type | Description |
+|-----------|------|-------------|
+| `values` | **array** | `user` (email, required), and optionally `firstname`, `lastname`, `role`, `phone`, `jobTitle`, `jobLevel`, `department`, `client`, `projects` (ids). |
+
+
+**Returns:**
+A status code, like `success`, `enter_email` or `user_exists`.
+```json
+{
+    "jsonrpc": "2.0",
+    "id": 1,
+    "result": string
+}
+```
+
+
+
+---
+### `leantime.rpc.Users.Users.activeUserCountForInvite`
+
+How many active people there are, the count plugin licenses go by.
+
+```json
+{
+    "method": "leantime.rpc.Users.Users.activeUserCountForInvite",
+    "jsonrpc": "2.0",
+    "id": 1,
+    "params": {
+
+    }
+}
+```
+
+
+**Returns:**
+The number of active users.
+```json
+{
+    "jsonrpc": "2.0",
+    "id": 1,
+    "result": int
+}
+```
+
+
+
+---

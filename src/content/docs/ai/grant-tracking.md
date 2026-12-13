@@ -3,7 +3,7 @@ title: "Track every grant across your programs"
 description: "Grant tracking for every grant in one place: your AI assistant pulls the work, hours and budget lines from Leantime each month."
 head:
   - tag: title
-    content: "Grant tracking in Leantime: work, hours and budget per grant"
+    content: "Track a grant in Leantime: work, hours and budget per grant"
 plugin:
   name: "MCP Server"
   url: "https://marketplace.leantime.io/product/mcp-server/"
@@ -103,3 +103,5 @@ Yes, with Leantime. Leantime works with Claude, ChatGPT or any AI assistant that
 - [Prepare a quarterly board report](/ai/board-report/)
 - [Programs](/using-leantime/programs/)
 - [Leantime for non-profits](/getting-started/nonprofits/)
+- [Grant tracking: from award to report](https://leantime.io/grant-tracking/) on leantime.io
+- [Grant management template](https://leantime.io/grant-management-template/), with examples

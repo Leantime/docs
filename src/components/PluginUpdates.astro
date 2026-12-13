@@ -75,7 +75,7 @@ const versionsOf = (p: Plugin) => p.releases.map((r) => r.version).join(',');
 			<h3 class="lt-wn-eyebrow">The latest version of each plugin, and what it can do</h3>
 			<ul class="lt-wn-list lt-wn-plugins">
 				{plugins.map((p) => {
-					// The newest version to update to, with the feature that shows what the plugin can do now.
+					// The newest version to update to, with what the plugin does overall.
 					const r = p.releases[0];
 					const f = featuredLine(p);
 					return (
