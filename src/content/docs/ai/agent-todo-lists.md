@@ -173,7 +173,7 @@ Open the project's to-dos and look at **Waiting for Approval** and **Blocked**, 
 
 ## Good to know
 
-- **Name the project.** The assistant's to-do tools can't filter by tag yet. The agent reads the project's open to-dos instead and keeps the ones with its tag. Across all your projects, a search returns 20 to-dos unless the agent asks for more.
+- **Tags match whole.** From Leantime 3.18, the agent finds its to-dos by tag across your projects. The tag `agent` doesn't match `agent-done`. On older versions, name the project: the agent reads its open to-dos and keeps the ones with its tag.
 - **The agent works as you.** It sees and changes what your account can. The to-dos' history shows your name. To give an agent its own name, connect it with its own Leantime user (see [Running an AI agent as a team member](/installation/leantime-mcp/#running-an-ai-agent-as-a-team-member)). That user counts like any other: toward your Leantime Cloud plan and your plugin licenses.
 - **Running several agents at once?** Give each one its own name: its own user, or the agent's name at the start of each comment, as in the rules above. Have each agent clean up only what it created, never "everything since" a point in time. Another agent may have added things in between.
 - **One tag, one agent.** Setting a to-do to In Progress tells other agents it's taken, but it doesn't lock it. Two agents with the same tag can both start on the same to-do. The last change wins. Keep each agent's tag its own.

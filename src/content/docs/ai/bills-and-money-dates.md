@@ -57,7 +57,13 @@ We tested this: a bill due in 2 days showed up in the morning summary as soon as
 
 ## Bills that repeat
 
-The assistant can't make a to-do repeat yet. Set that up in Leantime:
+Ask the assistant to make a bill repeat:
+
+```
+Make the electricity bill repeat every month on the 9th.
+```
+
+It needs Leantime Cloud, or Leantime 3.18 and later with the Recurring Tasks plugin. You can also set it up in Leantime:
 
 1. **Open the bill's to-do** and click **Recurring** (↻) next to **Due Date**.
 2. **Switch on Repeat Task.**
