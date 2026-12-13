@@ -1,9 +1,9 @@
 ---
 title: "Custom roles"
-description: "Make your own roles in Leantime and choose what each one can do: start from a built-in role, change its permissions and give it to people."
+description: "Make your own user roles in Leantime and choose their permissions: start from a built-in role, change what it can do and give it to people."
 head:
   - tag: title
-    content: "Custom roles in Leantime: choose what each role can do"
+    content: "Custom roles in Leantime: your own user roles and permissions"
 plugin:
   name: "Custom Roles"
   url: "https://marketplace.leantime.io/product/custom-roles/"
@@ -19,7 +19,7 @@ glance:
   result: A role of your own, with the permissions you chose, given to the people who need it.
 ---
 
-Custom roles in Leantime let you make your own roles and choose exactly what each one can do. Start from one of the six built-in roles, then add or remove permissions. Give the new role to people like any other role.
+Custom roles in Leantime let you make your own user roles and choose exactly which permissions each one has. Start from one of the six built-in roles, then add or remove permissions. Give the new role to people like any other role.
 
 Open it from **Company → Roles & Permissions**, under **Administration**.
 

@@ -88,3 +88,4 @@ No. Each recipe gives you a request to copy and shows what you get back. You ask
 - [Leantime for non-profits](/getting-started/nonprofits/)
 - [Leantime for research and grants](/getting-started/research/)
 - [Connect your AI assistant](/installation/leantime-mcp/)
+- [Nonprofit project management: best practices](https://leantime.io/nonprofit-project-management-leantime/) on leantime.io
