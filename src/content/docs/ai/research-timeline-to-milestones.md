@@ -42,7 +42,7 @@ Once you say yes, the assistant:
 - **Links each milestone to the one before it,** so the timeline shows the order. It creates the milestones first, then sets the links.
 - **Adds each deadline as a to-do** with its due date and assigns it to you.
 
-If the project doesn't exist yet, ask the assistant to create it first. If the assistant asks which client the project is for, say "none" for a personal project. It then goes under your default client, if an administrator set one in **Company Settings**, or under no client.
+If the project doesn't exist yet, ask the assistant to create it first. If the assistant asks which client the project is for, say "none" for a personal project. It then goes under your default client. If an administrator didn't set one in **Company Settings**, it has no client.
 
 ## Get reminded earlier for the big deadlines
 

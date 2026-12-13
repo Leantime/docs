@@ -56,7 +56,7 @@ Change anything you like: "Move the prices to the first milestone" or "Two weeks
 - **The milestones,** each with a start and an end date. They show on the project's timeline (see [Roadmap and milestones](/using-leantime/roadmap-planning/)).
 - **The to-dos,** each under its milestone and assigned to you. Things with a date of their own, like the domain renewal, get a due date instead.
 
-If the assistant asks which client the project is for, say "none" for a personal project. It then goes under your default client, if an administrator set one in **Company Settings**, or under no client.
+If the assistant asks which client the project is for, say "none" for a personal project. It then goes under your default client. If an administrator didn't set one in **Company Settings**, it has no client.
 
 ## Pick the first step
 

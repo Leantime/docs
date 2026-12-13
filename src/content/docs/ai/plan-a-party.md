@@ -102,7 +102,7 @@ From Leantime 3.18, the assistant can keep the rest of the party together too:
 
 - **The party event is only on your calendar.** Each person's calendar shows their own events and their own to-dos. Your partner sees the to-dos they're given, not the party event.
 - **The assistant made to-dos you don't want:** ask it to archive or delete them. It asks you before it deletes.
-- **The assistant asks for a client:** say "none". The project goes under your default client, if an administrator set one in **Company Settings**, or under no client. To have a "Personal" client, ask an administrator to create it under **Company → All Clients** (see [Clients](/using-leantime/managing-clients/)).
+- **The assistant asks for a client:** say "none". The project then goes under your default client. If an administrator didn't set one in **Company Settings**, it has no client. To have a "Personal" client, ask an administrator to create it under **Company → All Clients** (see [Clients](/using-leantime/managing-clients/)).
 
 ## Related
 
