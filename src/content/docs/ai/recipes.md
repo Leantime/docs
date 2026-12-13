@@ -150,39 +150,26 @@ Leantime isn't only for work. The same assistant can plan a party, keep track of
 
 ## What can the assistant do in Leantime?
 
-These are the tools the assistant uses. You don't need to name them. Ask in plain words, and the assistant picks the right one.
+Ask in plain words. The assistant works out the rest. You can ask it to:
 
-| You can ask it to | Tools it uses |
-| --- | --- |
-| Find to-dos by person, status, tag or date, open one with all its details, and pick what to work on next | `findTasks`, `getTicket`, `getNextWork` |
-| Count to-dos per status, list a project's statuses, and add or rename one | `getTaskStatusSummary`, `getStatusLabels`, `getAllStatusLabelsByUserId`, `addStatus`, `renameStatus` |
-| Add to-dos and subtasks, one at a time or many at once, with tags, priority and effort | `addTask`, `bulkAddTasks`, `addSubtask`, `createSubtasksForTask` |
-| Change to-dos: status, owner, dates, milestone and tags | `editTask`, `bulkEditTasks`, `bulkScheduleTasks`, `changeTaskTags` |
-| Attach a photo or a file, archive a to-do, or delete one after you confirm | `attachFile`, `archiveTask`, `deleteTask` |
-| Make a to-do repeat, with the Recurring to-dos plugin | `getTaskRecurrence`, `setTaskRecurrence` |
-| List, add and change milestones | `findMilestones`, `getMilestone`, `addMilestone`, `addMilestonesForProject`, `editMilestone` |
-| Find projects with their progress and team | `getAllProjects`, `findProject`, `getProject`, `getFullProjectOverview`, `getProjectsAssignedToUser`, `getUsersAssignedToProject` |
-| Add and change projects and their teams, and invite people, for Company Managers and above | `addProject`, `getClients`, `editProject`, `patchProject`, `addUserToProject`, `removeUserFromProject`, `inviteUser` |
-| Get a project's standup or weekly summary, and your week ahead | `getStandup`, `getProjectUpdates`, `getWeekAhead` |
-| Read goals and how they roll up | `getAllGoals`, `getGoal`, `getGoalsByMilestone`, `getChildGoals`, `getParentKPIs` |
-| Add goals, update their numbers, and link them to milestones and parent goals | `createGoalboard`, `createGoal`, `editGoal`, `linkGoalToMilestone`, `unlinkGoalFromMilestone` |
-| Read and add ideas and docs | `getIdeaBoards`, `getIdeas`, `createIdeaBoard`, `createIdea`, `editIdea`, `getDocs`, `getDoc`, `createDoc`, `appendToDoc` |
-| Read and add to whiteboards, with the Whiteboards plugin | `getWhiteboards`, `getWhiteboardText`, `createWhiteboard`, `addWhiteboardNotes` |
-| Read your calendar and get its subscribe link | `getCalendar`, `getICalUrl` |
-| Add, change and delete your events | `addEvent`, `bulkAddEvents`, `editEvent`, `bulkEditEvents`, `deleteEvent` |
-| Plan your day: block time for to-dos and split big ones into steps | `scheduleTaskOnCalendar`, `scheduleDay`, `breakdownTask` |
-| See what's coming up and set reminders | `getComingUp`, `setTaskReminder`, `getReminderSettings`, `updateReminderSettings` |
-| Read and add comments and replies, post project status updates, and keep a decision log | `getComments`, `pollComments`, `addComment`, `getAllProjectComments`, `addProjectStatusUpdate`, `logDecision`, `logWorkSummary`, `getDecisionLog` |
-| Track time: start and stop your timer, and log hours | `startTimer`, `stopTimer`, `logTime` |
-| Read timesheets and add up hours | `getUserTimesheets`, `getWeeklyTimesheets`, `getTimesheetSummary`, `getProjectTimesheets` |
-| Search everything, like the search bar in Leantime | `search` |
-| Import from another tool, for administrators and owners | `previewImport`, `importRows` |
-| Create programs and manage their budget, people and partners, and read the program report, with the Programs plugin | `createProgram`, `getProgramResources`, `addBudgetLine`, `updateBudgetLine`, `setPersonAllocation`, `addDependency`, `updateDependency`, `removeResourceItem`, `seedResourcesFromProjects`, `getProgramReport` |
-| Create strategies, fill and rate their Logic Model, and read the strategy report, with Strategy Pro | `createStrategy`, `getLogicModel`, `addLogicModelItems`, `linkLogicModelItem`, `rateLogicModelLink`, `getStrategyReport` |
+- **Find and plan your work:** find to-dos by person, status, tag or date, and pick what to do next.
+- **Add and change to-dos:** one or many at once, with subtasks, tags, dates and owners. Attach a photo, archive a to-do, or delete one after you confirm.
+- **Run projects and milestones:** find projects and their teams, add milestones, and set up new projects.
+- **Report:** get a project's standup, a weekly summary or your week ahead.
+- **Track goals:** add goals, update their numbers, and link them to milestones.
+- **Keep ideas and docs:** add ideas and write docs.
+- **Plan your day:** read your calendar, block time for to-dos and split big ones into steps.
+- **Stay on top of dates:** see what's coming up and set reminders.
+- **Talk it through:** comment, post status updates and keep a decision log.
+- **Track time:** start your timer, log hours and add them up.
+- **Search** everything, like the search bar in Leantime.
+- **Import** from another tool, for administrators and owners.
 
-The new tools need Leantime Cloud, or Leantime 3.18 or later with MCP Server plugin 2.2.0 or later.
+With plugins, it can also repeat to-dos (Recurring to-dos), fill whiteboards (Whiteboards), run programs and their budgets (Programs), and build a strategy's Logic Model (Strategy Pro).
 
-The assistant can only do what your Leantime account can. The full list, with what each tool reads or changes, is in [What the assistant can do](/installation/leantime-mcp/#what-the-assistant-can-do).
+Some of this is new in Leantime 3.18. It needs Leantime Cloud, or Leantime 3.18 or later with MCP Server plugin 2.2.0 or later.
+
+The assistant can only do what your Leantime account can. Every tool, and what it can change, is in [What the assistant can do](/installation/leantime-mcp/#what-the-assistant-can-do).
 
 ## Do I need a plugin?
 
