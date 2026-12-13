@@ -69,6 +69,8 @@ Ask your assistant the way you'd ask a colleague. Leantime keeps the list, and t
 
 Your to-dos stay in Leantime, with their dates, owners and comments. Open them on the web or in the [Leantime app](/using-leantime/mobile-app/) any time.
 
+<span id="ai-for-teams"></span>
+
 ## AI for work
 
 Every guide needs Leantime connected to your AI assistant (see [Connect your assistant](#connect-your-assistant)). **Also needs** says what else it needs.
@@ -98,6 +100,8 @@ For when AI agents do some of the work. They pick up the to-dos you tag for them
 | Several AI agents, each working through the to-dos tagged for it, in the order you set | [Give each AI agent its own to-do list](/ai/agent-todo-lists/) <span class="lt-pills"><span class="lt-pill lt-pill-time">About 15 min</span></span> | — |
 | Several AI chats or assistants that leave to-dos for each other, write down what they finished and wait for you on approvals | [Run a team of AI agents that hand work to each other](/ai/agents-hand-off/) <span class="lt-pills"><span class="lt-pill lt-pill-time">About 15 min</span></span> | — |
 | Each decision written on the to-do it changed, with the why, and read back before new work starts | [Keep a decision log your AI assistant can read](/ai/decision-log/) <span class="lt-pills"><span class="lt-pill lt-pill-time">About 2 min</span></span> | — |
+
+<span id="ai-for-neurodivergent-minds"></span>
 
 ## AI for ADHD and neurodivergent minds
 
@@ -147,6 +151,8 @@ For theses, research projects and grant-funded studies, often run by one person 
 | A number for your progress, like papers read or words written, updated from a chat | [Track research progress with a number](/ai/research-goal-numbers/) <span class="lt-pills"><span class="lt-pill lt-pill-time">About 5 min</span></span> | — |
 | Your advisor or funder meeting notes as to-dos, with what you promised marked and easy to find | [Turn advisor or funder meetings into to-dos](/ai/advisor-meeting-to-todos/) <span class="lt-pills"><span class="lt-pill lt-pill-time">About 2 min</span></span> | — |
 | A short research update drafted from your own work, and posted on the project | [Draft a research update and post it to the project](/ai/research-update/) <span class="lt-pills"><span class="lt-pill lt-pill-time">About 5 min</span></span> | — |
+
+<span id="ai-for-personal-use"></span>
 
 ## AI as your personal assistant
 
