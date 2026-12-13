@@ -47,7 +47,7 @@ Need one on paper for a grant? Get the [free logic model template](https://leant
 
 ## How can AI help with grant reports and plans?
 
-Leantime connects Claude, ChatGPT or another AI assistant to your real goals, hours and milestones. The assistant then drafts the reports and plans funders ask for from what actually happened. See [How to use AI for nonprofit work with Leantime](/ai/ai-for-nonprofits/), or go straight to a recipe:
+Leantime connects Claude, ChatGPT or another AI assistant to your real goals, hours and milestones. The assistant then drafts the reports and plans funders ask for from what actually happened. See [How to use AI for nonprofit work with Leantime](/ai/ai-for-nonprofits/), or go straight to a guide:
 
 - [Build your impact report from the year's work](/ai/impact-report/)
 - [Prepare a quarterly board report](/ai/board-report/)

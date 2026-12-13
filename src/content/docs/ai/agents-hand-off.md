@@ -1,9 +1,9 @@
 ---
 title: "Run a team of AI agents that hand work to each other"
-description: "Your AI chats can't see each other. Make Leantime their shared memory: agents leave to-dos for each other, write what they finished, and hand approvals to you."
+description: "AI agent orchestration with Leantime: your AI chats and agents leave to-dos for each other, report what they finished, and wait for your yes on approvals."
 head:
   - tag: title
-    content: "Coordinate several AI agents and chats in Leantime"
+    content: "AI agent orchestration in Leantime: agents that hand off work"
 plugin:
   name: "MCP Server"
   url: "https://marketplace.leantime.io/product/mcp-server/"
@@ -26,7 +26,7 @@ Each of those chats can't see the others. What one learned, the next one doesn't
 
 **Leantime can be the shared memory between them.** Each chat reads Leantime when it starts and writes to it when it's done. One agent leaves a to-do for another. A finished job leaves a note that any agent, or you, can read the next day. Anything that needs your yes waits for you in one place.
 
-This works with Claude, ChatGPT or any assistant that can connect to Leantime (see [Which assistant can do what?](/ai/recipes/#which-assistant-can-do-what)). With Claude, every thread can be part of the team: Claude Code in the terminal, Claude on the web or in the desktop app, and the Claude app on your phone. They all reach the same Leantime.
+This works with Claude, ChatGPT or any assistant that can connect to Leantime (see [Which assistant can do what?](/ai/guides/#which-assistant-can-do-what)). With Claude, every thread can be part of the team: Claude Code in the terminal, Claude on the web or in the desktop app, and the Claude app on your phone. They all reach the same Leantime.
 
 ## How does it work?
 
@@ -98,16 +98,18 @@ An agent that isn't sure about a fact can ask the agent that knows. It adds a to
 
 ## What are the limits?
 
+A few, mostly about who sees what:
+
 - **Nothing runs on its own.** An agent only reads Leantime when you start it, or when you schedule it (see [Have your AI assistant check in on a schedule](/ai/assistant-on-a-schedule/)).
 - **Agents see what their user can.** If every agent signs in as you, they all see all your projects. To keep an agent to one project, give it its own Leantime user (see [Running an AI agent as a team member](/installation/leantime-mcp/#running-an-ai-agent-as-a-team-member)).
 - **Overlapping tags cause double work.** If two agents share a tag, both may pick up the same to-do. Give each agent its own tag.
 - **Everything the agents read goes to their AI providers.** With several assistants, that's several providers. Check that this is allowed for your team.
 
-More limits that apply to every recipe are on [How to use AI for project management](/ai/recipes/#what-are-the-limits).
+More limits that apply to every guide are on [AI guides for Leantime](/ai/guides/#what-are-the-limits).
 
 ## Related
 
-- [How to use AI for project management](/ai/recipes/): more recipes
+- [AI guides for Leantime](/ai/guides/): more guides
 - [Give each AI agent its own to-do list](/ai/agent-todo-lists/): you hand work to agents
 - [Keep a decision log your AI assistant can read](/ai/decision-log/)
 - [Turn a plan into a milestone you can track](/ai/plan-to-milestone/)

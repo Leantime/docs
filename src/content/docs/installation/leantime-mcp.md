@@ -545,11 +545,11 @@ The assistant works best when you are specific about **which project** and **wha
 
 For examples and routines, see [Use Leantime from your AI assistant](/ai/use-leantime-from-your-ai-assistant/). They include updating to-dos by telling the assistant what you did, turning meeting notes into assigned to-dos, and starting a new project in one message.
 
-For complete recipes, see [How to use AI for project management](/ai/recipes/). They include turning meeting notes into to-dos, a standup report every morning and handing to-dos to a coding agent.
+For step-by-step guides, see [AI guides for Leantime](/ai/guides/). They include turning meeting notes into to-dos, a standup report every morning and handing to-dos to a coding agent.
 
 ## Step-by-step guides
 
-Each guide is one job, start to finish: what to ask, what you get back and what to check. They work with Claude, ChatGPT or any assistant that supports MCP. All of them are on [How to use AI for project management](/ai/recipes/).
+Each guide is one job, start to finish: what to ask, what you get back and what to check. They work with Claude, ChatGPT or any assistant that supports MCP. All of them are on [AI guides for Leantime](/ai/guides/).
 
 **For work:**
 - [Turn your notes into to-dos](/ai/meeting-notes-to-todos/)
