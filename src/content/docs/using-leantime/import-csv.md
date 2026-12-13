@@ -138,7 +138,7 @@ When nothing is left to fix or answer, you see **Ready to import** and the numbe
 - how each value maps, like "In Review → In progress";
 - epics becoming milestones;
 - the sprints that will be created, with their dates;
-- a new project with its team: you and the people its to-dos are assigned to. Only they can see it, plus the administrators and owners, who see every project.
+- a new project with its team: you and the people its to-dos are assigned to. Only they can see it. Administrators and owners see every project.
 
 ![Ready to import 8 rows, with 7 rows become to-dos open and a preview of a to-do and its sub-task](/_images/using-leantime/leantime-import-ready.webp)
 
