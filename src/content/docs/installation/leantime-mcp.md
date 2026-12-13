@@ -329,7 +329,7 @@ A tool can only do what your role allows in that project. For example, a Read On
 
 A few tools need more than a role in the project. By default:
 
-- **Creating or changing projects** needs the Company Manager role or higher.
+- **Creating or changing projects, and inviting people,** needs the Company Manager role or higher.
 - **Listing clients** needs the Administrator role or higher.
 - **Reading a whole project's time** needs a manager role in that project, or the Company Manager role or higher. Your own time needs no extra role.
 
@@ -342,7 +342,7 @@ A few tools need more than a role in the project. By default:
 | `findTasks` | Finds to-dos across your projects | Reads |
 | `getTicket` | Shows one to-do | Reads |
 | `getTaskStatusSummary` | Counts a project's to-dos by status | Reads |
-| `getNextWork` | Lists your open to-dos in the order to work on them (3.18) | Reads |
+| `getNextWork` | Lists open to-dos in the order to work on them, for you or anyone (3.18) | Reads |
 | `getStatusLabels` | Lists a project's statuses | Reads |
 | `getAllStatusLabelsByUserId` | Lists the statuses of all your projects | Reads |
 | `addTask` | Creates a to-do | Adds |
