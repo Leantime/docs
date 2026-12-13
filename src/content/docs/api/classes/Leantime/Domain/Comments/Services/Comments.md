@@ -326,4 +326,130 @@ View data
 
 
 ---
+### `leantime.rpc.Comments.Comments.logDecision`
 
+Records a decision as one comment, marked as a decision: the question, the options that were on the table, the one picked and why.
+
+```json
+{
+    "method": "leantime.rpc.Comments.Comments.logDecision",
+    "jsonrpc": "2.0",
+    "id": 1,
+    "params": {
+        "module": string,
+        "entityId": int,
+        "question": string,
+        "options": array,
+        "chosen": string,
+        "reason": string,
+    }
+}
+```
+
+**Parameters:**
+
+| Parameter | Type | Description |
+|-----------|------|-------------|
+| `module` | **string** | `ticket` (to-dos and milestones) or `project`. |
+| `entityId` | **int** | The to-do, milestone or project id. |
+| `question` | **string** | What had to be decided. |
+| `options` | **array** | The options, as text. 1 to 10. |
+| `chosen` | **string** | The option picked. |
+| `reason` | **string** | Why it was picked. Optional. |
+
+
+**Returns:**
+The new comment's id, or false when nothing was saved.
+```json
+{
+    "jsonrpc": "2.0",
+    "id": 1,
+    "result": int|false
+}
+```
+
+
+
+---
+### `leantime.rpc.Comments.Comments.logWorkSummary`
+
+Records finished work as one comment, marked as a summary: what changed, where the result is, and how long it took.
+
+```json
+{
+    "method": "leantime.rpc.Comments.Comments.logWorkSummary",
+    "jsonrpc": "2.0",
+    "id": 1,
+    "params": {
+        "module": string,
+        "entityId": int,
+        "summary": string,
+        "minutes": int|null,
+    }
+}
+```
+
+**Parameters:**
+
+| Parameter | Type | Description |
+|-----------|------|-------------|
+| `module` | **string** | `ticket` (to-dos and milestones) or `project`. |
+| `entityId` | **int** | The to-do, milestone or project id. |
+| `summary` | **string** | What was done, and where the result is. |
+| `minutes` | **int\|null** | How long the work took, in minutes. Optional. |
+
+
+**Returns:**
+The new comment's id, or false when nothing was saved.
+```json
+{
+    "jsonrpc": "2.0",
+    "id": 1,
+    "result": int|false
+}
+```
+
+
+
+---
+### `leantime.rpc.Comments.Comments.getDecisionLog`
+
+A project's decision log: its decision comments, newest first. Each says what it's on (the project, or a to-do or milestone) and links to it.
+
+```json
+{
+    "method": "leantime.rpc.Comments.Comments.getDecisionLog",
+    "jsonrpc": "2.0",
+    "id": 1,
+    "params": {
+        "projectId": int,
+        "from": string|null,
+        "until": string|null,
+        "limit": int,
+    }
+}
+```
+
+**Parameters:**
+
+| Parameter | Type | Description |
+|-----------|------|-------------|
+| `projectId` | **int** | The project id. |
+| `from` | **string\|null** | Only decisions at or after this time. A date without a time starts at the beginning of that day. |
+| `until` | **string\|null** | Only decisions at or before this time. A date without a time runs to the end of that day. |
+| `limit` | **int** | How many decisions, 1 to 200. Default 50. |
+
+
+**Returns:**
+The decisions, each with id, date, author, module, entityId, entityHeadline, link and text.
+```json
+{
+    "jsonrpc": "2.0",
+    "id": 1,
+    "result": array
+}
+```
+
+
+
+---

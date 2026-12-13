@@ -321,6 +321,8 @@ export default defineConfig({
 	// Pages that moved after the first docsify-to-Starlight conversion. Old docsify hash links
 	// (/#/ai/keycloak-sso) reach these paths through legacyRedirect first.
 	redirects: {
+		// Leantime 3.18 moved the Reminders service into Notifications (leantime.rpc.Notifications.Reminders).
+		'/api/classes/leantime/domain/reminders/services/reminders': '/api/classes/leantime/domain/notifications/services/reminders/',
 		'/ai/keycloak-sso': '/installation/keycloak-sso/',
 		// Pages retired in docs#136. Old walkthroughs with Leantime 2.x screenshots: creating projects is on Projects,
 		// the research board is the Blueprints templates (Lean Canvas, Project Value Canvas, Insights), and

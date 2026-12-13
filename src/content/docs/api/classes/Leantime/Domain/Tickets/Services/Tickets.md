@@ -2317,7 +2317,7 @@ Applies a kanban drag: sets the status of the posted cards and their manual kanb
 ---
 ### `leantime.rpc.Tickets.Tickets.delete`
 
-
+Deletes a to-do. Needs delete rights in its project. A to-do with logged time isn't deleted.
 
 ```json
 {
@@ -2325,27 +2325,22 @@ Applies a kanban drag: sets the status of the posted cards and their manual kanb
     "jsonrpc": "2.0",
     "id": 1,
     "params": {
-        "id": mixed,
+        "id": int,
+        "deleteSubtasks": bool,
     }
 }
 ```
-
-
-
-
-
-
-
 
 **Parameters:**
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `id` | **mixed** |  |
+| `id` | **int** | The to-do to delete. |
+| `deleteSubtasks` | **bool** | Also delete its subtasks, and theirs. Nothing is deleted unless you may delete every one and none has logged time. Default false. Leantime 3.18 and later. |
 
 
 **Returns:**
-
+True when deleted. Otherwise false, or an error message when the to-do can't be found, has time logged, or a subtask can't be deleted.
 ```json
 {
     "jsonrpc": "2.0",
@@ -2854,4 +2849,198 @@ An array of updated account todos or false if there was an error
 
 
 ---
+### `leantime.rpc.Tickets.Tickets.addStatusLabel`
 
+Adds one to-do status to a project, after its existing statuses and before Archived. Needs the right to edit projects.
+
+```json
+{
+    "method": "leantime.rpc.Tickets.Tickets.addStatusLabel",
+    "jsonrpc": "2.0",
+    "id": 1,
+    "params": {
+        "projectId": int,
+        "name": string,
+        "statusType": string,
+        "colour": string,
+        "showOnBoard": bool,
+    }
+}
+```
+
+**Parameters:**
+
+| Parameter | Type | Description |
+|-----------|------|-------------|
+| `projectId` | **int** | The project. |
+| `name` | **string** | The status's name, like `Awarded`. It can't match an existing status. |
+| `statusType` | **string** | Which group it counts in: `NEW` (not started), `INPROGRESS` (being worked on, including blocked or waiting) or `DONE` (finished). Default `NEW`. |
+| `colour` | **string** | The status color. Default `grey`. |
+| `showOnBoard` | **bool** | Whether it's a column on the kanban board. Default true. |
+
+
+**Returns:**
+The new status's id.
+```json
+{
+    "jsonrpc": "2.0",
+    "id": 1,
+    "result": int
+}
+```
+
+
+
+---
+### `leantime.rpc.Tickets.Tickets.addSubtask`
+
+Adds a subtask under a to-do. It goes in the parent's project, sprint and milestone, and is assigned to you unless `editorId` names someone on the project's team.
+
+```json
+{
+    "method": "leantime.rpc.Tickets.Tickets.addSubtask",
+    "jsonrpc": "2.0",
+    "id": 1,
+    "params": {
+        "parentTicketId": int,
+        "values": array,
+    }
+}
+```
+
+**Parameters:**
+
+| Parameter | Type | Description |
+|-----------|------|-------------|
+| `parentTicketId` | **int** | The parent to-do. |
+| `values` | **array** | `headline` (required), and optionally `description`, `status`, `editorId`, `dateToFinish`, `editFrom`, `editTo`, `priority`, `storypoints`, `planHours`, `hourRemaining`. |
+
+
+**Returns:**
+The new subtask's id, or false when the parent can't be found.
+```json
+{
+    "jsonrpc": "2.0",
+    "id": 1,
+    "result": int|false
+}
+```
+
+
+
+---
+### `leantime.rpc.Tickets.Tickets.bulkAddTickets`
+
+Adds several to-dos in one call, each like `quickAddTicket`. Each to-do is checked on its own: one that can't be added is reported, and the others are still added. The project team gets one summary per project.
+
+```json
+{
+    "method": "leantime.rpc.Tickets.Tickets.bulkAddTickets",
+    "jsonrpc": "2.0",
+    "id": 1,
+    "params": {
+        "tickets": array,
+    }
+}
+```
+
+**Parameters:**
+
+| Parameter | Type | Description |
+|-----------|------|-------------|
+| `tickets` | **array** | The to-dos, each with the fields of `quickAddTicket`. |
+
+
+**Returns:**
+One result per to-do, in order.
+```json
+{
+    "jsonrpc": "2.0",
+    "id": 1,
+    "result": array
+}
+```
+
+
+
+---
+### `leantime.rpc.Tickets.Tickets.changeTags`
+
+Adds and removes tags on a to-do without sending its whole tag list. Matching ignores case. A tag in both lists ends up removed.
+
+```json
+{
+    "method": "leantime.rpc.Tickets.Tickets.changeTags",
+    "jsonrpc": "2.0",
+    "id": 1,
+    "params": {
+        "id": int,
+        "add": string|array,
+        "remove": string|array,
+    }
+}
+```
+
+**Parameters:**
+
+| Parameter | Type | Description |
+|-----------|------|-------------|
+| `id` | **int** | The to-do id. |
+| `add` | **string\|array** | Tags to add: a comma-separated string or a list. |
+| `remove` | **string\|array** | Tags to remove: a comma-separated string or a list. |
+
+
+**Returns:**
+The to-do's tags after the change.
+```json
+{
+    "jsonrpc": "2.0",
+    "id": 1,
+    "result": array
+}
+```
+
+
+
+---
+### `leantime.rpc.Tickets.Tickets.getNextWork`
+
+What to work on next: open to-dos in a fixed order. To-dos in a milestone that's in progress come first, then to-dos in progress, then the rest. Within each, by priority, effort (smallest first) and due date. Done to-dos and to-dos whose Work Start is still ahead are left out.
+
+```json
+{
+    "method": "leantime.rpc.Tickets.Tickets.getNextWork",
+    "jsonrpc": "2.0",
+    "id": 1,
+    "params": {
+        "projectId": int|null,
+        "tag": string|null,
+        "userId": int|null,
+        "limit": int,
+    }
+}
+```
+
+**Parameters:**
+
+| Parameter | Type | Description |
+|-----------|------|-------------|
+| `projectId` | **int\|null** | Only this project. Default: every project you can see. |
+| `tag` | **string\|null** | Only to-dos with this tag, or any of several, comma-separated. |
+| `userId` | **int\|null** | Only to-dos assigned to this user. 0 for you. |
+| `limit` | **int** | How many, 1 to 50. Default 10. |
+
+
+**Returns:**
+The to-dos and how many there are in total.
+```json
+{
+    "jsonrpc": "2.0",
+    "id": 1,
+    "result": array{items: array, total: int}
+}
+```
+
+
+
+---
