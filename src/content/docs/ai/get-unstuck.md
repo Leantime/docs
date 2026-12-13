@@ -41,7 +41,7 @@ The assistant reads the to-do, plans the steps from the finished result back to 
 
 Good to know:
 
-- **Use effort sizes, not minutes.** Leantime keeps planned hours in whole hours, so "15 minutes" is saved as 0. An effort size of XS says "small" without that problem.
+- **Small steps keep their minutes from Leantime 3.18.** When the assistant adds the steps together, "15 minutes" is saved as a quarter of an hour. One step added on its own only takes whole hours. So does every step before 3.18. For those, ask for an effort size like XS instead.
 - **Ask for smaller steps** if the first one still feels big: "Make step 1 smaller. I want something I can do in ten minutes."
 
 ## Sort the steps by energy
@@ -106,7 +106,7 @@ The assistant counts to-dos marked done in each week. It's a rough count: Leanti
 
 - **The assistant can't find the to-do:** name the project, or give the to-do's number (#123).
 - **The steps come out too big:** ask for steps it would size XS, or "small enough to start in five minutes".
-- **You want to delete a step:** the assistant can't delete subtasks yet. Delete them in Leantime: open the to-do and remove them under **Subtasks**.
+- **You want to delete a step:** ask the assistant to delete that subtask. It asks you to confirm first. (Leantime Cloud, or Leantime 3.18 with MCP Server 2.2.0 or later. On older versions, delete it in Leantime.)
 - **Tags you had are gone:** adding tags through the assistant replaces a to-do's tags. Ask it to add them back.
 
 ## Related
