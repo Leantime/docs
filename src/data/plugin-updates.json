@@ -7,6 +7,14 @@
       "marketplace": "https://marketplace.leantime.io/product/advanced-auth/",
       "releases": [
         {
+          "version": "1.6.0",
+          "released": "2026-12-13",
+          "needs": "3.18.0",
+          "kind": "feature",
+          "text": "Enter your sign-in providers' credentials in Authentication Settings instead of the environment file, and connect any OpenID Connect provider.",
+          "details": "Client ID and secret, base URL, tenant and SAML 2.0 settings can be set on the screen. Environment variables still work as defaults. The custom OpenID Connect provider takes an issuer URL, client ID and secret, scopes, claim mapping, account creation and the role for new accounts."
+        },
+        {
           "version": "1.5.0",
           "released": "2026-11-22",
           "needs": "3.10.2",
@@ -90,6 +98,13 @@
       "marketplace": "https://marketplace.leantime.io/product/caldav-calendar-sync/",
       "releases": [
         {
+          "version": "1.1.1",
+          "released": "2026-12-13",
+          "needs": "3.13.3",
+          "kind": "fix",
+          "text": "Installs from the marketplace load now. Every earlier marketplace install stayed inactive, so update to this version and CalDAV starts working."
+        },
+        {
           "version": "1.1.0",
           "released": "2026-11-23",
           "needs": "3.14",
@@ -113,6 +128,13 @@
       "link": "/plugins/custom-fields/",
       "marketplace": "https://marketplace.leantime.io/product/leantime-customfields/",
       "releases": [
+        {
+          "version": "1.7.0",
+          "released": "2026-12-13",
+          "needs": "3.15",
+          "kind": "feature",
+          "text": "Custom fields in Leantime's import, on Leantime 3.18 and later: match a column to a custom field, or create one from a column, and the values are saved on each to-do."
+        },
         {
           "version": "1.6.0",
           "released": "2026-10-31",
@@ -156,11 +178,35 @@
       ]
     },
     {
+      "id": "custom-roles",
+      "name": "Custom Roles",
+      "link": "/plugins/custom-roles/",
+      "marketplace": "https://marketplace.leantime.io/product/custom-roles/",
+      "releases": [
+        {
+          "version": "1.0.0",
+          "released": "2026-12-13",
+          "needs": "3.17",
+          "kind": "feature",
+          "text": "First release. Make your own roles and choose exactly what each one can do: start from a built-in role, change its permissions, and give it to people, API keys and project teams.",
+          "details": "Safe deletes move a role's people to another role first. Every change is recorded. Nobody can grant what they don't hold. Custom roles keep working if the plugin is switched off."
+        }
+      ]
+    },
+    {
       "id": "mcp-server",
       "name": "MCP Server",
       "link": "/installation/leantime-mcp/",
       "marketplace": "https://marketplace.leantime.io/product/mcp-server/",
       "releases": [
+        {
+          "version": "2.2.0",
+          "released": "2026-12-13",
+          "needs": "3.13",
+          "kind": "feature",
+          "text": "Many new tools for your AI assistant, when your Leantime is 3.18 or later: delete and archive to-dos, docs, ideas, files, invites, decision logs, standups, the week ahead and more. New standup and weekly-summary prompts.",
+          "details": "Tool calls run with the same permission checks as the JSON-RPC API. Other plugins can add their own tools. The docs search tool is removed: point your assistant to docs.leantime.io/llms.txt instead."
+        },
         {
           "version": "2.1.0",
           "released": "2026-11-23",
@@ -299,6 +345,14 @@
       "marketplace": "https://marketplace.leantime.io/product/leantime-program-plans/",
       "releases": [
         {
+          "version": "1.7.0",
+          "released": "2026-12-13",
+          "needs": "3.13",
+          "kind": "feature",
+          "text": "Your AI assistant can create a program, read the program report, and manage its budget lines, people and partners.",
+          "details": "Creating a program needs the right to create projects: Company Manager and up, unless you change it with Custom Roles. Changing a program's resources needs edit rights in the program. The Budget tile shows at-risk lines in color."
+        },
+        {
           "version": "1.6.2",
           "released": "2026-11-23",
           "needs": "3.13",
@@ -361,6 +415,14 @@
       "marketplace": "https://marketplace.leantime.io/product/recurring-tasks/",
       "releases": [
         {
+          "version": "1.5.0",
+          "released": "2026-12-13",
+          "needs": null,
+          "kind": "feature",
+          "text": "Your AI assistant can make a to-do repeat, change how it repeats, or stop it.",
+          "details": "The repeat button, the new to-do form and the assistant save repeats the same way. When saving or stopping a repeat fails, the button says so."
+        },
+        {
           "version": "1.4.0",
           "released": "2026-11-23",
           "needs": "3.10.2",
@@ -407,6 +469,14 @@
       "link": "/plugins/strategy-pro/",
       "marketplace": "https://marketplace.leantime.io/product/leantime-strategies/",
       "releases": [
+        {
+          "version": "1.7.0",
+          "released": "2026-12-13",
+          "needs": "3.13",
+          "kind": "feature",
+          "text": "Your AI assistant can create a strategy, fill and rate its Logic Model board, and read the strategy report.",
+          "details": "Creating a strategy needs the right to create projects: Company Manager and up, unless you change it with Custom Roles. The strategy report adds up Link & Report goals from their linked goals. The Logic Model wizard offers the milestones that are done, using each project's own Done statuses."
+        },
         {
           "version": "1.6.2",
           "released": "2026-11-23",
@@ -472,11 +542,35 @@
       "highlight": "1.5.0"
     },
     {
+      "id": "weekly-planner",
+      "name": "Weekly Planner",
+      "link": "/plugins/weekly-planner/",
+      "marketplace": "https://marketplace.leantime.io/product/weekly-planner/",
+      "releases": [
+        {
+          "version": "1.0.0",
+          "released": "2026-12-13",
+          "needs": "3.17",
+          "kind": "feature",
+          "text": "First release. Your own plan for the week: pick the to-dos you'd like to get to and put each one on the day you plan to work on it. Due dates never change.",
+          "details": "Ideas for the week from your own to-dos, this week and next, a Plan menu on to-dos in My ToDos, Simple and Cards views, and your own days. Leantime 3.18 adds arrows to switch weeks, today's column highlighted and smaller groups."
+        }
+      ]
+    },
+    {
       "id": "whiteboards",
       "name": "Whiteboards",
       "link": "/plugins/whiteboards/",
       "marketplace": "https://marketplace.leantime.io/product/leantime-whiteboards/",
       "releases": [
+        {
+          "version": "1.6.0",
+          "released": "2026-12-13",
+          "needs": "3.13",
+          "kind": "feature",
+          "text": "Your AI assistant can list whiteboards, read the text on one, and create whiteboards with sticky notes.",
+          "details": "Notes line up with lines, arrows and drawings. Listing groups and adding notes need Leantime 3.18. On older versions the assistant is told so instead of failing."
+        },
         {
           "version": "1.5.2",
           "released": "2026-11-23",

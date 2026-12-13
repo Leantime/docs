@@ -1,5 +1,5 @@
 {
-  "latest": "3.17",
+  "latest": "3.18",
   "oldest": "3.6",
   "versions": [
     "3.5",
@@ -14,7 +14,8 @@
     "3.14",
     "3.15",
     "3.16",
-    "3.17"
+    "3.17",
+    "3.18"
   ],
   "released": {
     "3.6.0": "2026-01-22",
@@ -39,7 +40,8 @@
     "3.15.2": "2026-11-16",
     "3.15.3": "2026-11-16",
     "3.16.0": "2026-11-23",
-    "3.17.0": "2026-11-23"
+    "3.17.0": "2026-11-23",
+    "3.18.0": "2026-12-13"
   },
   "themes": [
     {
@@ -92,6 +94,64 @@
     }
   ],
   "items": [
+    {
+      "since": "3.18.0",
+      "theme": "notify",
+      "title": "Weekly summary",
+      "highlight": true,
+      "text": "One calm message a week: what's coming up in the next seven days and what you finished last week. On for everyone, Monday at 08:00, and only when there's something to show.",
+      "link": "/using-leantime/reminders/"
+    },
+    {
+      "since": "3.18.0",
+      "theme": "admin",
+      "title": "Import from Jira, Excel and CSV",
+      "highlight": true,
+      "text": "A guided import that reads Excel and any CSV, translates Jira's names and statuses, asks one question at a time and shows a preview before anything is imported.",
+      "link": "/using-leantime/import-csv/"
+    },
+    {
+      "since": "3.18.0",
+      "theme": "ai",
+      "title": "Your assistant does much more",
+      "highlight": true,
+      "text": "Delete and archive to-dos, read and write docs and ideas, attach files, invite people, keep a decision log, and write standups and weekly summaries.",
+      "plugin": "MCP Server 2.2.0",
+      "link": "/installation/leantime-mcp/#what-the-assistant-can-do"
+    },
+    {
+      "since": "3.18.0",
+      "theme": "tasks",
+      "title": "Board settings and column focus",
+      "text": "The board's options moved behind the gear at the top right. Click a column's name to highlight that column.",
+      "link": "/using-leantime/task-management/"
+    },
+    {
+      "since": "3.18.0",
+      "theme": "tasks",
+      "title": "Delete subtasks with their to-do",
+      "text": "Deleting a to-do can delete its subtasks too.",
+      "link": "/using-leantime/task-management/#how-do-i-delete-a-to-do"
+    },
+    {
+      "since": "3.18.0",
+      "theme": "projects",
+      "title": "Projects without a client",
+      "text": "New projects without a client go under a default client you choose in Company Settings, or under none."
+    },
+    {
+      "since": "3.18.0",
+      "theme": "admin",
+      "title": "Switch off emoji suggestions",
+      "text": "Administrators can stop the emoji list that opens when you type a colon in the editor.",
+      "link": "/using-leantime/company-settings/"
+    },
+    {
+      "since": "3.18.0",
+      "theme": "security",
+      "title": "The same permission checks everywhere",
+      "text": "Every action checks its permission the same way, whether it comes from the screen, the API or an AI assistant."
+    },
     {
       "since": "3.17.0",
       "theme": "notify",
@@ -645,6 +705,12 @@
       "kind": "database",
       "text": "Morning summaries are on for everyone and need Leantime's scheduled jobs (cron). To-dos can only be assigned to people who can see the project.",
       "plugins": "MCP Server 2.1.0 for the reminder tools. CalDAV 1.1.0."
+    },
+    {
+      "since": "3.18.0",
+      "kind": "database",
+      "text": "Finish the database update before AI assistants and the mobile app can connect again. Weekly summaries start for everyone and need the scheduled jobs, which now also run Leantime's job queue.",
+      "plugins": "MCP Server 2.2.0 for the new tools. CalDAV 1.1.1 if you installed it from the marketplace. Advanced Authentication 1.6.0 needs 3.18."
     }
   ],
   "mobile": [
