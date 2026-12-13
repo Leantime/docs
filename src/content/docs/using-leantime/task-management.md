@@ -15,7 +15,7 @@ To-Dos are the work in a Leantime project. Each one has an owner, a status, a pr
 Use **+ New**, or add one straight into a column:
 
 - **From anywhere on the page:** click **+ New → Add To-Do**. A window opens where you fill in everything at once.
-- **Straight into a column:** click the **+** next to a Kanban column's name (it shows when you point at the column; **Add To-Do** at the top of the column before Leantime 3.18), type the title and press **Enter**. **Shift+Enter** saves it and starts the next one. **Esc** cancels (see [Keyboard shortcuts](/using-leantime/keyboard-shortcuts/)). The to-do starts in that column's status and is assigned to you.
+- **Straight into a column:** click the **+** next to a Kanban column's name. It shows when you point at the column. On a board grouped with **Group By**, each swimlane has its own **+** at the top of each column. Before Leantime 3.18, it's **Add To-Do** at the top of the column. Type the title and press **Enter**. **Shift+Enter** saves it and starts the next one. **Esc** cancels (see [Keyboard shortcuts](/using-leantime/keyboard-shortcuts/)). The to-do starts in that column's status and is assigned to you.
 - **In the List view:** type in the **Create new task** box.
 
 Adding to-dos needs the Editor role or higher.

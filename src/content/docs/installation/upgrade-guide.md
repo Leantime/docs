@@ -30,7 +30,7 @@ Most releases fix security or privacy problems, not only add features. An older 
 - **3.10:** closes a way for any signed-in user to take over another account, and hardens sign-in, single sign-on and forms.
 - **3.15:** deactivating someone ends their sessions and stops their API keys. Your calendar shows only your own personal events, and comment feeds for AI tools respect project access.
 - **3.17:** to-dos can only be assigned to people who can see the project.
-- **3.18:** every action checks its permission the same way, whether it comes from the screen, the API or an AI assistant.
+- **3.18:** the API and AI assistants check permissions in one shared place, the same way for both.
 
 To see everything you'd get, pick your version on [What's new in Leantime](/whats-new/). One upgrade takes you straight to the latest version. You don't need the versions in between.
 

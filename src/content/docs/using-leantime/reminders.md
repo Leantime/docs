@@ -65,7 +65,7 @@ It arrives on **Monday at 08:00** in your time zone unless you choose another da
 - **By email,** with the subject "This week: …", if you get email notifications.
 - **On your phone,** if you get phone notifications.
 
-Is it due the same morning as your morning summary? Then you get one message with both.
+Set it to the same time as your morning summary? Then you get one message with both. At different times, you get two.
 
 Click the summary, or **See your week** in the email, to open the **Your week** panel with every item.
 
