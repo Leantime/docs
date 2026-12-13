@@ -115,7 +115,7 @@
       "theme": "ai",
       "title": "Your assistant does much more",
       "highlight": true,
-      "text": "Delete and archive to-dos, read and write docs and ideas, attach files, invite people, keep a decision log, and write standups and weekly summaries.",
+      "text": "Nearly double the tools: 113, up from 65. That's 91 in Leantime plus 22 from plugins. Delete and archive to-dos, read and write docs and ideas, attach files, invite people, keep a decision log, and write standups and weekly summaries.",
       "plugin": "MCP Server 2.2.0",
       "link": "/installation/leantime-mcp/#what-the-assistant-can-do"
     },
@@ -149,8 +149,8 @@
     {
       "since": "3.18.0",
       "theme": "security",
-      "title": "The same permission checks everywhere",
-      "text": "Every action checks its permission the same way, whether it comes from the screen, the API or an AI assistant."
+      "title": "One permission check for the API and AI",
+      "text": "The API and AI assistants check permissions in one shared place, the same way for both."
     },
     {
       "since": "3.18.0",
