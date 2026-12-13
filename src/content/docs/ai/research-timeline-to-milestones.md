@@ -73,6 +73,7 @@ If one of them still won't start, see [Get unstuck: find the first step that fit
 
 ## Related
 
+- [Turn your specific aims into milestones](/ai/specific-aims-to-milestones/): start from your aims instead of a timeline
 - [Track research progress with a number](/ai/research-goal-numbers/)
 - [Turn advisor or funder meetings into to-dos](/ai/advisor-meeting-to-todos/)
 - [Draft a research update and post it to the project](/ai/research-update/)

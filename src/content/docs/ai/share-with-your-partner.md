@@ -70,7 +70,7 @@ Your partner can connect their own AI assistant the same way (see [Connect your 
 
 ## Related
 
-- [How to use AI for the project work you already do](/ai/recipes/): more recipes
+- [How to use AI for project management](/ai/recipes/): more recipes
 - [Plan a party or a wedding](/ai/plan-a-party/)
 - [Keep track of bills and money dates](/ai/bills-and-money-dates/)
 - [Run a home project, on your own or with a contractor](/ai/home-project/)
