@@ -1,6 +1,6 @@
 ---
 title: "Custom Roles"
-description: "What the Custom Roles plugin adds to Leantime, how to install it on your own server, and what happens to your roles if it's switched off or its license ends."
+description: "What the Custom Roles plugin adds to Leantime, how to install it on your own server, and what happens to your custom roles if the plugin is switched off."
 head:
   - tag: title
     content: "Custom Roles plugin: install it on self-hosted Leantime"
@@ -49,9 +49,13 @@ Leantime checks the marketplace for plugin updates every day and tells administr
 
 Administrators and Owners, by default. They have **Manage roles and permissions**. You can give that permission to a custom role too. Nobody can work with roles ranked above their own.
 
-## What happens if it's switched off or the license ends?
+## What happens if it's switched off?
 
-Custom roles are ordinary Leantime roles. They keep working and stay with the people, API keys and project teams that have them. Only the **Roles & Permissions** pages go away. Install or switch on the plugin again to change them.
+Custom roles are ordinary Leantime roles. They keep working and stay with the people, API keys and project teams that have them. Only the **Roles & Permissions** pages go away. Switch the plugin on again to change them.
+
+That's true however it gets switched off: by you, or by Leantime when you have more users than the license allows.
+
+The license itself doesn't run out. Ending the yearly updates and support plan only stops updates; the plugin keeps working on the Leantime versions it supports (see [Do I have to pay every year?](/installation/buy-plugins/#do-i-have-to-pay-every-year)).
 
 ## What if something goes wrong?
 
