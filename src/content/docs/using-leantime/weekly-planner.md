@@ -41,7 +41,7 @@ Finished to-dos stay on their day, crossed through. That way you can look back a
 
 ## What does putting a to-do on a day change?
 
-It sets the to-do's **Work Start** date to that day. That makes it a planned to-do (see [What do planned and time-boxed mean?](/using-leantime/task-management/#what-do-planned-and-time-boxed-mean)). Your team sees that date on the to-do and on calendars, as an all-day item.
+It sets the to-do's **Work Start** date to that day. That makes it a planned to-do (see [What do planned and time-boxed mean?](/using-leantime/task-management/#what-do-planned-and-time-boxed-mean)). Anyone who can open the to-do sees that date. It also shows as an all-day **Planned:** item on the calendars of the people assigned to it or collaborating on it, unless they hid planned days (see [Why do some to-dos show as "Planned:"?](/using-leantime/calendars/#why-do-some-to-dos-show-as-planned)).
 
 The due date stays as it is. Planning Wednesday for a to-do due Friday leaves Friday as the due date.
 
@@ -133,7 +133,7 @@ No. It only sets and clears the **Work Start** date. Due dates stay as they are.
 
 ### Can my team see my plan?
 
-They see the **Work Start** date on each to-do you planned, and the all-day item on calendars. They don't see your week's list or the to-dos you keep under **Any time**.
+Anyone who can open a to-do you planned sees its **Work Start** date. People assigned to it or collaborating on it also see the all-day item on their calendar. Nobody sees your week's list: which to-dos you picked is only yours. The to-dos themselves stay visible as usual, including the ones under **Any time**.
 
 ### Why is Saturday showing when I only work weekdays?
 
