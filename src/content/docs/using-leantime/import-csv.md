@@ -79,8 +79,8 @@ Exports from Jira, Trello, Asana and Planner are usually to-dos. When the file l
 
 Each column of your file shows its first value and the Leantime field it goes into.
 
-- **Already matched:** columns named like a Leantime field, and the usual names from other tools. For example, Summary, Card Name or Task go into **Title**. Assignee or Owner go into **Assigned To**. Labels go into **Tags**.
-- **Jira:** click **Match the columns for me**. Leantime fills in the matching for a Jira export. You can still change anything.
+- **Already matched:** columns named like a Leantime field, like **Title** or **Due Date**.
+- **Match the columns for me:** click it to match the usual names from other tools too. For example, Summary, Card Name or Task go into **Title**, Assignee or Owner into **Assigned To**, and Labels into **Tags**. For a Jira export, it fills in the Jira matching. You can still change anything.
 - **Don't import:** choose this for a column you don't want. Empty columns are hidden.
 - **Project:** without a Project column, every row goes into the project you choose. With one, each row goes into the project it names. Rows with an empty cell go into the project you chose.
 
@@ -91,7 +91,7 @@ The guide next to the columns says what each field accepts:
 | **Title** | Every row needs one. |
 | **Assigned To** | An email address or a full name. An empty cell stays unassigned. Without the column, new items are yours. |
 | **Priority** | Critical, High, Medium, Low, Lowest, or 1 to 5. |
-| **Status** | A status of the project, like New or Done. Other values become New. |
+| **Status** | A status of the project, like New or Done. Leantime asks about other values on the next step. |
 | **Dates** | Your date format from **My Profile**, or like 2026-12-01. |
 | **Hours** | Numbers like 1.5 or 1,5. |
 
@@ -112,9 +112,11 @@ Nothing is imported until every row is ready.
 
 ### Questions
 
-When a value doesn't match anything in Leantime, Leantime asks what it becomes. For example, a person's name it doesn't know, a status, a priority, a type, an effort or a project. For a project, you can also choose to create it.
+When a value doesn't match anything in Leantime, Leantime asks what it becomes. For example, a person's name it doesn't know, a status the project doesn't have, a priority, a type, an effort or a project. For a project, you can also choose to create it.
 
-Every question has **Skip for now**. The file's value then stays in each to-do's description. The to-do also gets a tag to find it later, like **person to check** or **status to check**. You fill those in after the import.
+Every question except a project has **Skip for now**. The file's value then stays in each to-do's description. The to-do also gets a tag to find it later, like **person to check** or **status to check**. New to-dos come in without that value: a skipped status becomes **New**, a skipped type **Task**. To-dos you're updating keep the value they had.
+
+A project can't be skipped. Choose one, or create it.
 
 ### Ready
 
@@ -173,11 +175,11 @@ Reporter, Creator, Updated, Resolved, Time Spent, Comment, Watchers, Attachment,
 
 If some rows can't be saved, Done says how many came in and how many didn't. It lists the rows that failed. Fix those rows, then import only them.
 
-Don't import the whole file again. That creates a second copy of the rows that already came in.
+Don't import the whole file again without checking. Rows Leantime recognises from the earlier import, by their source key like Jira's issue key or by a Leantime Id, are updated. Other rows come in a second time. The **Check** step says how many rows it recognises from before.
 
 ## Can I update items I already imported?
 
-Yes. Leantime remembers where each row came from, like Jira's issue key. Import a newer export of the same file, and the **Check** step offers to update the to-dos you imported before. Your earlier answers are kept.
+Yes. Leantime remembers where each row came from, like Jira's issue key. Import a newer export of the same file, and the **Check** step offers to update the to-dos you imported before. Leantime doesn't remember your earlier answers, so answer its questions again for the new file.
 
 You can also update to-dos by their Leantime ID: put it in a column matched to **Id**. A row with an Id updates that to-do.
 
