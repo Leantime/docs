@@ -324,7 +324,7 @@ You don't call these tools yourself. The assistant picks them from what you ask.
 
 **Type** says what a tool does to your data. **Reads** only looks. **Adds** creates something new. **Changes** edits something that exists. **Deletes** removes it.
 
-Leantime has 91 tools. Four plugins add 22 more, 113 in all. Tools marked **(3.18)** need Leantime Cloud, or Leantime 3.18 or later with MCP Server plugin 2.2.0 or later.
+Leantime has 91 tools. Four plugins add 22 more, 113 in all. Tools marked **(3.18)** need Leantime Cloud, or Leantime 3.18 or later with MCP Server plugin 2.2.0 or later. The plugin tools are new in 3.18 too, except `seedResourcesFromProjects`. They also need the latest version of their plugin.
 
 A tool can only do what your role allows in that project. For example, a Read Only user can use the "Reads" tools but can't change to-dos.
 
@@ -332,6 +332,7 @@ A few tools need more than a role in the project. By default:
 
 - **Creating or changing projects** needs the Company Manager role or higher.
 - **Inviting people** needs the Company Manager role or higher.
+- **Adding or renaming statuses** needs the Company Manager role or higher.
 - **Listing clients** needs the Administrator role or higher.
 - **Reading a whole project's time** needs a manager role in that project, or the Company Manager role or higher. Your own time needs no extra role.
 
