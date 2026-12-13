@@ -26,14 +26,18 @@ The Custom Roles plugin lets administrators make their own roles in Leantime and
 
 ## What does it add?
 
+Roles you design yourself, and the tools to manage them safely:
+
 - **Your own roles,** started from a built-in role or cloned from another custom role. See [How do I create a role?](/using-leantime/custom-roles/#how-do-i-create-a-role)
-- **One permissions table** per role, grouped by area, that marks what differs from the base role. See [How do I choose what a role can do?](/using-leantime/custom-roles/#how-do-i-choose-what-a-role-can-do)
+- **One permissions table** per role, grouped by area. It marks what differs from the base role. See [How do I choose what a role can do?](/using-leantime/custom-roles/#how-do-i-choose-what-a-role-can-do)
 - **Custom roles everywhere you pick a role:** for users, API keys and project teams. See [How do I give a role to someone?](/using-leantime/custom-roles/#how-do-i-give-a-role-to-someone)
 - **Safe deletes** that move a role's people to another role first. See [How do I delete a role?](/using-leantime/custom-roles/#how-do-i-delete-a-role)
 - **A full change history,** with who changed what and when. See [Where do I see what changed?](/using-leantime/custom-roles/#where-do-i-see-what-changed)
 - **Safeguards,** so nobody grants what they don't hold. See [What can't I do?](/using-leantime/custom-roles/#what-cant-i-do)
 
 ## How do I install it on my own server?
+
+Get a license on the Leantime Marketplace, then install it with the key:
 
 - **Leantime version:** 3.17.0 or later. To check your version, click the **?** (help) icon at the top right. The version is under **System**.
 - **Get a license:** on the Leantime Marketplace it's called [Custom Roles](https://marketplace.leantime.io/product/custom-roles/). The license is sized by the number of users in your Leantime (see [What counts as a user?](/installation/plugin-licenses/#what-counts-as-a-user-for-a-plugin-license)).
@@ -53,16 +57,18 @@ Administrators and Owners, by default. They have **Manage roles and permissions*
 
 Custom roles are ordinary Leantime roles. They keep working and stay with the people, API keys and project teams that have them. Only the **Roles & Permissions** pages go away. Switch the plugin on again to change them.
 
-That's true however it gets switched off: by you, or by Leantime when you have more users than the license allows.
+That's true however it gets switched off. You may switch it off yourself. Or Leantime switches it off when you have more users than the license allows.
 
-The license itself doesn't run out. Ending the yearly updates and support plan only stops updates; the plugin keeps working on the Leantime versions it supports (see [Do I have to pay every year?](/installation/buy-plugins/#do-i-have-to-pay-every-year)).
+The license itself doesn't run out. Ending the yearly updates and support plan only stops updates. The plugin keeps working on the Leantime versions it supports (see [Do I have to pay every year?](/installation/buy-plugins/#do-i-have-to-pay-every-year)).
 
 ## What if something goes wrong?
+
+Most problems come from the plugin being off, Leantime being too old, or a missing permission:
 
 - **There's no Roles & Permissions under Company:** check three things. The plugin is on in **My Apps**. Your Leantime is 3.17.0 or later. Your role has **Manage roles and permissions**.
 - **The plugin shows "Not compatible":** your Leantime is older than 3.17.0. Update Leantime first (see [Upgrade guide](/installation/upgrade-guide/)).
 - **A permission is locked:** you don't hold it yourself, so you can't give it to a role.
-- **The plugin switched itself off:** your Leantime has more users than the license allows, or the plugin kept causing errors. See [Plugin licenses, updates and problems](/installation/plugin-licenses/). Your custom roles keep working in the meantime.
+- **The plugin switched itself off:** your Leantime has more users than the license allows. Or the plugin kept causing errors. See [Plugin licenses, updates and problems](/installation/plugin-licenses/). Your custom roles keep working in the meantime.
 
 ## Related
 

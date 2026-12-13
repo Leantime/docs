@@ -39,6 +39,8 @@ The built-in roles stay as they are (see [Roles](/using-leantime/user-management
 
 ## How do I create a role?
 
+Start from a built-in role and give the new one a name:
+
 1. **Open Company → Roles & Permissions.**
 2. **Click New role.**
 3. **Give it a name**, and a description if you like.
@@ -51,7 +53,7 @@ To start from a role you already made, open the **⋮** next to it and choose **
 
 ## How do I choose what a role can do?
 
-The role's page lists every permission in one table, grouped by area: To-Dos, Projects, Timesheets and so on.
+The role's page lists every permission in one table. They're grouped by area, like To-Dos, Projects and Timesheets.
 
 1. **Tick the permissions** the role should have. Clear the ones it shouldn't.
 2. **Click Save permissions.** The change applies on people's next click. Nobody needs to sign in again.
@@ -82,6 +84,8 @@ The role's page lists who has it, under **Who has this role**.
 
 ## How do I delete a role?
 
+First choose what its people get instead. Then delete it:
+
 1. **Open the role**, or its **⋮** on **Roles & Permissions**.
 2. **Click Delete.**
 3. **Choose what its people get instead.** **Users and API keys get** a role you pick. **Project memberships get** another role, or **Inherit** to follow each person's own role.
@@ -102,7 +106,7 @@ Every change is recorded with who made it and when. That includes creating, clon
 
 Leantime stops anyone from giving away more than they have:
 
-- **You can't work with roles ranked above your own.** You can view them, but not change, clone, delete or give them.
+- **You can't work with roles ranked above your own.** You can view them. You can't change, clone, delete or give them.
 - **You can only grant permissions you hold.** The others show, but locked.
 - **You can't lock yourself out.** You can't take **Manage roles and permissions** away from your own role, or delete the role you hold.
 - **The Owner role always keeps every permission.**
