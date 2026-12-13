@@ -329,7 +329,8 @@ A tool can only do what your role allows in that project. For example, a Read On
 
 A few tools need more than a role in the project. By default:
 
-- **Creating or changing projects, and inviting people,** needs the Company Manager role or higher.
+- **Creating or changing projects** needs the Company Manager role or higher.
+- **Inviting people** needs the Company Manager role or higher.
 - **Listing clients** needs the Administrator role or higher.
 - **Reading a whole project's time** needs a manager role in that project, or the Company Manager role or higher. Your own time needs no extra role.
 
