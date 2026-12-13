@@ -6,14 +6,16 @@ head:
     content: "To-dos (tasks) in Leantime: kanban, subtasks and sprints"
 ---
 
-To-Dos are the work in a project. Each one has an owner, a status, a priority and a size. It can also belong to a milestone. Open **To-Dos** in a project's menu to see them as a [Kanban](/knowledge-base/kanban/) board, a table or a list. Break bigger to-dos into subtasks, add collaborators who need to follow along, and group the board into swimlanes when it gets busy.
+To-Dos are the work in a Leantime project. Each one has an owner, a status, a priority and a size. It can also belong to a milestone. Open **To-Dos** in a project's menu to see them as a [Kanban](/knowledge-base/kanban/) board, a table or a list. Break bigger to-dos into subtasks, add collaborators who need to follow along, and group the board into swimlanes when it gets busy.
 
 ![Leantime's to-dos Kanban board: columns New, Blocked, In Progress, Waiting for Approval and Done, with New outlined](/_images/using-leantime/leantime-todos-kanban-board.webp)
 
 ## How do I add a to-do in Leantime?
 
+Use **+ New**, or add one straight into a column:
+
 - **From anywhere on the page:** click **+ New → Add To-Do**. A window opens where you fill in everything at once.
-- **Straight into a column:** click **Add To-Do** at the top of a Kanban column, type the title and press **Enter**. **Shift+Enter** saves it and starts the next one. **Esc** cancels (see [Keyboard shortcuts](/using-leantime/keyboard-shortcuts/)). The to-do starts in that column's status and is assigned to you.
+- **Straight into a column:** click the **+** next to a Kanban column's name (it shows when you point at the column; **Add To-Do** at the top of the column before Leantime 3.18), type the title and press **Enter**. **Shift+Enter** saves it and starts the next one. **Esc** cancels (see [Keyboard shortcuts](/using-leantime/keyboard-shortcuts/)). The to-do starts in that column's status and is assigned to you.
 - **In the List view:** type in the **Create new task** box.
 
 Adding to-dos needs the Editor role or higher.
@@ -54,8 +56,10 @@ If several people each do a separate part, give each part its own subtask and as
 
 ## How do I break a to-do into subtasks?
 
+Add them at the bottom of the to-do:
+
 1. **Open the to-do** and scroll to **Subtasks**.
-2. **Click Add Task,** type what needs doing, and click **Save**.
+2. **Click + Add Subtask** (**Add Task** before Leantime 3.18), type what needs doing, and click **Save**.
 
 ![A to-do's Subtasks section: Add Task (outlined), and two subtasks with their effort and status](/_images/using-leantime/leantime-todo-subtasks.webp)
 
@@ -192,6 +196,8 @@ Open the to-do's **⋮** menu and choose **Track Time → Start Work**. Choose *
 Sprints are optional. Use the menu next to **To-Dos** at the top of the page to **Create Sprint**. The same menu switches between **All To-Dos**, the **Backlog** and each sprint. A to-do's **Sprint** field puts it in one. See [Sprints](/using-leantime/sprints/).
 
 ## Who can do what with to-dos?
+
+It depends on your role:
 
 | Role | To-dos |
 | --- | --- |
