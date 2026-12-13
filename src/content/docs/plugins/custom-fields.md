@@ -7,6 +7,7 @@ head:
 plugin:
   name: "Custom Fields"
   url: "https://marketplace.leantime.io/product/leantime-customfields/"
+checked: "3.18"
 ---
 
 The Custom Fields plugin lets you add your own fields to to-dos. They hold the details your team tracks that Leantime doesn't have a field for: a budget code, a cost estimate, which client contact asked for it.
@@ -18,6 +19,7 @@ The Custom Fields plugin lets you add your own fields to to-dos. They hold the d
 - **Your own fields on to-dos:** short and long text, numbers, dropdowns, checkboxes, radio buttons and yes or no. See [Which field types can I use?](/using-leantime/custom-fields/#which-field-types-can-i-use)
 - **Fields for every project or only some:** show a field in one project, all but one, or on one to-do. See [How do I show a field only on some to-dos?](/using-leantime/custom-fields/#how-do-i-show-a-field-only-on-some-to-dos)
 - **A Custom Fields tab** on each to-do, where people fill them in. See [How do I fill in custom fields on a to-do?](/using-leantime/custom-fields/#how-do-i-fill-in-custom-fields-on-a-to-do)
+- **Custom fields in the import,** from Leantime 3.18 and Custom Fields 1.7.0. Fill them from a column, or make a new field from one. See [Can I import custom field values?](/using-leantime/custom-fields/#can-i-import-custom-field-values)
 
 ## Do I have it on Leantime Cloud?
 

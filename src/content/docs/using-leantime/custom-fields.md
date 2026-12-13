@@ -7,6 +7,17 @@ head:
 plugin:
   name: "Custom Fields"
   url: "https://marketplace.leantime.io/product/leantime-customfields/"
+checked: "3.18"
+glance:
+  minutes: 10
+  level: Beginner
+  needs:
+    - "The Administrator or Owner role, to add fields"
+    - "The Editor role or higher, to fill them in"
+  where:
+    - "Leantime, under **Company → Custom Fields**"
+    - "The to-do's **Custom Fields** tab"
+  result: "Your own fields on to-dos, in every project or only the ones that need them."
 ---
 
 Every team tracks something Leantime doesn't have a field for: a budget code, a cost estimate, which client contact asked for it. The Custom Fields plugin lets you add your own fields to to-dos, for every project or only the ones that need them.
@@ -30,6 +41,8 @@ Custom fields are set up once for your whole Leantime, by an Administrator or Ow
 ![The Custom Fields settings: a Food type field with its choices and Display Conditions (outlined), shown on one project's to-dos](/_images/plugins/leantime-custom-fields-settings.webp)
 
 ## Which field types can I use?
+
+Seven types, from short text to yes or no:
 
 | Type | What people enter |
 | --- | --- |
@@ -56,10 +69,33 @@ Click **Add a rule** for more than one. A field shows on a to-do that matches an
 
 ## How do I fill in custom fields on a to-do?
 
+On the to-do itself, in two steps:
+
 1. **Open the to-do** and click the **Custom Fields** tab at the top.
 2. **Fill in the fields** and click **Save**.
 
 Custom fields are on the to-do's **Custom Fields** tab only. They aren't on the form for a new to-do, so save the to-do first. They don't show in the to-do lists or in exports either. Filling them in needs the Editor role or higher in the project.
+
+## Can I import custom field values?
+
+Yes, from Leantime 3.18 with Custom Fields 1.7.0. The import fills them in (see [Import into Leantime](/using-leantime/import-csv/)).
+
+Match the columns of a to-do file, and your custom fields are in the list. Each says "(custom field)" after its name. Pick one for a column. Each imported to-do gets that column's value.
+
+No field for the column yet? Pick **New custom field from this column**. Leantime creates the field for the projects the to-dos go into. It picks the type from the values:
+
+- **Number** when every value is a number.
+- **Long text** when a value is longer than 255 characters or has more than one line.
+- **Dropdown** when the column has 10 or fewer different values that repeat. They become the choices.
+- **Short text** for anything else.
+
+Is there already a field with the same name? Then Leantime uses that field instead of making a new one. After the import, a message says how many values were saved. They're on each to-do's **Custom Fields** tab.
+
+### Can I turn columns from earlier imports into fields?
+
+Yes. Leantime 3.18 keeps the columns your imports brought in. They wait under **From your imports** on the Custom Fields page. Each one shows how many to-dos have it and the type it would become. Click **Create field**. The field is created and filled in on those to-dos.
+
+You need to be able to edit those to-dos. If you can't edit any of them, no field is created.
 
 ## What happens when I delete a field?
 
