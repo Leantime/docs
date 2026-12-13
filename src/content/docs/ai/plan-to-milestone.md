@@ -91,7 +91,7 @@ The assistant reads each to-do and its description, and tells you where the plan
 ## What are the limits?
 
 - **Owners need to be on the project's team.** The assistant can only assign a to-do to someone who is on the project. Add people to the team first (see [Set up a project for someone else](/ai/project-for-someone-else/)).
-- **It can't delete to-dos.** If it added one you don't want, delete it in Leantime.
+- **It made a to-do you don't want.** Ask it to archive the to-do, or to delete it. It asks you before it deletes, and it can't delete a to-do with logged time. (Leantime Cloud, or Leantime 3.18 with MCP Server 2.2.0 or later. On older versions, delete it in Leantime.)
 - **What you write goes to your AI provider.** Check that this is allowed for your team before you paste in client plans.
 
 More limits that apply to every recipe are on [How to use AI for project management](/ai/recipes/#what-are-the-limits).

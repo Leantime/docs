@@ -93,7 +93,7 @@ In one test it also gave a neutral title to a line the writer probably wouldn't 
 - **Add a word of context for shorthand.** The assistant can read "CDIO" but can't know what it stands for. "CDIO is the client workshop" makes a to-do you'll understand next week.
 - **Name the project**, or the assistant has to ask. Your own errands can go in your personal project.
 - **One board or page per photo** keeps the list short enough to check.
-- **Check the tags and priorities.** Leantime can't set them while it creates a to-do yet. The assistant sets them in a second step. If they're missing in the list, ask it to add them.
+- **Check the tags and priorities.** On Leantime Cloud or Leantime 3.18 with MCP Server 2.2.0, the assistant sets them when it creates each to-do. On older versions, it sets them in a second step. If they're missing in the list, ask it to add them.
 
 ## What can go wrong?
 
