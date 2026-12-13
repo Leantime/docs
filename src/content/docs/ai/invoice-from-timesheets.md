@@ -109,6 +109,6 @@ The assistant can't mark time as invoiced for you. See [How do I mark time as in
 
 ## Related
 
-- [How to use AI for the project work you already do](/ai/recipes/): more recipes
+- [How to use AI for project management](/ai/recipes/): more recipes
 - [Time tracking](/using-leantime/timesheets/)
 - [Use Leantime from your AI assistant](/ai/use-leantime-from-your-ai-assistant/)

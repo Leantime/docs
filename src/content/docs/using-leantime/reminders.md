@@ -1,17 +1,21 @@
 ---
 title: "Reminders and the morning summary"
-description: "Leantime's morning summary of what's coming up: due to-dos, milestones and project ends, Remind me on each to-do, the time setting and the admin switch."
+description: "Leantime's morning and weekly summaries of what's coming up: due to-dos, milestones, project ends and what you finished, plus Remind me on each to-do."
 head:
   - tag: title
-    content: "Leantime reminders: morning summary and Remind me on to-dos"
-checked: "3.17"
+    content: "Leantime reminders: morning and weekly summaries, Remind me"
+checked: "3.18"
 ---
 
 Leantime looks ahead for you. Once a day, it sends you a short morning summary of what's coming up: your to-dos that are due and milestones about to end. Project managers also see projects about to end. When nothing is coming up, it sends nothing.
 
-Reminders are in Leantime 3.17 and later, and on Leantime Cloud.
+Once a week, it also sends a weekly summary: your week ahead, and what you finished last week.
+
+The morning summary is in Leantime 3.17 and later. The weekly summary is in Leantime 3.18 and later. Both are on Leantime Cloud.
 
 ## What's in my morning summary?
+
+What's due soon and what's ending soon, for you:
 
 - **Your to-dos that are due soon.** Yours are the to-dos assigned to you, and unassigned to-dos you created. When each one shows up depends on its reminder (see [How do I choose how often a to-do reminds me?](#how-do-i-choose-how-often-a-to-do-reminds-me)).
 - **Milestones you own,** a week before and the day before they end.
@@ -35,6 +39,8 @@ Click the summary, or **See what's coming up** in the email, to open the **Comin
 
 ## How do I change the time or turn it off?
 
+Change it in your profile, on the **Notifications** tab:
+
 1. **Click your profile picture** at the top right, then **My Profile**.
 2. **Open the Notifications tab** and scroll to **Morning summary** at the bottom.
 3. **Change the settings** and click the **Save** under them:
@@ -45,6 +51,38 @@ Click the summary, or **See what's coming up** in the email, to open the **Comin
 ![The Morning summary settings (outlined): the summary switch, the time in your timezone, how often to-dos remind you, and Save](/_images/using-leantime/leantime-reminders-morning-summary.webp)
 
 Whether the summary comes by email or on your phone follows the **Receive email notifications** and **Receive push notifications** switches above it (see [Notifications](/using-leantime/notifications/)).
+
+## What's in my weekly summary?
+
+One calm message a week. It shows what's coming up in the next seven days, and what you finished. It never lists what you missed, and it doesn't grade your week.
+
+- **This week:** your to-dos due in the next seven days, by day. Milestones you own and projects ending in those days. How many to-dos you planned for each day, and how many of those have a set time.
+- **Last week:** how many to-dos you finished in the seven days before, with a few of them named. It's left out when you didn't finish any.
+
+It arrives on **Monday at 08:00** in your time zone unless you choose another day or time. It only comes when there's something to show:
+
+- **In the bell,** like "Your week: 16 due, 12 planned".
+- **By email,** with the subject "This week: …", if you get email notifications.
+- **On your phone,** if you get phone notifications.
+
+Set it to the same time as your morning summary? Then you get one message with both. At different times, you get two.
+
+Click the summary, or **See your week** in the email, to open the **Your week** panel with every item.
+
+![Leantime's Your week panel: to-dos due this week by day, each with its project](/_images/using-leantime/leantime-reminders-your-week.webp)
+
+### How do I change the day or turn it off?
+
+The weekly summary settings are under the morning summary's:
+
+1. **Click your profile picture** at the top right, then **My Profile**.
+2. **Open the Notifications tab** and scroll to **Weekly summary**.
+3. **Change the settings** and click **Save**:
+   - **Send me a weekly summary:** switch it off to stop it.
+   - **Day** and **Time:** when it comes, in your time zone.
+   - **Include what I finished last week:** clear it to leave out the look back.
+
+![The Morning summary and Weekly summary settings: the weekly summary switch, Day, Time, Include what I finished last week, and Save](/_images/using-leantime/leantime-reminders-summary-settings.webp)
 
 ## How do I choose how often a to-do reminds me?
 
@@ -65,17 +103,21 @@ The menu shows the current choice, like **Remind me: Day before**. It marks your
 
 ## Can an administrator turn reminders off for everyone?
 
-Yes. In **Company Settings**, on the **Details** tab, switch off **Send morning summaries** under **Reminders**, and click the **Save** under it. You need the Administrator or Owner role. Nobody gets a summary or reminders then. People see "An admin turned morning summaries off for this workspace" in their own settings.
+Yes. In **Company Settings**, on the **Details** tab, switch off **Send morning summaries** under **Reminders**, and click the **Save** under it. You need the Administrator or Owner role. Nobody gets a morning summary, a weekly summary or reminders then. People see "An admin turned morning summaries off for this workspace" in their own settings.
 
 ## What does it need on my own server?
 
-- **Leantime's scheduled jobs.** The summary is sent by the `reminders:dispatch` job, which runs every 5 minutes (see [Scheduled jobs, the queue and Redis](/installation/scheduled-jobs-and-redis/)). If the jobs haven't run in the last hour, the **Morning summary** settings show Administrators and Owners "Reminders aren't going out" with the cron command to set up. Other people don't see this warning, so ask an administrator to check. The official Docker image runs the jobs for you.
+It needs the scheduled jobs, and email or phone notifications for those channels:
+
+- **Leantime's scheduled jobs.** The summaries are sent by the `reminders:dispatch` job, which runs every 5 minutes. From Leantime 3.18, the summaries go through Leantime's job queue. The same scheduled jobs work through it (see [Scheduled jobs, the queue and Redis](/installation/scheduled-jobs-and-redis/)). If the jobs haven't run in the last hour, the **Morning summary** settings show Administrators and Owners "Reminders aren't going out" with the cron command to set up. Other people don't see this warning, so ask an administrator to check. The official Docker image runs the jobs for you.
 - **Email,** for summaries by email (see [Email configuration](/installation/email-configuration/)).
 - **Phone notifications,** for summaries on phones (see [Set up the mobile app](/installation/mobile-app-setup/)).
 
 A summary goes out within three hours after each person's chosen time, and no later than midnight in their time zone. If the scheduled jobs don't run in that window, that day's summary is skipped.
 
 ## What if I don't get a summary?
+
+Usually there was nothing to send, or it's switched off. Check these:
 
 - **Nothing was coming up.** No due to-dos, milestones or projects ending means no message.
 - **It's switched off,** for you under **My Profile → Notifications**, or for everyone in **Company Settings**.
@@ -87,7 +129,7 @@ A summary goes out within three hours after each person's chosen time, and no la
 
 ## Can my AI assistant use reminders?
 
-Yes. With the [MCP server](/installation/leantime-mcp/), your assistant can read what's coming up for you, choose a to-do's reminder and change your summary settings. On your own server, that needs MCP Server plugin 2.1.0 or later.
+Yes. With the [MCP server](/installation/leantime-mcp/), your assistant can read what's coming up for you and your week ahead. It can also choose a to-do's reminder and change your summary settings. On your own server, that needs MCP Server plugin 2.1.0 or later. Your week ahead needs Leantime 3.18 and MCP Server 2.2.0.
 
 ## Related
 
