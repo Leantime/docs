@@ -194,4 +194,5 @@ Most problems have a quick fix:
 - [My Work dashboard](/using-leantime/my-work-dashboard/)
 - [What do planned and time-boxed mean?](/using-leantime/task-management/#what-do-planned-and-time-boxed-mean)
 - [Calendars](/using-leantime/calendars/)
-- [Weekly Planner plugin](/plugins/weekly-planner/)
+- [Weekly Planner plugin](/plugins/weekly-planner/), and the [Weekly Planner on the Leantime Marketplace](https://marketplace.leantime.io/product/weekly-planner/)
+- [Work management for ADHD and ADD](https://leantime.io/work-management-for-adhd-and-add/) on leantime.io

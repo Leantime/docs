@@ -96,3 +96,4 @@ Yes. Leantime works with Claude, ChatGPT or any AI assistant that supports MCP. 
 - [Log your time and the work you already did](/ai/log-finished-work/)
 - [Timesheets](/using-leantime/timesheets/)
 - [Leantime for research and grants](/getting-started/research/)
+- [Grant tracking: from award to report](https://leantime.io/grant-tracking/) on leantime.io

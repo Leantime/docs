@@ -691,4 +691,48 @@ Array of external calendar events
 
 
 ---
+### `leantime.rpc.Calendar.Calendar.planInFreeTime`
 
+Plans items into your free time within working hours. It only plans: nothing is saved.
+
+```json
+{
+    "method": "leantime.rpc.Calendar.Calendar.planInFreeTime",
+    "jsonrpc": "2.0",
+    "id": 1,
+    "params": {
+        "items": array,
+        "from": string,
+        "until": string|null,
+        "keepOrder": bool,
+        "workdayStart": string,
+        "workdayEnd": string,
+    }
+}
+```
+
+**Parameters:**
+
+| Parameter | Type | Description |
+|-----------|------|-------------|
+| `items` | **array** | The items, each with `duration` in minutes (default 30). Without `keepOrder`, each can have a `priority` (higher first, default 3). Other keys are passed back as they are, except `dateFrom` and `dateTo`: they're set to the planned times (ISO 8601). |
+| `from` | **string** | Earliest start, ISO 8601 in your timezone. Its time counts: 14:00 starts at 14:00. |
+| `until` | **string\|null** | Last day to use. Default: 7 days after `from`, at most 60. |
+| `keepOrder` | **bool** | Keep the items in the given order. |
+| `workdayStart` | **string** | Start of working hours, HH:MM (24-hour). Default 09:00. |
+| `workdayEnd` | **string** | End of working hours, HH:MM, after `workdayStart`. Default 18:00. |
+
+
+**Returns:**
+The items that fit, with their times, and the ones that didn't.
+```json
+{
+    "jsonrpc": "2.0",
+    "id": 1,
+    "result": array{scheduled: array, unscheduled: array}
+}
+```
+
+
+
+---

@@ -3,7 +3,7 @@ title: "Fill your grant budget template from logged hours"
 description: "Keep your funder's budget template. Your AI assistant adds this quarter's staff hours and costs from Leantime, line by line, so finance stops chasing you."
 head:
   - tag: title
-    content: "Grant budget template: fill it from hours logged in Leantime"
+    content: "Fill your grant budget from logged hours in Leantime"
 plugin:
   name: "MCP Server"
   url: "https://marketplace.leantime.io/product/mcp-server/"
@@ -106,3 +106,4 @@ Leantime tracks the hours people log. The Programs plugin (Program Plans on the 
 - [Prepare a quarterly board report](/ai/board-report/)
 - [Programs](/using-leantime/programs/)
 - [Leantime for non-profits](/getting-started/nonprofits/)
+- [Grant management template](https://leantime.io/grant-management-template/) on leantime.io
