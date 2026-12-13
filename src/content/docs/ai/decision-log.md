@@ -3,7 +3,7 @@ title: "Keep a decision log your AI assistant can read"
 description: "Log each decision as a comment on the to-do it changed. Your AI assistant writes it and reads it back later, so the why doesn't get lost when the chat ends."
 head:
   - tag: title
-    content: "Decision log: keep the why next to the work"
+    content: "Decision log with AI in Leantime: keep the why next to the work"
 plugin:
   name: "MCP Server"
   url: "https://marketplace.leantime.io/product/mcp-server/"
@@ -65,11 +65,15 @@ See [Give each AI agent its own to-do list](/ai/agent-todo-lists/) and [Run a te
 
 ## What should I check?
 
+Look over these before you rely on the result:
+
 - **One decision per comment.** Two decisions in one comment are hard to find and harder to undo.
 - **The why is real.** "Because it's better" helps nobody later. Ask the assistant to write the reason you gave.
 - **Changes get a new comment.** When you change your mind, add a new "Decision:" comment. Don't edit the old one, so the history stays.
 
 ## What if something goes wrong?
+
+Most problems come down to one of these:
 
 - **The assistant can't find a decision:** it was in a status update or a doc, not a to-do comment. Ask it to search everything for the word.
 - **Decisions pile up:** that's fine. The assistant reads only the recent ones unless you ask for more.

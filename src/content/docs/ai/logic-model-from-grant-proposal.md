@@ -1,9 +1,9 @@
 ---
 title: "Fill in a logic model from your grant proposal"
-description: "Turn a grant proposal into a logic model. Your AI assistant pulls out inputs, activities, outputs, outcomes and impact, then sets up goals in Leantime."
+description: "Turn a grant proposal into a logic model. Your AI assistant pulls out inputs, activities, outputs, outcomes and impact, and fills the board in Leantime."
 head:
   - tag: title
-    content: "Logic model example: build one from your grant proposal"
+    content: "Logic model example: build one from a grant proposal in Leantime"
 plugin:
   name: "MCP Server"
   url: "https://marketplace.leantime.io/product/mcp-server/"
@@ -84,9 +84,9 @@ to its program and each outcome to its goal. Then rate each link and
 write down the assumption behind it.
 ```
 
-The assistant adds the items to the board, links them to the work that shows them happening, and rates each link. Check the ratings: you know which assumptions are weakest.
+The assistant adds the items to the board. It links each one to the work that shows it happening, and rates each link. Check the ratings: you know which assumptions are weakest.
 
-You can also build the board in Leantime with **Build from what's already here** (see [Build it from the work you already have](/blueprints/logic-model/#build-it-from-the-work-you-already-have)).
+You can also build the board in Leantime. Use **Build from what's already here** (see [Build it from the work you already have](/blueprints/logic-model/#build-it-from-the-work-you-already-have)).
 
 ![A Logic Model board in Leantime: inputs, activities, outputs, outcomes and impact, with the theory of change written out across the top](/_images/blueprints/leantime-logic-model-board.webp)
 
@@ -94,11 +94,15 @@ Every card that came from your work stays linked to it. When a goal moves, its o
 
 ## What should I check?
 
+Look over these before you rely on the result:
+
 - **Outputs vs outcomes.** Outputs are what you deliver (40 students tutored). Outcomes are the change (students read at grade level). Proposals often mix them up. See [What's the difference between outputs and outcomes?](/knowledge-base/logic-model/#whats-the-difference-between-outputs-and-outcomes)
 - **Every outcome has a number.** A goal without a target can't show progress. If the proposal says "improve reading", ask the assistant to suggest a measure.
 - **The weak links.** The links you rated **Needs work** or **Gap** are the questions your funder will ask. Write down the key assumption for each.
 
 ## What if something goes wrong?
+
+Most problems come down to one of these:
 
 - **The assistant can't put goals on the strategy:** you need to be on the strategy's team. Ask a Company Manager to add you.
 - **Build from what's already here doesn't show:** the Logic Model already has cards. Use **Pull in new work** in the menu (⋮) instead.

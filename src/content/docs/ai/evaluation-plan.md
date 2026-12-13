@@ -3,7 +3,7 @@ title: "Draft an evaluation plan from your logic model"
 description: "Draft an evaluation plan from your goals and logic model: what you'll measure, how, when and who does it. Ready for a grant application or your board."
 head:
   - tag: title
-    content: "Evaluation plan template built from your logic model"
+    content: "Evaluation plan template from your logic model, in Leantime"
 plugin:
   name: "MCP Server"
   url: "https://marketplace.leantime.io/product/mcp-server/"
@@ -19,7 +19,7 @@ glance:
 
 You can draft an evaluation plan with an AI assistant like Claude in Leantime. The assistant turns each goal into an indicator and each milestone into an output measure. Then it adds the data source, how often you'll measure and who owns it. You get the table most grant applications ask for.
 
-An evaluation plan answers one question for a funder: how will you know it worked? Your goals in Leantime already hold most of the answer: the metric, the start and the target. Leantime connects your AI assistant to your real goals, hours and milestones, so the plan matches the work you're tracking.
+An evaluation plan answers one question for a funder: how will you know it worked? Your goals in Leantime already hold most of the answer: the metric, the start and the target. Leantime connects your AI assistant to your real goals, hours and milestones. That way the plan matches the work you're tracking.
 
 ## How do I write an evaluation plan with AI?
 
@@ -58,11 +58,15 @@ The assistant adds the to-dos. Now each measurement shows up on the owner's list
 
 ## What should I check?
 
+Look over these before you rely on the result:
+
 - **You can get the data.** An indicator you can't measure is a promise you can't keep. Cut it, or name the data you'll collect instead.
 - **Every outcome has a number.** If a goal has no target, ask the assistant to suggest one, then decide yourself.
 - **Assumptions are tested.** The rows from your assumptions are what reviewers look for. Keep at least one.
 
 ## What if something goes wrong?
+
+Most problems come down to one of these:
 
 - **Goals are missing:** they're on a project outside the strategy. Name the project in your request.
 - **The owners are wrong:** the assistant uses each goal's owner in Leantime. Change the owner on the goal, or in the table.

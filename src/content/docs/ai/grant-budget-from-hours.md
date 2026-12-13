@@ -3,7 +3,7 @@ title: "Fill your grant budget template from logged hours"
 description: "Keep your funder's budget template. Your AI assistant adds this quarter's staff hours and costs from Leantime, line by line, so finance stops chasing you."
 head:
   - tag: title
-    content: "Grant budget template: fill it from your logged hours"
+    content: "Grant budget template: fill it from hours logged in Leantime"
 plugin:
   name: "MCP Server"
   url: "https://marketplace.leantime.io/product/mcp-server/"
@@ -61,7 +61,7 @@ Set spent on the City Youth Grant tutor stipends line to the total
 from this report.
 ```
 
-Changing a program's budget needs edit rights in the program. You can also click the spent amount on the **Budget** tab and type the new total (open **Resources** in the program's menu, then **Budget**).
+Changing a program's budget needs edit rights in the program. You can also type the new total on the **Budget** tab yourself. Open **Resources** in the program's menu, then **Budget**, and click the spent amount.
 
 ![A program's Budget tab in Leantime: $32K spent of $46K, the City Youth Grant tutor stipends line at 66%, and tutor training at 92% marked at-risk](/_images/ai/leantime-ai-grant-budget-tab.webp)
 
@@ -69,11 +69,15 @@ A line turns **at-risk** once 90% of it is spent. That's your early warning, mon
 
 ## What should I check?
 
+Look over these before you rely on the result:
+
 - **The right projects.** The assistant counts hours on the program's projects. If some grant work sits in another project, name it in your request.
 - **Split roles.** If a person is paid partly from another grant, say so: "Jordan is 75% on this grant." The assistant applies it.
 - **The rates.** The assistant uses the rates in your sheet, not anything in Leantime. Check column C first.
 
 ## What if something goes wrong?
+
+Most problems come down to one of these:
 
 - **The assistant only sees your own hours:** reading your team's hours needs the Company Manager role or higher. Ask an administrator, or ask someone with that role to run the recipe.
 - **A person shows zero hours:** they logged time on a project outside the program, or not at all. Ask "Where did Jordan log time in October?"

@@ -3,7 +3,7 @@ title: "Report time and effort on a grant"
 description: "Pull the hours each person logged on a grant for time and effort reporting. Your AI assistant totals them by person, project and month, as a percentage too."
 head:
   - tag: title
-    content: "Time and effort reporting from your logged hours"
+    content: "Time and effort reporting from logged hours in Leantime"
 plugin:
   name: "MCP Server"
   url: "https://marketplace.leantime.io/product/mcp-server/"
@@ -24,7 +24,7 @@ glance:
 
 You can prepare time and effort reports with an AI assistant like Claude in Leantime. The assistant totals the hours each person logged on the grant's projects, month by month. It also works out each person's share of all the time they logged. You check the numbers and enter them in your institution's system.
 
-Time and effort reporting (or effort reporting) asks a simple question: how much of each person's work went to this grant? If your team logs time in Leantime, the answer is already there. Leantime connects your AI assistant to your team's real hours, so the report comes from what was logged instead of from memory.
+Time and effort reporting (or effort reporting) asks a simple question: how much of each person's work went to this grant? If your team logs time in Leantime, the answer is already there. Leantime connects your AI assistant to your team's real hours. That way the report comes from what was logged instead of from memory.
 
 ## How do I prepare an effort report with AI?
 
@@ -62,11 +62,15 @@ Some assistants make the file for you. Others give you rows to paste. Either way
 
 ## What should I check?
 
+Look over these before you rely on the result:
+
 - **This prepares the numbers. It isn't the record.** Your institution's effort certification system is still the record, and the person still certifies their own effort.
 - **Time that wasn't logged isn't counted.** If someone logs only part of their week, their share comes out wrong. Ask people to log all their work, not just the grant's.
 - **Grant work in other projects.** If some grant work sits in another project, name it in your request.
 
 ## What if something goes wrong?
+
+Most problems come down to one of these:
 
 - **The assistant only sees your own hours:** reading your team's hours needs the Company Manager role or higher.
 - **A month looks low:** someone forgot to log. Ask "Which days in November did Jordan log no time?"

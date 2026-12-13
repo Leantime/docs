@@ -3,7 +3,7 @@ title: "Turn your specific aims into milestones"
 description: "Turn the aims of your research grant into goals, milestones and to-dos. Your AI assistant reads your specific aims page and sets up the plan in Leantime."
 head:
   - tag: title
-    content: "Specific aims to milestones: plan a research grant"
+    content: "Specific aims to milestones: plan a research grant in Leantime"
 plugin:
   name: "MCP Server"
   url: "https://marketplace.leantime.io/product/mcp-server/"
@@ -20,7 +20,7 @@ glance:
 
 You can turn your specific aims into a research plan with an AI assistant like Claude in Leantime. The assistant reads your specific aims page. It makes a goal for each aim, milestones for each year or phase and to-dos for the first three months. The page that won the award becomes the plan you work from.
 
-A specific aims page says what you'll find out and how. Once the award comes in, it usually sits in a folder. In Leantime it becomes goals you can track. Leantime connects your AI assistant to your real goals, hours and milestones, so your progress reports start from the aims you promised.
+A specific aims page says what you'll find out and how. Once the award comes in, it usually sits in a folder. In Leantime it becomes goals you can track. Leantime connects your AI assistant to your real goals, hours and milestones. That way your progress reports start from the aims you promised.
 
 ## How do I turn specific aims into a plan with AI?
 
@@ -57,11 +57,15 @@ For a big grant with a team per aim, give each aim its own project under one pro
 
 ## What should I check?
 
+Look over these before you rely on the result:
+
 - **A number for each aim.** Aims are written as questions, and questions are hard to track. Pick a number that shows progress, like neighborhoods mapped or participants enrolled.
 - **Real dates.** Milestones follow the award's start date. Move them to fit your field seasons, semesters or ethics approvals.
 - **Don't plan too far.** Add to-dos for the first three months only. Plan the next three when you get there.
 
 ## What if something goes wrong?
+
+Most problems come down to one of these:
 
 - **The goals are vague:** say "Make each goal a number I can count."
 - **The assistant can't read the PDF:** paste the text in instead.

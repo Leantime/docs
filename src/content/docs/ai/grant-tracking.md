@@ -1,9 +1,9 @@
 ---
 title: "Track every grant across your programs"
-description: "Grant tracking for every grant in one place: your AI assistant pulls the work and hours each month, and you add the budget from each program's Budget tab."
+description: "Grant tracking for every grant in one place: your AI assistant pulls the work, hours and budget lines from Leantime each month."
 head:
   - tag: title
-    content: "Grant tracking: work, hours and budget for every grant"
+    content: "Grant tracking in Leantime: work, hours and budget per grant"
 plugin:
   name: "MCP Server"
   url: "https://marketplace.leantime.io/product/mcp-server/"
@@ -23,7 +23,7 @@ glance:
 
 You can track all your grants with an AI assistant like Claude in Leantime. Set up a program for each grant. Once a month, the assistant reads each program's progress, hours and milestones and writes them up in one table. You add the money from each program's **Budget** tab.
 
-Most grant tracking lives in a spreadsheet that's out of date the day after you fill it in. In Leantime the work and the hours are already recorded. Leantime connects your AI assistant to your real goals, hours and milestones, so it writes from what happened instead of guessing.
+Most grant tracking lives in a spreadsheet that's out of date the day after you fill it in. In Leantime the work and the hours are already recorded. Leantime connects your AI assistant to your real goals, hours and milestones. That way it writes from what happened instead of guessing.
 
 ## How do I track grants with AI?
 
@@ -52,7 +52,7 @@ Add each program's budget to the table: budgeted, spent, and any line
 that's 90% spent or more.
 ```
 
-On each program's **Budget** tab in Leantime, a line turns **at-risk** once 90% of it is spent (open **Resources** in the program's menu, then **Budget**). See [How do I track the program's budget?](/using-leantime/programs/#how-do-i-track-the-programs-budget)
+On each program's **Budget** tab in Leantime, a line turns **at-risk** once 90% of it is spent. Open **Resources** in the program's menu, then **Budget**. See [How do I track the program's budget?](/using-leantime/programs/#how-do-i-track-the-programs-budget)
 
 ![A program's Budget tab in Leantime: $32K spent of $46K, the City Youth Grant tutor stipends line at 66%, and tutor training at 92% marked at-risk](/_images/ai/leantime-ai-grant-budget-tab.webp)
 
@@ -67,11 +67,15 @@ The assistant adds a budget line for each project's **Budget Cost**. Lines that 
 
 ## What should I check?
 
+Look over these before you rely on the result:
+
 - **One program per grant.** If two grants pay for the same program, the tracker can't split them. Note the split in the program's description, or use one budget line per grant.
 - **Hours need logging.** The hours column only counts time your team logged in Leantime.
 - **Spent comes from you.** Leantime doesn't take spending from your accounting. Update **spent** each month, before you run the tracker.
 
 ## What if something goes wrong?
+
+Most problems come down to one of these:
 
 - **A grant is missing:** its program is closed, or you're not on its team. Ask "Which programs can you see?"
 - **The hours are only yours:** reading your team's hours needs the Company Manager role or higher.

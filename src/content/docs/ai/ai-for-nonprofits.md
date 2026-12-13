@@ -12,7 +12,7 @@ checked: "3.17"
 
 You can use an AI assistant like Claude or ChatGPT for nonprofit work by connecting it to Leantime. Leantime holds your programs, goals, milestones and hours. The assistant reads them and drafts the reports, budgets and plans funders and boards ask for. You check each draft before it goes anywhere.
 
-Most AI help starts from a blank chat and your memory. With Leantime, it starts from your real work. Leantime connects your AI assistant to your real goals, hours and milestones, so it writes from what happened instead of guessing.
+Most AI help starts from a blank chat and your memory. With Leantime, it starts from your real work. Leantime connects your AI assistant to your real goals, hours and milestones. That way it writes from what happened instead of guessing.
 
 ## How can AI help with nonprofit reports?
 
@@ -59,6 +59,8 @@ Research teams use the same tools for awards with several parts and aims.
 - [Turn a grant or thesis timeline into milestones](/ai/research-timeline-to-milestones/)
 
 ## How do I start?
+
+Set up your work in Leantime, connect your assistant, then pick a recipe:
 
 1. **Set up your work in Leantime.** A program for each grant, with goals and milestones. See [Leantime for non-profits](/getting-started/nonprofits/).
 2. **Connect your assistant.** Claude, ChatGPT and other assistants that support MCP connect by signing in. See [Connect your AI assistant](/installation/leantime-mcp/).

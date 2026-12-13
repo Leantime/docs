@@ -1,9 +1,9 @@
 ---
 title: "Set strategic plan goals that add up"
-description: "Set yearly goals for your strategic plan and let project goals count toward them. Your AI assistant sets up the goals and targets, and you link them."
+description: "Set yearly goals for your strategic plan and let project goals count toward them. Your AI assistant sets up the goals and targets and links them."
 head:
   - tag: title
-    content: "Nonprofit strategic plan: goals that add up from the work"
+    content: "Nonprofit strategic plan in Leantime: goals that add up"
 plugin:
   name: "MCP Server"
   url: "https://marketplace.leantime.io/product/mcp-server/"
@@ -22,7 +22,7 @@ glance:
 
 You can turn a strategic plan into goals that add up with an AI assistant like Claude in Leantime. The assistant creates your plan's goals on a strategy, with targets. Then it adds a goal to each program that counts toward one of them. Once you link them, the strategy's numbers move as the programs make progress.
 
-A strategic plan usually ends up as a PDF with three big goals and no way to see if they're moving. In Leantime it becomes a [strategy](/using-leantime/strategies/): the plan's goals sit on top, and the work underneath feeds them. Leantime connects your AI assistant to your real goals, hours and milestones, so it writes from what happened instead of guessing. You can ask how the plan is doing any day.
+A strategic plan usually ends up as a PDF with three big goals and no way to see if they're moving. In Leantime it becomes a [strategy](/using-leantime/strategies/): the plan's goals sit on top, and the work underneath feeds them. Leantime connects your AI assistant to your real goals, hours and milestones. That way it writes from what happened instead of guessing. You can ask how the plan is doing any day.
 
 ## How do I set up strategic plan goals with AI?
 
@@ -57,7 +57,7 @@ Let each strategy goal add up the program goals under it. Then link
 each program goal to the strategy goal it reports into.
 ```
 
-The assistant sets each strategy goal to **Link & Report**, so its **Current Value** becomes the sum of the goals linked to it. Then it links each program goal. In Leantime, the same settings are **Dependency Reporting** on the strategy goal and **Which goal will this report into?** on the program goal.
+The assistant sets each strategy goal to **Link & Report**. Its **Current Value** then becomes the sum of the goals linked to it. Then it links each program goal. In Leantime, the same settings are **Dependency Reporting** on the strategy goal and **Which goal will this report into?** on the program goal.
 
 ![A project goal in Leantime with Which goal will this report into? set to a strategy goal](/_images/plugins/leantime-goal-reports-into.webp)
 
@@ -75,11 +75,15 @@ The assistant reads each strategy goal and the program goals linked to it. Ask i
 
 ## What should I check?
 
+Look over these before you rely on the result:
+
 - **Every goal has a number.** "Strengthen families" can't add up. "Families reading together every week: 80" can.
 - **The program is under the strategy.** A program goal can only link to the goals of the strategy it belongs to. Connect the program first (see [How do I connect a project or program to my strategy?](/using-leantime/strategies/#how-do-i-connect-a-project-or-program-to-my-strategy)).
 - **Don't count twice.** If two programs feed the same goal, make sure they count different people.
 
 ## What if something goes wrong?
+
+Most problems come down to one of these:
 
 - **The strategy goal shows the wrong total:** check that it's set to **Link & Report** and that each program goal is linked to it.
 - **The program goal can't link:** the strategy goal is set to **Do not link**, or the program isn't under the strategy.

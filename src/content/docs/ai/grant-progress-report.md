@@ -3,7 +3,7 @@ title: "Write a grant progress report from your program"
 description: "Draft a grant progress report from the work in Leantime: what you finished, goal numbers, hours and what's next. You approve it before it's posted."
 head:
   - tag: title
-    content: "Grant progress report: draft a funder update with AI"
+    content: "Grant progress report: draft a funder update in Leantime"
 plugin:
   name: "MCP Server"
   url: "https://marketplace.leantime.io/product/mcp-server/"
@@ -21,9 +21,9 @@ glance:
   result: "A grant progress report drafted from the program's real work, and posted as a status update once you approve it"
 ---
 
-You can write a grant progress report with an AI assistant like Claude in Leantime. The assistant reads the grant's program: what you finished, where the goals stand, the hours your team gave and what's next. It drafts the report for your funder, and posts it on the program once you approve.
+You can write a grant progress report with an AI assistant like Claude in Leantime. The assistant reads the grant's program. It sees what you finished, where the goals stand, the hours your team gave and what's next. It drafts the report for your funder, and posts it on the program once you approve.
 
-Funders ask for a progress report every quarter or half year, usually in their own form. The facts are already in Leantime. Leantime connects your AI assistant to your real goals, hours and milestones, so it writes from what happened instead of guessing.
+Funders ask for a progress report every quarter or half year, usually in their own form. The facts are already in Leantime. Leantime connects your AI assistant to your real goals, hours and milestones. That way it writes from what happened instead of guessing.
 
 ## How do I write a grant progress report with AI?
 
@@ -56,13 +56,17 @@ When the draft is right, say "Post it, status green." The report shows under the
 
 ## What should I check?
 
+Look over these before you rely on the result:
+
 - **Outcomes, not just activities.** Funders want to see change. If the draft lists only what you did, ask "What changed for the people we serve?"
 - **The period.** Use your funder's dates. A grant year often starts in July or October.
 - **Changes to plan.** Say them plainly. Funders trust a report that names a problem and a fix.
 
 ## What if something goes wrong?
 
-- **The goal numbers are old:** update them first, or tell the assistant the new numbers and ask it to update the goals.
+Most problems come down to one of these:
+
+- **The goal numbers are old:** update them first. Or tell the assistant the new numbers and ask it to update the goals.
 - **A project is missing:** it's not in the program. Add it (see [How do I add projects to a program?](/using-leantime/programs/#how-do-i-add-projects-to-a-program)).
 - **It's too long for the form:** give the word limit: "Each answer under 150 words."
 
