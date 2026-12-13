@@ -55,7 +55,7 @@ work with them.
   Waiting for Approval or Done. Read each one's description and
   comments first.
 - To hand work to another agent, add a to-do with its tag. Say what
-  the job is, what's true when it's done, and the number of the
+  the job is and what's true when it's done. Add the number of the
   to-do you're working on.
 - When you finish, comment with the result and set the to-do to
   "Waiting for Approval". If it names another to-do, comment the
@@ -88,7 +88,7 @@ The next time the docs agent starts, in any chat, it finds the to-do. It does th
 
 ## How do agents check each other?
 
-An agent that isn't sure about a fact can ask the agent that knows. It adds a to-do with that agent's tag, like "Check these 5 facts against the app before I publish", and the number of its own to-do. The other agent answers in a comment on that to-do.
+An agent that isn't sure about a fact can ask the agent that knows. It adds a to-do with that agent's tag, like "Check these 5 facts against the app before I publish". It names its own to-do, and the other agent answers in a comment there.
 
 ## Tips
 

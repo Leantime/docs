@@ -76,7 +76,7 @@ Most problems come down to one of these:
 
 ### How do I write a grant progress report?
 
-Report what changed (outcomes against targets), what you did, what you spent and what's next. In Leantime that's on the grant's program, so an AI assistant can draft it in minutes. With the Programs plugin, on Leantime Cloud or Leantime 3.18 or later, it also reads the budget lines for what you spent. Otherwise, give it the spending figures.
+Report what changed (outcomes against targets), what you did, what you spent and what's next. In Leantime that's on the grant's program, so an AI assistant can draft it in minutes. With the Programs plugin, it also reads the budget lines for what you spent. That needs Leantime Cloud or Leantime 3.18 or later. Otherwise, give it the spending figures.
 
 ### Can AI write my grant report?
 
