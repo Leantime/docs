@@ -14,6 +14,8 @@ The app is for your own day, not for setting up projects. Use it to see what's d
 
 ## How do I get the Leantime mobile app?
 
+Download it from your phone's app store. To see what it does first, visit [Leantime Mobile](https://leantime.io/mobile/) on leantime.io.
+
 - **iPhone:** [Leantime Mobile on the App Store](https://apps.apple.com/app/leantime-mobile/id6773767264). In the EU, the app isn't in the App Store yet. Join the [TestFlight beta](https://testflight.apple.com/join/nHF3AGwx) instead. Install Apple's free TestFlight app first, then open the link on your iPhone. TestFlight builds expire after 90 days and update as new versions come out.
 - **Android:** [Leantime Mobile on Google Play](https://play.google.com/store/apps/details?id=io.leantime.mobile).
 
