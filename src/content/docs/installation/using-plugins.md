@@ -34,6 +34,10 @@ Plugins add features to Leantime. Each one does one job, like planning a strateg
 - **[Pomodoro timer](/plugins/pomodoro/):** work in focused blocks with short breaks in between. [How to use the timer](/using-leantime/my-work-dashboard/#how-do-i-use-the-pomodoro-timer).
 - **[Daily Intentions](/plugins/daily-intentions/):** decide when you'll start a to-do and what the first step is. Leantime Cloud only. [How to set a daily intention](/using-leantime/my-work-dashboard/#how-do-i-set-a-daily-intention).
 
+### Decide who can do what
+
+- **[Custom Roles](/plugins/custom-roles/):** make your own roles and choose exactly what each one can do, starting from a built-in role. [How to use custom roles](/using-leantime/custom-roles/).
+
 ### Sign in and connect other tools
 
 - **[Advanced Authentication](/plugins/advanced-authentication/):** sign in with Google, Microsoft, GitHub, Okta and more. Use the [Leantime Mobile](https://leantime.io/mobile) app, including phone notifications (see [Set up the mobile app](/installation/mobile-app-setup/) and [Leantime on your phone](/using-leantime/mobile-app/)). Self-hosted only.
