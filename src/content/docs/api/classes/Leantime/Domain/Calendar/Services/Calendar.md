@@ -715,7 +715,7 @@ Plans items into your free time within working hours. It only plans: nothing is 
 
 | Parameter | Type | Description |
 |-----------|------|-------------|
-| `items` | **array** | The items, each with `duration` in minutes (default 30). Without `keepOrder`, each can have a `priority` (higher first, default 3). Other keys are passed back as they are. |
+| `items` | **array** | The items, each with `duration` in minutes (default 30). Without `keepOrder`, each can have a `priority` (higher first, default 3). Other keys are passed back as they are, except `dateFrom` and `dateTo`: they're set to the planned times (ISO 8601). |
 | `from` | **string** | Earliest start, ISO 8601 in your timezone. Its time counts: 14:00 starts at 14:00. |
 | `until` | **string\|null** | Last day to use. Default: 7 days after `from`, at most 60. |
 | `keepOrder` | **bool** | Keep the items in the given order. |

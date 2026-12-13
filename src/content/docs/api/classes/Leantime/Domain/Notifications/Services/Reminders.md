@@ -217,8 +217,8 @@ Chooses how often one to-do reminds you: default, more, less or off.
 | Parameter | Type | Description |
 |-----------|------|-------------|
 | `ticketId` | **int** |  |
-| `preset` | **string** |  |
-| `forAllMyTodos` | **bool** |  |
+| `preset` | **string** | `default`, `more`, `less` or `off`. Picking the one the to-do already follows removes the choice. |
+| `forAllMyTodos` | **bool** | Make it your default for all your to-dos. Only on a to-do of yours. |
 
 
 **Returns:**
@@ -262,7 +262,7 @@ Chooses how often one to-do reminds you: default, more, less or off.
 | Parameter | Type | Description |
 |-----------|------|-------------|
 | `ticketId` | **int** |  |
-| `preset` | **string** |  |
+| `preset` | **string** | `default`, `more`, `less`, `off`, or `inherit` to remove the choice so your own default applies again. |
 
 
 **Returns:**

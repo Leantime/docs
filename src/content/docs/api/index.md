@@ -93,7 +93,7 @@ This service has no page of its own yet.
 
 | Available Services | Description |
 |---    |---          |
-| [Files](/api/classes/leantime/domain/files/services/files/) | Files on to-dos, projects and other items: list them and delete them. You can't upload or download a file's contents through a JSON-RPC call: uploading expects a file that was already sent to the server through a form.|
+| [Files](/api/classes/leantime/domain/files/services/files/) | Files on to-dos, projects and docs: list, attach and delete them. From Leantime 3.18 you can attach a file's contents or a link. The older `upload` method expects a file already sent through a form.|
 
 ## `leantime.rpc.Goalcanvas`
 
