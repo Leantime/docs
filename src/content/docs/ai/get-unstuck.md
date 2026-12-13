@@ -41,7 +41,7 @@ The assistant reads the to-do, plans the steps from the finished result back to 
 
 Good to know:
 
-- **Use effort sizes, not minutes.** Leantime keeps planned hours in whole hours, so "15 minutes" is saved as 0. An effort size of XS says "small" without that problem.
+- **Small steps keep their minutes from Leantime 3.18.** "15 minutes" is saved as a quarter of an hour. Before 3.18, planned hours are whole hours, so 15 minutes is saved as 0. Ask for an effort size like XS instead.
 - **Ask for smaller steps** if the first one still feels big: "Make step 1 smaller. I want something I can do in ten minutes."
 
 ## Sort the steps by energy
