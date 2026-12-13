@@ -17,7 +17,7 @@ Before 3.18, these methods were under `leantime.rpc.Reminders.Reminders`. Change
 ## Available Methods
 ### `leantime.rpc.Notifications.Reminders.getSummary`
 
-What is coming up for you today: the same list the morning summary sends.
+What's coming up for you today, like the morning summary.
 
 ```json
 {
@@ -59,7 +59,7 @@ See {@see \Leantime\Domain\Reminders\Services\SummaryBuilder::build()}.
 ---
 ### `leantime.rpc.Notifications.Reminders.getSettings`
 
-Your reminder settings, plus whether the workspace has reminders turned off.
+Your reminder settings.
 
 ```json
 {
@@ -190,11 +190,7 @@ How often one to-do reminds you.
 ---
 ### `leantime.rpc.Notifications.Reminders.chooseTaskReminder`
 
-Picks how often one to-do reminds you (default, more, less or off). Picking what the to-do
-already follows removes the choice (on someone else's to-do, picking off stops the
-reminders). With $forAllMyTodos the pick becomes your default for every to-do of yours, and
-this to-do follows it (or keeps the pick when it would inherit something else, as a routine
-does); it is refused on a to-do that isn't yours.
+Chooses how often one to-do reminds you: default, more, less or off.
 
 ```json
 {
@@ -240,8 +236,7 @@ does); it is refused on a to-do that isn't yours.
 ---
 ### `leantime.rpc.Notifications.Reminders.setTaskPreset`
 
-Chooses how often one to-do reminds you: default, more, less or off. "inherit" removes the
-choice so your own default applies again.
+Chooses how often one to-do reminds you: default, more, less or off.
 
 ```json
 {
@@ -285,7 +280,7 @@ choice so your own default applies again.
 ---
 ### `leantime.rpc.Notifications.Reminders.getWeeklySummary`
 
-Your week as data: the same sections as your weekly summary email. **This week** covers today and the next six days. **Last week** covers the seven days before today, when you have it on and finished something.
+Your week as data, like the weekly summary.
 
 ```json
 {

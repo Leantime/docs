@@ -328,7 +328,7 @@ View data
 ---
 ### `leantime.rpc.Comments.Comments.logDecision`
 
-Records a decision as one comment, marked as a decision: the question, the options that were on the table, the one picked and why.
+Records a decision as a comment: the question, the options, the one picked and why.
 
 ```json
 {
@@ -373,7 +373,7 @@ The new comment's id, or false when nothing was saved.
 ---
 ### `leantime.rpc.Comments.Comments.logWorkSummary`
 
-Records finished work as one comment, marked as a summary: what changed, where the result is, and how long it took.
+Records finished work as a comment: what changed, where the result is and how long it took.
 
 ```json
 {
@@ -414,7 +414,7 @@ The new comment's id, or false when nothing was saved.
 ---
 ### `leantime.rpc.Comments.Comments.getDecisionLog`
 
-A project's decision log: its decision comments, newest first. Each says what it's on (the project, or a to-do or milestone) and links to it.
+A project's decision log, newest first.
 
 ```json
 {

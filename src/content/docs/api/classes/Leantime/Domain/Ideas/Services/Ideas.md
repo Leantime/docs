@@ -1178,7 +1178,7 @@ True when deleted, false when the item does not resolve to a project.
 ---
 ### `leantime.rpc.Ideas.Ideas.getStages`
 
-The stages an idea can be in: idea, research, prototype, validation, implemented and deferred. Projects can rename them, not add to them.
+The stages an idea can be in.
 
 ```json
 {

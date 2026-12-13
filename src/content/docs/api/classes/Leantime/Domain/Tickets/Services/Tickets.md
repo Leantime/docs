@@ -2851,7 +2851,7 @@ An array of updated account todos or false if there was an error
 ---
 ### `leantime.rpc.Tickets.Tickets.addStatusLabel`
 
-Adds one to-do status to a project, after its existing statuses and before Archived. Needs the right to edit projects.
+Adds a to-do status to a project.
 
 ```json
 {
@@ -2894,7 +2894,7 @@ The new status's id.
 ---
 ### `leantime.rpc.Tickets.Tickets.addSubtask`
 
-Adds a subtask under a to-do. It goes in the parent's project, sprint and milestone, and is assigned to you unless `editorId` names someone on the project's team.
+Adds a subtask under a to-do.
 
 ```json
 {
@@ -2931,7 +2931,7 @@ The new subtask's id, or false when the parent can't be found.
 ---
 ### `leantime.rpc.Tickets.Tickets.bulkAddTickets`
 
-Adds several to-dos in one call, each like `quickAddTicket`. Each to-do is checked on its own: one that can't be added is reported, and the others are still added. The project team gets one summary per project.
+Adds several to-dos at once.
 
 ```json
 {
@@ -2966,7 +2966,7 @@ One result per to-do, in order.
 ---
 ### `leantime.rpc.Tickets.Tickets.changeTags`
 
-Adds and removes tags on a to-do without sending its whole tag list. Matching ignores case. A tag in both lists ends up removed.
+Adds and removes tags on a to-do.
 
 ```json
 {
@@ -3005,7 +3005,7 @@ The to-do's tags after the change.
 ---
 ### `leantime.rpc.Tickets.Tickets.getNextWork`
 
-What to work on next: open to-dos in a fixed order. To-dos in a milestone that's in progress come first, then to-dos in progress, then the rest. Within each, by priority, effort (smallest first) and due date. Done to-dos and to-dos whose Work Start is still ahead are left out. To-dos in the Blocked status go last, even in a milestone that's in progress.
+Open to-dos in the order to work on them.
 
 ```json
 {

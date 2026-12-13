@@ -481,7 +481,7 @@ Get combined activity feed for an article (audit events + comments).
 ---
 ### `leantime.rpc.Wiki.Wiki.appendToArticle`
 
-Adds content to the end of a doc, keeping what's there. Needs edit rights in the doc's project. The change is kept in the doc's history.
+Adds content to the end of a doc.
 
 ```json
 {

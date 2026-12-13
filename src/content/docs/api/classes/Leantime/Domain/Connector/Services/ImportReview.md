@@ -11,7 +11,7 @@ Import rows from another tool in one call, the way the CSV & Excel import page d
 ## Available Methods
 ### `leantime.rpc.Connector.ImportReview.reviewRows`
 
-Checks rows for import and saves nothing. The columns start with the matches the import page suggests, and values with the recognised tool's translations, like Jira's Highest becoming Critical. `matches` and `choices` change them.
+Checks rows for import without saving anything.
 
 ```json
 {
@@ -60,7 +60,7 @@ The review: what's ready, what needs a fix or a choice, and the matches used.
 ---
 ### `leantime.rpc.Connector.ImportReview.importRows`
 
-Checks rows as `reviewRows` does and imports them when nothing needs a fix or a choice. The project team gets one summary per project.
+Checks rows and imports them when nothing needs a fix or a choice.
 
 ```json
 {

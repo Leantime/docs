@@ -50,7 +50,7 @@ The project, the period, and what's done, open, coming up and overdue, with mile
 ---
 ### `leantime.rpc.Tickets.Standup.getProjectUpdates`
 
-The project updates posted on a project's overview within a period, newest first.
+The project updates posted in a period, newest first.
 
 ```json
 {

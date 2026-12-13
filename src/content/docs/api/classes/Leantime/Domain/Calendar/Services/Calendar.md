@@ -693,7 +693,7 @@ Array of external calendar events
 ---
 ### `leantime.rpc.Calendar.Calendar.planInFreeTime`
 
-Fits items into your free time, within working hours, starting at a time you give. It only plans: nothing is saved. With `keepOrder`, the items are steps in order, and each one starts after the one before it ends.
+Plans items into your free time within working hours. It only plans: nothing is saved.
 
 ```json
 {

@@ -231,7 +231,7 @@ The file content response, 403 if unauthorized, or 404 if not found.
 ---
 ### `leantime.rpc.Files.Files.attachFileContent`
 
-Attaches a file whose contents you send, base64-encoded, to a to-do, a project or a doc. The same checks as an upload apply: upload rights, the size limit and blocked file types.
+Attaches a file you send to a to-do, a project or a doc.
 
 ```json
 {
@@ -272,7 +272,7 @@ The stored file (with fileId), a message saying why not, or false.
 ---
 ### `leantime.rpc.Files.Files.attachFileFromUrl`
 
-Downloads a file from a link and attaches it, like `attachFileContent`. Links to internal or private addresses are refused.
+Attaches a file from a link to a to-do, a project or a doc.
 
 ```json
 {

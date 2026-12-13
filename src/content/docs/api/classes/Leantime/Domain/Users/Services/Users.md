@@ -1366,7 +1366,7 @@ Role names keyed by role level.
 ---
 ### `leantime.rpc.Users.Users.inviteUser`
 
-Invites a new person, like the invite screen. The role can be a role key or a name, like `editor`.
+Invites a new person to Leantime.
 
 ```json
 {
@@ -1401,7 +1401,7 @@ A status code, like `success`, `enter_email` or `user_exists`.
 ---
 ### `leantime.rpc.Users.Users.activeUserCountForInvite`
 
-How many active people there are, not counting API keys. That's the count plugin licenses go by.
+How many active people there are, the count plugin licenses go by.
 
 ```json
 {
