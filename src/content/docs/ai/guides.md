@@ -67,7 +67,7 @@ Ask your assistant the way you'd ask a colleague. Leantime keeps the list, and t
 - **Turn notes, emails or a photo into to-dos** (see [Turn your notes into to-dos](/ai/meeting-notes-to-todos/)).
 - **Break a big to-do into steps** (see [Get unstuck](/ai/get-unstuck/)).
 
-Your to-dos stay in Leantime, with their dates, owners and comments. Open them on the web or in the [Leantime app](/using-leantime/mobile-app/) any time.
+Your to-dos stay in Leantime with their dates, owners and comments. Open them on the web or in the [Leantime app](/using-leantime/mobile-app/) any time.
 
 <span id="ai-for-teams"></span>
 
@@ -128,7 +128,7 @@ For the reports and plans boards and funders ask for. Most of these use strategi
 
 ## AI for grant writing
 
-For grant writing and grant management. These guides take on the slow parts. In the application, that's the logic model, the evaluation plan and the budget. Once you're funded, it's the progress reports, tracking and effort reporting.
+For grant writing and grant management. These guides take on the slow parts. For the application: the logic model, the evaluation plan and the budget. Once you're funded: progress reports, tracking and effort reporting.
 
 | You want | Guide | Also needs |
 | --- | --- | --- |
@@ -196,7 +196,7 @@ It depends on where your Leantime runs:
 - **Leantime Cloud:** no. The MCP server is included and already on.
 - **Your own server:** yes. Install the [MCP Server plugin](https://marketplace.leantime.io/product/mcp-server/?utm_source=docs&utm_medium=mcp-recipes&utm_campaign=mcp&utm_content=recipes) from the Leantime Marketplace (see [Install the plugin](/installation/leantime-mcp/#step-1-install-the-plugin-self-hosted-only)).
 
-Some guides also use another plugin, like Recurring Tasks, Programs or Strategy Pro. Leantime Cloud includes those too.
+Some guides also use another plugin: Recurring Tasks, Programs or Strategy Pro. Leantime Cloud includes those too.
 
 ## Connect your assistant
 
@@ -274,7 +274,7 @@ A few, and they apply to every guide:
 - **Self-hosted Leantime needs the MCP Server plugin.** For Claude on the web and scheduled tasks, it also has to be reachable from the internet.
 - **What you share goes to your AI provider.** The notes, emails and to-dos the assistant reads are part of your conversation with it. Check that this is allowed for your team.
 - **It asks before it deletes.** From Leantime 3.18, the assistant can delete a to-do, but only after you confirm. Archiving keeps the to-do, so ask for that when you're not sure.
-- **Check its work at first.** Ask it to show you what it will change before it changes many to-dos at once, until you trust the guide.
+- **Check its work at first.** Until you trust a guide, ask the assistant to show you its changes first.
 
 ## Related
 

@@ -60,7 +60,7 @@ Research teams use the same tools for awards with several parts and aims.
 
 ## How do I start?
 
-Set up your work in Leantime, connect your assistant, then pick a guide:
+Set up your work in Leantime and connect your assistant. Then pick a guide:
 
 1. **Set up your work in Leantime.** A program for each grant, with goals and milestones. See [Leantime for non-profits](/getting-started/nonprofits/).
 2. **Connect your assistant.** Claude, ChatGPT and other assistants that support MCP connect by signing in. See [Connect your AI assistant](/installation/leantime-mcp/).
