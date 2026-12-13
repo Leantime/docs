@@ -24,15 +24,14 @@ Leantime reads your old tool's columns and values for you. It asks only what it 
 
 ## How does the import work?
 
-The import has five steps. They show at the top of the page:
+The import has four steps. They show at the top of the page:
 
 1. **File:** you upload your file. Leantime shows what it read.
 2. **Match:** you check which column goes into which Leantime field.
-3. **Check:** Leantime lists anything it needs from you, and shows what it will do.
-4. **Import:** you click the import button.
-5. **Done:** a summary of what came in.
+3. **Check:** Leantime asks anything it needs from you, and shows what it will do. You import from here.
+4. **Done:** a summary of what came in.
 
-Nothing is imported until you click the import button in step 4.
+Nothing is imported until you click the import button at the end of **Check**.
 
 ## Before you start
 
@@ -43,7 +42,7 @@ Nothing is imported until you click the import button in step 4.
 
 People don't get one email per row. Each person gets one summary per project, like "Maya added you to 12 imported to-dos in Website Redesign." Done and archived items come in without notifications.
 
-## Step 1: Export from your old tool
+## Export from your old tool
 
 | Tool | Where to find the export |
 |---|---|
@@ -57,25 +56,31 @@ The menus of other tools change often. If yours look different, search their hel
 
 You don't need to rename columns or change values first. Leantime recognises the usual column names and values from other tools.
 
-## Step 2: Upload the file
+## Upload the file
 
 1. **Open Administration → Integrations** in the company menu.
-2. **Choose CSV & Excel Import.**
+2. **Under CSV & Excel Import, click Import CSV or Excel.**
 3. **Drop the file on the page, or click Choose a file.**
 
+![Leantime's Integrations page with the CSV & Excel Import tile and its Import CSV or Excel button](/_images/using-leantime/leantime-import-integrations.webp)
+
 Leantime shows what it found: the format, the sheet, how many rows and columns, and which row has the headings. Click **Change** to pick another sheet, or another row for the headings. Rows above the headings aren't imported.
+
+![The File step after uploading a Jira export: CSV file separated by commas, 8 rows, 18 columns, headings on row 1, and What is each row of this file? with To-Dos](/_images/using-leantime/leantime-import-file.webp)
+
+![An Excel file with Change open: the Sheet and Headings are on row controls, with row 3 taken as the headings](/_images/using-leantime/leantime-import-excel-sheet.webp)
 
 - **Files:** CSV or an Excel Workbook (`.xlsx`), up to 500,000 cells. A CSV can be separated by commas, semicolons, tabs or pipes.
 - **Older Excel files** (`.xls`) aren't accepted. In Excel, save the file as an **Excel Workbook (.xlsx)** or as **CSV UTF-8** first.
 - **Your file is deleted** from Leantime after 24 hours.
 
-## Step 3: Choose what each row is
+## Choose what each row is
 
 Under **What is each row of this file?**, choose **To-Dos**, **Projects**, **Users**, **Ideas**, **Goals** or **Milestones**.
 
 Exports from Jira, Trello, Asana and Planner are usually to-dos. When the file looks like a Jira export, Leantime says so.
 
-## Step 4: Match the columns
+## Match the columns
 
 Each column of your file shows its first value and the Leantime field it goes into.
 
@@ -95,24 +100,30 @@ The guide next to the columns says what each field accepts:
 | **Dates** | Your date format from **My Profile**, or like 2026-12-01. |
 | **Hours** | Numbers like 1.5 or 1,5. |
 
+![The Match step after Match the columns for me: Matched as a Jira export, Project for these to-dos, each column with its first value and Leantime field, and What Leantime needs on the right](/_images/using-leantime/leantime-import-match.webp)
+
 Click **Next: check rows**.
 
-## Step 5: Check the rows
+## Check the rows
 
 Leantime only asks what it can't know. You see up to three things.
 
 ### Rows that need a fix
 
-"3 of 60 rows need a fix" means Leantime can't import those rows yet. Each problem is explained, for example: "No one in Leantime by this name. Use an email address, or add the person first."
+"1 of 4 rows needs a fix" means Leantime can't import that row yet. These are problems in a cell, like a date it can't read or text where a number belongs. Each one is explained, for example: "Leantime can't read this date. Use your date format from My Profile, or 2026-12-05."
 
 - Some problems you fix right on the page, like **Leave unassigned**.
 - For others, go **Back to matching**. Or fix the file and click **Upload a fixed file**.
 
 Nothing is imported until every row is ready.
 
+![Check: 1 of 4 rows needs a fix, with the date next Friday marked as unreadable, and Back to matching and Upload a fixed file](/_images/using-leantime/leantime-import-check-fix.webp)
+
 ### Questions
 
-When a value doesn't match anything in Leantime, Leantime asks what it becomes. For example, a person's name it doesn't know, a status the project doesn't have, a priority, a type, an effort or a project. For a project, you can also choose to create it.
+When a value doesn't match anything in Leantime, Leantime asks what it becomes, one question at a time. For example, "Who is 'Taylor Brooks' in Leantime?" It asks about people it doesn't know, statuses the project doesn't have, priorities, types, efforts and projects. For a project, you can also choose to create it.
+
+![Question 1 of 1: Who is Taylor Brooks in Leantime?, with Back, Skip for now and Continue](/_images/using-leantime/leantime-import-check-question.webp)
 
 Every question except a project has **Skip for now**. The file's value then stays in each to-do's description. The to-do also gets a tag to find it later, like **person to check** or **status to check**. New to-dos come in without that value: a skipped status becomes **New**, a skipped type **Task**. To-dos you're updating keep the value they had.
 
@@ -120,7 +131,7 @@ A project can't be skipped. Choose one, or create it.
 
 ### Ready
 
-When nothing is left to fix or answer, Leantime lists what it set up from your file. Open a line to see a preview made from your own rows. For example:
+When nothing is left to fix or answer, you see **Ready to import**, with the number of rows. Leantime lists what it set up from your file. Open a line to see a preview made from your own rows. For example:
 
 - how a to-do will look, including its sub-tasks;
 - how each value maps, like "In Review → In progress";
@@ -128,18 +139,27 @@ When nothing is left to fix or answer, Leantime lists what it set up from your f
 - the sprints that will be created, with their dates;
 - a new project, which only its team can see: you and the people its to-dos are assigned to.
 
+![Ready to import 8 rows, with 7 rows become to-dos open and a preview of a to-do and its sub-task](/_images/using-leantime/leantime-import-ready.webp)
+
 **Customize** lets you change what Leantime set up:
 
 - **Rows you imported before:** update them, or add them again.
 - **Jira epics:** milestones or to-dos.
 - **Sprints:** create them, or leave the to-dos out of sprints.
 - **Empty values:** fill in one value for every row without one, like a due date. **Leave empty** keeps them as they are.
+- **Each translated value:** what it becomes, like **'Backlog' becomes** New. A value you skipped shows **Skipped for now**.
 
-## Step 6: Import
+![Customize on a re-import: Rows you imported before set to Update them, Jira epics become Milestones, Sprints not in Leantime yet set to Create them, then one row per translated value](/_images/using-leantime/leantime-import-customize.webp)
 
-Click the import button. It says how many items, like **Import 60 to-dos**.
+## Import
 
-**Done** shows what came in, for example "60 to-dos imported into Website Redesign" and "Also 3 milestones and 2 new sprints". From there, open the project or click **Import another file**. If you skipped questions, Done lists the to-dos to check.
+Click the import button at the end of **Check**. It names what will come in, like **Import 7 to-dos and 1 milestone**.
+
+**Done** shows what came in, for example "7 to-dos imported into Website" and "Also 1 milestone and 2 new sprints." From there, open the project or click **Import another file**.
+
+If you skipped questions, **To finish** lists the to-dos to fill in, each with its tag, like **Person to check**.
+
+![Done: 7 to-dos imported into Website, also 1 milestone and 2 new sprints, Open Website and Import another file, and To finish with one to-do marked Person to check](/_images/using-leantime/leantime-import-done.webp)
 
 ## What happens when I import from Jira?
 
@@ -163,13 +183,19 @@ Leantime knows how Jira names its columns and values. It translates them for you
 | Start date | **Work Start** |
 | Due date | **Due Date** |
 
-High, Medium and Low priorities stay as they are. Epics, stories and sub-tasks are put back together from Jira's Parent and Epic Link columns. Sub-tasks land under their parent's **Sub-tasks**.
+High, Medium and Low priorities stay as they are, so they aren't in the list of translated values.
+
+![Values from your file are matched: Improvement to Story, In Review to In progress, Backlog to New, Highest to Critical, Minor to Low](/_images/using-leantime/leantime-import-ready-values.webp) Epics, stories and sub-tasks are put back together from Jira's Parent and Epic Link columns. Sub-tasks land under their parent's **Sub-tasks**.
 
 A to-do has one sprint in Leantime. A Jira issue that was in several sprints goes into its last one.
 
 ### Which Jira columns can't be imported yet?
 
 Reporter, Creator, Updated, Resolved, Time Spent, Comment, Watchers, Attachment, Fix versions and Rank. They're marked **Leantime can't import this yet**. Set them to **Keep in the description** to keep their text with each to-do.
+
+The Parent, Parent id and Epic Link columns say **Used to put epics, stories and sub-tasks together on the next step**. Issue key and Issue id are **Kept for links and re-imports**.
+
+![Jira columns on the Match step: Parent used to put epics, stories and sub-tasks together, Comment marked Leantime can't import this yet, and estimates and story points matched to Planned Hours and Effort](/_images/using-leantime/leantime-import-match-jira-columns.webp)
 
 ## Why didn't everything import?
 
