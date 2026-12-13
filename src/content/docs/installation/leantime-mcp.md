@@ -370,9 +370,9 @@ Leantime has 91 tools. Four plugins add 22 more: Programs, Strategy Pro, Whitebo
 | `getUsersAssignedToProject` | Lists a project's team | Reads |
 | `getClients` | Lists your clients, to pick one for a new project (3.18) | Reads |
 | `addProject` | Creates a project. Without a client, it uses the default client from Company Settings (Company Managers and above) | Adds |
-| `editProject`, `patchProject` | Changes a project (Company Managers and above) | Changes |
-| `addUserToProject` | Adds someone to a project's team and tells them (Company Managers and above) | Changes |
-| `removeUserFromProject` | Removes someone from a project's team (Company Managers and above) | Changes |
+| `editProject`, `patchProject` | Changes a project (Company Managers and above). Before Leantime 3.18, `editProject` also resets the fields you don't mention, so change project settings in Leantime itself there | Changes |
+| `addUserToProject` | Adds someone to a project's team and tells them (Company Managers and above; Leantime Cloud, or Leantime 3.16.0 or later with MCP Server plugin 2.1.0 or later) | Changes |
+| `removeUserFromProject` | Removes someone from a project's team (Company Managers and above; Leantime Cloud, or Leantime 3.16.0 or later with MCP Server plugin 2.1.0 or later) | Changes |
 | `inviteUser` | Invites someone new to Leantime and can add them to projects. It first explains what the invite means for plugin licenses, then asks you to confirm (3.18) | Adds |
 
 ### Standups and summaries
@@ -383,7 +383,7 @@ Leantime has 91 tools. Four plugins add 22 more: Programs, Strategy Pro, Whitebo
 | `getProjectUpdates` | The project updates posted in a period (3.18) | Reads |
 | `getWeekAhead` | Your week, the same as your weekly summary (3.18) | Reads |
 
-The server also offers two ready-made prompts: **standup** and **weekly-summary**. In Claude Code they're `/standup` and `/weekly-summary`. Other assistants list them in their own menu, if they support prompts. Both ask for the project.
+The server also offers two ready-made prompts: **standup** and **weekly-summary**. In Claude Code they're `/mcp__leantime__standup` and `/mcp__leantime__weekly-summary`, with the server named `leantime` as above. Other assistants list them in their own menu, if they support prompts. Both ask for the project.
 
 ### Goals
 
@@ -426,7 +426,7 @@ These work on **your own** calendar.
 | `getCalendar` | Shows your events and scheduled to-dos for a date range | Reads |
 | `getICalUrl` | Gives you the address to subscribe to your Leantime calendar | Reads |
 | `addEvent`, `bulkAddEvents` | Creates calendar events | Adds |
-| `editEvent`, `bulkEditEvents` | Changes calendar events | Changes |
+| `editEvent`, `bulkEditEvents` | Changes calendar events. Before Leantime 3.18, an edit turns the event into an all-day event | Changes |
 | `deleteEvent` | Deletes a calendar event | **Deletes** |
 | `scheduleTaskOnCalendar` | Blocks time for a to-do | Changes |
 | `scheduleDay` | Places events into the free slots of a day, and reschedules the to-dos you name | Adds, Changes |
@@ -434,7 +434,7 @@ These work on **your own** calendar.
 
 ### Reminders
 
-These work on **your own** morning and weekly summaries and reminders. They need Leantime Cloud, or Leantime 3.17 or later with MCP Server plugin 2.1.0 or later.
+These work on **your own** morning and weekly summaries and reminders. They need Leantime Cloud, or Leantime 3.17 or later with MCP Server plugin 2.1.0 or later. The weekly summary settings need Leantime 3.18 and MCP Server 2.2.0.
 
 | Tool | What it does | Effect |
 |---|---|---|
@@ -474,7 +474,7 @@ They need the Administrator or Owner role, as the import page does (see [Import 
 | Tool | What it does | Effect |
 |---|---|---|
 | `previewImport` | Checks an export from another tool and shows what an import would do. Saves nothing (3.18) | Reads |
-| `importRows` | Imports it, once you agreed and nothing needs a fix or a choice (3.18) | Adds |
+| `importRows` | Imports it, once you agreed and nothing needs a fix or a choice. It can update to-dos you imported before, or rows with a Leantime Id (3.18) | Adds, Changes |
 
 ### Programs (Programs plugin)
 
@@ -598,7 +598,7 @@ Leantime doesn't run the agent on a schedule. The agent runs when you (or your a
 - **Same permissions as the app.** Every request runs as the user who signed in or owns the token, with that user's role and project access. Tools are built to return only the projects, tasks and entries that user can access. If you find a tool returning something the user can't open in Leantime, please [report it](https://github.com/Leantime/leantime/security/policy) privately.
 - **Tokens are full-access keys.** A token can do everything its user can. There are no read-only tokens yet. Treat tokens like passwords. Never paste them into a chat or commit them to a repository. Use a separate, limited user (see above) for agents.
 - **Apps you sign in to act as you.** When Claude or ChatGPT connects, Leantime shows the app's name and asks you to allow access. Only allow it if you just started connecting from that app. Its access renews itself every hour. It ends when you click **Disconnect**, change your password, or your account is deactivated.
-- **Keep approvals on.** Most assistants ask before running a tool that changes data. Leantime marks its tools as read-only, adding data, or changing data, so your assistant can tell them apart. `deleteEvent` is the only tool that deletes.
+- **Keep approvals on.** Most assistants ask before running a tool that changes data. Leantime marks each tool as reading, adding or changing data, so your assistant can tell them apart. Three tools delete: `deleteTask` (it asks you first), `deleteEvent` and `removeResourceItem`.
 - **Data goes to your AI provider.** The results of every tool call (task titles, descriptions, comments, time entries) become part of the conversation with the AI provider you use.
 - **Use HTTPS.** The token is sent with every request.
 - **Rate limits.** Each user and IP can make 300 MCP requests per minute by default.
