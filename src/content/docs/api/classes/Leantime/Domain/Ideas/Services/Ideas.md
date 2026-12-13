@@ -1176,4 +1176,32 @@ True when deleted, false when the item does not resolve to a project.
 
 
 ---
+### `leantime.rpc.Ideas.Ideas.getStages`
 
+The stages an idea can be in.
+
+```json
+{
+    "method": "leantime.rpc.Ideas.Ideas.getStages",
+    "jsonrpc": "2.0",
+    "id": 1,
+    "params": {
+
+    }
+}
+```
+
+
+**Returns:**
+The stage names.
+```json
+{
+    "jsonrpc": "2.0",
+    "id": 1,
+    "result": array
+}
+```
+
+
+
+---
