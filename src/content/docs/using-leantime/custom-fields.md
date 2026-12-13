@@ -93,7 +93,9 @@ Is there already a field with the same name? Then Leantime uses that field inste
 
 ### Can I turn columns from earlier imports into fields?
 
-Yes. Leantime 3.18 keeps the columns your imports brought in. They wait under **From your imports** on the Custom Fields page. Each one shows how many to-dos have it and the type it would become. Click **Create field**. The field is created and filled in on those to-dos.
+Yes, for to-dos imported with their key from the other tool, like Jira's issue key. Leantime 3.18 keeps the columns those imports didn't use. A spreadsheet without such a key isn't kept. Each value is kept up to 1,000 characters. A to-do with very many columns may lose the last ones.
+
+The kept columns wait under **From your imports** on the Custom Fields page. Each one shows how many to-dos have it and the type it would become. Click **Create field**. The field is created and filled in on those to-dos.
 
 You need to be able to edit those to-dos. If you can't edit any of them, no field is created.
 
