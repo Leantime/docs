@@ -159,8 +159,8 @@ const PLUGIN_PAGES = [
 	'plugins/notes',
 	'plugins/pomodoro',
 	'plugins/daily-intentions',
-	'plugins/custom-roles',
 	'plugins/advanced-authentication',
+	'plugins/custom-roles',
 	'plugins/caldav|CalDAV Calendar Sync',
 ];
 const CONCEPT_PAGES = [
