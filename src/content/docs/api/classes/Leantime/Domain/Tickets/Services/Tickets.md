@@ -2340,7 +2340,7 @@ Deletes a to-do. Needs delete rights in its project. A to-do with logged time is
 
 
 **Returns:**
-True when deleted. Otherwise false, or an error message when the to-do can't be found, has time logged, or a subtask can't be deleted.
+True when deleted. Otherwise an object with `type` `"error"` and `msg`, a message key like `notifications.ticket_delete_has_time` (logged time) or `notifications.ticket_delete_error` (not found).
 ```json
 {
     "jsonrpc": "2.0",
@@ -2875,7 +2875,7 @@ Adds a to-do status to a project.
 | `projectId` | **int** | The project. |
 | `name` | **string** | The status's name, like `Awarded`. It can't match an existing status. |
 | `statusType` | **string** | Which group it counts in: `NEW` (not started), `INPROGRESS` (being worked on, including blocked or waiting) or `DONE` (finished). Default `NEW`. |
-| `colour` | **string** | The status color. Default `grey`. |
+| `colour` | **string** | The status color: `grey`, `blue`, `dark-blue`, `darker-blue`, `yellow`, `green`, `dark-green`, `red`, `dark-red`, `pink`, `purple` or `brown`. Default `grey`. |
 | `showOnBoard` | **bool** | Whether it's a column on the kanban board. Default true. |
 
 

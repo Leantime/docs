@@ -45,7 +45,7 @@ What's coming up for you today, like the morning summary.
 
 
 **Returns:**
-See {@see \Leantime\Domain\Reminders\Services\SummaryBuilder::build()}.
+Today's summary: `date`, `items` (each with `kind`, `id`, `title`, `projectId`, `projectName`, `due`, `daysUntil` and `url`), `moreCount` for the items not listed, `routine` (`count` and `items`), `overdueCount`, `dueToday`, `dueTomorrow`, `later` and `isEmpty`.
 ```json
 {
     "jsonrpc": "2.0",
