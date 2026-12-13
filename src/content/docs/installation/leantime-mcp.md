@@ -18,6 +18,7 @@ glance:
     - "Your AI assistant's connector or MCP settings"
     - "Leantime, under **My Profile → Personal Access Tokens**, for assistants that use a token"
   result: "An AI assistant that lists your Leantime projects and can find and update to-dos, log time and more, with your permissions."
+checked: "3.18"
 ---
 
 Leantime is open source project management for non-project managers. Its MCP Server lets AI assistants such as Claude, ChatGPT, Cursor, VS Code Copilot, Windsurf and Codex work directly in your Leantime. Instead of copying to-do lists into a chat, you ask the assistant. It reads and updates your to-dos, projects and time tracking for you:
@@ -323,7 +324,7 @@ You don't call these tools yourself. The assistant picks them from what you ask.
 
 **Type** says what a tool does to your data. **Reads** only looks. **Adds** creates something new. **Changes** edits something that exists. **Deletes** removes it.
 
-Leantime has 91 tools. Four plugins add 22 more. Tools marked **(3.18)** need Leantime Cloud, or Leantime 3.18 or later with MCP Server plugin 2.2.0 or later.
+Leantime has 91 tools. Four plugins add 22 more, 113 in all. Tools marked **(3.18)** need Leantime Cloud, or Leantime 3.18 or later with MCP Server plugin 2.2.0 or later.
 
 A tool can only do what your role allows in that project. For example, a Read Only user can use the "Reads" tools but can't change to-dos.
 
