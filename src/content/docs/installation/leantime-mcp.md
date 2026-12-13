@@ -461,7 +461,7 @@ These work on **your own** morning and weekly summaries and reminders. They need
 | Tool | What it does | Effect |
 |---|---|---|
 | `startTimer`, `stopTimer` | Starts and stops your timer on a to-do | Changes |
-| `logTime` | Logs hours to a to-do | Adds |
+| `logTime` | Logs hours to a to-do. Already logged time that day for the same to-do and type of work? The hours are added to that entry | Adds, Changes |
 | `getUserTimesheets` | Shows your time entries | Reads |
 | `getWeeklyTimesheets` | Shows a week of time entries | Reads |
 | `getTimesheetSummary` | Totals hours by project, to-do, user or day | Reads |
