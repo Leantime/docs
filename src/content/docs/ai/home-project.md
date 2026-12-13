@@ -58,7 +58,7 @@ A few more things to ask:
 
 Share the project with them, so you both see the same to-dos and dates:
 
-1. **Invite them to Leantime** from the project's **Team** tab, with **Create new user**. Administrators can also use **Company → User Management**. The assistant can't invite people yet. See [How do I add someone to Leantime?](/using-leantime/user-management/#how-do-i-add-someone-to-leantime)
+1. **Invite them to Leantime.** The assistant explains what an invite means first, including for plugin licenses. Then it asks you to confirm. Ask it: "Invite alex@example.com to the Bathroom project as a Commenter." Inviting from chat needs Leantime Cloud or Leantime 3.18 with MCP Server 2.2.0. Or use **Create new user** on the project's **Team** tab (see [How do I add someone to Leantime?](/using-leantime/user-management/#how-do-i-add-someone-to-leantime)).
 2. **Choose what they can do.** **Commenter** lets them comment and upload photos of the work. **Editor** lets them also change to-dos and mark them done. You can make them an Editor on this project only (see [Can someone have a different role on one project?](/using-leantime/user-management/#can-someone-have-a-different-role-on-one-project)).
 3. **Ask the assistant to hand over the work:**
 
@@ -77,7 +77,7 @@ Alex is told about the project and about each to-do. Questions and photos go in 
 - **Measurements and product links:** a Docs page for the project. See [Docs](/using-leantime/docs/).
 - **Floor plans and layouts:** draw them on a [whiteboard](/using-leantime/whiteboards/).
 
-The assistant can't add files, Docs pages or whiteboards yet. Do those in Leantime, or use an assistant that works in your browser (see [When the assistant has no tool for it](/ai/ai-for-project-management/#when-the-assistant-has-no-tool-for-it)).
+On Leantime Cloud or Leantime 3.18 with MCP Server 2.2.0, the assistant can do these for you. Ask it to start a Docs page with the measurements, or for a whiteboard with a note for each room (Whiteboards plugin). Send it a photo or a quote and say "Attach this to the plumbing to-do."
 
 ## Related
 
