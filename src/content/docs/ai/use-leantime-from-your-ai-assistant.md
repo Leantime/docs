@@ -149,7 +149,7 @@ For the complete recipe, posted every Friday, see [Get a weekly project summary]
 ## What if it gets something wrong?
 
 - **It changed the wrong to-do.** Tell it, in the same conversation: "That was the wrong one, set it back the way it was." It can change the status, person and dates back.
-- **It created to-dos you don't want.** The assistant can't delete to-dos. Delete them in Leantime, or ask it to move them to a status like **Archived**.
+- **It created to-dos you don't want.** Ask it to archive them, or to delete them. It asks you before it deletes, and it can't delete a to-do with logged time. (Leantime Cloud, or Leantime 3.18 with MCP Server 2.2.0 or later. On older versions, delete it in Leantime.)
 - **It can't find something.** It only sees the projects you can see. Check that you're on the project's team.
 
 The assistant works with your account and your permissions. Everything it does shows your name, the same as if you'd done it yourself. To have an assistant work under its own name, see [Running an AI agent as a team member](/installation/leantime-mcp/#running-an-ai-agent-as-a-team-member).
@@ -157,6 +157,6 @@ The assistant works with your account and your permissions. Everything it does s
 ## Related
 
 - [MCP server: connect your own assistant](/installation/leantime-mcp/): setup, and the full list of what the assistant can do
-- [How to use AI for the project work you already do](/ai/recipes/): complete recipes, like meeting notes to to-dos and a daily standup report
+- [How to use AI for project management](/ai/recipes/): complete recipes, like meeting notes to to-dos and a daily standup report
 - [AI in Leantime Cloud (L.E.O.)](/ai/leantime-cloud-ai/)
 - [AI with Leantime](/ai/)

@@ -1,9 +1,9 @@
 ---
 title: "Prepare a quarterly board report"
-description: "Build a quarterly board report from goals, milestones, budget and status updates in Leantime. Your AI assistant drafts it and the strategy report backs it up."
+description: "Build a quarterly board report from goals, milestones, budget and status updates. Your AI assistant drafts it, and the strategy report backs it up."
 head:
   - tag: title
-    content: "Board report template: a quarterly report from real progress"
+    content: "Board report template: quarterly progress from Leantime"
 plugin:
   name: "MCP Server"
   url: "https://marketplace.leantime.io/product/mcp-server/"
@@ -20,12 +20,13 @@ glance:
     - "An AI assistant connected to Leantime"
     - "A strategy with goals, programs and status updates"
     - "The Company Manager role or higher, for the team's hours"
+    - "For the strategy report and budgets: Leantime Cloud, or 3.18 with MCP Server 2.2.0"
   result: "A one-page board report drafted from the quarter's real progress, with the strategy report attached as a PDF"
 ---
 
 You can prepare a quarterly board report with an AI assistant like Claude in Leantime. The assistant reads what your team finished this quarter, where your goals stand and what the team said in its updates. Then it drafts a one-page report for the board. The strategy's own report goes with it as proof.
 
-A board wants three things each quarter: what got done, what's on track and what needs their help. In Leantime all three already live on your [strategy](/using-leantime/strategies/). Leantime connects your AI assistant to your real goals, hours and milestones, so it writes from what happened instead of guessing.
+A board wants three things each quarter: what got done, what's on track and what needs their help. In Leantime all three already live on your [strategy](/using-leantime/strategies/). Leantime connects your AI assistant to your real goals, hours and milestones. That way it writes from what happened instead of guessing.
 
 ## How do I write a board report with AI?
 
@@ -53,8 +54,7 @@ Change anything that's wrong, and add what only you know: the conversations behi
 
 ## Attach the strategy report
 
-<!-- by-hand: 14595 -->
-The strategy's **Report** shows the same quarter with charts. It covers milestones, goals on track and hours. It also shows what needs attention and how strong your logic model is. Save it as a PDF yourself and attach it to the board pack. The assistant can't read the report's verdict or its risks yet.
+The assistant reads the strategy's **Report** for the draft, including what needs attention and how strong your logic model is. The report itself shows the same quarter with charts. Save it as a PDF and attach it to the board pack.
 
 1. **Click Report** in the strategy's menu.
 2. **Pick the period** at the top right: **Last quarter**, **This quarter** or **Next quarter**.
@@ -66,11 +66,15 @@ See [What's in a program or strategy report?](/using-leantime/reports/#whats-in-
 
 ## What should I check?
 
+Look over these before you rely on the result:
+
 - **The quarter's dates.** Ask for the dates your board uses. A fiscal quarter may not match the calendar.
 - **At-risk goals.** The assistant reads the status set on each goal. If a goal is behind but still marked **On Track**, change it first.
-- **The budget.** If you track budgets on your programs, mention the lines near 90%. The assistant can't read the **Budget** tab yet, so add them yourself. <!-- by-hand: 14593 -->
+- **The budget.** If you track budgets on your programs, the assistant can read them too. Ask it to add any line 90% spent or more.
 
 ## What if something goes wrong?
+
+Most problems come down to one of these:
 
 - **A program is missing:** it's not under the strategy. Connect it (see [How do I connect a project or program to my strategy?](/using-leantime/strategies/#how-do-i-connect-a-project-or-program-to-my-strategy)).
 - **"What the team said" is empty:** nobody posted a status update this quarter. Post one on each program before the next report.
@@ -85,7 +89,7 @@ What you finished, where your goals stand, what's at risk and what you need from
 
 ### Is there a board report template?
 
-The sample above is one. It has four parts: what you finished, goals, what's at risk and what to discuss. Ask your AI assistant to use that order every quarter, and Leantime's strategy report gives you the charts to go with it.
+The sample above is one. It has four parts: what you finished, goals, what's at risk and what to discuss. Ask your AI assistant to use that order every quarter. Leantime's strategy report gives you the charts to go with it.
 
 ### Can I use ChatGPT for board reports?
 

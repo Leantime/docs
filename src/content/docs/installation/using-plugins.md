@@ -31,8 +31,13 @@ Plugins add features to Leantime. Each one does one job, like planning a strateg
 
 ### Stay focused
 
+- **[Weekly Planner](/plugins/weekly-planner/):** pick the to-dos you'd like to get to this week. Put each one on the day you plan to work on it. Due dates don't change. [How to plan your week](/using-leantime/weekly-planner/).
 - **[Pomodoro timer](/plugins/pomodoro/):** work in focused blocks with short breaks in between. [How to use the timer](/using-leantime/my-work-dashboard/#how-do-i-use-the-pomodoro-timer).
 - **[Daily Intentions](/plugins/daily-intentions/):** decide when you'll start a to-do and what the first step is. Leantime Cloud only. [How to set a daily intention](/using-leantime/my-work-dashboard/#how-do-i-set-a-daily-intention).
+
+### Decide who can do what
+
+- **[Custom Roles](/plugins/custom-roles/):** make your own roles and choose exactly what each one can do, starting from a built-in role. [How to use custom roles](/using-leantime/custom-roles/).
 
 ### Sign in and connect other tools
 

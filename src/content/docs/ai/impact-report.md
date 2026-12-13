@@ -46,7 +46,7 @@ The assistant reads each goal's start, current and target numbers. It lists the 
 
 Change anything that's wrong. You know the stories behind the numbers. The assistant only knows what's in Leantime.
 
-The numbers come from the same place as the strategy's **Impact Journey**, so the report and the screen agree.
+In Leantime the strategy's **Report** (in beta) is your impact report on screen. The draft's numbers come from the same place as its **Impact Journey** tab, so the two agree.
 
 ![A strategy report's Impact Journey in Leantime: where things stood before, three outcomes with their progress against targets, and the change the team is working toward](/_images/ai/leantime-ai-impact-journey.webp)
 

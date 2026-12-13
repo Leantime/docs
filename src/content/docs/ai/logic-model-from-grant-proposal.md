@@ -1,9 +1,9 @@
 ---
 title: "Fill in a logic model from your grant proposal"
-description: "Turn a grant proposal into a logic model. Your AI assistant pulls out inputs, activities, outputs, outcomes and impact, then sets up goals in Leantime."
+description: "Turn a grant proposal into a logic model. Your AI assistant pulls out inputs, activities, outputs, outcomes and impact, and fills the board in Leantime."
 head:
   - tag: title
-    content: "Logic model from a grant proposal with AI"
+    content: "Turn a grant proposal into a logic model with AI"
 plugin:
   name: "MCP Server"
   url: "https://marketplace.leantime.io/product/mcp-server/"
@@ -21,6 +21,7 @@ glance:
     - "Your grant proposal or funder application as a file or pasted text"
     - "A strategy for the work"
     - "The Company Manager role or higher, to add projects and put programs under the strategy"
+    - "For the strategy and its Logic Model: Leantime Cloud, or 3.18 with MCP Server 2.2.0"
   result: "A logic model drafted from your proposal, its outcomes set up as goals with targets, and a Logic Model board you can show your funder"
 ---
 
@@ -52,17 +53,21 @@ Fix anything that's off before you go on. The proposal is the promise, and you k
 
 ## Set up the programs
 
-<!-- by-hand: 14591 -->
-Create a program for each activity in Leantime yourself, and put it under your strategy. The assistant can't create programs yet.
+The assistant creates the strategy and a program for each activity, and puts the programs under the strategy:
 
-1. **Open the project menu** and click **Start something new**, then **Create a Program** (see [How do I create a program?](/using-leantime/programs/#how-do-i-create-a-program)).
-2. **Put it under the strategy:** open **Plan Settings** and choose the strategy under **Part of Plan or Strategy**.
+```
+Create a strategy called "Riverside Reading" for this proposal. Then
+create a program under it for each activity in the table, for the
+client Riverside Literacy Center.
+```
+
+Creating strategies and programs needs the Company Manager role or higher, as in Leantime.
 
 ## Create the outcomes as goals
 
 ```
-Now create the outcomes as goals on the strategy "Every child reads
-by 10", in a focus area called "Children and families". Use the
+Now create the outcomes as goals on the strategy "Riverside Reading",
+in a focus area called "Children and families". Use the
 numbers from the table as start and target. Then add a project under
 each program for this school year. Show me the list first.
 ```
@@ -71,13 +76,18 @@ The assistant creates the focus area and a goal for each outcome, with its start
 
 ## Build the Logic Model board
 
-<!-- by-hand: 14596 -->
-The board itself you fill in Leantime. The assistant can't write Logic Model cards yet.
+Open the strategy's **Logic Model** in Leantime once, so the board exists. Then ask:
 
-1. **Open the strategy's Logic Model** and click **Build from what's already here** (see [Build it from the work you already have](/blueprints/logic-model/#build-it-from-the-work-you-already-have)).
-2. **Go through the five stages.** Leantime offers the programs as **Activities** and the goals as **Outcomes**. For **Inputs** and **Outputs**, type the ones from your table.
-3. **Write the Impact** yourself, and click **Add to canvas**.
-4. **Rate each link:** click the circle at the top right of a column and choose **Strong**, **Needs work** or **Gap**.
+```
+Fill the Logic Model board of "Riverside Reading" from the table:
+inputs, activities, outputs, outcomes and impact. Link each activity
+to its program and each outcome to its goal. Then rate each link and
+write down the assumption behind it.
+```
+
+The assistant adds the items to the board. It links each one to the work that shows it happening, and rates each link. Check the ratings: you know which assumptions are weakest.
+
+You can also build the board in Leantime. Use **Build from what's already here** (see [Build it from the work you already have](/blueprints/logic-model/#build-it-from-the-work-you-already-have)).
 
 ![A Logic Model board in Leantime: inputs, activities, outputs, outcomes and impact, with the theory of change written out across the top](/_images/blueprints/leantime-logic-model-board.webp)
 
@@ -85,11 +95,15 @@ Every card that came from your work stays linked to it. When a goal moves, its o
 
 ## What should I check?
 
+Look over these before you rely on the result:
+
 - **Outputs vs outcomes.** Outputs are what you deliver (40 students tutored). Outcomes are the change (students read at grade level). Proposals often mix them up. See [What's the difference between outputs and outcomes?](/knowledge-base/logic-model/#whats-the-difference-between-outputs-and-outcomes)
 - **Every outcome has a number.** A goal without a target can't show progress. If the proposal says "improve reading", ask the assistant to suggest a measure.
 - **The weak links.** The links you rated **Needs work** or **Gap** are the questions your funder will ask. Write down the key assumption for each.
 
 ## What if something goes wrong?
+
+Most problems come down to one of these:
 
 - **The assistant can't put goals on the strategy:** you need to be on the strategy's team. Ask a Company Manager to add you.
 - **Build from what's already here doesn't show:** the Logic Model already has cards. Use **Pull in new work** in the menu (⋮) instead.

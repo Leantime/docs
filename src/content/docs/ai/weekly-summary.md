@@ -92,7 +92,7 @@ Good to know:
 
 ## Related
 
-- [How to use AI for the project work you already do](/ai/recipes/): more recipes
+- [How to use AI for project management](/ai/recipes/): more recipes
 - [Get a standup report every morning](/ai/standup-report/)
 - [Use Leantime from your AI assistant: routines worth keeping](/ai/use-leantime-from-your-ai-assistant/#routines-worth-keeping)
 - [Projects: what's on the project overview](/using-leantime/managing-projects/#whats-on-the-project-overview)
