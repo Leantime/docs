@@ -37,6 +37,7 @@ Nothing is imported until you click the import button at the end of **Check**.
 
 - **Only administrators and owners can import.** The import adds data across the whole company.
 - **Add your team first.** To-dos are assigned by email address or full name. Leantime can only assign them to people who already have an account (see [How do I add someone to Leantime?](/using-leantime/user-management/#how-do-i-add-someone-to-leantime)).
+- **Put them on existing projects' teams.** For a project that already exists, each new assignee has to be on its team (see [How do I add people to a project?](/using-leantime/managing-projects/#how-do-i-add-people-to-a-project)). A project the import creates puts them on its team for you.
 - **Projects can wait.** If your file names a project that doesn't exist, Leantime offers to create it.
 - **Try a small file first,** with a few rows. Check the result, then import the rest.
 
@@ -137,7 +138,7 @@ When nothing is left to fix or answer, you see **Ready to import** and the numbe
 - how each value maps, like "In Review → In progress";
 - epics becoming milestones;
 - the sprints that will be created, with their dates;
-- a new project, which only its team can see: you and the people its to-dos are assigned to.
+- a new project with its team: you and the people its to-dos are assigned to. Only they can see it, plus the administrators and owners, who see every project.
 
 ![Ready to import 8 rows, with 7 rows become to-dos open and a preview of a to-do and its sub-task](/_images/using-leantime/leantime-import-ready.webp)
 
@@ -211,16 +212,16 @@ You can also update to-dos by their Leantime ID: put it in a column matched to *
 
 ## What can I import?
 
-To-dos, projects, people, ideas, goals and milestones. These are the fields for each:
+To-dos, projects, people, ideas, goals and milestones. These are the fields for each. The import needs a column for each required field:
 
-| Import | Fields you can fill |
-|---|---|
-| To-Dos | Title, Description, Type, Assigned To, Priority, Status, Due Date, Work Start, Work End, Effort, Planned Hours, Hours Left, Sprint, Tags, Milestone, Project, Created On |
-| Projects | Project Name, ClientId (the Id of a client, or `0` for none), Details, Start Date, End Date, Hour Budget, Dollar Budget, Assigned Users (email addresses), Permission Settings (`all`, `clients` or `restricted`) |
-| Users | Email, First Name, Last Name, Role (`readonly`, `commenter`, `editor`, `manager`, `admin` or `owner`), ClientId, Job Title, Job Level, Department, Phone, Send Invite |
-| Ideas | Title, Description, CanvasId (the Id of an idea board), Author, Status, MilestoneId |
-| Goals | Title, CanvasId (the Id of a goal board), Start Value, Current Value, End Value, Metric, Metric Type, Status, Start Date, End Date, Assigned To |
-| Milestones | Title, Description, Assigned To, Status, Work Start and Work End (the milestone's dates), Project |
+| Import | Required | Other fields you can fill |
+|---|---|---|
+| To-Dos | Title | Description, Type, Assigned To, Priority, Status, Due Date, Work Start, Work End, Effort, Planned Hours, Hours Left, Sprint, Tags, Milestone, Project, Created On |
+| Projects | Project Name, ClientId (the Id of a client, or `0` for none) | Details, Start Date, End Date, Hour Budget, Dollar Budget, Assigned Users (email addresses), Permission Settings (`all`, `clients` or `restricted`) |
+| Users | Email, First Name, Role (`readonly`, `commenter`, `editor`, `manager`, `admin` or `owner`), Send Invite | Last Name, ClientId, Job Title, Job Level, Department, Phone |
+| Ideas | Title, Description, CanvasId (the Id of an idea board) | Author, Status, MilestoneId |
+| Goals | Title, CanvasId (the Id of a goal board), Start Value, Current Value, End Value | Metric, Metric Type, Status, Start Date, End Date, Assigned To |
+| Milestones | Title, Work Start and Work End (the milestone's dates) | Description, Assigned To, Status, Project |
 
 An email that's already in Leantime updates that person instead of adding them again.
 
