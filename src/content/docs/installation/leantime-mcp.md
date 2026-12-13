@@ -327,6 +327,12 @@ Leantime has 91 tools. Four plugins add 22 more. Tools marked **(3.18)** need Le
 
 A tool can only do what your role allows in that project. For example, a Read Only user can use the "Reads" tools but can't change to-dos.
 
+A few tools need more than a role in the project. By default:
+
+- **Creating or changing projects** needs the Company Manager role or higher.
+- **Listing clients** needs the Administrator role or higher.
+- **Reading a whole project's time** needs a manager role in that project, or the Company Manager role or higher. Your own time needs no extra role.
+
 ### Leantime
 
 #### To-dos
@@ -445,7 +451,7 @@ These work on **your own** summaries and reminders. They need Leantime Cloud, or
 | `getComments` | Shows the comments on something | Reads |
 | `getAllProjectComments` | Shows a project's status updates | Reads |
 | `pollComments` | Shows recent comments across your projects | Reads |
-| `addComment` | Adds a comment or a reply | Adds |
+| `addComment` | Adds a comment, or a reply to one (replies: 3.18) | Adds |
 | `addProjectStatusUpdate` | Posts a project status update | Adds |
 | `logDecision` | Records a decision (3.18) | Adds |
 | `logWorkSummary` | Records a summary of finished work (3.18) | Adds |
