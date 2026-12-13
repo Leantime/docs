@@ -57,11 +57,11 @@ The hours are only as good as your team's time logs. If someone forgot to log a 
 If you track the grant on the program's **Budget** tab, the assistant can update **spent** for you:
 
 ```
-Set spent on the City Youth Grant tutor stipends line to the total
-from this report.
+Add this quarter's personnel total to spent on the City Youth Grant
+tutor stipends line. Show me the new total before you change it.
 ```
 
-Changing a program's budget needs edit rights in the program. You can also type the new total on the **Budget** tab yourself. Open **Resources** in the program's menu, then **Budget**, and click the spent amount.
+**Spent** is the total so far, not this quarter's. So the assistant adds the quarter to what's there, and shows you the new total first. Changing a program's budget needs edit rights in the program. You can also type the new total on the **Budget** tab yourself. Open **Resources** in the program's menu, then **Budget**, and click the spent amount.
 
 ![A program's Budget tab in Leantime: $32K spent of $46K, the City Youth Grant tutor stipends line at 66%, and tutor training at 92% marked at-risk](/_images/ai/leantime-ai-grant-budget-tab.webp)
 

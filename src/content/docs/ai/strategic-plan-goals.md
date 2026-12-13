@@ -11,6 +11,8 @@ checked: "3.17"
 alsoNeeds:
   - need: strategy-pro
     for: "for the strategy and goals that add up"
+  - need: programs
+    for: "for program goals under the strategy"
 glance:
   minutes: 15
   level: "Some experience"

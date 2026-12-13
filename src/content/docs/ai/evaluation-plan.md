@@ -8,6 +8,9 @@ plugin:
   name: "MCP Server"
   url: "https://marketplace.leantime.io/product/mcp-server/"
 checked: "3.17"
+alsoNeeds:
+  - need: strategy-pro
+    for: "for the strategy and its Logic Model"
 glance:
   minutes: 10
   level: "Beginner"
@@ -27,14 +30,14 @@ Copy this into your assistant. Change the strategy name to yours.
 
 ```
 Draft an evaluation plan for the strategy "Every child reads by 10".
-For each goal: the indicator, data source, how often we measure and
-who owns it. Add a row for each assumption on the strategy's Logic
-Model links.
+For each goal: the indicator, data source and how often we measure.
+Add a row for each assumption on the strategy's Logic Model links.
+Leave the owner empty, and I'll fill it in.
 ```
 
 The assistant reads the assumptions from your [Logic Model](/blueprints/logic-model/) board, with how you rated each link. They are the weak links a good evaluation plan tests.
 
-The assistant reads the goals of the strategy and its programs, with their metrics and owners. It writes something like:
+The assistant reads the goals of the strategy and its programs, with their metrics. Leantime goals don't have an owner, so you name who collects each measure. It writes something like:
 
 | Outcome | Indicator | Data source | How often | Owner |
 | --- | --- | --- | --- | --- |
@@ -69,7 +72,7 @@ Look over these before you rely on the result:
 Most problems come down to one of these:
 
 - **Goals are missing:** they're on a project outside the strategy. Name the project in your request.
-- **The owners are wrong:** the assistant uses each goal's owner in Leantime. Change the owner on the goal, or in the table.
+- **The owners are missing or wrong:** goals don't store an owner, so the assistant can't know. Tell it who collects each measure, then ask it to update the table.
 - **Your funder has its own form:** paste the form's headings and ask the assistant to fill those instead.
 
 ## Questions people ask
