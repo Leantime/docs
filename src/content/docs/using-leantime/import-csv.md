@@ -40,7 +40,7 @@ Nothing is imported until you click the import button at the end of **Check**.
 - **Projects can wait.** If your file names a project that doesn't exist, Leantime offers to create it.
 - **Try a small file first,** with a few rows. Check the result, then import the rest.
 
-People don't get one email per row. Each person gets one summary per project, like "Maya added you to 12 imported to-dos in Website Redesign." Done and archived items come in without notifications.
+People don't get one email per row. Each person gets one summary per project. For example: "Maya added you to 12 imported to-dos in Website Redesign." Done and archived items come in without notifications.
 
 ## Export from your old tool
 
@@ -64,7 +64,7 @@ You don't need to rename columns or change values first. Leantime recognises the
 
 ![Leantime's Integrations page with the CSV & Excel Import tile and its Import CSV or Excel button](/_images/using-leantime/leantime-import-integrations.webp)
 
-Leantime shows what it found: the format, the sheet, how many rows and columns, and which row has the headings. Click **Change** to pick another sheet, or another row for the headings. Rows above the headings aren't imported.
+Leantime shows what it found. That's the format, the sheet, the number of rows and columns, and the row with the headings. Click **Change** to pick another sheet, or another row for the headings. Rows above the headings aren't imported.
 
 ![The File step after uploading a Jira export: CSV file separated by commas, 8 rows, 18 columns, headings on row 1, and What is each row of this file? with To-Dos](/_images/using-leantime/leantime-import-file.webp)
 
@@ -85,7 +85,7 @@ Exports from Jira, Trello, Asana and Planner are usually to-dos. When the file l
 Each column of your file shows its first value and the Leantime field it goes into.
 
 - **Already matched:** columns named like a Leantime field, like **Title** or **Due Date**.
-- **Match the columns for me:** click it to match the usual names from other tools too. For example, Summary, Card Name or Task go into **Title**, Assignee or Owner into **Assigned To**, and Labels into **Tags**. For a Jira export, it fills in the Jira matching. You can still change anything.
+- **Match the columns for me:** click it to match the usual names from other tools too. Summary, Card Name or Task go into **Title**. Assignee or Owner go into **Assigned To**. Labels go into **Tags**. For a Jira export, it fills in the Jira matching. You can still change anything.
 - **Don't import:** choose this for a column you don't want. Empty columns are hidden.
 - **Project:** without a Project column, every row goes into the project you choose. With one, each row goes into the project it names. Rows with an empty cell go into the project you chose.
 
@@ -121,7 +121,7 @@ Nothing is imported until every row is ready.
 
 ### Questions
 
-When a value doesn't match anything in Leantime, Leantime asks what it becomes, one question at a time. For example, "Who is 'Taylor Brooks' in Leantime?" It asks about people it doesn't know, statuses the project doesn't have, priorities, types, efforts and projects. For a project, you can also choose to create it.
+When a value doesn't match anything in Leantime, Leantime asks what it becomes. It asks one question at a time, like "Who is 'Taylor Brooks' in Leantime?" Questions can be about people, statuses, priorities, types, efforts and projects. For a project, you can also choose to create it.
 
 ![Question 1 of 1: Who is Taylor Brooks in Leantime?, with Back, Skip for now and Continue](/_images/using-leantime/leantime-import-check-question.webp)
 
@@ -131,7 +131,7 @@ A project can't be skipped. Choose one, or create it.
 
 ### Ready
 
-When nothing is left to fix or answer, you see **Ready to import**, with the number of rows. Leantime lists what it set up from your file. Open a line to see a preview made from your own rows. For example:
+When nothing is left to fix or answer, you see **Ready to import** and the number of rows. Leantime lists what it set up from your file. Open a line to see a preview made from your own rows. For example:
 
 - how a to-do will look, including its sub-tasks;
 - how each value maps, like "In Review → In progress";
@@ -155,9 +155,9 @@ When nothing is left to fix or answer, you see **Ready to import**, with the num
 
 Click the import button at the end of **Check**. It names what will come in, like **Import 7 to-dos and 1 milestone**.
 
-**Done** shows what came in, for example "7 to-dos imported into Website" and "Also 1 milestone and 2 new sprints." From there, open the project or click **Import another file**.
+**Done** shows what came in. For example: "7 to-dos imported into Website" and "Also 1 milestone and 2 new sprints." From there, open the project or click **Import another file**.
 
-If you skipped questions, **To finish** lists the to-dos to fill in, each with its tag, like **Person to check**.
+Did you skip questions? Then **To finish** lists the to-dos to fill in. Each shows its tag, like **Person to check**.
 
 ![Done: 7 to-dos imported into Website, also 1 milestone and 2 new sprints, Open Website and Import another file, and To finish with one to-do marked Person to check](/_images/using-leantime/leantime-import-done.webp)
 
@@ -183,7 +183,7 @@ Leantime knows how Jira names its columns and values. It translates them for you
 | Start date | **Work Start** |
 | Due date | **Due Date** |
 
-High, Medium and Low priorities stay as they are, so they aren't in the list of translated values.
+High, Medium and Low priorities stay as they are. So they aren't in the list of translated values.
 
 ![Values from your file are matched: Improvement to Story, In Review to In progress, Backlog to New, Highest to Critical, Minor to Low](/_images/using-leantime/leantime-import-ready-values.webp) Epics, stories and sub-tasks are put back together from Jira's Parent and Epic Link columns. Sub-tasks land under their parent's **Sub-tasks**.
 
@@ -193,7 +193,7 @@ A to-do has one sprint in Leantime. A Jira issue that was in several sprints goe
 
 Reporter, Creator, Updated, Resolved, Time Spent, Comment, Watchers, Attachment, Fix versions and Rank. They're marked **Leantime can't import this yet**. Set them to **Keep in the description** to keep their text with each to-do.
 
-The Parent, Parent id and Epic Link columns say **Used to put epics, stories and sub-tasks together on the next step**. Issue key and Issue id are **Kept for links and re-imports**.
+Next to Parent, Parent id and Epic Link, the page says **Used to put epics, stories and sub-tasks together on the next step**. Issue key and Issue id are **Kept for links and re-imports**.
 
 ![Jira columns on the Match step: Parent used to put epics, stories and sub-tasks together, Comment marked Leantime can't import this yet, and estimates and story points matched to Planned Hours and Effort](/_images/using-leantime/leantime-import-match-jira-columns.webp)
 
@@ -201,7 +201,7 @@ The Parent, Parent id and Epic Link columns say **Used to put epics, stories and
 
 If some rows can't be saved, Done says how many came in and how many didn't. It lists the rows that failed. Fix those rows, then import only them.
 
-Don't import the whole file again without checking. Rows Leantime recognises from the earlier import, by their source key like Jira's issue key or by a Leantime Id, are updated. Other rows come in a second time. The **Check** step says how many rows it recognises from before.
+Don't import the whole file again without checking. Leantime updates the rows it recognises from the earlier import. It knows them by their source key, like Jira's issue key, or by a Leantime Id. Other rows come in a second time. The **Check** step says how many rows it recognises from before.
 
 ## Can I update items I already imported?
 
@@ -210,6 +210,8 @@ Yes. Leantime remembers where each row came from, like Jira's issue key. Import 
 You can also update to-dos by their Leantime ID: put it in a column matched to **Id**. A row with an Id updates that to-do.
 
 ## What can I import?
+
+To-dos, projects, people, ideas, goals and milestones. These are the fields for each:
 
 | Import | Fields you can fill |
 |---|---|
