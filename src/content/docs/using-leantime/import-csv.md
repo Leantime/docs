@@ -37,7 +37,7 @@ Nothing is imported until you click the import button at the end of **Check**.
 
 - **Only administrators and owners can import.** The import adds data across the whole company.
 - **Add your team first.** To-dos are assigned by email address or full name. Leantime can only assign them to people who already have an account (see [How do I add someone to Leantime?](/using-leantime/user-management/#how-do-i-add-someone-to-leantime)).
-- **Put them on existing projects' teams.** For a project that already exists, each new assignee has to be on its team (see [How do I add people to a project?](/using-leantime/managing-projects/#how-do-i-add-people-to-a-project)). A project the import creates puts them on its team for you.
+- **Put them on existing projects' teams.** Each new assignee has to be on an existing project's team (see [How do I add people to a project?](/using-leantime/managing-projects/#how-do-i-add-people-to-a-project)). A project the import creates puts them on its team for you.
 - **Projects can wait.** If your file names a project that doesn't exist, Leantime offers to create it.
 - **Try a small file first,** with a few rows. Check the result, then import the rest.
 
@@ -204,7 +204,7 @@ Next to Parent, Parent id and Epic Link, the page says **Used to put epics, stor
 
 If some rows can't be saved, Done says how many came in and how many didn't. It lists the rows that failed. Fix those rows, then import only them.
 
-Don't import the whole file again without checking. Leantime updates the rows it recognises from the earlier import. It knows them by their source key, like Jira's issue key, or by a Leantime Id. Other rows come in a second time. The **Check** step says how many rows it recognises from before.
+Don't import the whole file again without checking. Leantime updates the rows it recognises from the earlier import. It knows them by their source key (like Jira's issue key) or by a Leantime Id. Other rows come in a second time. The **Check** step says how many rows it recognises from before.
 
 ## Can I update items I already imported?
 
