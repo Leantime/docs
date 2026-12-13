@@ -128,7 +128,7 @@ export const onRequest = defineRouteMiddleware(async (context) => {
 	});
 	// AI recipes: a short trail that names the recipe's group, Docs > AI for grant writing > this page.
 	// Search results cut long trails off, and "AI with Leantime > AI for project management" said AI twice.
-	// The group links to its overview page, or to its section of ai/recipes. A group's overview page sits
+	// The group links to its overview page, or to its section of ai/ai-for-project-management. A group's overview page sits
 	// under AI for project management instead. Groups live in src/lib/recipe-groups.mjs.
 	const group = recipeGroupOf(id);
 	if (group && pages.has(AI_RECIPES_PAGE)) {

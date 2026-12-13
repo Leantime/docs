@@ -80,7 +80,7 @@ Look over these before you rely on the result:
 
 Most problems come down to one of these:
 
-- **The assistant only sees your own hours:** reading your team's hours needs the Company Manager role or higher. Ask an administrator, or ask someone with that role to run the recipe.
+- **The assistant only sees your own hours:** reading your team's hours needs the Company Manager role or higher. Ask an administrator, or ask someone with that role to follow this guide.
 - **A person shows zero hours:** they logged time on a project outside the program, or not at all. Ask "Where did Jordan log time in October?"
 - **The assistant can't open the sheet:** save it as .xlsx or .csv and attach it again, or paste the rows in.
 - **The numbers don't match payroll:** Leantime counts logged hours, not paid hours. Use it to check payroll, not to replace it.

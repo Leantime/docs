@@ -60,13 +60,13 @@ Research teams use the same tools for awards with several parts and aims.
 
 ## How do I start?
 
-Set up your work in Leantime, connect your assistant, then pick a recipe:
+Set up your work in Leantime, connect your assistant, then pick a guide:
 
 1. **Set up your work in Leantime.** A program for each grant, with goals and milestones. See [Leantime for non-profits](/getting-started/nonprofits/).
 2. **Connect your assistant.** Claude, ChatGPT and other assistants that support MCP connect by signing in. See [Connect your AI assistant](/installation/leantime-mcp/).
-3. **Pick a recipe** above and copy its request.
+3. **Pick a guide** above and copy its request.
 
-Some recipes use the Programs and Strategy Pro plugins. Both are on in Leantime Cloud.
+Some guides use the Programs and Strategy Pro plugins. Both are on in Leantime Cloud.
 
 ## Questions people ask
 
@@ -80,11 +80,11 @@ The assistant sees only what your Leantime account can see. Most assistants ask 
 
 ### Do I need to know anything about AI?
 
-No. Each recipe gives you a request to copy and shows what you get back. You ask in plain words, and you check the result like you'd check a colleague's draft.
+No. Each guide gives you a request to copy and shows what you get back. You ask in plain words, and you check the result like you'd check a colleague's draft.
 
 ## Related
 
-- [All AI recipes](/ai/recipes/)
+- [All AI guides](/ai/ai-for-project-management/)
 - [Leantime for non-profits](/getting-started/nonprofits/)
 - [Leantime for research and grants](/getting-started/research/)
 - [Connect your AI assistant](/installation/leantime-mcp/)

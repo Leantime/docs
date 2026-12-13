@@ -60,7 +60,7 @@ To keep an eye on one of your partner's to-dos too, ask: "Remind me about Sam's 
 - "What did Sam finish since Sunday?"
 - "Move the gutters to next weekend."
 
-Your partner can connect their own AI assistant the same way (see [Connect your assistant](/ai/recipes/#connect-your-assistant)). Then they can ask it the same questions.
+Your partner can connect their own AI assistant the same way (see [Connect your assistant](/ai/ai-for-project-management/#connect-your-assistant)). Then they can ask it the same questions.
 
 ## What can go wrong?
 
@@ -70,7 +70,7 @@ Your partner can connect their own AI assistant the same way (see [Connect your 
 
 ## Related
 
-- [How to use AI for project management](/ai/recipes/): more recipes
+- [How to use AI for project management](/ai/ai-for-project-management/): more guides
 - [Plan a party or a wedding](/ai/plan-a-party/)
 - [Keep track of bills and money dates](/ai/bills-and-money-dates/)
 - [Run a home project, on your own or with a contractor](/ai/home-project/)

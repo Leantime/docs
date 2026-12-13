@@ -26,7 +26,7 @@ for (const file of readdirSync(DIR).filter((f) => /\.mdx?$/.test(f))) {
 	fromFrontMatter[file.replace(/\.mdx?$/, '')] = keys.map((k) => TAGS[k]).sort();
 }
 
-const table = readFileSync(join(DIR, 'recipes.md'), 'utf8');
+const table = readFileSync(join(DIR, 'ai-for-project-management.md'), 'utf8');
 const problems = [];
 for (const line of table.split('\n')) {
 	const slug = line.startsWith('| ') && line.match(/\]\(\/ai\/([^/)]+)\/\)/)?.[1];
@@ -35,7 +35,7 @@ for (const line of table.split('\n')) {
 	const tags = [...cells[cells.length - 1].matchAll(/<span class="lt-pill">([^<]+)<\/span>/g)].map((m) => m[1]).sort();
 	const expected = fromFrontMatter[slug] ?? [];
 	if (tags.join(',') !== expected.join(',')) {
-		problems.push(`ai/recipes.md: "${slug}" shows [${tags.join(', ')}] but its front matter says [${expected.join(', ')}]`);
+		problems.push(`ai/ai-for-project-management.md: "${slug}" shows [${tags.join(', ')}] but its front matter says [${expected.join(', ')}]`);
 	}
 }
 if (problems.length) {

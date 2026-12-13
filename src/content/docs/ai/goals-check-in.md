@@ -98,4 +98,4 @@ Yes. Ask Claude in a chat to run it every week, the same way as the [morning sta
 - [Goals](/using-leantime/goals/)
 - [Milestones](/using-leantime/roadmap-planning/)
 - [Get a standup report every morning](/ai/standup-report/)
-- [How to use AI for project management](/ai/recipes/)
+- [How to use AI for project management](/ai/ai-for-project-management/)

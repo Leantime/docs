@@ -21,12 +21,12 @@ Emails that need work, like customer requests, are easy to lose in an inbox. Whe
 
 ## What do I need?
 
-- **Leantime connected to Claude.** See [Connect your assistant](/ai/recipes/#connect-your-assistant). For the morning schedule, add Leantime as a connector in Claude on the web, not only in Claude Code.
+- **Leantime connected to Claude.** See [Connect your assistant](/ai/ai-for-project-management/#connect-your-assistant). For the morning schedule, add Leantime as a connector in Claude on the web, not only in Claude Code.
 - **A mail connector,** for example the Gmail connector in Claude. The assistant reads your emails through it, and creates the tasks through Leantime.
 
 ## Connect your email
 
-In Claude, open **Customize → Connectors** and connect **Gmail**, then sign in with Google. Claude can then search and read your emails and add or remove labels. The connector can also send, reply to and forward emails. This recipe never needs that. So every request on this page says "never send, reply to or forward an email". Keep that line when you write your own.
+In Claude, open **Customize → Connectors** and connect **Gmail**, then sign in with Google. Claude can then search and read your emails and add or remove labels. The connector can also send, reply to and forward emails. This guide never needs that. So every request on this page says "never send, reply to or forward an email". Keep that line when you write your own.
 
 Gmail can't be connected from Claude Code directly. Connect it in Claude on the web. Claude Code uses it from there when you're signed in with the same account.
 
@@ -75,7 +75,7 @@ Besides the title and description, the assistant can set the **assignee**, **pri
 Instead of asking each time, mark the emails that need a task, and let a scheduled Claude task turn them into tasks every morning.
 
 1. **Label the emails in Gmail,** for example with a label called `→ Leantime`. Do it by hand, or with a Gmail filter for addresses like your support address.
-2. **Connect Leantime and Gmail as connectors in Claude** (see [Add Leantime as a connector in Claude](/ai/recipes/#add-leantime-as-a-connector-in-claude)). A scheduled task runs in the cloud. It uses the connectors of your Claude account, not a Leantime connection you added in Claude Code on your computer.
+2. **Connect Leantime and Gmail as connectors in Claude** (see [Add Leantime as a connector in Claude](/ai/ai-for-project-management/#add-leantime-as-a-connector-in-claude)). A scheduled task runs in the cloud. It uses the connectors of your Claude account, not a Leantime connection you added in Claude Code on your computer.
 3. **In a Claude chat, ask for it on a schedule.** Start with when, like "Every morning at 8," then give it instructions like these (see [Have your AI assistant check in on a schedule](/ai/assistant-on-a-schedule/)). If you work in Claude Code, you can create it at [claude.ai/code/routines](https://claude.ai/code/routines) or with `/schedule` instead.
 
 ```
@@ -128,15 +128,15 @@ The same rules work for both workflows. Put them in your request, or in the sche
 ## What are the limits?
 
 - **Your emails go to your AI provider.** The emails the assistant reads, and the tasks it creates, are part of your conversation with Claude. Check that this is allowed for your team before you use it for customer mail.
-- **The Gmail connector can send emails.** It can also reply and forward. This recipe never needs that. Keep the line "never send, reply to or forward an email" in your request and in the scheduled task. It matters most for the scheduled task, which runs without asking for your OK. Reply to the customer from your mailbox, as usual.
+- **The Gmail connector can send emails.** It can also reply and forward. This guide never needs that. Keep the line "never send, reply to or forward an email" in your request and in the scheduled task. It matters most for the scheduled task, which runs without asking for your OK. Reply to the customer from your mailbox, as usual.
 - **Labels are changes to your mailbox.** Until you trust the workflow, ask the assistant to show you what it will change before it adds or removes a label.
 - **It can't delete tasks.** If it created tasks you don't want, delete them in Leantime.
 
-More limits that apply to every recipe are on [How to use AI for project management](/ai/recipes/#what-are-the-limits).
+More limits that apply to every guide are on [How to use AI for project management](/ai/ai-for-project-management/#what-are-the-limits).
 
 ## Related
 
-- [How to use AI for project management](/ai/recipes/): more recipes
+- [How to use AI for project management](/ai/ai-for-project-management/): more guides
 - [Turn your notes into to-dos](/ai/meeting-notes-to-todos/)
 - [Task management](/using-leantime/task-management/)
 - [Notifications](/using-leantime/notifications/)

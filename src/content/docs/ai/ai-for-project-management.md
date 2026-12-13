@@ -1,6 +1,6 @@
 ---
 title: "How to use AI for project management"
-description: "AI for project management with Leantime: what Claude, ChatGPT or another assistant can do, requests to copy, and step-by-step recipes for real work."
+description: "AI for project management with Leantime: what Claude, ChatGPT or another assistant can do, requests to copy, and step-by-step guides for real work."
 head:
   - tag: title
     content: "AI for project management in Leantime: prompts and how-tos"
@@ -14,7 +14,7 @@ You can use AI for project management in Leantime without knowing anything about
 
 It works with Claude, ChatGPT or any AI assistant that supports MCP, the standard way assistants connect to other tools. Once your assistant is connected to Leantime, you ask in plain words. It reads your projects and to-dos, and makes the changes you ask for.
 
-Each recipe below is one job, start to finish: what to ask, what you get back and what to check. Copy the request and change the project names and people to yours.
+Each guide below is one job, start to finish: what to ask, what you get back and what to check. Copy the request and change the project names and people to yours.
 
 ## What can I ask?
 
@@ -55,13 +55,25 @@ Add a goal to the project "Fundraising": raise 20,000 by March 31.
 We're at 4,500 now.
 ```
 
-For more short requests, see [Use Leantime from your AI assistant](/ai/use-leantime-from-your-ai-assistant/). To have a recipe run on its own every morning or week, see [Have your AI assistant check in on a schedule](/ai/assistant-on-a-schedule/).
+For more short requests, see [Use Leantime from your AI assistant](/ai/use-leantime-from-your-ai-assistant/). To have a guide run on its own every morning or week, see [Have your AI assistant check in on a schedule](/ai/assistant-on-a-schedule/).
 
-## AI for teams
+## How do I use AI as a task manager?
 
-Every recipe needs Leantime connected to your AI assistant (see [Connect your assistant](#connect-your-assistant)). **Also needs** says what else it needs.
+Ask your assistant the way you'd ask a colleague. Leantime keeps the list, and the assistant does the typing:
 
-| You want | Recipe | Also needs |
+- **Add to-dos from a chat:** "Add a to-do to call the printer on Friday."
+- **See what's due:** "What's due this week? Overdue first."
+- **Pick what's next:** "Which to-do should I start with?"
+- **Turn notes, emails or a photo into to-dos** (see [Turn your notes into to-dos](/ai/meeting-notes-to-todos/)).
+- **Break a big to-do into steps** (see [Get unstuck](/ai/get-unstuck/)).
+
+Your to-dos stay in Leantime, with their dates, owners and comments. Open them on the web or in the [Leantime app](/using-leantime/mobile-app/) any time.
+
+## AI for work
+
+Every guide needs Leantime connected to your AI assistant (see [Connect your assistant](#connect-your-assistant)). **Also needs** says what else it needs.
+
+| You want | Guide | Also needs |
 | --- | --- | --- |
 | What's on your mind, or a meeting's action items, to become assigned to-dos | [Turn your notes into to-dos](/ai/meeting-notes-to-todos/) <span class="lt-pills"><span class="lt-pill lt-pill-time">About 1 min</span></span> | — |
 | Your whiteboard, notebook page or sticky notes to become to-dos, without typing them again | [Turn a photo of your whiteboard or notebook into to-dos](/ai/photo-to-todos/) <span class="lt-pills"><span class="lt-pill lt-pill-time">About 1 min</span></span> | <span class="lt-pill">Photos</span> |
@@ -74,24 +86,24 @@ Every recipe needs Leantime connected to your AI assistant (see [Connect your as
 | An invoice from the billable time your team logged, and the time marked as invoiced | [Turn timesheets into an invoice](/ai/invoice-from-timesheets/) <span class="lt-pills"><span class="lt-pill lt-pill-time">About 10 min</span></span> | <span class="lt-pill">Files</span> |
 | Goals with a number to move, the milestones behind them, and a check-in every week | [Set goals and check in on them every week](/ai/goals-check-in/) <span class="lt-pills"><span class="lt-pill lt-pill-time">About 5 min</span></span> | <span class="lt-pill">Schedule</span> |
 
-**Photos**, **Schedule** and **Files**: an assistant that can do that (see [Which assistant can do what?](#which-assistant-can-do-what)). **Gmail**: Gmail connected to your assistant. **Coding agent**: Claude Code or another coding agent. **Recurring Tasks** and **CalDAV** are plugins. Leantime Cloud includes them. If you host Leantime yourself, get them from the Marketplace (CalDAV is free). Each recipe says what to do without them.
+**Photos**, **Schedule** and **Files**: an assistant that can do that (see [Which assistant can do what?](#which-assistant-can-do-what)). **Gmail**: Gmail connected to your assistant. **Coding agent**: Claude Code or another coding agent. **Recurring Tasks** and **CalDAV** are plugins. Leantime Cloud includes them. If you host Leantime yourself, get them from the Marketplace (CalDAV is free). Each guide says what to do without them.
 
 ## AI agent orchestration
 
 For when AI agents do some of the work. They pick up the to-dos you tag for them, hand work to each other and leave a record of what they decided.
 
-| You want | Recipe | Also needs |
+| You want | Guide | Also needs |
 | --- | --- | --- |
 | A coding agent to pick up to-dos you tag for it, and hand them back for review | [Hand to-dos to a coding agent](/ai/coding-agent/) <span class="lt-pills"><span class="lt-pill lt-pill-time">About 15 min</span></span> | <span class="lt-pill">Coding agent</span> |
 | Several AI agents, each working through the to-dos tagged for it, in the order you set | [Give each AI agent its own to-do list](/ai/agent-todo-lists/) <span class="lt-pills"><span class="lt-pill lt-pill-time">About 15 min</span></span> | — |
 | Several AI chats or assistants that leave to-dos for each other, write down what they finished and wait for you on approvals | [Run a team of AI agents that hand work to each other](/ai/agents-hand-off/) <span class="lt-pills"><span class="lt-pill lt-pill-time">About 15 min</span></span> | — |
 | Each decision written on the to-do it changed, with the why, and read back before new work starts | [Keep a decision log your AI assistant can read](/ai/decision-log/) <span class="lt-pills"><span class="lt-pill lt-pill-time">About 2 min</span></span> | — |
 
-## AI for neurodivergent minds
+## AI for ADHD and neurodivergent minds
 
 For ADHD brains, other neurodivergent minds, and anyone who finds starting hard: when you work on your own, or a to-do is too big to start. Each one ends with a single step you can take today.
 
-| You want | Recipe | Also needs |
+| You want | Guide | Also needs |
 | --- | --- | --- |
 | Everything in your head sorted into a project with milestones and to-dos, and a first step for tomorrow | [Turn a brain dump into a project](/ai/brain-dump-to-project/) <span class="lt-pills"><span class="lt-pill lt-pill-time">About 5 min</span></span> | — |
 | A to-do you keep putting off broken into small steps, and the one that fits your energy right now | [Get unstuck: find the first step that fits your energy](/ai/get-unstuck/) <span class="lt-pills"><span class="lt-pill lt-pill-time">About 5 min</span></span> | — |
@@ -102,7 +114,7 @@ For ADHD brains, other neurodivergent minds, and anyone who finds starting hard:
 
 For the reports and plans boards and funders ask for. Most of these use strategies and programs, which come with the Strategy Pro and Programs plugins. Both are on in Leantime Cloud. For an overview, see [How to use AI for nonprofit work with Leantime](/ai/ai-for-nonprofits/).
 
-| You want | Recipe | Also needs |
+| You want | Guide | Also needs |
 | --- | --- | --- |
 | Your impact or annual report drafted from the goals you reached, the milestones you finished and your team's own updates | [Build your impact report from the year's work](/ai/impact-report/) <span class="lt-pills"><span class="lt-pill lt-pill-time">About 10 min</span></span> | <span class="lt-pill">Strategy Pro</span> |
 | Your strategic plan's goals on a strategy, with program goals that add up into them | [Set strategic plan goals that add up](/ai/strategic-plan-goals/) <span class="lt-pills"><span class="lt-pill lt-pill-time">About 15 min</span></span> | <span class="lt-pill">Strategy Pro</span> <span class="lt-pill">Programs</span> |
@@ -112,9 +124,9 @@ For the reports and plans boards and funders ask for. Most of these use strategi
 
 ## AI for grant writing
 
-For the parts of a grant that take the longest: the logic model, the evaluation plan and the budget in the application, then the progress reports, tracking and effort reporting once it's funded.
+For grant writing and grant management, the parts that take the longest: the logic model, the evaluation plan and the budget in the application, then the progress reports, tracking and effort reporting once it's funded.
 
-| You want | Recipe | Also needs |
+| You want | Guide | Also needs |
 | --- | --- | --- |
 | A logic model drafted from your grant proposal, its outcomes set up as goals with targets | [Fill in a logic model from your grant proposal](/ai/logic-model-from-grant-proposal/) <span class="lt-pills"><span class="lt-pill lt-pill-time">About 15 min</span></span> | <span class="lt-pill">Strategy Pro</span> <span class="lt-pill">Programs</span> |
 | An evaluation plan: each outcome's indicator, data source, timing and owner, plus rows that test your assumptions | [Draft an evaluation plan from your logic model](/ai/evaluation-plan/) <span class="lt-pills"><span class="lt-pill lt-pill-time">About 10 min</span></span> | <span class="lt-pill">Strategy Pro</span> |
@@ -129,18 +141,18 @@ For the parts of a grant that take the longest: the logic model, the evaluation 
 
 For theses, research projects and grant-funded studies, often run by one person with a deadline far away.
 
-| You want | Recipe | Also needs |
+| You want | Guide | Also needs |
 | --- | --- | --- |
 | A thesis plan or a grant's timeline as milestones in order, with the deadlines as to-dos and early reminders | [Turn a grant or thesis timeline into milestones](/ai/research-timeline-to-milestones/) <span class="lt-pills"><span class="lt-pill lt-pill-time">About 5 min</span></span> | — |
 | A number for your progress, like papers read or words written, updated from a chat | [Track research progress with a number](/ai/research-goal-numbers/) <span class="lt-pills"><span class="lt-pill lt-pill-time">About 5 min</span></span> | — |
 | Your advisor or funder meeting notes as to-dos, with what you promised marked and easy to find | [Turn advisor or funder meetings into to-dos](/ai/advisor-meeting-to-todos/) <span class="lt-pills"><span class="lt-pill lt-pill-time">About 2 min</span></span> | — |
 | A short research update drafted from your own work, and posted on the project | [Draft a research update and post it to the project](/ai/research-update/) <span class="lt-pills"><span class="lt-pill lt-pill-time">About 5 min</span></span> | — |
 
-## AI for personal use
+## AI as your personal assistant
 
-Leantime isn't only for work. The same assistant can plan a party, keep track of bills and run a home project.
+Leantime isn't only for work. The same assistant can be your personal assistant at home: plan a party, keep track of bills and run a home project.
 
-| You want | Recipe | Also needs |
+| You want | Guide | Also needs |
 | --- | --- | --- |
 | A birthday, holiday party or wedding planned back from the date, with reminders and the party on your calendar | [Plan a party or a wedding](/ai/plan-a-party/) <span class="lt-pills"><span class="lt-pill lt-pill-time">About 5 min</span></span> | — |
 | Bills, renewals and tax dates as to-dos, with a reminder before each one | [Keep track of bills and money dates](/ai/bills-and-money-dates/) <span class="lt-pills"><span class="lt-pill lt-pill-time">About 5 min</span></span> | <span class="lt-pill">Recurring Tasks</span> |
@@ -173,14 +185,16 @@ The assistant can only do what your Leantime account can. Every tool, and what i
 
 ## Do I need a plugin?
 
+It depends on where your Leantime runs:
+
 - **Leantime Cloud:** no. The MCP server is included and already on.
 - **Your own server:** yes. Install the [MCP Server plugin](https://marketplace.leantime.io/product/mcp-server/?utm_source=docs&utm_medium=mcp-recipes&utm_campaign=mcp&utm_content=recipes) from the Leantime Marketplace (see [Install the plugin](/installation/leantime-mcp/#step-1-install-the-plugin-self-hosted-only)).
 
-Some recipes also use another plugin, like Recurring Tasks, Programs or Strategy Pro. Leantime Cloud includes those too.
+Some guides also use another plugin, like Recurring Tasks, Programs or Strategy Pro. Leantime Cloud includes those too.
 
 ## Connect your assistant
 
-Every recipe uses Leantime's [MCP server](/installation/leantime-mcp/). Check that your version supports signing in from your assistant (see [Before you start](/installation/leantime-mcp/#before-you-start)).
+Every guide uses Leantime's [MCP server](/installation/leantime-mcp/). Check that your version supports signing in from your assistant (see [Before you start](/installation/leantime-mcp/#before-you-start)).
 
 With **Claude, ChatGPT and Claude Code**, you connect by signing in: there's nothing to copy. **Cursor, VS Code, Windsurf and Codex** use a token you create in Leantime. The [MCP server page](/installation/leantime-mcp/#step-3-connect-your-ai-assistant) has the steps for each.
 
@@ -215,7 +229,7 @@ Apps you connected by signing in are listed under **My Profile → Personal Acce
 
 ## Which assistant can do what?
 
-Most recipes work with any assistant that can connect to Leantime. Some need more: photos, a schedule, files, or working in your browser. We tested Claude with Leantime. The others are from their own help pages and aren't tested with Leantime yet.
+Most guides work with any assistant that can connect to Leantime. Some need more: photos, a schedule, files, or working in your browser. We tested Claude with Leantime. The others are from their own help pages and aren't tested with Leantime yet.
 
 | | Claude | ChatGPT | Gemini | Microsoft 365 Copilot |
 | --- | --- | --- | --- | --- |
@@ -248,11 +262,13 @@ Before you try it:
 
 ## What are the limits?
 
+A few, and they apply to every guide:
+
 - **The assistant works as you.** It sees and changes only what your Leantime account can. Everything it does shows your name. To have an assistant work under its own name, see [Running an AI agent as a team member](/installation/leantime-mcp/#running-an-ai-agent-as-a-team-member).
 - **Self-hosted Leantime needs the MCP Server plugin.** For Claude on the web and scheduled tasks, it also has to be reachable from the internet.
 - **What you share goes to your AI provider.** The notes, emails and to-dos the assistant reads are part of your conversation with it. Check that this is allowed for your team.
 - **It asks before it deletes.** From Leantime 3.18, the assistant can delete a to-do, but only after you confirm. Archiving keeps the to-do, so ask for that when you're not sure.
-- **Check its work at first.** Ask it to show you what it will change before it changes many to-dos at once, until you trust the recipe.
+- **Check its work at first.** Ask it to show you what it will change before it changes many to-dos at once, until you trust the guide.
 
 ## Related
 

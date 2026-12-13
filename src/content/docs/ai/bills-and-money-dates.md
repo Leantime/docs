@@ -23,7 +23,7 @@ glance:
 
 Bills, renewals and tax dates are easy to forget because they come up once a month or once a year. Give your AI assistant the list. It makes a to-do for each one with its due date, and your morning summary reminds you before each one is due.
 
-This recipe keeps track of dates. It doesn't move money, and the assistant gives no financial advice.
+This guide keeps track of dates. It doesn't move money, and the assistant gives no financial advice.
 
 ## What to ask
 
@@ -101,7 +101,7 @@ What you tell the assistant goes to your AI provider. Leave out account numbers,
 
 ## Related
 
-- [How to use AI for project management](/ai/recipes/): more recipes
+- [How to use AI for project management](/ai/ai-for-project-management/): more guides
 - [Share home plans with your partner](/ai/share-with-your-partner/): split the bills between you
 - [See your plans in your phone's calendar](/ai/plans-in-your-phone-calendar/)
 - [Turn timesheets into an invoice](/ai/invoice-from-timesheets/): for money you're owed for work

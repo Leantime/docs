@@ -1,11 +1,11 @@
 // The AI recipes, in the groups the menu shows them in. One list for the menu (astro.config.mjs)
 // and the breadcrumbs (src/routeData.ts), so the two always agree.
-// Each group matches a section of the AI for project management page (ai/recipes; `anchor` is that
+// Each group matches a section of the AI for project management page (ai/ai-for-project-management; `anchor` is that
 // section's heading id). Labels are "AI for …" in the words people search for.
 // A group's `overview` page, if it has one, comes first in the menu and is the group's breadcrumb.
 // "page|Label" sets a shorter menu label; otherwise the page title is used.
 
-export const AI_RECIPES_PAGE = 'ai/recipes';
+export const AI_RECIPES_PAGE = 'ai/ai-for-project-management';
 
 /** The label of the AI recipes page in the menu and the breadcrumbs. */
 export const AI_RECIPES_LABEL = 'AI for project management';
@@ -13,8 +13,8 @@ export const AI_RECIPES_LABEL = 'AI for project management';
 /** @type {Array<{ label: string; anchor: string; overview?: string; items: string[] }>} */
 export const AI_RECIPE_GROUPS = [
 	{
-		label: 'AI for teams',
-		anchor: 'ai-for-teams',
+		label: 'AI for work',
+		anchor: 'ai-for-work',
 		items: [
 			'ai/meeting-notes-to-todos|Notes to to-dos',
 			'ai/photo-to-todos|A photo of your list to to-dos',
@@ -40,8 +40,8 @@ export const AI_RECIPE_GROUPS = [
 		],
 	},
 	{
-		label: 'AI for neurodivergent minds',
-		anchor: 'ai-for-neurodivergent-minds',
+		label: 'AI for ADHD and neurodivergent minds',
+		anchor: 'ai-for-adhd-and-neurodivergent-minds',
 		items: [
 			'ai/brain-dump-to-project|A brain dump to a project',
 			'ai/get-unstuck|Get unstuck',
@@ -87,8 +87,8 @@ export const AI_RECIPE_GROUPS = [
 		],
 	},
 	{
-		label: 'AI for personal use',
-		anchor: 'ai-for-personal-use',
+		label: 'AI as your personal assistant',
+		anchor: 'ai-as-your-personal-assistant',
 		items: [
 			'ai/plan-a-party|A party or a wedding',
 			'ai/bills-and-money-dates|Bills and money dates',

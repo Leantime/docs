@@ -105,7 +105,7 @@ Use one tag per kind of meeting, like `launch-checkin` or `client-weekly`, rathe
 
 ## Related
 
-- [How to use AI for project management](/ai/recipes/): more recipes
+- [How to use AI for project management](/ai/ai-for-project-management/): more guides
 - [Turn a photo of your whiteboard or notebook into to-dos](/ai/photo-to-todos/)
 - [Use Leantime from your AI assistant](/ai/use-leantime-from-your-ai-assistant/)
 - [Get a standup report every morning](/ai/standup-report/)

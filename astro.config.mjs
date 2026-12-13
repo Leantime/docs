@@ -99,7 +99,7 @@ const useLeantimeGroups = USE_LEANTIME_GROUPS.map(([label, pages]) => ({
 
 // AI, plugins and project management concepts, in reading order. Pages appear once their file exists.
 // The AI recipes sit in their own group inside AI with Leantime, at AI_RECIPES_LABEL's place:
-// AI for project management (ai/recipes), then one collapsed group per section of that page (src/lib/recipe-groups.mjs, which the
+// AI for project management (ai/ai-for-project-management), then one collapsed group per section of that page (src/lib/recipe-groups.mjs, which the
 // breadcrumbs in src/routeData.ts read too). Every page in ai/ must be in a group or in AI_PAGES.
 const AI_RECIPES_LABEL = 'What your AI assistant can do';
 const AI_PAGES = [
@@ -326,8 +326,9 @@ export default defineConfig({
 		'/installation/advanced': '/installation/other-methods/',
 		'/installation/plugin-configuration': '/plugins/advanced-authentication/',
 		'/installation/quick-installation': '/installation/package-installation/',
-		// Everyday workflows became the AI recipes; its two workflows have their own pages now.
-		'/ai/everyday-workflows': '/ai/recipes/',
+		// Everyday workflows became the AI for project management page; its two workflows have their own pages now.
+		'/ai/everyday-workflows': '/ai/ai-for-project-management/',
+		'/ai/recipes': '/ai/ai-for-project-management/',
 	},
 	integrations: [
 		// Starlight adds this itself unless it's listed here. It's listed to leave out the search page
@@ -494,7 +495,7 @@ export default defineConfig({
 						'- Roles, from least to most access: Read Only, Commenter, Editor, Manager, Administrator, Owner.',
 						'- Plugins (for example AdvancedAuth, MCP Server, Leantime Strategies, Custom Fields) come from the marketplace at marketplace.leantime.io when you self-host; most are paid and need a license key. Leantime Cloud includes them, except Advanced Authentication, which is self-hosted only. OpenID Connect and LDAP sign-in are also self-hosted only.',
 						'- The AI features inside Leantime are only on Leantime Cloud. Connecting your own AI assistant through the MCP Server works on Cloud and self-hosted.',
-						'- To use an AI assistant (Claude, ChatGPT or any assistant that supports MCP) for project work in Leantime, start at https://docs.leantime.io/ai/recipes/: what the assistant can do, requests to copy, and step-by-step recipes. Setup is at https://docs.leantime.io/installation/leantime-mcp/.',
+						'- To use an AI assistant (Claude, ChatGPT or any assistant that supports MCP) for project work in Leantime, start at https://docs.leantime.io/ai/ai-for-project-management/: what the assistant can do, requests to copy, and step-by-step recipes. Setup is at https://docs.leantime.io/installation/leantime-mcp/.',
 						'- Every page is also available as Markdown: add `.md` to the page path, e.g. https://docs.leantime.io/installation/docker.md',
 						'- For bugs, use GitHub issues at https://github.com/Leantime/leantime/issues. Report security issues privately as described at https://docs.leantime.io/development/security/.',
 					].join('\n'),

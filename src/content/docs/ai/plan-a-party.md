@@ -84,7 +84,7 @@ Two places in Leantime work well for the look and feel of the party:
   Put this recipe in its description: [paste the recipe]
   ```
 
-The assistant can't add ideas, whiteboards, Docs pages or pictures yet. Do those in Leantime, or use an assistant that works in your browser (see [When the assistant has no tool for it](/ai/recipes/#when-the-assistant-has-no-tool-for-it)).
+The assistant can't add ideas, whiteboards, Docs pages or pictures yet. Do those in Leantime, or use an assistant that works in your browser (see [When the assistant has no tool for it](/ai/ai-for-project-management/#when-the-assistant-has-no-tool-for-it)).
 
 ## Tips
 
@@ -102,7 +102,7 @@ The assistant can't add ideas, whiteboards, Docs pages or pictures yet. Do those
 
 ## Related
 
-- [How to use AI for project management](/ai/recipes/): more recipes
+- [How to use AI for project management](/ai/ai-for-project-management/): more recipes
 - [See your plans in your phone's calendar](/ai/plans-in-your-phone-calendar/)
 - [Run a home project, on your own or with a contractor](/ai/home-project/)
 - [Milestones and the Timeline](/using-leantime/roadmap-planning/)

@@ -77,11 +77,11 @@ Alex is told about the project and about each to-do. Questions and photos go in 
 - **Measurements and product links:** a Docs page for the project. See [Docs](/using-leantime/docs/).
 - **Floor plans and layouts:** draw them on a [whiteboard](/using-leantime/whiteboards/).
 
-The assistant can't add files, Docs pages or whiteboards yet. Do those in Leantime, or use an assistant that works in your browser (see [When the assistant has no tool for it](/ai/recipes/#when-the-assistant-has-no-tool-for-it)).
+The assistant can't add files, Docs pages or whiteboards yet. Do those in Leantime, or use an assistant that works in your browser (see [When the assistant has no tool for it](/ai/ai-for-project-management/#when-the-assistant-has-no-tool-for-it)).
 
 ## Related
 
-- [How to use AI for project management](/ai/recipes/): more recipes
+- [How to use AI for project management](/ai/ai-for-project-management/): more guides
 - [Share home plans with your partner](/ai/share-with-your-partner/)
 - [See your plans in your phone's calendar](/ai/plans-in-your-phone-calendar/)
 - [Milestones and the Timeline](/using-leantime/roadmap-planning/)
