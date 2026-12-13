@@ -22,6 +22,7 @@ Click **Company** at the top, then **Company Settings** under **Administration**
 | --- | --- |
 | **Language** | The language for everyone who hasn't chosen their own under **My Profile → Settings** |
 | **Company Name** | Shown in the browser tab and in emails |
+| **Default client** | New projects go under this client when no client is picked, for example projects an AI assistant or an import creates. Leave it empty for no client. Leantime 3.18 and later |
 | **Help make Leantime better!** | Sends a daily usage summary to Leantime (see [Telemetry](#telemetry)) |
 | **Email frequency** | The shortest wait between two update emails, for everyone. Each person can choose a longer wait, not a shorter one (see [Notifications](/using-leantime/notifications/)) |
 | **Send morning summaries** (under **Reminders**, with its own **Save**) | Turns the daily morning summary and to-do reminders on or off for everyone. Leantime 3.17 and later (see [Reminders and the morning summary](/using-leantime/reminders/)) |
