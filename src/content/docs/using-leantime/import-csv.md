@@ -41,7 +41,7 @@ Nothing is imported until you click the import button at the end of **Check**.
 - **Projects can wait.** If your file names a project that doesn't exist, Leantime offers to create it.
 - **Try a small file first,** with a few rows. Check the result, then import the rest.
 
-People don't get one email per row. Each person gets one summary per project. For example: "Maya added you to 12 imported to-dos in Website Redesign." Done and archived items come in without notifications.
+People don't get one email per row. Each person gets one summary per project. For example: "Maya added you to 12 imported to-dos in Website Redesign." Done and archived items come in without notifications. A mention like @Ben in a description still notifies that person.
 
 ## Export from your old tool
 
@@ -88,14 +88,14 @@ Each column of your file shows its first value and the Leantime field it goes in
 - **Already matched:** columns named like a Leantime field, like **Title** or **Due Date**.
 - **Match the columns for me:** click it to match the usual names from other tools too. Summary, Card Name or Task go into **Title**. Assignee or Owner go into **Assigned To**. Labels go into **Tags**. For a Jira export, it fills in the Jira matching. You can still change anything.
 - **Don't import:** choose this for a column you don't want. Empty columns are hidden.
-- **Project:** without a Project column, every row goes into the project you choose. With one, each row goes into the project it names. Rows with an empty cell go into the project you chose.
+- **Project:** without a Project column, every row goes into the project you choose. With one, each row goes into the project it names. New rows with an empty cell go into the project you chose. A to-do you imported before stays in its project.
 
 The guide next to the columns says what each field accepts:
 
 | Field | What it accepts |
 |---|---|
 | **Title** | Every row needs one. |
-| **Assigned To** | An email address or a full name. An empty cell stays unassigned. Without the column, new items are yours. |
+| **Assigned To** | An email address or a full name. A new item with an empty cell stays unassigned. Without the column, new items are yours. A to-do you imported before keeps its assignee. |
 | **Priority** | Critical, High, Medium, Low, Lowest, or 1 to 5. |
 | **Status** | A status of the project, like New or Done. Leantime asks about other values on the next step. |
 | **Dates** | Your date format from **My Profile**, or like 2026-12-01. |
@@ -147,7 +147,7 @@ When nothing is left to fix or answer, you see **Ready to import** and the numbe
 - **Rows you imported before:** update them, or add them again.
 - **Jira epics:** milestones or to-dos.
 - **Sprints:** create them, or leave the to-dos out of sprints.
-- **Empty values:** fill in one value for every row without one, like a due date. **Leave empty** keeps them as they are.
+- **Empty values:** fill in one value for every new row without one, like a due date. **Leave empty** keeps them as they are. To-dos you imported before keep their own values.
 - **Each translated value:** what it becomes, like **'Backlog' becomes** New. A value you skipped shows **Skipped for now**.
 
 ![Customize on a re-import: Rows you imported before set to Update them, Jira epics become Milestones, Sprints not in Leantime yet set to Create them, then one row per translated value](/_images/using-leantime/leantime-import-customize.webp)
@@ -176,7 +176,9 @@ Leantime knows how Jira names its columns and values. It translates them for you
 | Minor | **Low** priority |
 | Trivial | **Lowest** priority |
 | Improvement, New Feature | **Story** |
-| Test, Epic, Sub-task | **Task** |
+| Test | **Task** |
+| Epic | a **milestone** (you can choose to-dos instead) |
+| Sub-task | a **sub-task** under its parent |
 | Story points | **Effort** |
 | Original and Remaining Estimate | **Planned Hours** and **Hours Left** |
 | Labels and Components | **Tags** |
