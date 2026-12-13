@@ -733,6 +733,8 @@ Yes. The npm bridge is deprecated. Replace it with one of the configurations in 
 ## Resources
 
 - [MCP Server plugin](https://marketplace.leantime.io/product/mcp-server/) on the Leantime Marketplace
+- [Introducing the Leantime MCP server](https://leantime.io/introducing-the-leantime-mcp-server-what-should-i-work-on-next/) on the Leantime blog
+- [AI in project management](https://leantime.io/ai-in-project-management/): what an AI assistant can take on
 - [Model Context Protocol](https://modelcontextprotocol.io/) specification
 - [Leantime JSON-RPC API](/api/usage/)
 - [Report a bug](https://github.com/Leantime/leantime/issues/new)
