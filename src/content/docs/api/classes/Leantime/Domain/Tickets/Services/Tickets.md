@@ -3005,7 +3005,7 @@ The to-do's tags after the change.
 ---
 ### `leantime.rpc.Tickets.Tickets.getNextWork`
 
-What to work on next: open to-dos in a fixed order. To-dos in a milestone that's in progress come first, then to-dos in progress, then the rest. Within each, by priority, effort (smallest first) and due date. Done to-dos and to-dos whose Work Start is still ahead are left out.
+What to work on next: open to-dos in a fixed order. To-dos in a milestone that's in progress come first, then to-dos in progress, then the rest. Within each, by priority, effort (smallest first) and due date. Done to-dos and to-dos whose Work Start is still ahead are left out. To-dos in the Blocked status go last, even in a milestone that's in progress.
 
 ```json
 {

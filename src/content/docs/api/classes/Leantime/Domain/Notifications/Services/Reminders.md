@@ -139,7 +139,7 @@ Changes your reminder settings. Leave a value out to keep it.
 {
     "jsonrpc": "2.0",
     "id": 1,
-    "result": array{summary: bool, summaryTime: string, taskPreset: string, timezone: string, workspaceEnabled: bool}
+    "result": array{summary: bool, summaryTime: string, taskPreset: string, timezone: string, weekly: bool, weeklyDay: int, weeklyTime: string, weeklyLookBack: bool, workspaceEnabled: bool}
 }
 ```
 
@@ -308,12 +308,12 @@ Your week as data: the same sections as your weekly summary email. **This week**
 
 
 **Returns:**
-The week's dates and its sections: today, ahead, lookBack, and the same sections in order.
+The week's dates and its sections: today, ahead, lookBack, and the same sections in order. `isEmpty` is true when there's nothing to show. Use it to check for an empty week: `sections` still holds `ahead` then.
 ```json
 {
     "jsonrpc": "2.0",
     "id": 1,
-    "result": array{week: array, today: array|null, ahead: array, lookBack: array|null, sections: array}
+    "result": array{week: array, today: array|null, ahead: array, lookBack: array|null, sections: array, isEmpty: bool}
 }
 ```
 
