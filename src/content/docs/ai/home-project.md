@@ -81,7 +81,7 @@ On Leantime Cloud or Leantime 3.18 with MCP Server 2.2.0, the assistant can do t
 
 ## Related
 
-- [How to use AI for project management](/ai/ai-for-project-management/): more guides
+- [AI guides for Leantime](/ai/guides/): more guides
 - [Share home plans with your partner](/ai/share-with-your-partner/)
 - [See your plans in your phone's calendar](/ai/plans-in-your-phone-calendar/)
 - [Milestones and the Timeline](/using-leantime/roadmap-planning/)

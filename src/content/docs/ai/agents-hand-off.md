@@ -26,7 +26,7 @@ Each of those chats can't see the others. What one learned, the next one doesn't
 
 **Leantime can be the shared memory between them.** Each chat reads Leantime when it starts and writes to it when it's done. One agent leaves a to-do for another. A finished job leaves a note that any agent, or you, can read the next day. Anything that needs your yes waits for you in one place.
 
-This works with Claude, ChatGPT or any assistant that can connect to Leantime (see [Which assistant can do what?](/ai/ai-for-project-management/#which-assistant-can-do-what)). With Claude, every thread can be part of the team: Claude Code in the terminal, Claude on the web or in the desktop app, and the Claude app on your phone. They all reach the same Leantime.
+This works with Claude, ChatGPT or any assistant that can connect to Leantime (see [Which assistant can do what?](/ai/guides/#which-assistant-can-do-what)). With Claude, every thread can be part of the team: Claude Code in the terminal, Claude on the web or in the desktop app, and the Claude app on your phone. They all reach the same Leantime.
 
 ## How does it work?
 
@@ -105,11 +105,11 @@ A few, mostly about who sees what:
 - **Overlapping tags cause double work.** If two agents share a tag, both may pick up the same to-do. Give each agent its own tag.
 - **Everything the agents read goes to their AI providers.** With several assistants, that's several providers. Check that this is allowed for your team.
 
-More limits that apply to every guide are on [How to use AI for project management](/ai/ai-for-project-management/#what-are-the-limits).
+More limits that apply to every guide are on [AI guides for Leantime](/ai/guides/#what-are-the-limits).
 
 ## Related
 
-- [How to use AI for project management](/ai/ai-for-project-management/): more guides
+- [AI guides for Leantime](/ai/guides/): more guides
 - [Give each AI agent its own to-do list](/ai/agent-todo-lists/): you hand work to agents
 - [Keep a decision log your AI assistant can read](/ai/decision-log/)
 - [Turn a plan into a milestone you can track](/ai/plan-to-milestone/)

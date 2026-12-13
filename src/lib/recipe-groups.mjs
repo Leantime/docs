@@ -1,14 +1,14 @@
 // The AI recipes, in the groups the menu shows them in. One list for the menu (astro.config.mjs)
 // and the breadcrumbs (src/routeData.ts), so the two always agree.
-// Each group matches a section of the AI for project management page (ai/ai-for-project-management; `anchor` is that
+// Each group matches a section of the AI guides page (ai/guides; `anchor` is that
 // section's heading id). Labels are "AI for …" in the words people search for.
 // A group's `overview` page, if it has one, comes first in the menu and is the group's breadcrumb.
 // "page|Label" sets a shorter menu label; otherwise the page title is used.
 
-export const AI_RECIPES_PAGE = 'ai/ai-for-project-management';
+export const AI_RECIPES_PAGE = 'ai/guides';
 
 /** The label of the AI recipes page in the menu and the breadcrumbs. */
-export const AI_RECIPES_LABEL = 'AI for project management';
+export const AI_RECIPES_LABEL = 'AI guides';
 
 /** @type {Array<{ label: string; anchor: string; overview?: string; items: string[] }>} */
 export const AI_RECIPE_GROUPS = [

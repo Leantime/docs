@@ -11,7 +11,7 @@ plugin:
 
 You can have your AI assistant set up the work for a teammate: create the project, add them to its team, and hand them the to-dos. They're told about the project and each to-do. They can start right away.
 
-You need an AI assistant connected to Leantime (see [Connect your assistant](/ai/ai-for-project-management/#connect-your-assistant)). To create projects and change a project's team, you also need the **Company Manager** role or higher.
+You need an AI assistant connected to Leantime (see [Connect your assistant](/ai/guides/#connect-your-assistant)). To create projects and change a project's team, you also need the **Company Manager** role or higher.
 
 ## What to ask
 
@@ -41,7 +41,7 @@ On older versions, add people on the project's **Team** tab (see [Projects](/usi
 
 ## Related
 
-- [How to use AI for project management](/ai/ai-for-project-management/): more guides
+- [AI guides for Leantime](/ai/guides/): more guides
 - [Use Leantime from your AI assistant: start a new project in one message](/ai/use-leantime-from-your-ai-assistant/#start-a-new-project-in-one-message)
 - [Projects](/using-leantime/managing-projects/)
 - [Notifications](/using-leantime/notifications/)

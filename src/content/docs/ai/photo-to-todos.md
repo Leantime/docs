@@ -103,6 +103,6 @@ In one test it also gave a neutral title to a line the writer probably wouldn't 
 
 ## Related
 
-- [How to use AI for project management](/ai/ai-for-project-management/): more guides
+- [AI guides for Leantime](/ai/guides/): more guides
 - [Turn your notes into to-dos](/ai/meeting-notes-to-todos/)
 - [To-dos](/using-leantime/task-management/)

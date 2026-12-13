@@ -94,11 +94,11 @@ The assistant reads each to-do and its description, and tells you where the plan
 - **It made a to-do you don't want.** Ask it to archive the to-do, or to delete it. It asks you before it deletes, and it can't delete a to-do with logged time. (Leantime Cloud, or Leantime 3.18 with MCP Server 2.2.0 or later. On older versions, delete it in Leantime.)
 - **What you write goes to your AI provider.** Check that this is allowed for your team before you paste in client plans.
 
-More limits that apply to every guide are on [How to use AI for project management](/ai/ai-for-project-management/#what-are-the-limits).
+More limits that apply to every guide are on [AI guides for Leantime](/ai/guides/#what-are-the-limits).
 
 ## Related
 
-- [How to use AI for project management](/ai/ai-for-project-management/): more guides
+- [AI guides for Leantime](/ai/guides/): more guides
 - [Turn your notes into to-dos](/ai/meeting-notes-to-todos/)
 - [Get a weekly project summary](/ai/weekly-summary/)
 - [Milestones](/using-leantime/roadmap-planning/)

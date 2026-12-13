@@ -84,7 +84,7 @@ No. Each guide gives you a request to copy and shows what you get back. You ask 
 
 ## Related
 
-- [All AI guides](/ai/ai-for-project-management/)
+- [All AI guides](/ai/guides/)
 - [Leantime for non-profits](/getting-started/nonprofits/)
 - [Leantime for research and grants](/getting-started/research/)
 - [Connect your AI assistant](/installation/leantime-mcp/)

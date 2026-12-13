@@ -15,7 +15,7 @@ export const MCP_INSTALL_PATH = '/installation/leantime-mcp/';
 export const WORKS_WITH = 'Works with Claude, ChatGPT or any AI assistant that supports MCP, on Leantime Cloud or your own server.';
 
 /** Pages about recipes in general, not a recipe themselves. */
-const HUBS = new Set(['ai/ai-for-project-management', 'ai/use-leantime-from-your-ai-assistant']);
+const HUBS = new Set(['ai/guides', 'ai/use-leantime-from-your-ai-assistant']);
 
 interface RecipeData {
 	plugin?: { name: string; url?: string };

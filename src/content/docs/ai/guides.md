@@ -1,16 +1,16 @@
 ---
-title: "How to use AI for project management"
-description: "AI for project management with Leantime: what Claude, ChatGPT or another assistant can do, requests to copy, and step-by-step guides for real work."
+title: "AI guides for Leantime"
+description: "AI guides for Leantime: what Claude, ChatGPT or another assistant can do in your projects, requests to copy, and step-by-step guides for real work."
 head:
   - tag: title
-    content: "AI for project management in Leantime: prompts and how-tos"
+    content: "AI guides for Leantime: prompts and step-by-step how-tos"
 plugin:
   name: "MCP Server"
   url: "https://marketplace.leantime.io/product/mcp-server/?utm_source=docs&utm_medium=mcp-recipes&utm_campaign=mcp&utm_content=recipes"
 checked: "3.17"
 ---
 
-You can use AI for project management in Leantime without knowing anything about AI. You already know your work. This page shows how an AI assistant can take on parts of it: the notes, the reports, the emails and the time sheets.
+You can use AI in Leantime without knowing anything about AI. You already know your work. This page shows how an AI assistant can take on parts of it: the notes, the reports, the emails and the time sheets.
 
 It works with Claude, ChatGPT or any AI assistant that supports MCP, the standard way assistants connect to other tools. Once your assistant is connected to Leantime, you ask in plain words. It reads your projects and to-dos, and makes the changes you ask for.
 

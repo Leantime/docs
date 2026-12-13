@@ -8,7 +8,7 @@
  *       without: add each bill as its own to-do
  *
  * The recipe's "At a glance" box lists each one under "You need", and the recipes table
- * (src/content/docs/ai/ai-for-project-management.md) shows its tag in the "Also needs" column.
+ * (src/content/docs/ai/guides.md) shows its tag in the "Also needs" column.
  * scripts/check-recipe-needs.mjs fails the build when the two disagree.
  */
 export type NeedKey = 'photos' | 'schedule' | 'files' | 'gmail' | 'coding-agent' | 'recurring-tasks' | 'caldav' | 'strategy-pro' | 'programs';
@@ -23,9 +23,9 @@ export interface Need {
 }
 
 export const NEEDS: Record<NeedKey, Need> = {
-	photos: { tag: 'Photos', line: 'An assistant that accepts photos (see [Which assistant can do what?](/ai/ai-for-project-management/#which-assistant-can-do-what))' },
+	photos: { tag: 'Photos', line: 'An assistant that accepts photos (see [Which assistant can do what?](/ai/guides/#which-assistant-can-do-what))' },
 	schedule: { tag: 'Schedule', line: 'To run on its own: an assistant that can work on a schedule (see [Have your AI assistant check in on a schedule](/ai/assistant-on-a-schedule/))' },
-	files: { tag: 'Files', line: 'For a PDF or spreadsheet: an assistant that makes files (see [Which assistant can do what?](/ai/ai-for-project-management/#which-assistant-can-do-what))' },
+	files: { tag: 'Files', line: 'For a PDF or spreadsheet: an assistant that makes files (see [Which assistant can do what?](/ai/guides/#which-assistant-can-do-what))' },
 	gmail: { tag: 'Gmail', line: 'Gmail connected to your assistant' },
 	'coding-agent': { tag: 'Coding agent', line: 'A coding agent, like Claude Code' },
 	'recurring-tasks': {

@@ -12,7 +12,7 @@ glance:
   minutes: 2
   level: "Beginner"
   needs:
-    - "Leantime added as a connector in your assistant's account (see [Connect your assistant](/ai/ai-for-project-management/#connect-your-assistant))"
+    - "Leantime added as a connector in your assistant's account (see [Connect your assistant](/ai/guides/#connect-your-assistant))"
     - "An assistant that can run on a schedule, like Claude"
   where:
     - "A chat with your AI assistant"
@@ -30,7 +30,7 @@ It depends on what you want back.
 
 ## Set one up in Claude
 
-1. **Add Leantime as a connector in your Claude account** (see [Add Leantime as a connector in Claude](/ai/ai-for-project-management/#add-leantime-as-a-connector-in-claude)). A scheduled check runs in the cloud. It can't use a Leantime connection you added only in Claude Code on your computer.
+1. **Add Leantime as a connector in your Claude account** (see [Add Leantime as a connector in Claude](/ai/guides/#add-leantime-as-a-connector-in-claude)). A scheduled check runs in the cloud. It can't use a Leantime connection you added only in Claude Code on your computer.
 2. **In any Claude chat, ask for it in plain words.** Say when, what to check and what to send back:
 
    ```
@@ -86,7 +86,7 @@ Other assistants can run on a schedule too. We haven't tested them with Leantime
 
 ## Related
 
-- [How to use AI for project management](/ai/ai-for-project-management/): guides that use a schedule
+- [AI guides for Leantime](/ai/guides/): guides that use a schedule
 - [Get a standup report every morning](/ai/standup-report/)
 - [Get a weekly project summary](/ai/weekly-summary/)
 - [Reminders and your morning summary](/using-leantime/reminders/)
