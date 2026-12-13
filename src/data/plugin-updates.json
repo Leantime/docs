@@ -3,7 +3,7 @@
     {
       "id": "advanced-authentication",
       "name": "Advanced Authentication",
-      "about": "Sign in with Google, Microsoft, GitHub, Okta, SAML 2.0 and more, set up on the screen, and sign in from the mobile app.",
+      "about": "Sign in with Google, Microsoft, Okta, SAML 2.0 and more. It also lets the mobile app sign in to your server.",
       "link": "/plugins/advanced-authentication/",
       "marketplace": "https://marketplace.leantime.io/product/advanced-auth/",
       "releases": [
@@ -126,7 +126,7 @@
     {
       "id": "custom-fields",
       "name": "Custom Fields",
-      "about": "Add your own fields to to-dos, like a budget code or a client contact, and fill them in from an import.",
+      "about": "Add your own fields to to-dos, like a budget code. Imports can fill them in.",
       "link": "/plugins/custom-fields/",
       "marketplace": "https://marketplace.leantime.io/product/leantime-customfields/",
       "releases": [
@@ -199,7 +199,7 @@
     {
       "id": "mcp-server",
       "name": "MCP Server",
-      "about": "Let Claude, ChatGPT or another AI assistant work in your Leantime: plan your week, turn notes into to-dos, log time and more.",
+      "about": "Let Claude, ChatGPT or another AI assistant work in your Leantime: plan your week, turn notes into to-dos and more.",
       "link": "/installation/leantime-mcp/",
       "marketplace": "https://marketplace.leantime.io/product/mcp-server/",
       "releases": [
@@ -346,7 +346,7 @@
       "id": "programs",
       "name": "Programs",
       "marketplaceName": "Program Plans",
-      "about": "Group the projects that work toward the same result, with their budget, people and partners in one place.",
+      "about": "Group the projects that work toward the same result. Their budget, people and partners sit in one place.",
       "link": "/plugins/programs/",
       "marketplace": "https://marketplace.leantime.io/product/leantime-program-plans/",
       "releases": [
@@ -472,7 +472,7 @@
       "id": "strategy-pro",
       "name": "Strategy Pro",
       "marketplaceName": "Leantime Strategies",
-      "about": "Strategies above your programs and projects, with goals you can measure, a Logic Model and a strategy report.",
+      "about": "Strategies above your programs and projects, with measurable goals, a Logic Model and a report.",
       "feedKey": "strategy",
       "link": "/plugins/strategy-pro/",
       "marketplace": "https://marketplace.leantime.io/product/leantime-strategies/",
@@ -550,7 +550,7 @@
     {
       "id": "weekly-planner",
       "name": "Weekly Planner",
-      "about": "Plan the days you'll work on your to-dos, this week or next, without changing due dates.",
+      "about": "Plan the days you'll work on your to-dos this week or next. Due dates stay as they are.",
       "link": "/plugins/weekly-planner/",
       "marketplace": "https://marketplace.leantime.io/product/weekly-planner/",
       "releases": [
