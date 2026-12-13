@@ -589,11 +589,13 @@ Then give the agent clear working rules in its instructions, for example:
 You work in the Leantime project "Support Backlog".
 1. Find tasks assigned to you with status "New".
 2. Before starting a task, set it to "In Progress" and add a comment saying what you plan to do.
-3. When done, add a comment with the result and set the status to "Review". Never set "Done" yourself.
+3. When done, add a comment with the result and set the status to "Review".
 4. If something is unclear, add a comment with your question and assign the task back to its creator.
 ```
 
-For complete recipes where agents pick up to-dos you tag for them, see [Hand to-dos to a coding agent](/ai/coding-agent/) and [Give each AI agent its own to-do list](/ai/agent-todo-lists/).
+"Review" lets you check the work first. Want the agent to finish its own to-dos? Change it to "Done".
+
+For step-by-step guides where agents pick up to-dos you tag for them, see [Hand to-dos to a coding agent](/ai/coding-agent/) and [Give each AI agent its own to-do list](/ai/agent-todo-lists/).
 
 Running more than one agent or chat? See [Run a team of AI agents that hand work to each other](/ai/agents-hand-off/). Each one picks up its own work, hands finished work to the next and sends approvals to you.
 
