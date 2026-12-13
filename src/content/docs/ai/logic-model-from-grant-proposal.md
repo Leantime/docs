@@ -21,7 +21,7 @@ glance:
     - "Your grant proposal or funder application as a file or pasted text"
     - "A strategy for the work"
     - "The Company Manager role or higher, to add projects and put programs under the strategy"
-    - "Leantime Cloud, or Leantime 3.18 or later with MCP Server plugin 2.2.0 or later, to create the strategy and fill its Logic Model"
+    - "For the strategy and its Logic Model: Leantime Cloud, or 3.18 with MCP Server 2.2.0"
   result: "A logic model drafted from your proposal, its outcomes set up as goals with targets, and a Logic Model board you can show your funder"
 ---
 

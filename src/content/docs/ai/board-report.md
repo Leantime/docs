@@ -20,7 +20,7 @@ glance:
     - "An AI assistant connected to Leantime"
     - "A strategy with goals, programs and status updates"
     - "The Company Manager role or higher, for the team's hours"
-    - "Leantime Cloud, or Leantime 3.18 or later with MCP Server plugin 2.2.0 or later, to read the strategy report and budgets"
+    - "For the strategy report and budgets: Leantime Cloud, or 3.18 with MCP Server 2.2.0"
   result: "A one-page board report drafted from the quarter's real progress, with the strategy report attached as a PDF"
 ---
 

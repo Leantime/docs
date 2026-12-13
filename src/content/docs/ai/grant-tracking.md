@@ -18,7 +18,7 @@ glance:
     - "An AI assistant connected to Leantime"
     - "A program for each grant, with its projects"
     - "The Company Manager role or higher, to read your team's hours"
-    - "Leantime Cloud, or Leantime 3.18 or later with MCP Server plugin 2.2.0 or later, to read program budgets"
+    - "For budgets: Leantime Cloud, or 3.18 with MCP Server 2.2.0"
   result: "A monthly grant tracker: each grant's progress, hours and milestones, next to the budget you check on each program"
 ---
 
