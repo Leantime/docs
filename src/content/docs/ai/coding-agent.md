@@ -66,7 +66,7 @@ You pick up work from the Leantime project "Website Redesign".
 7. If something is unclear, add a comment with your question, replace
    "agent" with "agent-question", and go on to the next to-do.
 
-Never set a to-do to "Done", and don't change who it's assigned to.
+Don't change who a to-do is assigned to.
 Start every comment with "Claude:".
 ```
 
@@ -75,7 +75,7 @@ Why some of these rules matter:
 - **"Exactly agent."** So the agent skips to-dos it already finished (`agent-done`) or has a question on (`agent-question`).
 - **"Start every comment with Claude:"** The agent signs in as you, so its comments show your name. The prefix tells the team which comments the agent wrote.
 - **"Keep the to-do's other tags."** So tags someone else added, like `accessibility`, stay on the to-do.
-- **"Never set Done."** Done is your call, after you've reviewed the work.
+- **"Waiting for Approval."** You review the pull request before the to-do counts as done. Rather let the agent close its own to-dos? Change "Waiting for Approval" to "Done" in the rules.
 
 ## Step 3: Start the agent
 

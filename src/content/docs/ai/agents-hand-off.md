@@ -35,7 +35,7 @@ The rules are the same for every agent:
 1. **Each agent has a tag.** Like `agent-site` for the website agent and `agent-docs` for the help articles. An agent picks up open to-dos with its tag.
 2. **You have a tag too,** like `for-me`. That's where agents leave anything you need to review or decide.
 3. **To hand work to another agent, add a to-do with its tag.** The to-do says what to do, and what you should see when it's done.
-4. **Finished work waits for you.** The agent puts the result in a comment and marks the to-do **Waiting for Approval**.
+4. **Finished work waits for you, if you want it to.** The agent puts the result in a comment and marks the to-do **Waiting for Approval**. Or **Done**, if you let it close its own work.
 5. **People keep the approvals.** Publishing, sending, paying and deleting go to `for-me` and wait.
 
 A milestone can hold a shared plan. Each agent adds its own steps under it, so you see the whole plan on one timeline (see [Turn a plan into a milestone you can track](/ai/plan-to-milestone/)).
@@ -56,7 +56,7 @@ work with them.
 - To hand work to another agent, add a to-do with its tag. Say what
   the job is, and what's true when it's done.
 - When you finish, comment with the result and set the to-do to
-  "Waiting for Approval". Never set "Done".
+  "Waiting for Approval".
 - Before anything that publishes, sends, pays or deletes, stop. Add
   a to-do tagged "for-me" with what you'd do, and wait.
 - Start every comment with your tag, like "agent-docs:".
@@ -66,7 +66,7 @@ Why some of these rules matter:
 
 - **"Start every comment with your tag."** If your agents sign in as you, every comment shows your name. The tag tells you which agent wrote it.
 - **"What's true when it's done."** It tells the next agent when to stop, and it tells you how to check without asking.
-- **"Never set Done."** Done is your call, after you've reviewed the work.
+- **"Waiting for Approval."** You look at the work before it counts as done. Rather let the agent close its own to-dos? Change "Waiting for Approval" to "Done" in the rules.
 
 ## What does a handoff look like?
 

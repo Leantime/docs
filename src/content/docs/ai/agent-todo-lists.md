@@ -74,7 +74,7 @@ Working on a to-do:
 2. Set it to "In Progress", and add a comment with your plan.
 3. Do the work. Put the result in a comment: the text, a summary,
    or a link.
-4. Set it to "Waiting for Approval". Never set "Done".
+4. Set it to "Waiting for Approval".
 5. If you can't do it, or something is unclear, add a comment with
    your question, set it to "Blocked", and go on to the next one.
 
@@ -86,7 +86,7 @@ Why some of these rules matter:
 
 - **"Start every comment with Claude:"** The agent signs in as you, so its comments show your name. Use the agent's name, so the team can tell its comments apart.
 - **"Don't change its tags or its description."** Comments keep the agent's work separate from what you and your team wrote.
-- **"Never set Done."** Done is your call, after you've reviewed the work.
+- **"Waiting for Approval."** You look at the work before it counts as done. Rather let the agent close its own to-dos? Change "Waiting for Approval" to "Done" in the rules.
 
 ## Step 3: Set it up on your platform
 
