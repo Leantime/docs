@@ -2340,7 +2340,7 @@ Deletes a to-do. Needs delete rights in its project. A to-do with logged time is
 
 
 **Returns:**
-True when deleted. Otherwise an object with `type` `"error"` and `msg`, a message key like `notifications.ticket_delete_has_time` (logged time) or `notifications.ticket_delete_error` (not found).
+True when deleted. When it's refused, an object with `type` `"error"` and `msg`, a message key like `notifications.ticket_delete_has_time` (logged time) or `notifications.ticket_delete_error` (not found). False when saving the deletion fails.
 ```json
 {
     "jsonrpc": "2.0",
