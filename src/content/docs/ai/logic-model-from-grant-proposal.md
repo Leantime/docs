@@ -27,7 +27,7 @@ glance:
 
 You can build a logic model from a grant proposal with an AI assistant like Claude in Leantime. The assistant reads your proposal and pulls out the five parts. Then it sets up the outcomes as goals in Leantime, so the model tracks real work from day one.
 
-Most funders want a logic model (some call it a theory of change or a logframe). Most proposals already hold one, spread across ten pages. If the parts are new to you, start with [What is a logic model?](/knowledge-base/logic-model/) To see a filled-in one first, look at the [free logic model template](https://leantime.io/logic-model-template/).
+Most funders want a logic model (some call it a theory of change or a logframe). Most proposals already hold one, spread across ten pages. If the parts are new to you, start with [What is a logic model?](/knowledge-base/logic-model/). To see a filled-in one first, look at the [free logic model template](https://leantime.io/logic-model-template/).
 
 ## How do I turn a grant proposal into a logic model with AI?
 
