@@ -131,7 +131,7 @@ Yes, for the details your team tracks that Leantime doesn't have a field for, li
 
 Switch between them at the top left of the To-Dos page. Leantime opens the one you used last.
 
-- **Kanban:** a column per status. Drag a card to change its status. Change a card's milestone, effort, priority or assignee from its chips, without opening it. **Cards** chooses what each card shows and how cards are sorted.
+- **Kanban:** a column per status. Drag a card to change its status. Change a card's milestone, effort, priority or assignee from its chips, without opening it. **Board settings**, the gear at the top right, chooses what each card shows and how cards are sorted (before Leantime 3.18, the **Cards** menu). Click a column's name to highlight that column. Click it again to show all columns the same.
 - **Table:** one row per to-do, with columns you can sort and hide (**Columns**), and **Export** to a CSV file.
 - **List:** to-dos on the left. Click one to edit it on the right.
 
@@ -170,6 +170,8 @@ Open the to-do's **⋮** menu and choose **Move To-Do**, then pick the project. 
 ## How do I delete a to-do?
 
 Open the to-do's **⋮** menu. It's on its card on the board or at the top of the to-do. Choose **Delete To-Do**, then click **Yes, delete!** Deleting can't be undone. You need the Editor role or higher.
+
+Does the to-do have subtasks? From Leantime 3.18, tick **Also delete its subtasks** to delete them with it. Nothing is deleted if you can't delete all of them, or if one has time logged.
 
 **"Task has timesheets attached":** Leantime doesn't delete a to-do that has time logged on it. This keeps the hours in your timesheets and reports. Either delete its time entries first, or move the to-do to the **Archived** status instead. You can delete your own entries (see [How do I fill in a week at a time?](/using-leantime/timesheets/#how-do-i-fill-in-a-week-at-a-time)). Someone else's entries can only be deleted by them or by a Company Manager, Administrator or Owner. Those roles use **Company → All Timesheets** (see [How do I see everyone's time?](/using-leantime/timesheets/#how-do-i-see-everyones-time)). Archived to-dos are hidden from the board and keep their hours.
 
