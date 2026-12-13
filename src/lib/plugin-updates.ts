@@ -18,10 +18,8 @@ export type PluginHistory = {
 	id: string;
 	name: string;
 	marketplaceName?: string;
-	/** What the plugin does, for the latest-versions list when no release since May 2026 adds a feature. */
+	/** What the plugin does overall, for "The latest version of each plugin". */
 	about?: string;
-	/** The release to feature in "The latest version of each plugin", when it isn't the newest feature release. */
-	highlight?: string;
 	/** The RSS guid key, when it differs from id (items already published keep their guid). */
 	feedKey?: string;
 	link: string;
@@ -59,18 +57,14 @@ export function pluginHistory(): PluginHistory[] {
 export const isSecurityRelease = (r: PluginRelease) => r.kind === 'security' || !!r.security;
 
 /**
- * The release that shows what a plugin can do now: the one named in `highlight`, else the newest
- * feature release, else the newest release. "Dialogs look like the rest of Leantime" doesn't sell a plugin.
+ * The line for a plugin in the latest-versions list: what the plugin does overall (`about`), next to
+ * its newest version and date. Without an `about`, the newest feature release, else the newest release.
  */
-export function featuredRelease(p: PluginHistory): PluginRelease | undefined {
-	return p.releases.find((r) => r.version === p.highlight) ?? p.releases.find((r) => r.kind === 'feature');
-}
-
-/** The line for a plugin in the latest-versions list: its featured release, else what it does, else its newest release. */
 export function featuredLine(p: PluginHistory): { text: string; newIn?: string } {
-	const f = featuredRelease(p);
+	if (p.about) return { text: p.about };
+	const f = p.releases.find((r) => r.kind === 'feature');
 	if (f) return { text: f.text, newIn: f.version !== p.releases[0].version ? f.version : undefined };
-	return { text: p.about ?? p.releases[0].text };
+	return { text: p.releases[0].text };
 }
 
 /** The page as plain Markdown, for /plugins/whats-new.md and "Copy page for AI". */
