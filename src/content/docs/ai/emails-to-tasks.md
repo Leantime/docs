@@ -130,7 +130,7 @@ The same rules work for both workflows. Put them in your request, or in the sche
 - **Your emails go to your AI provider.** The emails the assistant reads, and the tasks it creates, are part of your conversation with Claude. Check that this is allowed for your team before you use it for customer mail.
 - **The Gmail connector can send emails.** It can also reply and forward. This recipe never needs that. Keep the line "never send, reply to or forward an email" in your request and in the scheduled task. It matters most for the scheduled task, which runs without asking for your OK. Reply to the customer from your mailbox, as usual.
 - **Labels are changes to your mailbox.** Until you trust the workflow, ask the assistant to show you what it will change before it adds or removes a label.
-- **It made a to-do you don't want.** Ask it to archive the to-do, or to delete it. It asks you before it deletes, and it can't delete a to-do with logged time. (Leantime Cloud, or Leantime 3.18 and later.)
+- **It made a to-do you don't want.** Ask it to archive the to-do, or to delete it. It asks you before it deletes, and it can't delete a to-do with logged time. (Leantime Cloud, or Leantime 3.18 with MCP Server 2.2.0 or later. On older versions, delete it in Leantime.)
 
 More limits that apply to every recipe are on [How to use AI for the project work you already do](/ai/recipes/#what-are-the-limits).
 

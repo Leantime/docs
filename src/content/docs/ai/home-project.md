@@ -58,7 +58,7 @@ A few more things to ask:
 
 Share the project with them, so you both see the same to-dos and dates:
 
-1. **Invite them to Leantime.** Ask the assistant: "Invite Alex Kim, alex@example.com, to the Bathroom project as a Commenter." It first tells you what an invite means, also for plugin licenses. Then it asks you to confirm. Inviting from chat needs Leantime Cloud, or Leantime 3.18 and later. You can also invite from the project's **Team** tab, with **Create new user** (see [How do I add someone to Leantime?](/using-leantime/user-management/#how-do-i-add-someone-to-leantime)).
+1. **Invite them to Leantime.** Ask the assistant: "Invite Alex Kim, alex@example.com, to the Bathroom project as a Commenter." It first tells you what an invite means, also for plugin licenses. Then it asks you to confirm. Inviting from chat needs Leantime Cloud, or Leantime 3.18 with MCP Server 2.2.0 or later. You can also invite from the project's **Team** tab, with **Create new user** (see [How do I add someone to Leantime?](/using-leantime/user-management/#how-do-i-add-someone-to-leantime)).
 2. **Choose what they can do.** **Commenter** lets them comment and upload photos of the work. **Editor** lets them also change to-dos and mark them done. You can make them an Editor on this project only (see [Can someone have a different role on one project?](/using-leantime/user-management/#can-someone-have-a-different-role-on-one-project)).
 3. **Ask the assistant to hand over the work:**
 
@@ -77,7 +77,7 @@ Alex is told about the project and about each to-do. Questions and photos go in 
 - **Measurements and product links:** a Docs page for the project. See [Docs](/using-leantime/docs/).
 - **Floor plans and layouts:** draw them on a [whiteboard](/using-leantime/whiteboards/).
 
-From Leantime 3.18, the assistant can do these for you. Send it a photo or a quote and say "Attach this to the plumbing to-do." Ask it to start a Docs page with the measurements. Or ask for a whiteboard with a note for each room (Whiteboards plugin).
+On Leantime Cloud, or Leantime 3.18 with MCP Server 2.2.0 or later, the assistant can do these for you. Send it a photo or a quote and say "Attach this to the plumbing to-do." Ask it to start a Docs page with the measurements. Or ask for a whiteboard with a note for each room (Whiteboards plugin).
 
 ## Related
 

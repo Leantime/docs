@@ -56,7 +56,7 @@ Change anything you like: "Move the prices to the first milestone" or "Two weeks
 - **The milestones,** each with a start and an end date. They show on the project's timeline (see [Roadmap and milestones](/using-leantime/roadmap-planning/)).
 - **The to-dos,** each under its milestone and assigned to you. Things with a date of their own, like the domain renewal, get a due date instead.
 
-If the assistant asks which client the project is for, say "none" for a personal project. It then goes under your default client. If an administrator didn't set one in **Company Settings**, it has no client.
+If the assistant asks which client the project is for, say "none" for a personal project. It then goes under your default client. If an administrator didn't set one in **Company Settings**, it has no client. Before Leantime 3.18, every project needs a client, so pick one.
 
 ## Pick the first step
 
@@ -74,7 +74,7 @@ The assistant picks a to-do, says why, and blocks the time on your calendar. If 
 - **The assistant can't create the project:** creating projects needs the Company Manager role or higher. Ask an administrator to create the project, then ask the assistant to fill it.
 - **The milestone dates are off by a day:** the assistant shows dates in UTC. Check them in Leantime, and ask it to move any that are wrong.
 - **It put a to-do under the wrong milestone:** tell it which to-do goes where, or drag it in Leantime.
-- **You want to start over:** ask the assistant to delete the to-dos it made. It asks you to confirm first. Or delete the project in Leantime (see [Should I close or delete a finished project?](/using-leantime/managing-projects/#should-i-close-or-delete-a-finished-project)) and run the recipe again. Deleting to-dos from chat needs Leantime Cloud, or Leantime 3.18 and later.
+- **You want to start over:** ask the assistant to delete the to-dos it made. It asks you to confirm first. Or delete the project in Leantime (see [Should I close or delete a finished project?](/using-leantime/managing-projects/#should-i-close-or-delete-a-finished-project)) and run the recipe again. Deleting to-dos from chat needs Leantime Cloud, or Leantime 3.18 with MCP Server 2.2.0 or later.
 
 ## Related
 
