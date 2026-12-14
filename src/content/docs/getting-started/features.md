@@ -17,6 +17,7 @@ Most project tools manage tasks. Leantime also keeps in view why the work matter
 - **The why stays next to the work.** Goals and milestones (and, with plugins, strategies and programs) connect to the to-dos that move them forward. You see what your work is for and how far it has come.
 - **Built for how people actually work.** Leantime is designed with cognitive accessibility in mind, including for people with ADHD.
 - **Project management without the jargon.** Proven practices like Kanban, Scrum and Lean are built in as simple steps. You don't need training to use them.
+- **Work your way.** Use Leantime in the browser or on your phone. If you work with AI, your assistants and agents can work from the same plan as you (see [How Leantime works with your AI agents](/ai/agents/)). AI is optional.
 
 To set this up for your team, see [How should I organize my work?](/getting-started/organize-your-work/)
 
@@ -291,6 +292,10 @@ Each to-do has a **History** tab. Docs show who changed what. There's no company
 #### Can I use Leantime with Claude, ChatGPT, Cursor or VS Code?
 
 Yes, with the [MCP Server](https://marketplace.leantime.io/product/mcp-server/) plugin. It's included on Leantime Cloud. Your AI assistant can then find, create and update to-dos, log time and more, with your permissions. See [MCP server](/installation/leantime-mcp/).
+
+#### Do I have to use AI?
+
+No. Leantime works fully without AI, and the open source edition has no AI built in. Connecting an assistant is your choice.
 
 #### Does Leantime have built-in AI?
 

@@ -12,7 +12,7 @@ checked: "3.17"
 
 You can use AI in Leantime without knowing anything about AI. You already know your work. This page shows how an AI assistant can take on parts of it: the notes, the reports, the emails and the time sheets.
 
-It works with Claude, ChatGPT or any AI assistant that supports MCP, the standard way assistants connect to other tools. Once your assistant is connected to Leantime, you ask in plain words. It reads your projects and to-dos, and makes the changes you ask for.
+It works with Claude, ChatGPT or any AI assistant that supports MCP, the standard way assistants connect to other tools. Once your assistant is connected to Leantime, you ask in plain words. It reads your projects and to-dos, and makes the changes you ask for. Your plan stays in Leantime, so every assistant and agent works from the same one.
 
 Each guide below is one job, start to finish: what to ask, what you get back and what to check. Copy the request and change the project names and people to yours.
 
@@ -92,7 +92,7 @@ Every guide needs Leantime connected to your AI assistant (see [Connect your ass
 
 ## AI agent orchestration
 
-For when AI agents do some of the work. They pick up the to-dos you tag for them, hand work to each other and leave a record of what they decided.
+For when AI agents do some of the work alongside you. They work from your plan in Leantime: they pick up the to-dos you tag for them, hand work to each other and leave a record of what they decided. You review what they did. To see how it fits together, read [How Leantime works with your AI agents](/ai/agents/).
 
 | You want | Guide | Also needs |
 | --- | --- | --- |

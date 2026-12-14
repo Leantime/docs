@@ -106,6 +106,7 @@ const AI_GUIDES_SLOT = 'AI guides and their groups';
 const AI_PAGES = [
 	'ai|Overview',
 	'ai/use-leantime-from-your-ai-assistant',
+	'ai/agents|How Leantime works with AI agents',
 	AI_GUIDES_SLOT,
 	'ai/leantime-cloud-ai|L.E.O. in Leantime Cloud',
 	'installation/leantime-mcp|MCP server: connect your assistant',
