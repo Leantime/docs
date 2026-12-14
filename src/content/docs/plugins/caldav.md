@@ -25,7 +25,7 @@ Repeating events work both ways. Changing or deleting one occurrence changes jus
 ## How do I install it on my own server?
 
 - **Leantime version:** 3.13.3 or later. Two things need **Leantime 3.17** or later: servers on your own network, and finding Leantime from its address alone (`/.well-known/caldav`). To check your version, click the **?** (help) icon at the top right. The version is under **System**.
-- **Get it:** it's free on the Leantime Marketplace, as [CalDAV Calendar Sync](https://marketplace.leantime.io/product/caldav-calendar-sync/). Choose the tier for your number of users and check out. You get a license key by email, the same way as for paid plugins.
+- **Get it:** it's free on the Leantime Marketplace, as [CalDAV Calendar Sync](https://marketplace.leantime.io/product/caldav-calendar-sync/). Choose the size for your number of active users and check out (see [What does "up to 3 users" mean?](/installation/plugin-licenses/#what-does-up-to-3-users-mean)). You get a license key by email, the same way as for paid plugins.
 - **Install it** from **Company → Leantime Apps** with the license key (see [Installing from the Marketplace](/installation/plugin-installation/#installing-from-the-marketplace)).
 - **Set up Leantime's cron job.** Background sync runs every 15 minutes through Leantime's scheduler. Without a [cron job](/installation/scheduled-jobs-and-redis/#how-do-i-run-the-scheduled-jobs), it only runs while someone is using Leantime.
 - **Use HTTPS.** Calendar apps connect to Leantime over the internet. Leantime needs to be reachable at an `https://` address (see [Run Leantime behind a reverse proxy](/installation/reverse-proxy/)).

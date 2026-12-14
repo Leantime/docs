@@ -1,14 +1,71 @@
 ---
 title: "Plugin Licenses, Updates and Problems"
-description: "Find and enter a Leantime plugin license key, see what counts as a user, update plugins, and fix a plugin that was disabled or doesn't load."
+description: "Leantime plugin licenses: what up to 3 users means, which size to buy, installations vs users, bundles, license keys, updates and disabled plugins."
 head:
   - tag: title
     content: "Leantime plugin licenses, updates and problems"
 ---
 
-Answers for administrators running marketplace plugins on a self-hosted Leantime: where your license key is, what counts as a user, and what Leantime does when a plugin stops working. To install a plugin for the first time, follow [Plugin Installation](/installation/plugin-installation/).
+Answers for administrators who run marketplace plugins on their own Leantime server. It covers which license size you need, where your key is and what Leantime does when a plugin stops working. To install a plugin for the first time, follow [Plugin Installation](/installation/plugin-installation/).
 
 This page is for the self-hosted open source edition.
+
+## Users and installations
+
+A license has two numbers. They mean different things:
+
+- **Users:** how many people have an active account in your Leantime. You choose this when you buy.
+- **Installations:** how many Leantime servers one license key works on. It's 3 for every key.
+
+### What does "up to 3 users" mean?
+
+<span id="what-counts-as-a-user-for-a-plugin-license"></span>
+
+Everyone with an active account in your whole Leantime. Not only the people who use the plugin. A license for up to 3 users covers 3 active accounts in total.
+
+Every user whose status is **Active** counts. Invited users, deactivated users and API keys don't count. An invited user is someone who hasn't accepted their invitation yet. You can see each user's status under **Company → Management → User Management**.
+
+### What are installations?
+
+Each license key works on up to 3 Leantime installations. An installation is one Leantime server. You need this when you move to a new server, for example. It has nothing to do with how many users you have. See [Can I move a plugin license to another server?](#can-i-move-a-plugin-license-to-another-server)
+
+### Which size do I need?
+
+Count the active users in your Leantime. Then buy the size that covers them:
+
+| Your team (active users) | Buy |
+| --- | --- |
+| 1–3 | Up to 3 users (Personal) |
+| 4–10 | Up to 10 users (Starter) |
+| 11–25 | Up to 25 users (Small Team) |
+| 26–50 | Up to 50 users (Growth Team) |
+| 51–100 | Up to 100 users (Business) |
+| 101–250 | Up to 250 users (Enterprise) |
+
+More than 250 users? [Contact us](https://marketplace.leantime.io/contact/).
+
+### My team grew. What happens?
+
+Leantime checks the license once a day. If you have more active users than the license allows, the plugin switches off. Nothing is deleted. To get it back:
+
+1. Move to a bigger size, or deactivate users who left. A bundle can upgrade in your marketplace account. See [How do I add users or move to a bigger size?](/installation/buy-plugins/#how-do-i-add-users-or-move-to-a-bigger-size)
+2. Click **Enable** in **My Apps**.
+
+For the details, see [What happens when we have more users than the license allows?](#what-happens-when-we-have-more-users-than-the-license-allows)
+
+### I use 4 or more plugins. Should I buy a bundle?
+
+Usually yes. A bundle has all the plugins, including new ones like [Custom Roles](/plugins/custom-roles/) and the [Weekly Planner](/plugins/weekly-planner/). It often costs less than single plugins. Plugins we add later come with it while your updates plan is active. See [Do new plugins get added to my bundle?](/installation/buy-plugins/#do-new-plugins-get-added-to-my-bundle) The biggest bundle is for up to 50 users. For more than 50 users, buy single plugins.
+
+Your bundle key installs every plugin in the bundle (see [I bought a bundle. Is there one key for all the plugins?](#i-bought-a-bundle-is-there-one-key-for-all-the-plugins)).
+
+### I bought single plugins. Can I switch to a bundle?
+
+Not from your account. [Contact us](https://marketplace.leantime.io/contact/) and we'll credit what you paid.
+
+### Can I give a plugin to only some people?
+
+Not yet. A plugin is on for everyone in your Leantime. [Custom Roles](/plugins/custom-roles/) controls what each role can do in Leantime. It doesn't control single plugin features yet.
 
 ## Your license key
 
@@ -18,7 +75,7 @@ In the email with your order receipt from [marketplace.leantime.io](https://mark
 
 ### I bought a bundle. Is there one key for all the plugins?
 
-No. A bundle gives you a separate license key for each plugin in it. You install each plugin on its own with its own key. The install screen takes one plugin's key at a time.
+Yes. Your bundle key works for every plugin in the bundle. Each plugin also has its own key. Use either one. Bundles bought before November 2026 may need each plugin's own key. You still install each plugin on its own (see [I bought a bundle. Which key do I use?](/installation/buy-plugins/#i-bought-a-bundle-which-key-do-i-use)).
 
 ### Where do I enter the license key?
 
@@ -34,17 +91,11 @@ Leantime stores the key with the plugin. Updates reuse it, so you won't need to 
 
 ### Can I move a plugin license to another server?
 
-Yes. Each license key can be activated up to three times, so you can install the plugin with the same key when you change servers. After the third activation, [contact us](https://marketplace.leantime.io/contact/) and we'll reactivate it.
+Yes. Each license key works on up to 3 installations (servers). So you can install the plugin with the same key on your new server. After the third installation, [contact us](https://marketplace.leantime.io/contact/) and we'll make the key work again.
 
 When you move Leantime with its database and its `app/Plugins/` folder (see [Backup & Restore](/installation/backup-restore/)), your installed plugins and their keys move with it.
 
-## Users and license checks
-
-### What counts as a user for a plugin license?
-
-Every user whose status is **Active**. Invited users, deactivated users and API keys don't count. You can see each user's status under **Company → Management → User Management**.
-
-Licenses come in user tiers (for example, up to 10 users). The tier applies to the whole Leantime installation, not to how many people use the plugin.
+## License checks
 
 ### What happens when we have more users than the license allows?
 
@@ -53,7 +104,7 @@ Leantime switches the plugin off at its next daily license check. Every Owner an
 To turn it back on, do one of these, then click **Enable** in **My Apps** (Leantime checks the license again when you enable it):
 
 - **Deactivate users who no longer need access.** Deactivated users don't count.
-- **Move to a bigger tier.** Upgrade in your account on the marketplace. You get credit for what you paid before, so you only pay for the step up (see [How do I add users or move to a bigger tier?](/installation/buy-plugins/#how-do-i-add-users-or-move-to-a-bigger-tier)).
+- **Move to a bigger size.** For a bundle, upgrade in your marketplace account. You get credit for your smaller bundle. For a single plugin, contact us to get credit for what you paid. See [How do I add users or move to a bigger size?](/installation/buy-plugins/#how-do-i-add-users-or-move-to-a-bigger-size)
 
 The same count is checked when you install or update a plugin. If you're over the limit, the install screen shows the marketplace's error and nothing is installed.
 
