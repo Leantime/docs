@@ -7,7 +7,7 @@ head:
 plugin:
   name: "MCP Server"
   url: "https://marketplace.leantime.io/product/mcp-server/"
-checked: "3.17"
+checked: "3.18"
 alsoNeeds:
   - need: schedule
 glance:
@@ -16,12 +16,32 @@ glance:
   needs:
     - "An AI assistant connected to Leantime"
     - "For everyone's logged hours: the Company Manager role or higher"
+    - "For the short request: Leantime Cloud, or 3.18 with MCP Server 2.2.0"
   result: "A project update with the week's summary and a green, yellow or red status"
 ---
 
 Your AI assistant can write a project's weekly summary from what's in Leantime: what got done, what's waiting for approval or blocked, what's due next week, how the milestones are doing, what was decided and the time logged. It posts the summary as a project update. Then the team, your manager or a client can read where the project stands without a meeting. Ask for it on Friday, or have Claude write it every Friday on a schedule.
 
 ## Ask for it on Friday
+
+```
+Write the weekly summary for the Leantime project "Website Redesign",
+since Monday. Show it to me first, and post it as a project update
+after my OK.
+```
+
+On Leantime Cloud or Leantime 3.18 with MCP Server 2.2.0, that's enough. The assistant gets the whole week from Leantime in one go:
+
+- what was moved to Done
+- what's waiting or blocked
+- what's coming up or overdue
+- the milestones
+- the decisions in this week's project updates
+- the time logged
+
+It sets the update's status too. Red means a milestone will be missed. Yellow means something is blocked or overdue. Otherwise it's green. Assistants that list ready-made requests also offer it as Leantime's **Weekly project summary**. In Claude Code, type `/` to find it.
+
+On older versions, name each section:
 
 ```
 Write the weekly summary for the Leantime project "Website Redesign",
@@ -57,7 +77,7 @@ To read it yourself without posting it, leave out the last four lines of the req
 ```
 Every Friday, write the weekly summary for the Leantime project
 "Website Redesign", for the week since Monday:
-- Done: to-dos that are Done and changed this week.
+- Done: to-dos moved to Done this week.
 - Waiting for approval and Blocked: each to-do with who has it.
 - Coming up: open to-dos due next week, and anything overdue.
 - Milestones: each one's progress and end date.
@@ -84,10 +104,10 @@ Good to know:
 
 ## Tips
 
-- **"Done this week" means changed this week.** The assistant finds to-dos that are Done and were changed since Monday. A to-do finished earlier and edited this week shows up too (see [What does "done since yesterday" mean?](/ai/standup-report/#what-does-done-since-yesterday-mean)). If one appears that wasn't finished this week, ask the assistant to leave it out.
+- **"Done this week" means moved to Done this week,** on Leantime Cloud or Leantime 3.18 with MCP Server 2.2.0. On older versions it means changed this week. A to-do finished earlier and edited this week shows up too (see [What does "done since yesterday" mean?](/ai/standup-report/#what-does-done-since-yesterday-mean)). If one appears that wasn't finished this week, ask the assistant to leave it out.
 - **Keep blocked to-dos explained.** The summary can only say why something is blocked if someone wrote it in a comment.
 - **Decisions come from project updates.** If your team records decisions in meeting notes, post them as a project update first (see [Turn meeting notes into to-dos](/ai/meeting-notes-to-todos/)).
-- **Time needs logging, and the right role.** The hours come from the project's timesheets (see [Time tracking](/using-leantime/timesheets/)). Seeing everyone's time needs the Company Manager role or higher. As an Editor, leave out the Time line, or ask only for your own hours.
+- **Time needs logging, and the right role.** The hours come from the project's timesheets (see [Time tracking](/using-leantime/timesheets/)). Seeing everyone's time needs the Company Manager role or higher. Without it, the short request shows only your own hours and says so. On older versions, leave out the Time line or ask only for your own hours.
 - **Statuses differ per project.** If your project uses other names, like "Review" instead of "Waiting for Approval", use them in the request.
 
 ## Related
