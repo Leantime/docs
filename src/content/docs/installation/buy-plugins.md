@@ -20,7 +20,7 @@ On Leantime Cloud, there's nothing to buy. The marketplace plugins are already i
 
 ## Which do I need: a plugin or a bundle?
 
-- **A plugin** comes in user tiers, from **Personal (1–3 users)** up to **Enterprise (101–250 users)**. Choose the tier that covers everyone who's active in your Leantime, not only the people who use the plugin (see [What counts as a user for a plugin license?](/installation/plugin-licenses/#what-counts-as-a-user-for-a-plugin-license)).
+- **A plugin** comes in user tiers, from **Personal (1–3 users)** up to **Enterprise (101–250 users)**. Choose the tier that covers everyone who's active in your Leantime, not only the people who use the plugin (see [What counts as a user for a plugin license?](/installation/plugin-licenses/#what-does-up-to-3-users-mean)).
 - **A bundle** gets you several plugins for one team size, in one purchase. Each bundle's page lists the plugins in it.
 
 ## How do I buy a plugin?

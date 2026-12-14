@@ -358,7 +358,7 @@ This indicates the Plugins folder is not properly mounted as a volume. Without a
 
 - Enter the key exactly as received, with no spaces before or after it.
 - Use the key for this plugin. A bundle gives you a separate key for each plugin. Each key only installs its own plugin.
-- Count your active users. If you have more than your license allows, the marketplace refuses the install. See [What counts as a user?](/installation/plugin-licenses/#what-counts-as-a-user-for-a-plugin-license)
+- Count your active users. If you have more than your license allows, the marketplace refuses the install. See [What counts as a user?](/installation/plugin-licenses/#what-does-up-to-3-users-mean)
 - Check the plugin's **Compatibility** tab supports your Leantime version.
 - Make sure your server can reach `https://marketplace.leantime.io` (check firewall and proxy settings).
 - Lost the key? The [Lost License](https://marketplace.leantime.io/lost-license/) page sends it again.
