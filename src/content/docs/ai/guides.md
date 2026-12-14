@@ -92,7 +92,7 @@ Every guide needs Leantime connected to your AI assistant (see [Connect your ass
 
 ## AI agent orchestration
 
-For when AI agents do some of the work alongside you. They work from your plan in Leantime: they pick up the to-dos you tag for them, hand work to each other and leave a record of what they decided. You review what they did. To see how it fits together, read [How Leantime works with your AI agents](/ai/agents/).
+For when AI agents do some of the work alongside you. They work from your plan in Leantime. They pick up the to-dos you tag for them and hand work to each other. They leave a record of what they decided, and you review what they did. To see how it fits together, read [How Leantime works with your AI agents](/ai/agents/).
 
 | You want | Guide | Also needs |
 | --- | --- | --- |

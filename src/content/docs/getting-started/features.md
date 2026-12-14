@@ -17,7 +17,7 @@ Most project tools manage tasks. Leantime also keeps in view why the work matter
 - **The why stays next to the work.** Goals and milestones (and, with plugins, strategies and programs) connect to the to-dos that move them forward. You see what your work is for and how far it has come.
 - **Built for how people actually work.** Leantime is designed with cognitive accessibility in mind, including for people with ADHD.
 - **Project management without the jargon.** Proven practices like Kanban, Scrum and Lean are built in as simple steps. You don't need training to use them.
-- **Work your way.** Use Leantime in the browser or on your phone. If you work with AI, your assistants and agents can work from the same plan as you (see [How Leantime works with your AI agents](/ai/agents/)). AI is optional.
+- **Work your way.** Use Leantime in the browser or on your phone. Working with AI? Your assistants and agents can share your plan (see [How Leantime works with your AI agents](/ai/agents/)). AI is optional.
 
 To set this up for your team, see [How should I organize my work?](/getting-started/organize-your-work/)
 

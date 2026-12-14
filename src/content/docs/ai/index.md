@@ -12,15 +12,15 @@ AI is your choice. Leantime works fully without it (see [Do I have to use AI?](#
 
 ## Let AI work with your projects
 
-Connect the AI assistant you already use, like Claude, ChatGPT, Cursor or GitHub Copilot. Then you can ask it "what's due this week?", "turn these meeting notes into to-dos" or "log 2 hours on #456" without leaving it. It answers from your real projects. It works on Leantime Cloud and self-hosted. It only sees what you can see.
+Connect the AI assistant you already use, like Claude or ChatGPT. Then you can ask it "what's due this week?", "turn these meeting notes into to-dos" or "log 2 hours on #456" without leaving it. It answers from your real projects. It works on Leantime Cloud and self-hosted. It only sees what you can see.
 
 - [Use Leantime from your AI assistant](/ai/use-leantime-from-your-ai-assistant/): connect the assistant you already use, which assistants work today, and what to ask it.
-- [How Leantime works with your AI agents](/ai/agents/): one plan for you and your agents, each with its own to-dos, and you review what they did.
+- [How Leantime works with your AI agents](/ai/agents/): one plan for you and your agents. Each agent gets its own to-dos, and you review its work.
 - [AI guides for Leantime](/ai/guides/): step-by-step guides to copy, like a standup report every morning.
 - [How to use AI for nonprofit work with Leantime](/ai/ai-for-nonprofits/): impact and board reports, grant budgets, logic models and plans.
 - [MCP server: connect your own AI assistant](/installation/leantime-mcp/): how to connect Claude, ChatGPT, Cursor, VS Code, Windsurf or Codex, and everything the assistant can do. Uses the [MCP Server](https://marketplace.leantime.io/product/mcp-server/) plugin. It's already on in Leantime Cloud.
 
-Leantime Cloud also has a built-in assistant, [L.E.O.](/ai/leantime-cloud-ai/), for smaller jobs like breaking a to-do into steps. See [Which should I use: L.E.O. or my own assistant?](/ai/leantime-cloud-ai/#which-should-i-use-leo-or-my-own-assistant)
+Leantime Cloud also has a built-in assistant called [L.E.O.](/ai/leantime-cloud-ai/) for smaller jobs, like breaking a to-do into steps. See [Which should I use: L.E.O. or my own assistant?](/ai/leantime-cloud-ai/#which-should-i-use-leo-or-my-own-assistant)
 
 ## Get help from AI to set up and run Leantime
 
