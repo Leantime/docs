@@ -88,7 +88,7 @@ The easiest way to install plugins is through the built-in marketplace interface
 2. Choose the number of users and complete the purchase.
 3. Your license key arrives by email with your order receipt. Lost it? The [Lost License](https://marketplace.leantime.io/lost-license/) page sends it again.
 
-With a bundle, each plugin has its own license key, and your bundle key works for all of them. You install each plugin separately. To choose what to buy, see [Buy a plugin from the Leantime Marketplace](/installation/buy-plugins/).
+In a bundle, each plugin has its own license key. Your bundle key works for all of them too. You install each plugin separately. To choose what to buy, see [Buy a plugin from the Leantime Marketplace](/installation/buy-plugins/).
 
 ### Step 3: Enter the Key and Install
 
