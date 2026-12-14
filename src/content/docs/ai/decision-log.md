@@ -1,22 +1,23 @@
 ---
 title: "Keep a decision log your AI assistant can read"
-description: "Log each decision as a comment on the to-do it changed. Your AI assistant writes it and reads it back later, so the why doesn't get lost when the chat ends."
+description: "Log each decision on the to-do it changed. Your AI assistant records the options, the choice and why, and reads them back later, so the why isn't lost."
 head:
   - tag: title
     content: "Decision log with AI in Leantime: keep the why next to the work"
 plugin:
   name: "MCP Server"
   url: "https://marketplace.leantime.io/product/mcp-server/"
-checked: "3.17"
+checked: "3.18"
 glance:
   minutes: 2
   level: "Beginner"
   needs:
     - "An AI assistant connected to Leantime"
-  result: "Each decision as a comment on the to-do it changed, tagged so you can find it, and read back before new work starts"
+    - "For decisions marked as decisions: Leantime Cloud, or 3.18 with MCP Server 2.2.0"
+  result: "Each decision on the to-do it changed, with the options, the choice and why, and read back before new work starts"
 ---
 
-You can keep a decision log with an AI assistant like Claude in Leantime. When you decide something in a chat, the assistant writes it as a comment on the to-do it changed. The comment says what you decided, why and who decided. Before new work starts, it reads those comments back.
+You can keep a decision log with an AI assistant like Claude in Leantime. When you decide something in a chat, the assistant records it on the to-do it changed: the question, the options, what you picked and why. Before new work starts, it reads the project's decisions back.
 
 Decisions get lost. They're made in a meeting or a long chat, and a month later nobody remembers why. Chats get long and assistants forget. In Leantime the comment is the record. It sits on the to-do, where the next person or the next assistant will look.
 
@@ -25,40 +26,37 @@ Decisions get lost. They're made in a meeting or a long chat, and a month later 
 Right after you decide something, copy this into your assistant. Change the to-do to yours.
 
 ```
-We just decided something. Add a comment to the to-do "Choose the
-spring recruitment channel" that starts with "Decision:". Say what
-we decided, why, who decided, and what we'll check later and when.
-Tag the to-do "decision".
+Log a decision on the to-do "Send the spring menu to the printer":
+which printer prints the spring menu. The options were Harbor Print
+Shop, $180 and ready in 3 days, or the online printer, $120 and
+ready in 8 days. We picked Harbor Print Shop, because the menu has
+to be on the tables by March 1.
 ```
 
-The assistant adds a comment like this:
+On Leantime Cloud or Leantime 3.18 with MCP Server 2.2.0, the assistant records it as a decision. Leantime marks the comment **Decision** and keeps the question, the options, the one you picked and why. It goes on the to-do, on a milestone or on the whole project:
 
-> **Decision:** recruit spring tutors through the university volunteer office, not social media ads.
-> **Why:** 9 of our 12 fall tutors came from the university. Ads brought 2.
-> **Who:** Maya and Sam, Dec 10.
-> **Check:** by Feb 15, do we have 8 new sign-ups? If not, add ads back.
+![A decision on a Leantime to-do, marked Decision: the question, two options with their cost and time, the option picked and why](/_images/ai/leantime-ai-decision-log-decision.webp)
 
-The **decision** tag lets you find these to-dos later, and the comment keeps the why next to the work.
+On older versions, ask for a comment that starts with "Decision:" instead, and tag the to-do "decision" so you can find it later.
 
 ## Read decisions back before new work
 
 ```
-Before you start new work in the project "Volunteer Tutor
-Recruitment", find the Decision comments from the last two weeks.
-Tell me anything that changes what you're about to do.
+Show me the decision log for the project "Spring Menu Launch".
+Tell me anything that changes what we're about to do.
 ```
 
-The assistant searches the project's comments for "Decision:" and reads them first. You can also ask "Why did we choose the university office?" and it finds the comment.
+The assistant reads the project's decisions, newest first: the ones on the project and on its to-dos and milestones, with who recorded each one and a link. You can also ask "Why did we choose Harbor Print Shop?" and it finds the decision. On older versions, it searches the project's comments for "Decision:".
 
 ## Use it for AI agent orchestration
 
 If you orchestrate several AI agents on one project, a shared decision log keeps them in step. Each agent reads the recent decisions before it picks up a to-do, and writes its own when it makes a call. That way one agent doesn't undo what another decided, and you can see why each one acted. Ask each agent:
 
 ```
-Before you start a to-do, read the Decision comments on it and on
-the project from the last two weeks. When you make a choice another
-agent or person should know about, add a "Decision:" comment to
-the to-do.
+Before you start a to-do, read the project's decision log from the
+last two weeks. When you make a choice another agent or person
+should know about, log it as a decision on the to-do, with the
+options you weighed.
 ```
 
 See [Give each AI agent its own to-do list](/ai/agent-todo-lists/) and [Run a team of AI agents that hand work to each other](/ai/agents-hand-off/) for the rest of the setup.
@@ -69,13 +67,14 @@ Look over these before you rely on the result:
 
 - **One decision per comment.** Two decisions in one comment are hard to find and harder to undo.
 - **The why is real.** "Because it's better" helps nobody later. Ask the assistant to write the reason you gave.
-- **Changes get a new comment.** When you change your mind, add a new "Decision:" comment. Don't edit the old one, so the history stays.
+- **Changes get a new decision.** When you change your mind, log a new decision. Don't edit the old one, so the history stays.
+- **Every option is listed.** A decision without the options it beat is hard to revisit later.
 
 ## What if something goes wrong?
 
 Most problems come down to one of these:
 
-- **The assistant can't find a decision:** it was in a status update or a doc, not a to-do comment. Ask it to search everything for the word.
+- **The assistant can't find a decision:** it was written in a status update, a doc or a plain comment, not logged as a decision. Ask it to search everything for the word, then log it properly.
 - **Decisions pile up:** that's fine. The assistant reads only the recent ones unless you ask for more.
 - **The to-do doesn't exist yet:** ask the assistant to add it first, then the comment.
 
@@ -83,11 +82,11 @@ Most problems come down to one of these:
 
 ### What is a decision log?
 
-A list of the decisions your team made: what, why, who and when. In Leantime each decision is a comment on the to-do it changed, so it stays next to the work.
+A list of the decisions your team made: what, why, who and when. In Leantime each decision sits on the to-do, milestone or project it changed, so it stays next to the work.
 
 ### Is there a decision log template?
 
-Use the four lines above: Decision, Why, Who and Check. Ask your AI assistant to use them every time, and every decision in Leantime looks the same.
+Leantime gives every decision the same shape: the question, the options, what was picked and why. The assistant fills it in from what you tell it. Add what you'll check later, and when, to the why.
 
 ### Can ChatGPT keep a decision log?
 

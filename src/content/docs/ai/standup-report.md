@@ -7,7 +7,7 @@ head:
 plugin:
   name: "MCP Server"
   url: "https://marketplace.leantime.io/product/mcp-server/"
-checked: "3.17"
+checked: "3.18"
 alsoNeeds:
   - need: schedule
 glance:
@@ -16,12 +16,22 @@ glance:
   needs:
     - "An AI assistant connected to Leantime"
     - "For everyone's logged hours: the Company Manager role or higher"
+    - "For the short request: Leantime Cloud, or 3.18 with MCP Server 2.2.0"
   result: "A short standup per project, in your chat or posted as a project update every morning"
 ---
 
 Your AI assistant can write the standup for a project from what's in Leantime: what got done since yesterday, what's in progress, what's waiting for approval, what's blocked, and the time people logged. Ask for it when you need it. Or have Claude write it every morning and post it as a project update. Then the team reads it before the meeting, or instead of one.
 
 ## Ask when you need it
+
+```
+Write the standup for the Website Redesign project since yesterday
+9:00. One line per to-do, with its number. Leave out empty sections.
+```
+
+On Leantime Cloud or Leantime 3.18 with MCP Server 2.2.0, that's all it takes. The assistant gets the whole standup from Leantime in one go: what was moved to Done and by whom, what's in progress, waiting or blocked, what's coming up or overdue, the milestones, the project updates and the time logged. Assistants that list ready-made requests also offer it as Leantime's **Project standup**. In Claude Code, type `/` to find it.
+
+On older versions, name each section:
 
 ```
 Write the standup for the Website Redesign project:
@@ -88,7 +98,9 @@ Good to know:
 
 ## What does "done since yesterday" mean?
 
-The assistant finds to-dos that are **Done** now and were **changed** since the time you give. It filters on when a to-do last changed, not on when it was moved to Done. So:
+On Leantime Cloud or Leantime 3.18 with MCP Server 2.2.0, it means moved to a Done status since the time you give. Leantime reads that from each to-do's status history, with who closed it. A to-do finished last week and edited yesterday doesn't count again.
+
+On older versions, the assistant finds to-dos that are **Done** now and were **changed** since the time you give. It filters on when a to-do last changed, not on when it was moved to Done. So:
 
 - A to-do finished last week and edited yesterday, for example to add a tag, shows up as done again.
 - A to-do finished yesterday afternoon shows up, as long as nobody changed it back.
@@ -100,7 +112,7 @@ If a to-do appears that wasn't finished recently, ask the assistant to leave it 
 - **Keep blocked to-dos explained.** The report can only say why something is blocked if someone wrote it in a comment. A rule like "when you set a to-do to Blocked, add a comment" makes the report much more useful.
 - **Time needs logging, and the right role.** The hours come from the project's timesheets (see [Time tracking](/using-leantime/timesheets/)). Time nobody logged doesn't show. Seeing everyone's time needs the Company Manager role or higher. As an Editor, leave out "with the hours logged on them" and the Time line, or ask only for your own hours.
 - **Statuses differ per project.** If your project uses other names, like "Review" instead of "Waiting for Approval", use them in the request.
-- **Formatting:** ask for "paragraphs and bulleted lists" in a project update. Line breaks in plain text can run together into one paragraph in Leantime.
+- **Formatting:** from Leantime 3.18, line breaks, `- ` bullets and **bold** in a project update are kept. On older versions, ask for "paragraphs and bulleted lists". Line breaks in plain text can run together into one paragraph.
 
 ## Related
 
