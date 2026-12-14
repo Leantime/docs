@@ -38,7 +38,7 @@ On your own server, yes. Two ways are built into Leantime, for the browser:
 - **OpenID Connect,** for providers like Microsoft Entra ID or Google.
 - **LDAP,** for a university directory.
 
-See [Authentication](/installation/authentication-configuration/). On your own server, sign-in buttons, SAML and the phone app need the [Advanced Authentication](/plugins/advanced-authentication/) plugin.
+See [Authentication](/installation/authentication-configuration/). Sign-in buttons, SAML and the phone app need the [Advanced Authentication](/plugins/advanced-authentication/) plugin.
 
 On Leantime Cloud, ask [support](https://support.leantime.io/) about sign-in with your university account.
 
@@ -71,7 +71,7 @@ The assistant explains what an invitation means and waits for your yes. Then it 
 Three steps get a course ready:
 
 1. **Copy each course.** Pick the new start date, and the dates move with it (see [Plan a course from your syllabus](/ai/course-plan-from-syllabus/#reuse-the-course-next-term)).
-2. **Take last term's students off the course's team.** Deactivate only the ones who no longer need Leantime at all. A deactivated user can't sign in anywhere, and doesn't count for plugin licenses (see [How do I deactivate or delete someone?](/using-leantime/user-management/#how-do-i-deactivate-or-delete-someone)).
+2. **Take last term's students off the course's team.** Deactivate only the ones who no longer need Leantime at all. A deactivated user can't sign in anywhere. They don't count for plugin licenses (see [How do I deactivate or delete someone?](/using-leantime/user-management/#how-do-i-deactivate-or-delete-someone)).
 3. **Add the new class.**
 
 ## How do I keep it running?
