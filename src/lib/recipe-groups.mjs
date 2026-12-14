@@ -88,11 +88,12 @@ export const AI_RECIPE_GROUPS = [
 		],
 	},
 	{
-		label: 'AI for students',
-		anchor: 'ai-for-students',
+		label: 'AI for students and teachers',
+		anchor: 'ai-for-students-and-teachers',
 		items: [
 			'ai/syllabus-to-semester-plan|A syllabus to a semester plan',
 			'ai/assignment-tracker|Track every assignment',
+			'ai/course-plan-from-syllabus|A course plan for teaching',
 		],
 	},
 	{

@@ -129,6 +129,7 @@ Leantime works with Claude, ChatGPT or any AI assistant that supports MCP. The s
 ## Related
 
 - [Track every assignment with your AI assistant](/ai/assignment-tracker/)
+- [Plan a course from your syllabus](/ai/course-plan-from-syllabus/): the same idea, for teachers
 - [Plan your week with your AI assistant](/ai/set-up-my-week/)
 - [Turn a grant or thesis timeline into milestones](/ai/research-timeline-to-milestones/)
 - [Plan a new feature with your AI assistant](/ai/plan-a-feature/): the same plan, for a team
