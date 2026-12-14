@@ -17,9 +17,9 @@ glance:
   result: "What's due this week across your classes, a time for each one on your calendar, and reminders before the big ones"
 ---
 
-Five classes means five places to check what's due. Your AI assistant can check all of them at once in Leantime. Ask what's due, plan when you'll do it and mark it done, all from a chat.
+Five classes means five places to check what's due. Your AI assistant can check all of them at once in Leantime. Ask what's due and plan when you'll do it. Then mark it done. It all happens in a chat.
 
-This guide starts where [Turn your syllabus into a semester plan](/ai/syllabus-to-semester-plan/) ends: one project per class, with your assignments as to-dos.
+It starts where [Turn your syllabus into a semester plan](/ai/syllabus-to-semester-plan/) ends. Each class is a project, and your assignments are to-dos.
 
 ## What's due this week?
 
@@ -60,7 +60,7 @@ When you finish something, tell the assistant:
 I finished the chapter 4 reading and the problem set. Mark them done.
 ```
 
-Done to-dos show crossed through on their day in the Weekly Planner. To see where your hours go, ask it to log the time too (see [Log your time and the work you already did](/ai/log-finished-work/)).
+Done to-dos show crossed through on their day in the Weekly Planner. Want to see where your hours go? Ask it to log the time too (see [Log your time](/ai/log-finished-work/)).
 
 ## Get reminded before big deadlines
 
@@ -88,6 +88,8 @@ It's a rough count. Leantime gives the assistant the date a to-do last changed, 
 - **Check it on your phone.** The [Leantime app](/using-leantime/mobile-app-how-to/) shows today's to-dos. Due dates also show in your phone's calendar (see [See your plans in your phone's calendar](/ai/plans-in-your-phone-calendar/)).
 
 ## What if something goes wrong?
+
+Most problems are one of these:
 
 - **An assignment is missing:** it isn't in Leantime yet. Ask the assistant to add it to the right class with its due date.
 - **The list stops short:** the assistant reads up to 20 to-dos per class at a time. Ask it to look again for one class.

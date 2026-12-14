@@ -22,8 +22,8 @@ You can plan a new feature with an AI assistant like Claude in Leantime. Describ
 
 New features usually start in a chat, a meeting or someone's head. The spec ends up in one place and the tasks in another. The order of the work lives nowhere. In Leantime the plan has one shape you can repeat for every feature:
 
-- **One doc** for the spec: the problem, who it's for, what's in and out, and the decisions made.
-- **One milestone per phase,** each starting after the one before. For example: build, launch, phase 2.
+- **One doc** for the spec. It says what problem the feature solves and who it's for. It also holds what's in, what's out and the decisions made.
+- **One milestone per phase,** each starting after the one before. For example: build, then launch, then phase 2.
 - **To-dos under each milestone,** tagged with the feature so you can filter for it.
 
 Use one project for all your new features. Each feature gets its own doc, milestones and tag. The project stays readable as it grows.
@@ -61,7 +61,7 @@ The assistant adds to the end of a doc. It doesn't rewrite what's there. To chan
 
 ## Start every phase with a plan to-do
 
-Make the first to-do of each phase "Write the plan and get it approved." Then the work doesn't start before the approach is agreed. Do other people or AI agents know parts of the work best? Add a to-do for each talk, like "Agree the payment setup with Sam." Those happen before the build.
+Make the first to-do of each phase "Write the plan and get it approved." Then nobody starts before the plan is agreed. Do other people or AI agents know parts of the work best? Add a to-do for each talk, like "Agree the payment setup with Sam." Those happen before the build.
 
 ## Use it with AI agents
 
@@ -77,7 +77,7 @@ to-dos tagged online-ordering-claude under phase 1. Start with
 "Write the plan and get it approved" and stop for my approval.
 ```
 
-For the rest of the setup, see [Give each AI agent its own to-do list](/ai/agent-todo-lists/) and [Run a team of AI agents that hand work to each other](/ai/agents-hand-off/).
+For the rest of the setup, see [Give each AI agent its own to-do list](/ai/agent-todo-lists/). Also see [Run a team of AI agents that hand work to each other](/ai/agents-hand-off/).
 
 ## What should I check?
 
@@ -90,9 +90,11 @@ Look over these before you rely on the plan:
 
 ## What if something goes wrong?
 
+Most problems are one of these:
+
 - **Too many to-dos for later phases:** keep later phases short, one to-do per item. Add detail when that phase starts.
 - **The assistant can't assign someone:** that person isn't on the project team. Add them to the project first.
-- **The milestones overlap or are out of order:** ask the assistant to make each milestone start after the one before and fix the dates.
+- **The milestones overlap or are out of order:** ask the assistant to fix the dates. Each milestone should start after the one before.
 - **The assistant can't make the doc:** making docs needs Leantime Cloud, or 3.18 with MCP Server 2.2.0. On older versions, make the doc in Leantime and paste the spec in.
 
 ## Questions people ask
@@ -111,7 +113,7 @@ Leantime works with Claude, ChatGPT or any AI assistant that supports MCP. The p
 
 ## The same plan for other work
 
-The shape works for anything with phases: a doc for the plan, a milestone per phase and to-dos under each one.
+The same shape works for anything with phases. You get a doc, a milestone per phase and the to-dos under each one.
 
 - **A class:** [Turn your syllabus into a semester plan](/ai/syllabus-to-semester-plan/)
 - **A thesis or a grant:** [Turn a grant or thesis timeline into milestones](/ai/research-timeline-to-milestones/)

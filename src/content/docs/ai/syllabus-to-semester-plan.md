@@ -22,9 +22,9 @@ A syllabus has the whole semester in it. Then it sits in a PDF until the night b
 
 Each class is one project:
 
-- **Units, exams and paper deadlines** are [milestones](/using-leantime/roadmap-planning/), in order.
-- **Readings, labs and assignments** are to-dos with due dates, under the milestone they belong to.
-- **Tags** say what kind of work each to-do is, like `reading`, `lab` or `exam-prep`.
+- **Units, exams and paper deadlines** are [milestones](/using-leantime/roadmap-planning/) in order.
+- **Readings, labs and assignments** are to-dos with due dates. Each one is under its unit.
+- **Tags** say what kind of work each to-do is. For example: `reading`, `lab` or `exam-prep`.
 
 Due dates show on your [calendar](/using-leantime/calendars/), so your syllabus ends up on your calendar too.
 
@@ -65,7 +65,7 @@ Add three study to-dos before the midterm: one each week for the
 three weeks before it. Remind me more for the midterm itself.
 ```
 
-With more reminders, the to-do shows in your morning summary every day for the three days before it's due (see [Reminders](/using-leantime/reminders/#how-do-i-choose-how-often-a-to-do-reminds-me)).
+The midterm then shows in your morning summary for the three days before it (see [Reminders](/using-leantime/reminders/#how-do-i-choose-how-often-a-to-do-reminds-me)).
 
 ## Keep the class details in a doc
 
@@ -98,11 +98,15 @@ Each person sees their part in their own to-dos, with the due date.
 
 ## What should I check?
 
+Look over these once the class is set up:
+
 - **The dates.** Syllabuses change. When the professor moves a date, ask the assistant to move the to-do too.
 - **The times.** A to-do's due date is a day. If something is due at 9 am, put it the day before.
 - **The order.** Each milestone should start after the one before. Then the class shows in order on the project's timeline.
 
 ## What if something goes wrong?
+
+Most problems are one of these:
 
 - **The assistant can't read the syllabus:** some PDFs are scans. Copy the text in, or send a photo of each page.
 - **The assistant can't create the project:** creating projects needs the Company Manager role or higher. Ask the owner of your Leantime, or create the project yourself and ask the assistant to fill it.
