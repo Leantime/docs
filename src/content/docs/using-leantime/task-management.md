@@ -176,7 +176,7 @@ Open the to-do's **⋮** menu and choose **Move To-Do**, then pick the project. 
 
 Set its status to **Archived**. Open the to-do and choose **Archived** under **Status**. Archived to-dos are hidden from the board, but nothing is lost. Their comments, files and logged time stay.
 
-To see them again, click **Filter** and choose **Archived** under **Status**. To bring one back, set it to any other status.
+To see them again, switch to the **Table** view. Click **Filter**, choose **Archived** under **Status** and click **Search**. To bring one back, set it to any other status. The board has no Archived column, so it never shows them.
 
 Archiving is the way to clear finished work off the board without deleting it. To archive a whole project, close it (see [Should I close or delete a finished project?](/using-leantime/managing-projects/#should-i-close-or-delete-a-finished-project)).
 
