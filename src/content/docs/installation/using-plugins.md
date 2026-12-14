@@ -1,6 +1,6 @@
 ---
 title: "Plugins"
-description: "Every Leantime plugin, what it adds and the Leantime version it needs, plus bundles. On Leantime Cloud they're on. On your own server, buy and install them."
+description: "Every Leantime plugin, what it adds and the Leantime version it needs, plus bundles. Most are on in Leantime Cloud. On your own server, add them from the marketplace."
 head:
   - tag: title
     content: "Leantime plugins: full list, bundles and how to install"
