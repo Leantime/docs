@@ -19,6 +19,7 @@ export const AI_RECIPE_GROUPS = [
 			'ai/meeting-notes-to-todos|Notes to to-dos',
 			'ai/photo-to-todos|A photo of your list to to-dos',
 			'ai/plan-to-milestone|A plan to a milestone',
+			'ai/plan-a-feature|Plan a new feature',
 			'ai/standup-report|A standup report every morning',
 			'ai/weekly-summary|A weekly project summary',
 			'ai/assistant-on-a-schedule|On a schedule',
@@ -84,6 +85,14 @@ export const AI_RECIPE_GROUPS = [
 			'ai/research-goal-numbers|Research progress as a number',
 			'ai/advisor-meeting-to-todos|Advisor meetings to to-dos',
 			'ai/research-update|A research update',
+		],
+	},
+	{
+		label: 'AI for students',
+		anchor: 'ai-for-students',
+		items: [
+			'ai/syllabus-to-semester-plan|A syllabus to a semester plan',
+			'ai/assignment-tracker|Track every assignment',
 		],
 	},
 	{
