@@ -27,7 +27,7 @@ import { pluginHistory, PLUGIN_UPDATES_PATH } from '../lib/plugin-updates';
 type Requested = { issues: number[]; since: string; votes: number };
 type Item = { since: string; theme: string; title: string; text: string; link?: string; plugin?: string; requested?: Requested; highlight?: boolean };
 type Step = { since: string; text: string; kind?: 'database' | 'security'; plugins?: string };
-type MobileEntry = { version: string; update?: number; released: string; requires?: string; items: { title: string; text: string; link?: string }[] };
+type MobileEntry = { version: string; update?: number; released: string; requires?: string; items: { title: string; text: string; link?: string; platform?: string }[] };
 
 function cmp(a: string, b: string) {
 	const x = a.split('.').map(Number);
@@ -146,6 +146,7 @@ const fmt = (s: string) => esc(s).replace(/`([^`]+)`/g, '<code>$1</code>');
 								<span class="lt-wn-labels">
 									<span class="lt-wn-label" data-tone="mobile">{appVersion(m)}</span>
 									{m.requires && <span class="lt-wn-label">Needs Leantime {m.requires}</span>}
+									{i.platform && <span class="lt-wn-label">{i.platform} only</span>}
 								</span>
 							</li>
 						)),

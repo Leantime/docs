@@ -71,6 +71,7 @@ Tap the task to open it.
 - **Finish it:** tap **Done**. Tap it again to reopen the task.
 - **Change the status:** tap the status, for example **In Progress**, and pick another one from your project's statuses.
 - **Change the details:** tap the priority or effort at the top, or **Due Date**, **Milestone**, **Assignee** or **Collaborators**. **Edit** changes the description. Subtasks are below. Tap one to tick it off.
+- **Tags:** tap **Tags** to add or remove them. Tap **Done** at the top right when you're finished. **Collaborators** works the same way.
 - **Comment:** scroll down to **Comments**, write your comment and tap send. Tap **React** under a comment to react to it.
 - **Files:** attached files are listed under the comments. Tap one to open it in your browser. Add files in the browser.
 
@@ -80,7 +81,7 @@ The task saves each change right away. If a change can't be saved, the app puts 
 
 **Tasks** lists your open tasks from every project, grouped into Overdue, Today and later. Tasks you only collaborate on are in their own **Collaborating** group. The chips at the top narrow the list: **All**, **Quick Wins**, **Today**, **Tomorrow**, **This Week**, **Overdue** and **Done**.
 
-At the top right, the magnifier searches your tasks. The arrows change the order.
+At the top right, the magnifier searches your tasks. The filter icon narrows the list by priority, tag or project. The arrows change the order.
 
 To finish a task without opening it, swipe it right and tap **Done**. Tap **Undo** within about five seconds if you didn't mean to.
 
@@ -92,13 +93,23 @@ Open **You → Your Projects**. Each project shows:
 - **Project progress:** how much of it is done, like "51% complete".
 - **Its team,** as avatars.
 
-Tap the star next to a project to keep it at the top. Starred projects come first.
+Tap the star next to a project to keep it at the top. Starred projects come first, then the projects you worked on most recently.
 
 ![Your Projects: three projects, each with its status, its progress as a percentage and its team](/_images/using-leantime/leantime-mobile-app-your-projects-progress.webp)
 
 Tap a project to open it. At the top are its progress, **About this project** and **Docs**. Below them are all its open tasks, yours and other people's. Group the tasks **By status** or **By person**. Tap the active one again to reverse the order.
 
 ![A project in the app: On track and 68% complete, About this project, Docs, and its open tasks grouped by status](/_images/using-leantime/leantime-mobile-app-project-tasks.webp)
+
+## How do I see what I did this week?
+
+Open **You → Progress** and swipe to **This week**. It shows one card for each project you worked in this week, with:
+
+- the tasks you finished
+- the tasks in progress
+- the project's next milestone
+
+**Present** shows where you stand right now. **This month** lists what you finished, under each project. Progress is only in the app and is just for you.
 
 ## How do I track my time?
 
@@ -110,11 +121,13 @@ There are three ways. They all end up in your Leantime timesheet.
 
 **Use the Now tab.** **Now** has three modes at the top:
 
-- **Timer** counts down a set time: 15, 25, 45 or 60 minutes. With **−** and **+**, you can set anything from 5 to 120 minutes in steps of 5. When it ends, the time is logged to the task you picked. To finish early, tap **Stop & log**. Tap **Discard** to log nothing.
+- **Timer** counts down a set time: 15, 25, 45 or 60 minutes. With **−** and **+**, you can set anything from 5 to 120 minutes in steps of 5. When it ends, the time is logged to the task you picked. An alert says **Timer done** with its length and its task. For example: "Your 25 minutes on Write the newsletter are up." It stays in your notifications until you clear it. To finish early, tap **Stop & log**. Tap **Discard** to log nothing.
 - **Track** counts up for as long as you work. Less than a minute isn't logged. A session of 8 hours or more asks first, in case you forgot to stop: **Log it**, **Fix the hours** or **Discard**.
 - **Breathe** guides four rounds of box breathing: in, hold, out and hold, four seconds each. Use it for a pause between tasks.
 
 Pick the task under the timer. With no task, the time is logged as general time.
+
+**On Android,** a running timer also shows in your notifications. Pause or resume it there, or tap **Stop & log** to open the app and finish it.
 
 No connection? Logged time is kept on your phone and sent when Leantime can be reached again.
 
