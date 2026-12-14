@@ -91,7 +91,7 @@ Yes. Ask Claude in a chat to run it every week, the same way as the [morning sta
 - **"No goals found":** the assistant only sees goals in projects you're on. Ask an administrator to add you to the project's team, even if you're an owner or administrator yourself. Check too that **Goals** is switched on for the project (see [How do I switch features on or off for a project?](/using-leantime/managing-projects/#how-do-i-switch-features-on-or-off-for-a-project)).
 - **A goal won't link to a milestone:** the milestone belongs to another project. A goal can only link to milestones in its own project.
 - **The project overview's to-do counts look wrong:** that's Leantime 3.17. Ask the assistant to count from the to-do list instead. From 3.18 the counts are right.
-- **The assistant can't link a goal to a bigger goal:** a project goal can count toward a goal of its program or its strategy. That needs the [Programs](/plugins/programs/) or [Strategy Pro](/plugins/strategy-pro/) plugin. It also needs Leantime Cloud or 3.18 with MCP Server 2.2.0. On older versions, link it in Leantime (see [Can a project goal count toward a bigger goal?](/using-leantime/goals/#can-a-project-goal-count-toward-a-bigger-goal)).
+- **The assistant can't link a goal to a bigger goal:** a project goal can count toward a program or strategy goal. That needs the [Programs](/plugins/programs/) or [Strategy Pro](/plugins/strategy-pro/) plugin. It also needs Leantime Cloud or 3.18 with MCP Server 2.2.0. On older versions, link it in Leantime (see [Can a project goal count toward a bigger goal?](/using-leantime/goals/#can-a-project-goal-count-toward-a-bigger-goal)).
 
 ## Related
 

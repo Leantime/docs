@@ -54,7 +54,7 @@ starting tomorrow at 9.
 
 On Leantime Cloud or 3.18 with MCP Server 2.2.0, each step becomes a [time box](/knowledge-base/timeboxing/). It goes in your free time during the working day. It shows at its time on your calendar and in the [Weekly Planner](/using-leantime/weekly-planner/). Each one comes after the one before. A step that doesn't fit moves to the next day.
 
-Steps already added? Give the assistant a time for each one, like "Step 1 tomorrow at 9 for 15 minutes." Don't ask it to add the steps again. That makes copies.
+Steps already added? Don't ask the assistant to add them again. That makes copies. Give it a time for each step instead, like step 1 tomorrow at 9 for 15 minutes.
 
 Good to know:
 
