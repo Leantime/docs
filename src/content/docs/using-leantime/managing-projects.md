@@ -137,6 +137,10 @@ The copy gets the project's to-dos and milestones, its Ideas, Goals and Docs, it
 - **To close a project,** open **Project Settings**, set **Project Status** to **Closed** on the **Project Details** tab, and click **Save**. The project leaves the Projects menu and the Project Hub. Everything in it stays. To open it again, find it under **Company → All Projects** and set its **Project Status** back to **Active**.
 - **To delete a project,** open **Project Settings**, click **Delete** at the top right, and confirm with **Yes, delete!**. Leantime deletes the project and all its to-dos. You can't undo it. [Back up your database](/installation/backup-restore/) first if you might need anything from it.
 
+### Can I archive a project?
+
+Yes. Closing a project is how you archive it in Leantime. It leaves your menus, and everything in it stays. To archive single to-dos instead, see [How do I archive a to-do?](/using-leantime/task-management/#how-do-i-archive-a-to-do)
+
 ## What if something goes wrong?
 
 - **I don't see Project Settings or Start something new.** Creating projects and changing their settings needs the Company Manager role or higher. Ask an Administrator.
