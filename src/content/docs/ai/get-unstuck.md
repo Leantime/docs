@@ -39,6 +39,10 @@ The assistant reads the to-do, plans the steps from the finished result back to 
 > 3. Add what changed for the client (M)
 > 4. Read them out loud and cut what drags (S)
 
+In Leantime, the steps show under the to-do's **Subtasks**, each with its effort size:
+
+![A to-do's subtasks in Leantime: four small steps for training someone on a new till, each with an effort size from XS to M](/_images/ai/leantime-ai-get-unstuck-steps.webp)
+
 Want the steps on your calendar too? Ask for it:
 
 ```
