@@ -104,6 +104,8 @@ To switch from single plugins to a bundle, [contact us](https://marketplace.lean
 
 ## I chose the wrong number of users. What can I do?
 
+It depends on which way it's wrong:
+
 - **Too few users:** upgrade to a bigger size in your marketplace account. You only pay for the step up.
 - **Too many users, or the wrong plugin:** [contact us](https://marketplace.leantime.io/contact/) and we'll sort it out.
 

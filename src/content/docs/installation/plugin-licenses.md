@@ -55,7 +55,7 @@ For the details, see [What happens when we have more users than the license allo
 
 ### I use 4 or more plugins. Should I buy a bundle?
 
-Usually yes. A bundle has all the plugins, including new ones like [Custom Roles](/plugins/custom-roles/) and the [Weekly Planner](/plugins/weekly-planner/). It often costs less than single plugins. Plugins we add later come with it, while your updates plan is active (see [Do new plugins get added to my bundle?](/installation/buy-plugins/#do-new-plugins-get-added-to-my-bundle)). The biggest bundle is for up to 50 users. For more than 50 users, buy single plugins.
+Usually yes. A bundle has all the plugins, including new ones like [Custom Roles](/plugins/custom-roles/) and the [Weekly Planner](/plugins/weekly-planner/). It often costs less than single plugins. Plugins we add later come with it while your updates plan is active. See [Do new plugins get added to my bundle?](/installation/buy-plugins/#do-new-plugins-get-added-to-my-bundle) The biggest bundle is for up to 50 users. For more than 50 users, buy single plugins.
 
 You get a separate key for each plugin in the bundle (see [I bought a bundle. Is there one key for all the plugins?](#i-bought-a-bundle-is-there-one-key-for-all-the-plugins)).
 
