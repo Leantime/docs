@@ -45,7 +45,7 @@ The bundle key works since November 2026. Bought your bundle before then? If Lea
 
 ### Do new plugins get added to my bundle?
 
-Yes, while your updates and support plan is active, yearly or monthly. When we add a plugin to a bundle, you get it at your bundle's size at no extra cost. Install it with your bundle key. Or use its own key from your account on [marketplace.leantime.io](https://marketplace.leantime.io/).
+Yes, while your updates and support plan is active. That can be a yearly or a monthly plan. When we add a plugin to a bundle, you get it at your bundle's size at no extra cost. Install it with your bundle key. Or use its own key from your account on [marketplace.leantime.io](https://marketplace.leantime.io/).
 
 Has your plan ended? Renew it in your marketplace account. Then you get the plugins added since it ended (see [Do I have to pay every year?](#do-i-have-to-pay-every-year)).
 

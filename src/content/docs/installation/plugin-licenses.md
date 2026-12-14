@@ -48,7 +48,7 @@ More than 250 users? [Contact us](https://marketplace.leantime.io/contact/).
 
 Leantime checks the license once a day. If you have more active users than the license allows, the plugin switches off. Nothing is deleted. To get it back:
 
-1. Move to a bigger size, or deactivate users who left. For a bundle, you can upgrade in your marketplace account (see [How do I add users or move to a bigger size?](/installation/buy-plugins/#how-do-i-add-users-or-move-to-a-bigger-size)).
+1. Move to a bigger size, or deactivate users who left. A bundle can upgrade in your marketplace account. See [How do I add users or move to a bigger size?](/installation/buy-plugins/#how-do-i-add-users-or-move-to-a-bigger-size)
 2. Click **Enable** in **My Apps**.
 
 For the details, see [What happens when we have more users than the license allows?](#what-happens-when-we-have-more-users-than-the-license-allows)
