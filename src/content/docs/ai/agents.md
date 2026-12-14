@@ -19,14 +19,14 @@ Use the agents you already have. Claude and ChatGPT work, and so do coding agent
 You stay in charge of the plan. The agents work inside it:
 
 - **You set the direction.** Your projects, milestones and goals say what matters and why. An agent reads them before it starts.
-- **Each agent has its own to-do list.** Tag to-dos for an agent, like `agent-docs`. It only works on to-dos with its tag. So several agents can share a project (see [Give each AI agent its own to-do list](/ai/agent-todo-lists/)).
+- **Each agent has its own to-do list.** Tag to-dos for an agent, like `agent-docs`. In its rules, you tell it to work only on to-dos with its tag. Then several agents can share a project (see [Step 2: Give the agent its rules](/ai/agent-todo-lists/#step-2-give-the-agent-its-rules)).
 - **Agents report as they go.** An agent comments on the to-do with its plan, what it did and what it decided. The work and its history stay in one place.
 - **You review.** When an agent is done, it hands the to-do back to you in **Waiting for Approval**. It's finished when you say so.
 - **Agents hand work to each other.** One agent can leave a to-do for another. Each can read what the others did (see [Run a team of AI agents that hand work to each other](/ai/agents-hand-off/)).
 
 ## What can an agent see and change?
 
-An agent works with the access of the account it connects with. Connected with your sign-in or your personal token, it sees and changes only what you can. An API key works as its own API user instead (see [Step 2: Create a token](/installation/leantime-mcp/#step-2-create-a-token)).
+An agent works with the access of the account it connects with. Connected with your sign-in or your personal token, it sees and changes only what you can. A tag tells it which to-dos are its own, but it doesn't limit what it can change. Its rules do that. An API key works as its own API user instead (see [Step 2: Create a token](/installation/leantime-mcp/#step-2-create-a-token)).
 
 ## Where do I keep track?
 
@@ -37,7 +37,7 @@ Where it suits you. Each place does its own job:
 - **On your phone:** the [Leantime app](/using-leantime/mobile-app/) is for your own day. See what's due, focus on one to-do and track time.
 - **In Leantime:** the board, the timeline and the reports show the whole picture.
 
-Once your assistant is connected, you can run your day from it without logging in to Leantime. Project setup and settings stay in Leantime.
+Once your assistant is connected, you can run your day from it without logging in to Leantime. It can even set up new projects for you. Some admin settings, like installing plugins, stay in Leantime.
 
 ## Do I have to use AI?
 
