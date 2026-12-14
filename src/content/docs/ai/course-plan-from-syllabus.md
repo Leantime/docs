@@ -27,7 +27,7 @@ Teaching a course is a project that repeats every term. Your AI assistant can bu
 Each course is one project:
 
 - **Units, exams and paper deadlines** are [milestones](/using-leantime/roadmap-planning/). They use the dates from the syllabus.
-- **The work behind each one** is to-dos under it: prep, posting, grading and feedback.
+- **The work behind each one** is to-dos under it. Think prep, grading and feedback.
 - **The syllabus** is a doc in the project, next to the work.
 
 ## Build the course from the syllabus
@@ -69,7 +69,7 @@ Students can follow the course in the same project. Give them **Commenter** or *
 
 ## Reuse the course next term
 
-Copy the project in **Project Settings → Copy**. Pick the new term's start date. To-dos, milestones, goals and docs come along. Their dates move to the new start (see [How do I copy a project?](/using-leantime/managing-projects/#how-do-i-copy-or-duplicate-a-project-in-leantime)). Comments, files and logged time stay behind.
+Copy the project in **Project Settings → Copy**. Pick the new term's start date. The to-dos and milestones come along with the goals and docs. Their dates move to the new start (see [How do I copy a project?](/using-leantime/managing-projects/#how-do-i-copy-or-duplicate-a-project-in-leantime)). Comments, files and logged time stay behind.
 
 Each to-do keeps its status in the copy. A to-do that was **Done** is still **Done**. Two ways around that:
 
@@ -104,7 +104,7 @@ Laying out a course week by week. You plan the units and exams and the work behi
 
 ### Can I reuse a course every term?
 
-Yes. Copy the project and pick the new start date. To-dos, milestones, goals and docs come along. Their dates move too.
+Yes. Copy the project and pick the new start date. The whole plan comes along with its goals and docs. Its dates move too.
 
 ### Can ChatGPT build my course in Leantime?
 
