@@ -67,7 +67,7 @@ Which one to-do should I start with? Pick something small, and
 put it on my calendar tomorrow at 9.
 ```
 
-The assistant picks a to-do, says why, and time boxes it on your calendar. On Leantime Cloud or 3.18 with MCP Server 2.2.0, it starts from your to-dos in work order. That takes milestones and priorities into account. If that first to-do is still too big to start, see [Get unstuck: find the first step that fits your energy](/ai/get-unstuck/).
+The assistant picks a to-do and says why. Then it adds a time box for it on your calendar. On Leantime Cloud or 3.18 with MCP Server 2.2.0, it starts from your to-dos in work order. That takes milestones and priorities into account. If that first to-do is still too big to start, see [Get unstuck: find the first step that fits your energy](/ai/get-unstuck/).
 
 ## What if something goes wrong?
 
