@@ -16,12 +16,11 @@ export const SECTION_NAMES: Record<SectionKey, string> = {
 const BY_PREFIX: Array<[string, SectionKey]> = [
 	['installation/leantime-mcp', 'ai'],
 	['installation/development', 'dev'],
-	['installation/using-plugins', 'use'],
 	['installation/', 'install'],
 	['ai/', 'ai'],
 	['using-leantime/', 'use'],
 	['getting-started/', 'use'],
-	['plugins/', 'use'],
+	['plugins/', 'install'],
 	['blueprints/', 'use'],
 	['knowledge-base/', 'learn'],
 	['api', 'dev'],

@@ -133,9 +133,13 @@ const aiItems = AI_PAGES.flatMap((entry) => {
 	if (entry !== AI_GUIDES_SLOT) return menuEntries([entry]);
 	return aiRecipeItems;
 });
+// Plugins sit under Self-host Leantime: on Leantime Cloud they're already on, and how to use each one is under Use Leantime.
 const PLUGIN_PAGES = [
 	'installation/using-plugins|Overview',
-	'plugins/whats-new|Plugin updates',
+	'installation/buy-plugins|Buying plugins',
+	'installation/plugin-installation|Installing plugins',
+	'installation/plugin-licenses|Licenses and updates',
+	'plugins/whats-new|What\'s new in plugins',
 	'plugins/strategy-pro',
 	'plugins/programs',
 	'plugins/whiteboards',
@@ -398,7 +402,6 @@ export default defineConfig({
 					label: 'Use Leantime',
 					items: [
 						...useLeantimeGroups,
-						{ label: 'Plugins', items: menuEntries(PLUGIN_PAGES) },
 					],
 				},
 				{
@@ -436,9 +439,6 @@ export default defineConfig({
 							items: [
 								{ label: 'Overview', slug: 'installation/configuration' },
 								{ label: 'Email', slug: 'installation/email-configuration' },
-								...menuEntries(['installation/buy-plugins|Buying plugins']),
-								{ label: 'Installing plugins', slug: 'installation/plugin-installation' },
-								{ label: 'Plugin licenses & updates', slug: 'installation/plugin-licenses' },
 								{ label: 'Authentication', slug: 'installation/authentication-configuration' },
 								{ label: 'Keycloak SSO', slug: 'installation/keycloak-sso' },
 								...menuEntries(['installation/reverse-proxy|Reverse proxy']), // appears once docs#102 is converted
@@ -446,6 +446,7 @@ export default defineConfig({
 								{ label: 'Mobile app', slug: 'installation/mobile-app-setup' },
 							],
 						},
+						{ label: 'Plugins', items: menuEntries(PLUGIN_PAGES) },
 						...menuEntries(['installation/security-checklist|Secure your server']),
 						{ label: 'Backup & Restore', slug: 'installation/backup-restore' },
 						{ label: 'Move to a new server', slug: 'installation/move-server' },
@@ -507,8 +508,8 @@ export default defineConfig({
 						'- For bugs, use GitHub issues at https://github.com/Leantime/leantime/issues. Report security issues privately as described at https://docs.leantime.io/development/security/.',
 					].join('\n'),
 					customSets: [
-						{ label: 'Self-hosting', description: 'install, configure, upgrade, back up and troubleshoot self-hosted Leantime', paths: ['installation/**'] },
-						{ label: 'Using Leantime', description: 'user guides, AI and MCP, plugins and project management concepts', paths: ['using-leantime/**', 'getting-started/**', 'knowledge-base/**', 'ai/**', 'plugins/**', 'blueprints/**', 'installation/leantime-mcp', 'installation/using-plugins'] },
+						{ label: 'Self-hosting', description: 'install, configure, upgrade, back up and troubleshoot self-hosted Leantime, and buy and install plugins', paths: ['installation/**', 'plugins/**'] },
+						{ label: 'Using Leantime', description: 'user guides, AI and MCP, and project management concepts', paths: ['using-leantime/**', 'getting-started/**', 'knowledge-base/**', 'ai/**', 'blueprints/**', 'installation/leantime-mcp'] },
 						{ label: 'AI and recipes', description: 'use Claude, ChatGPT or another AI assistant with Leantime: the MCP server, what it can do, and step-by-step recipes', paths: ['ai/**', 'installation/leantime-mcp'] },
 						{ label: 'Developers', description: 'JSON-RPC API, CLI, plugin development and event hooks', paths: ['api', 'api/usage', 'development/**', 'technical/**', 'installation/development'] },
 					],
