@@ -16,7 +16,7 @@ For instructors, teaching assistants and departments. Each course is a project. 
 | **A course with student teams** | A project for the course and one per team. Each team works in its own project. |
 | **A department** | A [program](/using-leantime/programs/) groups its courses, so a coordinator sees them together. That needs the [Programs](/plugins/programs/) plugin. |
 
-To keep each course's people apart, make a [client](/using-leantime/managing-clients/) per course. Then only that client's people see the course. See [How do I let a client see only their own projects?](/using-leantime/managing-clients/#how-do-i-let-a-client-see-only-their-own-projects-in-leantime)
+To keep each course's people apart, leave each course project on **Only the users I choose under 'Team'**. That's the default. Then only the course's team sees it. A student who takes several courses joins each course's team (see [Who can see a project?](/using-leantime/user-management/#who-can-see-a-project)).
 
 ## Cloud or your own server?
 
@@ -33,18 +33,20 @@ Then set up email, so invitations reach your students (see [Email configuration]
 
 ## Can students sign in with their university account?
 
-Yes. Two ways are built into Leantime, for the browser:
+On your own server, yes. Two ways are built into Leantime, for the browser:
 
 - **OpenID Connect,** for providers like Microsoft Entra ID or Google.
 - **LDAP,** for a university directory.
 
-See [Authentication](/installation/authentication-configuration/). Sign-in buttons, SAML and the phone app need the [Advanced Authentication](/plugins/advanced-authentication/) plugin.
+See [Authentication](/installation/authentication-configuration/). On your own server, sign-in buttons, SAML and the phone app need the [Advanced Authentication](/plugins/advanced-authentication/) plugin.
+
+On Leantime Cloud, ask [support](https://support.leantime.io/) about sign-in with your university account.
 
 ## Which role does each person get?
 
 Each person has one role for all of Leantime (see [Roles](/using-leantime/user-management/#roles)):
 
-- **Co-instructors and TAs who set up projects:** Company Manager.
+- **Co-instructors and TAs who set up projects:** Company Manager. They add people from a project's **Team** tab.
 - **TAs who grade, and students who do the work:** Editor.
 - **Students who only follow along:** Commenter or Read Only.
 
@@ -52,7 +54,7 @@ A student can have a different role on one project. They can be an Editor on the
 
 ## How do I add students?
 
-Invite them one at a time in **User Management** (see [How do I add someone to Leantime?](/using-leantime/user-management/#how-do-i-add-someone-to-leantime)). Leantime has no import for a list of users.
+Invite them one at a time. Administrators use **User Management**, and Company Managers use the project's **Team** tab (see [How do I add someone to Leantime?](/using-leantime/user-management/#how-do-i-add-someone-to-leantime)). Leantime has no import for a list of users.
 
 For a whole class, give your AI assistant the roster:
 
@@ -69,7 +71,7 @@ The assistant explains what an invitation means and waits for your yes. Then it 
 Three steps get a course ready:
 
 1. **Copy each course.** Pick the new start date, and the dates move with it (see [Plan a course from your syllabus](/ai/course-plan-from-syllabus/#reuse-the-course-next-term)).
-2. **Deactivate last term's students.** Deactivated users don't count for plugin licenses (see [How do I deactivate or delete someone?](/using-leantime/user-management/#how-do-i-deactivate-or-delete-someone)).
+2. **Take last term's students off the course's team.** Deactivate only the ones who no longer need Leantime at all. A deactivated user can't sign in anywhere, and doesn't count for plugin licenses (see [How do I deactivate or delete someone?](/using-leantime/user-management/#how-do-i-deactivate-or-delete-someone)).
 3. **Add the new class.**
 
 ## How do I keep it running?

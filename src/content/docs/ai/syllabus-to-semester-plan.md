@@ -111,7 +111,7 @@ Look over these once the class is set up:
 Most problems are one of these:
 
 - **The assistant can't read the syllabus:** some PDFs are scans. Copy the text in, or send a photo of each page.
-- **The assistant can't create the project:** creating projects needs the Company Manager role or higher. Ask the owner of your Leantime, or create the project yourself and ask the assistant to fill it.
+- **The assistant can't create the project:** creating projects needs the Company Manager role or higher. Ask the owner of your Leantime to create the project and add you to its team as an Editor. Then ask the assistant to fill it.
 - **A to-do landed in the wrong unit:** ask the assistant to move it to the right milestone.
 
 ## Questions people ask

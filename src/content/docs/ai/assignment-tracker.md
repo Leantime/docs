@@ -79,7 +79,7 @@ What did I finish this week, and what's still open? Move anything
 I didn't get to onto next week's plan.
 ```
 
-It's a rough count. Leantime gives the assistant the date a to-do last changed, not the date it was finished. An older to-do you edited this week can show up too.
+The assistant can get how many to-dos you finished in the last 7 days, with up to 3 by name. That's the same look back as your weekly summary, unless you turned it off. For the full list, it goes by the date each to-do last changed. So an older to-do you edited this week can show up too. (Leantime Cloud, or Leantime 3.18 with MCP Server 2.2.0 or later.)
 
 ## Tips
 
