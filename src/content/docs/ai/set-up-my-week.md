@@ -41,12 +41,12 @@ The assistant looks at your to-dos, your calendar and what's coming up, the same
 >
 > Nothing on Wednesday: you have meetings from 10 to 4.
 
-Say what to change, then "Go ahead." The assistant blocks the time in Leantime. Each block becomes the to-do's **Work Start** and **Work End**, so it shows on your calendar. With the [Weekly Planner](/using-leantime/weekly-planner/), it also shows on its day there. Due dates stay as they are: they say when something has to be done, the plan says when you'll do it.
+Say what to change, then "Go ahead." The assistant blocks the time in Leantime. Each block becomes the to-do's **Work Start** and **Work End**, so it shows on your calendar. With the [Weekly Planner](/using-leantime/weekly-planner/), it also shows on its day there. Due dates stay as they are. They say when something has to be done. The plan says when you'll do it.
 
 Good to know:
 
 - **Leave gaps.** A plan with every hour filled breaks by Tuesday. "No more than three hours a day" or "nothing after 3 pm" keeps room for what comes up.
-- **Times are in your time zone.** Say times the way you'd say them, like "Tuesday at 2". From Leantime 3.18 the assistant reads them back in your time zone too. On older versions it may show UTC, so a to-do due late in the day can look like the next day.
+- **Times are in your time zone.** Say times the way you'd say them, like "Tuesday at 2". From Leantime 3.18 the assistant reads them back in your time zone too. On older versions it may show UTC. A to-do due late in the day can then look like the next day.
 - **To see the plan in your phone's calendar,** see [See your plans in your phone's calendar](/ai/plans-in-your-phone-calendar/).
 
 ## Each morning: one thing
@@ -67,7 +67,7 @@ open? Suggest new days for them next week, but don't move anything
 yet.
 ```
 
-The assistant lists what you finished this week and what's left. On Leantime Cloud or Leantime 3.18 with MCP Server 2.2.0, "finished" means moved to Done in those days. On older versions it's a rough list: Leantime gives it the date each to-do last changed, so something finished last week and edited this week shows up too.
+The assistant lists what you finished this week and what's left. On Leantime Cloud or Leantime 3.18 with MCP Server 2.2.0, "finished" means moved to Done in those days. On older versions it's a rough list. It goes by when each to-do last changed. Something finished last week and edited this week shows up too.
 
 ## What if something goes wrong?
 

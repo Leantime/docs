@@ -17,7 +17,7 @@ glance:
   result: "Each decision on the to-do it changed, with the options, the choice and why, and read back before new work starts"
 ---
 
-You can keep a decision log with an AI assistant like Claude in Leantime. When you decide something in a chat, the assistant records it on the to-do it changed: the question, the options, what you picked and why. Before new work starts, it reads the project's decisions back.
+You can keep a decision log with an AI assistant like Claude in Leantime. When you decide something in a chat, the assistant records it on the to-do it changed. It keeps the options and the reason for your pick. Before new work starts, it reads the project's decisions back.
 
 Decisions get lost. They're made in a meeting or a long chat, and a month later nobody remembers why. Chats get long and assistants forget. In Leantime the comment is the record. It sits on the to-do, where the next person or the next assistant will look.
 
@@ -33,11 +33,11 @@ ready in 8 days. We picked Harbor Print Shop, because the menu has
 to be on the tables by March 1.
 ```
 
-On Leantime Cloud or Leantime 3.18 with MCP Server 2.2.0, the assistant records it as a decision. Leantime marks the comment **Decision** and keeps the question, the options, the one you picked and why. It goes on the to-do, on a milestone or on the whole project:
+On Leantime Cloud or Leantime 3.18 with MCP Server 2.2.0, the assistant records it as a decision. Leantime marks the comment **Decision**. It keeps the options and the reason for your pick. A decision can go on a to-do, a milestone or the whole project:
 
 ![A decision on a Leantime to-do, marked Decision: the question, two options with their cost and time, the option picked and why](/_images/ai/leantime-ai-decision-log-decision.webp)
 
-On older versions, ask for a comment that starts with "Decision:" instead, and tag the to-do "decision" so you can find it later.
+On older versions, ask for a comment that starts with "Decision:". Tag the to-do "decision" to find it later.
 
 ## Read decisions back before new work
 
@@ -46,7 +46,7 @@ Show me the decision log for the project "Spring Menu Launch".
 Tell me anything that changes what we're about to do.
 ```
 
-The assistant reads the project's decisions, newest first: the ones on the project and on its to-dos and milestones, with who recorded each one and a link. You can also ask "Why did we choose Harbor Print Shop?" and it finds the decision. On older versions, it searches the project's comments for "Decision:".
+The assistant reads the project's decisions, newest first. That includes the ones on its to-dos and milestones. You can also ask "Why did we choose Harbor Print Shop?" and it finds the decision. On older versions, it searches the project's comments for "Decision:".
 
 ## Use it for AI agent orchestration
 
@@ -74,7 +74,7 @@ Look over these before you rely on the result:
 
 Most problems come down to one of these:
 
-- **The assistant can't find a decision:** it was written in a status update, a doc or a plain comment, not logged as a decision. Ask it to search everything for the word, then log it properly.
+- **The assistant can't find a decision:** it was never logged as a decision. Maybe it's in a status update or a doc. Ask it to search everything for the word, then log it properly.
 - **Decisions pile up:** that's fine. The assistant reads only the recent ones unless you ask for more.
 - **The to-do doesn't exist yet:** ask the assistant to add it first, then the comment.
 
@@ -82,11 +82,11 @@ Most problems come down to one of these:
 
 ### What is a decision log?
 
-A list of the decisions your team made: what, why, who and when. In Leantime each decision sits on the to-do, milestone or project it changed, so it stays next to the work.
+A list of the decisions your team made: what, why, who and when. In Leantime each decision sits on the to-do, milestone or project it changed. It stays next to the work.
 
 ### Is there a decision log template?
 
-Leantime gives every decision the same shape: the question, the options, what was picked and why. The assistant fills it in from what you tell it. Add what you'll check later, and when, to the why.
+Leantime gives every decision the same shape. It has the question and the options, then the pick and the reason. The assistant fills it in from what you tell it. Add what you'll check later to the reason, with a date.
 
 ### Can ChatGPT keep a decision log?
 

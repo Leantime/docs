@@ -29,7 +29,15 @@ Write the standup for the Website Redesign project since yesterday
 9:00. One line per to-do, with its number. Leave out empty sections.
 ```
 
-On Leantime Cloud or Leantime 3.18 with MCP Server 2.2.0, that's all it takes. The assistant gets the whole standup from Leantime in one go: what was moved to Done and by whom, what's in progress, waiting or blocked, what's coming up or overdue, the milestones, the project updates and the time logged. Assistants that list ready-made requests also offer it as Leantime's **Project standup**. In Claude Code, type `/` to find it.
+On Leantime Cloud or Leantime 3.18 with MCP Server 2.2.0, that's all it takes. The assistant gets the whole standup from Leantime in one go:
+
+- what was moved to Done, and by whom
+- what's in progress, waiting or blocked
+- what's coming up or overdue
+- the milestones and project updates
+- the time logged
+
+Assistants that list ready-made requests also offer it as Leantime's **Project standup**. In Claude Code, type `/` to find it.
 
 On older versions, name each section:
 
@@ -98,7 +106,7 @@ Good to know:
 
 ## What does "done since yesterday" mean?
 
-On Leantime Cloud or Leantime 3.18 with MCP Server 2.2.0, it means moved to a Done status since the time you give. Leantime reads that from each to-do's status history, with who closed it. A to-do finished last week and edited yesterday doesn't count again.
+On Leantime Cloud or 3.18 with MCP Server 2.2.0, it means moved to Done since the time you give. Leantime reads that from each to-do's status history, with who closed it. A to-do finished last week and edited yesterday doesn't count again.
 
 On older versions, the assistant finds to-dos that are **Done** now and were **changed** since the time you give. It filters on when a to-do last changed, not on when it was moved to Done. So:
 
@@ -112,7 +120,7 @@ If a to-do appears that wasn't finished recently, ask the assistant to leave it 
 - **Keep blocked to-dos explained.** The report can only say why something is blocked if someone wrote it in a comment. A rule like "when you set a to-do to Blocked, add a comment" makes the report much more useful.
 - **Time needs logging, and the right role.** The hours come from the project's timesheets (see [Time tracking](/using-leantime/timesheets/)). Time nobody logged doesn't show. Seeing everyone's time needs the Company Manager role or higher. As an Editor, leave out "with the hours logged on them" and the Time line, or ask only for your own hours.
 - **Statuses differ per project.** If your project uses other names, like "Review" instead of "Waiting for Approval", use them in the request.
-- **Formatting:** from Leantime 3.18, line breaks, `- ` bullets and **bold** in a project update are kept. On older versions, ask for "paragraphs and bulleted lists". Line breaks in plain text can run together into one paragraph.
+- **Formatting:** from Leantime 3.18, a project update keeps its bullets, bold and line breaks. On older versions, ask for "paragraphs and bulleted lists". Line breaks in plain text can run together into one paragraph.
 
 ## Related
 
