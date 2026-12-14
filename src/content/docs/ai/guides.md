@@ -130,7 +130,7 @@ For the reports and plans boards and funders ask for. Most of these use strategi
 
 ## AI for grant writing and reporting
 
-For grant writing and grant reporting, at a nonprofit, a university or a research lab. These guides take on the slow parts. For the application: the logic model, the evaluation plan and the budget. Once you're funded: progress reports, tracking and effort reporting.
+For grant writing and grant reporting. They work for nonprofits, universities and research labs. These guides take on the slow parts. For the application: the logic model, the evaluation plan and the budget. Once you're funded: progress reports, tracking and effort reporting.
 
 | You want | Guide | Also needs |
 | --- | --- | --- |
@@ -145,7 +145,7 @@ For grant writing and grant reporting, at a nonprofit, a university or a researc
 
 ## AI for research
 
-For theses, research projects and grant-funded studies, often run by one person with a deadline far away. For specific aims, effort reporting and other grant work, see [AI for grant writing and reporting](#ai-for-grant-writing-and-reporting).
+For theses, research projects and grant-funded studies, often run by one person with a deadline far away. Grant work like effort reporting is in [AI for grant writing and reporting](#ai-for-grant-writing-and-reporting).
 
 | You want | Guide | Also needs |
 | --- | --- | --- |
