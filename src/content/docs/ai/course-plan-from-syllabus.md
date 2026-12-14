@@ -26,8 +26,8 @@ Teaching a course is a project that repeats every term. Your AI assistant can bu
 
 Each course is one project:
 
-- **Units, exams and paper deadlines** are [milestones](/using-leantime/roadmap-planning/), with the dates from the syllabus.
-- **Prep, posting, grading and feedback** are to-dos under each milestone.
+- **Units, exams and paper deadlines** are [milestones](/using-leantime/roadmap-planning/). They use the dates from the syllabus.
+- **The work behind each one** is to-dos under it: prep, posting, grading and feedback.
 - **The syllabus** is a doc in the project, next to the work.
 
 ## Build the course from the syllabus
@@ -61,7 +61,7 @@ Each TA sees their grading in their own to-dos, with the due date.
 
 ## Plan your teaching week
 
-Prep and grading sit in the [Weekly Planner](/using-leantime/weekly-planner/) with the rest of your work, like research and committee work. Pick what you'll do each day, or ask the assistant to plan it (see [Plan your week with your AI assistant](/ai/set-up-my-week/)).
+Prep and grading sit in the [Weekly Planner](/using-leantime/weekly-planner/) with the rest of your work, like research and committee work. Pick what you'll do each day. Or ask the assistant to plan it (see [Plan your week](/ai/set-up-my-week/)).
 
 ## Let students follow along
 
@@ -69,7 +69,7 @@ Students can follow the course in the same project. Give them **Commenter** or *
 
 ## Reuse the course next term
 
-Copy the project in **Project Settings → Copy**. Pick the new term's start date. The to-dos, milestones, goals and docs come along, and their dates move to the new start (see [How do I copy a project?](/using-leantime/managing-projects/#how-do-i-copy-or-duplicate-a-project-in-leantime)). Comments, files and logged time stay behind.
+Copy the project in **Project Settings → Copy**. Pick the new term's start date. To-dos, milestones, goals and docs come along. Their dates move to the new start (see [How do I copy a project?](/using-leantime/managing-projects/#how-do-i-copy-or-duplicate-a-project-in-leantime)). Comments, files and logged time stay behind.
 
 Each to-do keeps its status in the copy. A to-do that was **Done** is still **Done**. Two ways around that:
 
@@ -81,6 +81,8 @@ Each to-do keeps its status in the copy. A to-do that was **Done** is still **Do
 A [program](/using-leantime/programs/) groups a department's courses. Then a coordinator sees every course's milestones and progress together. That needs the [Programs](/plugins/programs/) plugin.
 
 ## What should I check?
+
+Look over these before the term starts:
 
 - **The dates.** Holidays and breaks move deadlines. Check each milestone against the term calendar.
 - **The grading time.** A week after each deadline may be too short for a big paper. Change it per milestone.
@@ -98,11 +100,11 @@ Most problems are one of these:
 
 ### What is course planning?
 
-Laying out a course week by week: the units, the assignments, the exams and the work behind each one. In Leantime it's a project with a milestone for each unit and the prep and grading under them.
+Laying out a course week by week. You plan the units and exams and the work behind each one. In Leantime it's a project with a milestone for each unit and the prep and grading under them.
 
 ### Can I reuse a course every term?
 
-Yes. Copy the project and pick the new start date. The to-dos, milestones, goals and docs come along with their dates moved.
+Yes. Copy the project and pick the new start date. To-dos, milestones, goals and docs come along. Their dates move too.
 
 ### Can ChatGPT build my course in Leantime?
 

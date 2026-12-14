@@ -16,9 +16,11 @@ For instructors, teaching assistants and departments. Each course is a project. 
 | **A course with student teams** | A project for the course and one per team. Each team works in its own project. |
 | **A department** | A [program](/using-leantime/programs/) groups its courses, so a coordinator sees them together. That needs the [Programs](/plugins/programs/) plugin. |
 
-To keep each course's people apart, make a [client](/using-leantime/managing-clients/) per course. Then set each project so only that client's people can see it (see [How do I let a client see only their own projects?](/using-leantime/managing-clients/#how-do-i-let-a-client-see-only-their-own-projects-in-leantime)).
+To keep each course's people apart, make a [client](/using-leantime/managing-clients/) per course. Then only that client's people see the course. See [How do I let a client see only their own projects?](/using-leantime/managing-clients/#how-do-i-let-a-client-see-only-their-own-projects-in-leantime)
 
 ## Cloud or your own server?
+
+Leantime runs either way:
 
 - **Leantime Cloud:** there's nothing to install or keep running. Every active student counts as a user on your plan.
 - **Your own server:** Leantime is open source, so it has no cost per user. Paid plugins do: their licenses come in user tiers. Every active user counts, including students (see [What counts as a user for a plugin license?](/installation/plugin-licenses/#what-counts-as-a-user-for-a-plugin-license)). Invited students who haven't joined yet don't count.
@@ -33,10 +35,10 @@ Then set up email, so invitations reach your students (see [Email configuration]
 
 Yes. Two ways are built into Leantime, for the browser:
 
-- **OpenID Connect,** for Microsoft Entra ID, Google and other providers.
+- **OpenID Connect,** for providers like Microsoft Entra ID or Google.
 - **LDAP,** for a university directory.
 
-See [Authentication](/installation/authentication-configuration/). For sign-in buttons, SAML or the phone app, you need the [Advanced Authentication](/plugins/advanced-authentication/) plugin.
+See [Authentication](/installation/authentication-configuration/). Sign-in buttons, SAML and the phone app need the [Advanced Authentication](/plugins/advanced-authentication/) plugin.
 
 ## Which role does each person get?
 
@@ -46,7 +48,7 @@ Each person has one role for all of Leantime (see [Roles](/using-leantime/user-m
 - **TAs who grade, and students who do the work:** Editor.
 - **Students who only follow along:** Commenter or Read Only.
 
-A student can have a different role on one project. For example, they can be an Editor on their team's project and Read Only on the course (see [Can someone have a different role on one project?](/using-leantime/user-management/#can-someone-have-a-different-role-on-one-project)).
+A student can have a different role on one project. They can be an Editor on their team's project and Read Only on the course. See [Can someone have a different role on one project?](/using-leantime/user-management/#can-someone-have-a-different-role-on-one-project)
 
 ## How do I add students?
 
@@ -63,6 +65,8 @@ first.
 The assistant explains what an invitation means and waits for your yes. Then it invites each student with that role and adds them to the project. You can't give a role above your own. (Leantime Cloud, or Leantime 3.18 with MCP Server 2.2.0 or later.)
 
 ## What do I do each term?
+
+Three steps get a course ready:
 
 1. **Copy each course.** Pick the new start date, and the dates move with it (see [Plan a course from your syllabus](/ai/course-plan-from-syllabus/#reuse-the-course-next-term)).
 2. **Deactivate last term's students.** Deactivated users don't count for plugin licenses (see [How do I deactivate or delete someone?](/using-leantime/user-management/#how-do-i-deactivate-or-delete-someone)).
