@@ -63,8 +63,8 @@ export const AI_RECIPE_GROUPS = [
 		],
 	},
 	{
-		label: 'AI for grant writing',
-		anchor: 'ai-for-grant-writing',
+		label: 'AI for grant writing and reporting',
+		anchor: 'ai-for-grant-writing-and-reporting',
 		items: [
 			'ai/logic-model-from-grant-proposal|A logic model from a proposal',
 			'ai/evaluation-plan|An evaluation plan',

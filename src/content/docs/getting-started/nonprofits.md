@@ -60,6 +60,8 @@ Leantime connects Claude, ChatGPT or another AI assistant to your real goals, ho
 - [Fill in a logic model from your grant proposal](/ai/logic-model-from-grant-proposal/)
 - [Turn your theory of change into a work plan](/ai/theory-of-change-to-work-plan/)
 
+All the grant guides are together in [AI for grant writing and reporting](/ai/guides/#ai-for-grant-writing-and-reporting).
+
 ## Tips for non-profits
 
 - **Keep grant reports simple:** for the quarter you pick, the Status Report shows the milestones finished, what's in progress and the project updates. It prints to PDF. Its goals show where each one stands today, even for a past quarter. To show a funder how a goal moved, post a project update with the goal's number at each reporting date. The report for that period includes it.
