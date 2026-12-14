@@ -20,7 +20,7 @@ glance:
   result: "A short standup per project, in your chat or posted as a project update every morning"
 ---
 
-Your AI assistant can write the daily standup for a project from what's in Leantime. It lists what got done since yesterday, what's in progress, what's waiting and what's blocked. It adds the time people logged. Ask for it when you need it. Or have Claude write it every morning and post it as a project update. Then the team reads it before the meeting, or instead of one.
+Your AI assistant can write the daily standup for a project from what's in Leantime. It lists what got done since yesterday and what's in progress. Then it adds what's waiting, what's blocked and the time people logged. Ask for it when you need it. Or have Claude write it every morning and post it as a project update. Then the team reads it before the meeting, or instead of one.
 
 ## Ask when you need it
 
