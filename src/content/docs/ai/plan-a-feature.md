@@ -23,7 +23,7 @@ You can plan a new feature with an AI assistant like Claude in Leantime. Describ
 New features usually start in a chat, a meeting or someone's head. The spec ends up in one place and the tasks in another. The order of the work lives nowhere. In Leantime the plan has one shape you can repeat for every feature:
 
 - **One doc** for the spec. It says what problem the feature solves and who it's for. It also holds what's in, what's out and the decisions made.
-- **One milestone per phase,** each starting after the one before. For example: build, then launch, then phase 2.
+- **One milestone per phase,** each starting after the one before. For example, the build comes before the launch.
 - **To-dos under each milestone,** tagged with the feature so you can filter for it.
 
 Use one project for all your new features. Each feature gets its own doc, milestones and tag. The project stays readable as it grows.
@@ -61,7 +61,7 @@ The assistant adds to the end of a doc. It doesn't rewrite what's there. To chan
 
 ## Start every phase with a plan to-do
 
-Make the first to-do of each phase "Write the plan and get it approved." Then nobody starts before the plan is agreed. Do other people or AI agents know parts of the work best? Add a to-do for each talk, like "Agree the payment setup with Sam." Those happen before the build.
+Start each phase with the to-do "Write the plan and get it approved." Then nobody starts too early. Do other people or AI agents know parts of the work best? Add a to-do for each talk, like "Agree the payment setup with Sam." Those happen before the build.
 
 ## Use it with AI agents
 
