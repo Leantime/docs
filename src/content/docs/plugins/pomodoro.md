@@ -26,7 +26,7 @@ Yes. Pomodoro is already on in every Leantime Cloud workspace. To start, see [Ho
 ## How do I install it on my own server?
 
 - **Leantime version:** any Leantime 3 release. To check yours, click the **?** (help) icon at the top right. The version is under **System**.
-- **Get a license:** on the Leantime Marketplace it's called [Pomodoro Timer](https://marketplace.leantime.io/product/leantime-pomodoro/). The license is sized by the number of users in your Leantime (see [What counts as a user?](/installation/plugin-licenses/#what-counts-as-a-user-for-a-plugin-license)).
+- **Get a license:** on the Leantime Marketplace it's called [Pomodoro Timer](https://marketplace.leantime.io/product/leantime-pomodoro/). The license is sized by the number of users in your Leantime (see [What counts as a user?](/installation/plugin-licenses/#what-does-up-to-3-users-mean)).
 - **Install it** from **Company → Leantime Apps** with the license key (see [Installing from the Marketplace](/installation/plugin-installation/#installing-from-the-marketplace)), or upload it by hand (see [Manual plugin installation](/installation/plugin-installation/#manual-plugin-installation)).
 - **Nothing else to set up:** Pomodoro has no settings in `.env` and no scheduled jobs.
 

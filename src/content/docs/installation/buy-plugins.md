@@ -1,6 +1,6 @@
 ---
 title: "Buy a plugin from the Leantime Marketplace"
-description: "Buy a Leantime plugin or bundle: user tiers, bundle keys, the yearly updates plan, cancelling, trying plugins on Cloud first, upgrades and lost keys."
+description: "Buy a Leantime plugin or bundle: sizes by users, bundle keys, the yearly updates plan, cancelling, trying plugins on Cloud first, upgrades and lost keys."
 head:
   - tag: title
     content: "Buy Leantime plugins: licenses, bundles and renewals"
@@ -16,18 +16,20 @@ On Leantime Cloud, there's nothing to buy. The marketplace plugins are already i
 
 **A license you keep.** You pay once for a plugin, for the number of users you choose. The license is yours. It keeps working for as long as the plugin supports your version of Leantime.
 
+**A key for up to 3 installations.** Each license key works on up to 3 Leantime servers, for example when you move to a new one. This is not the number of users (see [What are installations?](/installation/plugin-licenses/#what-are-installations)).
+
 **One year of updates and support.** Your purchase includes plugin updates and email support for the first year. After that, updates and support continue with a yearly plan (see [Do I have to pay every year?](#do-i-have-to-pay-every-year)).
 
 ## Which do I need: a plugin or a bundle?
 
-- **A plugin** comes in user tiers, from **Personal (1–3 users)** up to **Enterprise (101–250 users)**. Choose the tier that covers everyone who's active in your Leantime, not only the people who use the plugin (see [What counts as a user for a plugin license?](/installation/plugin-licenses/#what-counts-as-a-user-for-a-plugin-license)).
-- **A bundle** gets you several plugins for one team size, in one purchase. Each bundle's page lists the plugins in it.
+- **A plugin** comes in sizes from **up to 3 users** to **up to 250 users**. Choose the size that covers everyone with an active account in your Leantime, not only the people who use the plugin (see [What does "up to 3 users" mean?](/installation/plugin-licenses/#what-does-up-to-3-users-mean) and [Which size do I need?](/installation/plugin-licenses/#which-size-do-i-need)).
+- **A bundle** has all the plugins for one team size, in one purchase. Bundles come in sizes up to 50 users. With 4 or more plugins, a bundle often costs less (see [Should I buy a bundle?](/installation/plugin-licenses/#i-use-4-or-more-plugins-should-i-buy-a-bundle)).
 
 ## How do I buy a plugin?
 
 1. **Find the plugin.** In Leantime, open **Company → Leantime Apps**, click **Learn More** on a plugin and then **Get a license**. Or go straight to [marketplace.leantime.io](https://marketplace.leantime.io/).
 2. **Check that it supports your Leantime version.** The plugin's page shows the versions it needs, for example "For Leantime v3.13.0 & up". Your version is in Leantime's help menu (the question mark at the top right), under **System**.
-3. **Choose your user tier** and click **Buy Now** (or **Add to Cart** for a bundle), then check out.
+3. **Choose your size** (the number of users) and click **Buy Now** (or **Add to Cart** for a bundle), then check out.
 4. **Look for the email** with your order receipt and your license key. Use the email address you bought with to find it later.
 5. **Install the plugin** with the key: see [Installing from the Marketplace](/installation/plugin-installation/#installing-from-the-marketplace).
 
@@ -84,9 +86,11 @@ Paid plugins are under the Leantime Enterprise License. Leantime itself is open 
 
 Email [support@leantime.io](mailto:support@leantime.io) and tell us about your organization.
 
-## How do I add users or move to a bigger tier?
+## How do I add users or move to a bigger size?
 
 Upgrade in your account on the marketplace. You get credit for what you paid before, so you only pay for the step up. If the upgrade doesn't work from your account, [contact the marketplace](https://marketplace.leantime.io/contact/) and we'll help.
+
+To switch from single plugins to a bundle, [contact us](https://marketplace.leantime.io/contact/). You can't do it from your account. We'll credit what you paid.
 
 ## Where do I find my license key later?
 
