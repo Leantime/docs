@@ -323,7 +323,10 @@ Most people start with one of these two:
 - **Look around:** "Show me my projects and what's due in each one this week."
 - **Set up a project from a plan:** paste your plan, notes or a list. Then ask: "Set this up as a project in Leantime. Make a milestone for each phase and the to-dos under each one. Show me the plan first."
 
-For step by step, see [Turn a plan into a milestone you can track](/ai/plan-to-milestone/) or [Turn a brain dump into a project](/ai/brain-dump-to-project/).
+Step-by-step guides:
+
+- [Turn a plan into a milestone you can track](/ai/plan-to-milestone/)
+- [Turn a brain dump into a project](/ai/brain-dump-to-project/)
 
 For more to ask, see [Use Leantime from your AI assistant](/ai/use-leantime-from-your-ai-assistant/).
 
