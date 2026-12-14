@@ -357,7 +357,7 @@ This indicates the Plugins folder is not properly mounted as a volume. Without a
 ### License Key Not Recognized
 
 - Enter the key exactly as received, with no spaces before or after it.
-- Use the key for this plugin, or your bundle key if the plugin is in your bundle. A single plugin's key only installs that plugin.
+- Use the key for this plugin, or your bundle key if the plugin is in your bundle. A single plugin's key only installs that plugin. Bundles bought before November 2026 may need each plugin's own key.
 - Count your active users. If you have more than your license allows, the marketplace refuses the install. See [What counts as a user?](/installation/plugin-licenses/#what-does-up-to-3-users-mean)
 - Check the plugin's **Compatibility** tab supports your Leantime version.
 - Make sure your server can reach `https://marketplace.leantime.io` (check firewall and proxy settings).

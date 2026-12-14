@@ -41,11 +41,13 @@ Either one. Each plugin in a bundle has its own license key. Your bundle key wor
 2. Paste the plugin's key or your bundle key, and click **Install**.
 3. Repeat for the next plugin.
 
+The bundle key works since November 2026. Bought your bundle before then? If Leantime doesn't accept the bundle key, use the plugin's own key.
+
 ### Do new plugins get added to my bundle?
 
-Yes, while your updates and support plan is active. When we add a plugin to a bundle, you get it at your bundle's size at no extra cost. Install it with your bundle key. Or use its own key from **My Account → License Keys** on [marketplace.leantime.io](https://marketplace.leantime.io/).
+Yes, while your updates and support plan is active, yearly or monthly. When we add a plugin to a bundle, you get it at your bundle's size at no extra cost. Install it with your bundle key. Or use its own key from your account on [marketplace.leantime.io](https://marketplace.leantime.io/).
 
-Has your plan ended? Renew it in **My Account → Subscriptions**. Then you get the plugins added since it ended (see [Do I have to pay every year?](#do-i-have-to-pay-every-year)).
+Has your plan ended? Renew it in your marketplace account. Then you get the plugins added since it ended (see [Do I have to pay every year?](#do-i-have-to-pay-every-year)).
 
 ## Do I have to pay every year?
 
@@ -92,13 +94,16 @@ Email [support@leantime.io](mailto:support@leantime.io) and tell us about your o
 
 ## How do I add users or move to a bigger size?
 
-Upgrade in your account on the marketplace. You get credit for what you paid before, so you only pay for the step up. If the upgrade doesn't work from your account, [contact the marketplace](https://marketplace.leantime.io/contact/) and we'll help.
+It depends on what you bought:
+
+- **A bundle:** upgrade in your account on the marketplace. You get credit for your smaller bundle. You only pay for the step up.
+- **A single plugin:** to get credit for what you paid, [contact us](https://marketplace.leantime.io/contact/).
 
 To switch from single plugins to a bundle, [contact us](https://marketplace.leantime.io/contact/). You can't do it from your account. We'll credit what you paid.
 
 ## I bought the wrong plugin or the wrong number of users. What can I do?
 
-To move to a bigger size, upgrade in your marketplace account. You only pay for the step up. For anything else, [contact us](https://marketplace.leantime.io/contact/) and we'll sort it out.
+To move to a bigger size, see [How do I add users or move to a bigger size?](#how-do-i-add-users-or-move-to-a-bigger-size) For anything else, [contact us](https://marketplace.leantime.io/contact/) and we'll sort it out.
 
 ## Where do I find my license key later?
 

@@ -48,7 +48,7 @@ More than 250 users? [Contact us](https://marketplace.leantime.io/contact/).
 
 Leantime checks the license once a day. If you have more active users than the license allows, the plugin switches off. Nothing is deleted. To get it back:
 
-1. Upgrade to a bigger size from your marketplace account. You get credit for what you paid. Or deactivate users who left.
+1. Move to a bigger size, or deactivate users who left. For a bundle, you can upgrade in your marketplace account (see [How do I add users or move to a bigger size?](/installation/buy-plugins/#how-do-i-add-users-or-move-to-a-bigger-size)).
 2. Click **Enable** in **My Apps**.
 
 For the details, see [What happens when we have more users than the license allows?](#what-happens-when-we-have-more-users-than-the-license-allows)
@@ -75,7 +75,7 @@ In the email with your order receipt from [marketplace.leantime.io](https://mark
 
 ### I bought a bundle. Is there one key for all the plugins?
 
-Yes. Your bundle key works for every plugin in the bundle. Each plugin also has its own key. Use either one. You still install each plugin on its own (see [I bought a bundle. Which key do I use?](/installation/buy-plugins/#i-bought-a-bundle-which-key-do-i-use)).
+Yes. Your bundle key works for every plugin in the bundle. Each plugin also has its own key. Use either one. Bundles bought before November 2026 may need each plugin's own key. You still install each plugin on its own (see [I bought a bundle. Which key do I use?](/installation/buy-plugins/#i-bought-a-bundle-which-key-do-i-use)).
 
 ### Where do I enter the license key?
 
@@ -104,7 +104,7 @@ Leantime switches the plugin off at its next daily license check. Every Owner an
 To turn it back on, do one of these, then click **Enable** in **My Apps** (Leantime checks the license again when you enable it):
 
 - **Deactivate users who no longer need access.** Deactivated users don't count.
-- **Move to a bigger size.** Upgrade in your account on the marketplace. You get credit for what you paid before. You only pay for the step up. See [How do I add users or move to a bigger size?](/installation/buy-plugins/#how-do-i-add-users-or-move-to-a-bigger-size)
+- **Move to a bigger size.** For a bundle, upgrade in your marketplace account. You get credit for your smaller bundle. For a single plugin, contact us to get credit for what you paid. See [How do I add users or move to a bigger size?](/installation/buy-plugins/#how-do-i-add-users-or-move-to-a-bigger-size)
 
 The same count is checked when you install or update a plugin. If you're over the limit, the install screen shows the marketplace's error and nothing is installed.
 
