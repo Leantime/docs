@@ -23,6 +23,7 @@ checked: "3.18"
 
 Leantime is open source project management for non-project managers. Its MCP Server lets AI assistants such as Claude, ChatGPT, Cursor, VS Code Copilot, Windsurf and Codex work directly in your Leantime. Instead of copying to-do lists into a chat, you ask the assistant. It reads and updates your to-dos, projects and time tracking for you:
 
+- "Here's my plan. Set it up as a project: a milestone for each phase and the to-dos under each one."
 - "What's due for me this week, and what's overdue?"
 - "Create these five tasks in the Website project and put them in the Launch milestone."
 - "Log 2 hours to task #456 for yesterday."
@@ -313,9 +314,20 @@ Ask your assistant:
 
 > Which Leantime projects can you see?
 
-It should call `getAllProjects` and list your projects. If it does, you're done: see [Use Leantime from your AI assistant](/ai/use-leantime-from-your-ai-assistant/) for what to ask next.
+It should call `getAllProjects` and list your projects. If it does, you're done.
 
-If it doesn't, test the server directly from a terminal:
+### What to try first
+
+Most people start with one of these two:
+
+- **Look around:** "Show me my projects and what's due in each one this week."
+- **Set up a project from a plan:** paste your plan, notes or a list. Then ask: "Set this up as a project in Leantime. Make a milestone for each phase and the to-dos under each one. Show me the plan first." See [Turn a plan into a milestone you can track](/ai/plan-to-milestone/) and [Turn a brain dump into a project](/ai/brain-dump-to-project/).
+
+For more to ask, see [Use Leantime from your AI assistant](/ai/use-leantime-from-your-ai-assistant/).
+
+### Checking from a terminal
+
+If the assistant can't list your projects, test the server directly from a terminal:
 
 ```bash
 curl https://your-leantime-url/mcp \
@@ -554,6 +566,8 @@ The assistant works best when you are specific about **which project** and **wha
 **Ask for big jobs in one go.** "Create these 20 tasks" is faster than asking 20 times.
 
 **Status names are per project.** Each project can have its own statuses. If "move to In Review" doesn't work, ask "what statuses does this project have?" first.
+
+**Questions about Leantime itself?** Your assistant can read these docs. Give it https://docs.leantime.io/llms.txt, or add `.md` to the address of any docs page (see [Working with AI assistants](/ai/working-with-ai/)).
 
 ### What to ask
 
