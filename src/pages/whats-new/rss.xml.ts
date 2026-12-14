@@ -113,9 +113,10 @@ export const GET: APIRoute = async () => {
 	const PLUGIN_FEED_FROM = '2026-11-20';
 	// From this day on, a day's plugin releases share one entry, so a release day posts one message to
 	// the channels that follow the feed, not one per plugin (Dec 13, 2026 posted eleven). A security
-	// release still gets its own entry, and so does a day with a single release. Earlier releases keep
-	// their own entries and guids, so nothing is posted twice. A release added to a day that was already
-	// posted shows in the feed but isn't posted again (same guid).
+	// release still gets its own entry. A day with a single release keeps the single-release text but
+	// already uses the day's guid, so a second release that day turns it into the list without posting
+	// the first one again. A release added to a day that was already posted shows in the feed but isn't
+	// posted again (same guid). Earlier releases keep their own entries and guids.
 	const PLUGIN_GROUP_FROM = '2026-12-14';
 	const pluginPage = `${SITE}${PLUGIN_UPDATES_PATH}`;
 	const updateHow = `Update it in <strong>My Apps</strong> (see <a href="${SITE}/installation/plugin-licenses/#how-do-plugin-updates-work">How do plugin updates work?</a>)`;
@@ -137,7 +138,7 @@ export const GET: APIRoute = async () => {
 				order: 1,
 				title: `Plugin · ${p.name} ${r.version}${security ? ': security fix' : ''}`,
 				category: 'Plugin',
-				guid: `plugin-${p.feedKey ?? p.id}-${r.version}`,
+				guid: r.released >= PLUGIN_GROUP_FROM && !security ? `plugin-releases-${r.released}` : `plugin-${p.feedKey ?? p.id}-${r.version}`,
 				link,
 				parts: [
 					`<p><strong>Plugin update</strong>${r.needs ? ` · needs Leantime ${esc(r.needs)} or later` : ''}${r.updateBefore ? ` · update it before Leantime ${esc(r.updateBefore)}` : ''}</p>`,
