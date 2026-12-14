@@ -44,7 +44,7 @@ Yes. The Weekly Planner is included in the Leantime Cloud trial and stays on wit
 Get a license on the Leantime Marketplace, then install it with the key:
 
 - **Leantime version:** 3.17 or later. Leantime 3.18 adds a few touches: arrows to switch weeks and a highlighted today (see [What's different on Leantime 3.17?](/using-leantime/weekly-planner/#whats-different-on-leantime-317)). To check your version, click the **?** (help) icon at the top right. The version is under **System**.
-- **Get a license:** on the Leantime Marketplace it's called [Weekly Planner](https://marketplace.leantime.io/product/weekly-planner/). The license is sized by the number of users in your Leantime (see [What counts as a user?](/installation/plugin-licenses/#what-does-up-to-3-users-mean)).
+- **Get a license:** on the Leantime Marketplace it's called [Weekly Planner](https://marketplace.leantime.io/product/weekly-planner/). The license is sized by the number of users in your Leantime (see [What counts as a user?](/installation/plugin-licenses/#what-counts-as-a-user-for-a-plugin-license)).
 - **Install it** from **Company → Leantime Apps** with the license key (see [Installing from the Marketplace](/installation/plugin-installation/#installing-from-the-marketplace)).
 
 There are no `.env` settings and no scheduled jobs. **Weekly Planner** shows in the **My Work** menu for everyone once it's on.

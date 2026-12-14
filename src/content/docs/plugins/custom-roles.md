@@ -44,7 +44,7 @@ Yes. Custom Roles is included in the Leantime Cloud trial and stays on with a pa
 Get a license on the Leantime Marketplace, then install it with the key:
 
 - **Leantime version:** 3.17.0 or later. To check your version, click the **?** (help) icon at the top right. The version is under **System**.
-- **Get a license:** on the Leantime Marketplace it's called [Custom Roles](https://marketplace.leantime.io/product/custom-roles/). The license is sized by the number of users in your Leantime (see [What counts as a user?](/installation/plugin-licenses/#what-does-up-to-3-users-mean)).
+- **Get a license:** on the Leantime Marketplace it's called [Custom Roles](https://marketplace.leantime.io/product/custom-roles/). The license is sized by the number of users in your Leantime (see [What counts as a user?](/installation/plugin-licenses/#what-counts-as-a-user-for-a-plugin-license)).
 - **Install it** from **Company → Leantime Apps** with the license key (see [Installing from the Marketplace](/installation/plugin-installation/#installing-from-the-marketplace)).
 
 There are no `.env` settings and no scheduled jobs. **Roles & Permissions** shows under **Company → Administration** once it's on.

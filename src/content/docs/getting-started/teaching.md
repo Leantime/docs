@@ -23,7 +23,7 @@ To keep each course's people apart, make a [client](/using-leantime/managing-cli
 Leantime runs either way:
 
 - **Leantime Cloud:** there's nothing to install or keep running. Every active student counts as a user on your plan.
-- **Your own server:** Leantime is open source, so it has no cost per user. Paid plugins do: their licenses come in user tiers. Every active user counts, including students (see [What counts as a user for a plugin license?](/installation/plugin-licenses/#what-does-up-to-3-users-mean)). Invited students who haven't joined yet don't count.
+- **Your own server:** Leantime is open source, so it has no cost per user. Paid plugins do: their licenses come in user tiers. Every active user counts, including students (see [What counts as a user for a plugin license?](/installation/plugin-licenses/#what-counts-as-a-user-for-a-plugin-license)). Invited students who haven't joined yet don't count.
 
 ## How do I install it for a class?
 

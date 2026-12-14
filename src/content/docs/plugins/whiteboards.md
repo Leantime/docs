@@ -27,7 +27,7 @@ Yes. Whiteboards is already on in every Leantime Cloud workspace. To start, see 
 ## How do I install it on my own server?
 
 - **Leantime version:** 3.13 or later. To check yours, click the **?** (help) icon at the top right. The version is under **System**.
-- **Get a license:** on the Leantime Marketplace it's called [Whiteboards](https://marketplace.leantime.io/product/leantime-whiteboards/). The license is sized by the number of users in your Leantime (see [What counts as a user?](/installation/plugin-licenses/#what-does-up-to-3-users-mean)).
+- **Get a license:** on the Leantime Marketplace it's called [Whiteboards](https://marketplace.leantime.io/product/leantime-whiteboards/). The license is sized by the number of users in your Leantime (see [What counts as a user?](/installation/plugin-licenses/#what-counts-as-a-user-for-a-plugin-license)).
 - **Install it** from **Company → Leantime Apps** with the license key (see [Installing from the Marketplace](/installation/plugin-installation/#installing-from-the-marketplace)), or upload it by hand (see [Manual plugin installation](/installation/plugin-installation/#manual-plugin-installation)).
 - **Nothing to set up on the server:** Whiteboards has no settings in `.env` and no scheduled jobs.
 - **People's browsers need to reach `unpkg.com`.** The whiteboard loads its drawing tools (Excalidraw) from there when it opens. Leantime's own security headers already allow it. A firewall, proxy or content filter on your network must allow it too. The ready-made Library pieces are part of the plugin.

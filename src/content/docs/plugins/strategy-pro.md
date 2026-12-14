@@ -27,7 +27,7 @@ Yes. Strategy Pro is already on in every Leantime Cloud workspace. To start, see
 ## How do I install it on my own server?
 
 - **Leantime version:** 3.13 or later. To check yours, click the **?** (help) icon at the top right. The version is under **System**.
-- **Get a license:** on the Leantime Marketplace, Strategy Pro is called [Leantime Strategies](https://marketplace.leantime.io/product/leantime-strategies/). The license is sized by the number of users in your Leantime (see [What counts as a user?](/installation/plugin-licenses/#what-does-up-to-3-users-mean)).
+- **Get a license:** on the Leantime Marketplace, Strategy Pro is called [Leantime Strategies](https://marketplace.leantime.io/product/leantime-strategies/). The license is sized by the number of users in your Leantime (see [What counts as a user?](/installation/plugin-licenses/#what-counts-as-a-user-for-a-plugin-license)).
 - **Install it** from **Company → Leantime Apps** with the license key (see [Installing from the Marketplace](/installation/plugin-installation/#installing-from-the-marketplace)), or upload it by hand (see [Manual plugin installation](/installation/plugin-installation/#manual-plugin-installation)). Leantime creates the plugin's tables when you install it.
 - **Nothing else to set up:** Strategy Pro has no settings in `.env` and no scheduled jobs.
 - **Install Programs too** if you use programs. The strategy report's **Resources & Coverage** tab adds up the programs' Resources plans. The Logic Model can also create a **New Program** from your activities. Both need the [Programs](/plugins/programs/) plugin.

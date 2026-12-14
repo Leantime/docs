@@ -26,7 +26,7 @@ Yes. Recurring Tasks is already on in every Leantime Cloud workspace. To start, 
 ## How do I install it on my own server?
 
 - **Leantime version:** any Leantime 3 release. To check yours, click the **?** (help) icon at the top right. The version is under **System**.
-- **Get a license:** on the Leantime Marketplace it's called [Recurring Tasks](https://marketplace.leantime.io/product/recurring-tasks/). The license is sized by the number of users in your Leantime (see [What counts as a user?](/installation/plugin-licenses/#what-does-up-to-3-users-mean)).
+- **Get a license:** on the Leantime Marketplace it's called [Recurring Tasks](https://marketplace.leantime.io/product/recurring-tasks/). The license is sized by the number of users in your Leantime (see [What counts as a user?](/installation/plugin-licenses/#what-counts-as-a-user-for-a-plugin-license)).
 - **Install it** from **Company → Leantime Apps** with the license key (see [Installing from the Marketplace](/installation/plugin-installation/#installing-from-the-marketplace)), or upload it by hand (see [Manual plugin installation](/installation/plugin-installation/#manual-plugin-installation)).
 - **Set up Leantime's cron job.** The plugin checks for repeats every minute through Leantime's scheduler. Without a [cron job](/installation/scheduled-jobs-and-redis/#how-do-i-run-the-scheduled-jobs), Leantime only runs the scheduler while someone is using it. On a quiet day a repeat can come late. The plugin has no settings in `.env`.
 
