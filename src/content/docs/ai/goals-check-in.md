@@ -7,7 +7,7 @@ head:
 plugin:
   name: "MCP Server"
   url: "https://marketplace.leantime.io/product/mcp-server/"
-checked: "3.17"
+checked: "3.18"
 alsoNeeds:
   - need: schedule
 glance:
@@ -46,7 +46,7 @@ The assistant creates the board, then each goal with its start, current and targ
 Good to know:
 
 - **A goal is a result, not a task.** "More people finish checkout" with a number to move works better than "Rebuild the checkout". The work goes in milestones and to-dos (see [Why doesn't finishing a milestone change the goal's number?](/using-leantime/goals/#why-doesnt-finishing-a-milestone-change-the-goals-number)).
-- **One milestone per goal from the assistant.** Linking another milestone replaces the first. To link more, open the goal's **Progress** tab in Leantime (see [How do I link a goal to milestones?](/using-leantime/goals/#how-do-i-link-a-goal-to-milestones)).
+- **Several milestones per goal.** On Leantime Cloud or Leantime 3.18 with MCP Server 2.2.0, ask "Also link the goal to the milestone 'Payments live'". The ones already linked stay linked, and the assistant can unlink one too. On older versions, linking another milestone replaces the first. Link more on the goal's **Progress** tab (see [How do I link a goal to milestones?](/using-leantime/goals/#how-do-i-link-a-goal-to-milestones)).
 - **Name the board or the goals you want.** The assistant can't list a project's goal boards. When a project has goals already, it finds the board through them. For a new board, ask it to create one.
 
 ## Check in every week
@@ -90,8 +90,8 @@ Yes. Ask Claude in a chat to run it every week, the same way as the [morning sta
 
 - **"No goals found":** the assistant only sees goals in projects you're on. Ask an administrator to add you to the project's team, even if you're an owner or administrator yourself. Check too that **Goals** is switched on for the project (see [How do I switch features on or off for a project?](/using-leantime/managing-projects/#how-do-i-switch-features-on-or-off-for-a-project)).
 - **A goal won't link to a milestone:** the milestone belongs to another project. A goal can only link to milestones in its own project.
-- **The project overview's to-do counts look wrong:** when the assistant reports how many to-dos are done or overdue, ask it to count them from the to-do list instead. The overview's counts are wrong in Leantime 3.17 ([GitHub issue #4156](https://github.com/Leantime/leantime/issues/4156)).
-- **The assistant can't link a goal to a bigger goal:** that's done in Leantime, with the [Strategy Pro](/plugins/strategy-pro/) plugin (see [Can a project goal count toward a bigger goal?](/using-leantime/goals/#can-a-project-goal-count-toward-a-bigger-goal)).
+- **The project overview's to-do counts look wrong:** that's Leantime 3.17. Ask the assistant to count from the to-do list instead. From 3.18 the counts are right.
+- **The assistant can't link a goal to a bigger goal:** project goals count toward program or strategy goals. That needs the [Programs](/plugins/programs/) or [Strategy Pro](/plugins/strategy-pro/) plugin. It also needs Leantime Cloud or 3.18 with MCP Server 2.2.0. On older versions, link it in Leantime (see [Can a project goal count toward a bigger goal?](/using-leantime/goals/#can-a-project-goal-count-toward-a-bigger-goal)).
 
 ## Related
 

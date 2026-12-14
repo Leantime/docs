@@ -7,7 +7,7 @@ head:
 plugin:
   name: "MCP Server"
   url: "https://marketplace.leantime.io/product/mcp-server/"
-checked: "3.17"
+checked: "3.18"
 glance:
   minutes: 5
   level: "Beginner"
@@ -67,12 +67,12 @@ Which one to-do should I start with? Pick something small, and
 put it on my calendar tomorrow at 9.
 ```
 
-The assistant picks a to-do, says why, and blocks the time on your calendar. If that first to-do is still too big to start, see [Get unstuck: find the first step that fits your energy](/ai/get-unstuck/).
+The assistant picks a to-do and says why. Then it adds a time box for it on your calendar. On Leantime Cloud or 3.18 with MCP Server 2.2.0, it starts from your to-dos in work order. That takes milestones and priorities into account. If that first to-do is still too big to start, see [Get unstuck: find the first step that fits your energy](/ai/get-unstuck/).
 
 ## What if something goes wrong?
 
 - **The assistant can't create the project:** creating projects needs the Company Manager role or higher. Ask an administrator to create the project, then ask the assistant to fill it.
-- **The milestone dates are off by a day:** the assistant shows dates in UTC. Check them in Leantime, and ask it to move any that are wrong.
+- **The milestone dates are off by a day:** the assistant reads milestone dates in UTC, also on 3.18. Ask it to show them in your time zone before it moves any. Check them in Leantime too.
 - **It put a to-do under the wrong milestone:** tell it which to-do goes where, or drag it in Leantime.
 - **You want to start over:** ask the assistant to delete the to-dos it made. It asks you to confirm first. Or delete the project in Leantime (see [Should I close or delete a finished project?](/using-leantime/managing-projects/#should-i-close-or-delete-a-finished-project)) and start again. Deleting to-dos from chat needs Leantime Cloud, or Leantime 3.18 with MCP Server 2.2.0 or later.
 
