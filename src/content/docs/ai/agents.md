@@ -37,7 +37,7 @@ Where it suits you. Each place does its own job:
 - **On your phone:** the [Leantime app](/using-leantime/mobile-app/) is for your own day. See what's due, focus on one to-do and track time.
 - **In Leantime:** the board, the timeline and the reports show the whole picture.
 
-Once your assistant is connected, you can run your day from it without logging in to Leantime. It can even set up new projects for you. Some admin settings, like installing plugins, stay in Leantime.
+Once your assistant is connected, you can run your day from it without logging in to Leantime. It can even set up new projects for you. Installing plugins and some admin settings stay in Leantime.
 
 ## Do I have to use AI?
 
