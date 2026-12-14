@@ -80,7 +80,7 @@ For step-by-step help with each of these, see [Everyday tasks in the Leantime ap
 - **Now:** a timer for one to-do. Count up while you work, or count down a set length (Pomodoro style). Pause and resume. Then stop and log the time to the to-do, even if you only worked for five minutes. It also offers short moments to breathe.
 - **Notes:** your notes, kept with your projects.
 - **Docs:** read your projects' docs. To write or change them, use the browser (see [How do I read a project's docs?](/using-leantime/mobile-app-how-to/#how-do-i-read-a-projects-docs)).
-- **You:** your calendar, timesheet, inbox and settings, plus **Progress**. In Progress you swipe between **Present**, **This week** and **This month** (see [How do I see what I did this week?](/using-leantime/mobile-app-how-to/#how-do-i-see-what-i-did-this-week)). Progress is only in the app and is just for you.
+- **You:** your calendar, timesheet, inbox and settings, plus **Progress**. It has **Present**, **This week** and **This month** (see [what you did this week](/using-leantime/mobile-app-how-to/#how-do-i-see-what-i-did-this-week)). Progress is only in the app and is just for you.
 - **Plan tomorrow:** pick a few to-dos for the next day. They move to tomorrow's date.
 
 ![Plan Tomorrow: a short list of suggested to-dos to move to tomorrow](/_images/using-leantime/leantime-mobile-app-plan-tomorrow.webp)
