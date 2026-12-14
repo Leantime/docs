@@ -22,14 +22,14 @@ On Leantime Cloud, there's nothing to buy. The marketplace plugins are already i
 
 ## Which do I need: a plugin or a bundle?
 
-- **A plugin** comes in sizes from **up to 3 users** to **up to 250 users**. Choose the size that covers everyone with an active account in your Leantime, not only the people who use the plugin (see [What does "up to 3 users" mean?](/installation/plugin-licenses/#what-does-up-to-3-users-mean) and [Which size do I need?](/installation/plugin-licenses/#which-size-do-i-need)).
-- **A bundle** has all the plugins for one team size, in one purchase. Bundles come in sizes up to 50 users. With 4 or more plugins, a bundle often costs less (see [Should I buy a bundle?](/installation/plugin-licenses/#i-use-4-or-more-plugins-should-i-buy-a-bundle)).
+- **A plugin** comes in sizes from **up to 3 users** to **up to 250 users**. Choose the size for everyone with an active account in your Leantime. That's not only the people who use the plugin. See [What does "up to 3 users" mean?](/installation/plugin-licenses/#what-does-up-to-3-users-mean) and [Which size do I need?](/installation/plugin-licenses/#which-size-do-i-need)
+- **A bundle** has all the plugins for one team size, in one purchase. The biggest bundle is for up to 50 users. With 4 or more plugins, a bundle often costs less (see [Should I buy a bundle?](/installation/plugin-licenses/#i-use-4-or-more-plugins-should-i-buy-a-bundle)).
 
 ## How do I buy a plugin?
 
 1. **Find the plugin.** In Leantime, open **Company → Leantime Apps**, click **Learn More** on a plugin and then **Get a license**. Or go straight to [marketplace.leantime.io](https://marketplace.leantime.io/).
 2. **Check that it supports your Leantime version.** The plugin's page shows the versions it needs, for example "For Leantime v3.13.0 & up". Your version is in Leantime's help menu (the question mark at the top right), under **System**.
-3. **Choose your size** (the number of users) and click **Buy Now** (or **Add to Cart** for a bundle), then check out.
+3. **Choose your size** by your number of users. Click **Buy Now**, or **Add to Cart** for a bundle. Then check out.
 4. **Look for the email** with your order receipt and your license key. Use the email address you bought with to find it later.
 5. **Install the plugin** with the key: see [Installing from the Marketplace](/installation/plugin-installation/#installing-from-the-marketplace).
 

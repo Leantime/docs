@@ -27,7 +27,7 @@ Every user whose status is **Active** counts. Invited users, deactivated users a
 
 ### What are installations?
 
-Each license key works on up to 3 Leantime installations. An installation is one Leantime server. You need this when you move to a new server, for example. It has nothing to do with how many users you have (see [Can I move a plugin license to another server?](#can-i-move-a-plugin-license-to-another-server)).
+Each license key works on up to 3 Leantime installations. An installation is one Leantime server. You need this when you move to a new server, for example. It has nothing to do with how many users you have. See [Can I move a plugin license to another server?](#can-i-move-a-plugin-license-to-another-server)
 
 ### Which size do I need?
 
@@ -55,7 +55,7 @@ For the details, see [What happens when we have more users than the license allo
 
 ### I use 4 or more plugins. Should I buy a bundle?
 
-Usually yes. A bundle has all the plugins, including new ones like [Custom Roles](/plugins/custom-roles/) and the [Weekly Planner](/plugins/weekly-planner/). It often costs less than single plugins. Bundles come in sizes up to 3, 10, 25 and 50 users. For more than 50 users, buy single plugins.
+Usually yes. A bundle has all the plugins, including new ones like [Custom Roles](/plugins/custom-roles/) and the [Weekly Planner](/plugins/weekly-planner/). It often costs less than single plugins. The biggest bundle is for up to 50 users. For more than 50 users, buy single plugins.
 
 You get a separate key for each plugin in the bundle (see [I bought a bundle. Is there one key for all the plugins?](#i-bought-a-bundle-is-there-one-key-for-all-the-plugins)).
 
@@ -104,7 +104,7 @@ Leantime switches the plugin off at its next daily license check. Every Owner an
 To turn it back on, do one of these, then click **Enable** in **My Apps** (Leantime checks the license again when you enable it):
 
 - **Deactivate users who no longer need access.** Deactivated users don't count.
-- **Move to a bigger size.** Upgrade in your account on the marketplace. You get credit for what you paid before, so you only pay for the step up (see [How do I add users or move to a bigger size?](/installation/buy-plugins/#how-do-i-add-users-or-move-to-a-bigger-size)).
+- **Move to a bigger size.** Upgrade in your account on the marketplace. You get credit for what you paid before. You only pay for the step up. See [How do I add users or move to a bigger size?](/installation/buy-plugins/#how-do-i-add-users-or-move-to-a-bigger-size)
 
 The same count is checked when you install or update a plugin. If you're over the limit, the install screen shows the marketplace's error and nothing is installed.
 
