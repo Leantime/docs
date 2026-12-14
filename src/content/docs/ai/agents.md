@@ -12,7 +12,7 @@ checked: "3.18"
 
 Leantime is where your priorities and progress live: what matters, what's done and what's still to do. When you work with AI agents, they work from that same plan. You decide what each agent does. The agents do the work and report back. You spend less time tracking work and more time doing it.
 
-Use the agents you already have, like Claude, ChatGPT or Codex. They connect through Leantime's [MCP server](/installation/leantime-mcp/). It's on in Leantime Cloud. On your own server, it needs the MCP Server plugin.
+Use the agents you already have. Claude and ChatGPT work, and so do coding agents like Codex. They connect through Leantime's [MCP server](/installation/leantime-mcp/). It's on in Leantime Cloud. On your own server, it needs the MCP Server plugin.
 
 ## How does it work?
 
