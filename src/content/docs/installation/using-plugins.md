@@ -1,9 +1,9 @@
 ---
 title: "Plugins"
-description: "The Leantime plugins and what each one adds: strategies, programs, whiteboards, notes, custom fields, recurring to-dos, focus tools and single sign-on."
+description: "Every Leantime plugin and what it adds, from strategies to custom roles. On Leantime Cloud they're on. On your own server, buy and install them with a key."
 head:
   - tag: title
-    content: "Leantime plugins: which one do you need?"
+    content: "Leantime plugins: what each adds and how to install them"
 ---
 
 Plugins add features to Leantime. Each one does one job, like planning a strategy above your projects, sketching on a whiteboard, or repeating a to-do every week. Pick the ones your team needs.
