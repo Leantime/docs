@@ -49,11 +49,11 @@ Want the steps on your calendar too? Ask for it:
 Put the steps on my calendar in order, starting tomorrow at 9.
 ```
 
-On Leantime Cloud or 3.18 with MCP Server 2.2.0, each step lands in your free time during the working day. Each one comes after the one before. A step that doesn't fit moves to the next day.
+On Leantime Cloud or 3.18 with MCP Server 2.2.0, each step becomes a [time box](/knowledge-base/timeboxing/) in your free time during the working day. It has a start and end time on your calendar and in the [Weekly Planner](/using-leantime/weekly-planner/). Each one comes after the one before. A step that doesn't fit moves to the next day.
 
 Good to know:
 
-- **Small steps keep their minutes from Leantime 3.18.** When the assistant adds the steps together, "15 minutes" is saved as a quarter of an hour. One step added on its own only takes whole hours. So does every step before 3.18. For those, ask for an effort size like XS instead.
+- **A time box doesn't log time.** When you start a step, start the timer on it, or ask the assistant: "Start the timer on step 1." Forgot? Ask it to log the time afterwards (see [Time tracking](/using-leantime/timesheets/#how-do-i-start-a-timer-on-a-to-do)).
 - **Ask for smaller steps** if the first one still feels big: "Make step 1 smaller. I want something I can do in ten minutes."
 
 ## Sort the steps by energy
@@ -74,7 +74,7 @@ I have low energy and about 30 minutes. Which one step fits?
 Tell me why, and put it on my calendar at 2 pm today.
 ```
 
-The assistant picks a step by its effort and tags, explains why, and blocks the time on your calendar in Leantime.
+The assistant picks a step by its effort and tags, explains why, and time boxes it on your calendar in Leantime.
 
 Not sure which to-do to pick at all? Ask:
 
