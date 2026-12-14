@@ -228,6 +228,18 @@ On Leantime 3.16 or later and on Leantime Cloud, connect Claude Desktop by signi
 
 Keep the token in `env` as shown. Putting `Bearer YOUR_TOKEN` directly in `args` breaks on Windows because of the space.
 
+#### Where does the API key go?
+
+There's no `api_key` field. An API key goes in a header, like the token. To use one instead of a personal token, change two lines in the example:
+
+```json
+        "--header", "x-api-key:${LEANTIME_AUTH}"
+      ],
+      "env": { "LEANTIME_AUTH": "lt_yourkeyname_yoursecret" }
+```
+
+An API key acts as its API user, not as you (see [API key](#api-key-for-shared-automations)).
+
 ### Cursor
 
 Open **Cursor Settings → MCP → Add new MCP server**, or edit `~/.cursor/mcp.json` (all projects) or `.cursor/mcp.json` (one project):
