@@ -83,7 +83,7 @@ For your own standup across all your projects, ask "Give me my standup: what I f
 Every working day, write the standup for the Leantime project
 "Website Redesign", using what changed since the previous working day
 at 9:00:
-- Done: to-dos that are Done and changed since then.
+- Done: to-dos moved to Done since then.
 - In progress: to-dos In Progress, with who has them and the hours
   logged on them.
 - Waiting for approval: to-dos in Waiting for Approval.
@@ -106,7 +106,7 @@ Good to know:
 
 ## What does "done since yesterday" mean?
 
-On Leantime Cloud or 3.18 with MCP Server 2.2.0, it means moved to Done since the time you give. Leantime reads that from each to-do's status history, with who closed it. A to-do finished last week and edited yesterday doesn't count again.
+On Leantime Cloud or 3.18 with MCP Server 2.2.0, it means moved to Done since the time you give. That goes for the short request and for the scheduled one. Leantime reads that from each to-do's status history, with who closed it. A to-do finished last week and edited yesterday doesn't count again.
 
 On older versions, the assistant finds to-dos that are **Done** now and were **changed** since the time you give. It filters on when a to-do last changed, not on when it was moved to Done. So:
 

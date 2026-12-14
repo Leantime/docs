@@ -77,7 +77,7 @@ To read it yourself without posting it, leave out the last four lines of the req
 ```
 Every Friday, write the weekly summary for the Leantime project
 "Website Redesign", for the week since Monday:
-- Done: to-dos that are Done and changed this week.
+- Done: to-dos moved to Done this week.
 - Waiting for approval and Blocked: each to-do with who has it.
 - Coming up: open to-dos due next week, and anything overdue.
 - Milestones: each one's progress and end date.
