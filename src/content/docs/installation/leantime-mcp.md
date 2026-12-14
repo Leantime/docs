@@ -30,6 +30,8 @@ Leantime is open source project management for non-project managers. Its MCP Ser
 
 The assistant only sees and changes what **your** Leantime account can see and change. It works the same way the Leantime app does, with the same project access and role.
 
+It works for agents too. Several AI agents can share your projects. Each gets its own to-dos and hands its work back to you. See [How Leantime works with your AI agents](/ai/agents/).
+
 This page is the setup. For what to ask once you're connected, see [Use Leantime from your AI assistant](/ai/use-leantime-from-your-ai-assistant/).
 
 **On this page**
