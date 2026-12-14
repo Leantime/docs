@@ -37,6 +37,14 @@ Never empty the database of a Leantime that's already in use. An existing instal
 
 **Note:** A log line like `Table 'leantime.zp_user' doesn't exist` before you've run the installer is expected. It means Leantime hasn't been installed yet.
 
+### "There was an error installing the database"
+
+The installer shows this when it can't create Leantime's tables. The real error is in the log (see [Where do I find the error?](#where-do-i-find-the-error)). It's usually one of these:
+
+- **Tables from an earlier try are still there.** The installer creates every table from scratch, so leftover `zp_` tables make it fail. Empty the database, or create a new one, and open `/install` again.
+- **The database user can't create tables,** or the database in `LEAN_DB_DATABASE` doesn't exist. Create the database, and give the user full rights on it (see [Get the files and the database ready](/installation/package-installation/#get-the-files-and-the-database-ready)).
+- **The database server is too old.** Leantime needs MySQL 8.0 or later, MariaDB 10.6 or later, or PostgreSQL (see [System requirements](/installation/system-requirements/)).
+
 ### 500 Internal Server Error right after installing
 
 - **The database settings are wrong.** Put the port in `LEAN_DB_PORT`, not in `LEAN_DB_HOST`. If `localhost` fails, try `127.0.0.1`: MySQL treats them as different hosts with different permissions.
