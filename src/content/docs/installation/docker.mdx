@@ -196,6 +196,16 @@ With Compose, use `docker compose exec leantime php bin/leantime db:migrate`. Fo
 
 Install them from **My Apps** in Leantime as usual. They are saved in the `plugins` volume, so keep that volume mounted. Without it, plugins disappear when the container is recreated. See [Install and configure plugins](/installation/plugin-installation/).
 
+## How does the health check work?
+
+The Leantime image checks itself. Every 30 seconds it calls `http://localhost:8080` inside the container. After 3 failed checks in a row, Docker marks the container **unhealthy**. Run `docker compose ps` to see its state.
+
+The example Docker Compose file checks the database too, with `mysqladmin ping` every 10 seconds. Leantime starts only once the database is healthy (`depends_on` with `condition: service_healthy`). The first start can take minutes on slow storage. Failed checks in the first 5 minutes don't count.
+
+For your own check, like an uptime monitor or a load balancer, use `http://<your server>:8080/health`. It returns `{"status":"ok"}`, or an error when the database can't be reached.
+
+Is the container unhealthy? See [The container is unhealthy, or nginx keeps restarting](/installation/docker-troubleshooting/#the-container-is-unhealthy-or-nginx-keeps-restarting).
+
 ## What if something goes wrong?
 
 - [Docker troubleshooting](/installation/docker-troubleshooting/) covers containers that won't start, `unhealthy` status and redirect loops.
