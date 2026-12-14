@@ -62,10 +62,12 @@ An exam needs more than a due date. Ask for study steps before it:
 
 ```
 Add three study to-dos before the midterm: one each week for the
-three weeks before it. Remind me more for the midterm itself.
+three weeks before it. Remind me more for the last one.
 ```
 
-The midterm then shows in your morning summary for the three days before it (see [Reminders](/using-leantime/reminders/#how-do-i-choose-how-often-a-to-do-reminds-me)).
+That study to-do then shows in your morning summary every morning from its start date until it's due. Without a start date, it shows for the three days before (see [Reminders](/using-leantime/reminders/#how-do-i-choose-how-often-a-to-do-reminds-me)).
+
+The midterm itself is a milestone. Milestones have no reminder choices. A milestone assigned to you shows in your summary a week before and the day before it ends.
 
 ## Keep the class details in a doc
 
@@ -101,7 +103,7 @@ Each person sees their part in their own to-dos, with the due date.
 Look over these once the class is set up:
 
 - **The dates.** Syllabuses change. When the professor moves a date, ask the assistant to move the to-do too.
-- **The times.** A to-do's due date is a day. If something is due at 9 am, put it the day before.
+- **The times.** A due date can have a time. If something is due at 9 am, ask the assistant to set the time too.
 - **The order.** Each milestone should start after the one before. Then the class shows in order on the project's timeline.
 
 ## What if something goes wrong?

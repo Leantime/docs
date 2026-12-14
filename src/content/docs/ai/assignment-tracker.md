@@ -67,10 +67,10 @@ Done to-dos show crossed through on their day in the Weekly Planner. Want to see
 Leantime's morning summary lists what's due today and tomorrow (see [Reminders](/using-leantime/reminders/)). For a big paper or an exam, that's too late. Ask for more:
 
 ```
-Remind me more for the essay draft and the midterm.
+Remind me more for the essay draft and the midterm study to-dos.
 ```
 
-Those to-dos then show in your morning summary every day for the three days before they're due.
+Those to-dos then show in your morning summary every morning from their start date until they're due. Without a start date, they show for the three days before. The midterm itself is a milestone, so it has no reminder choices. A milestone assigned to you shows in your summary a week before and the day before it ends.
 
 ## Look back on Friday
 
@@ -92,7 +92,7 @@ It's a rough count. Leantime gives the assistant the date a to-do last changed, 
 Most problems are one of these:
 
 - **An assignment is missing:** it isn't in Leantime yet. Ask the assistant to add it to the right class with its due date.
-- **The list stops short:** the assistant reads up to 20 to-dos per class at a time. Ask it to look again for one class.
+- **The list stops short:** the assistant reads up to 20 to-dos per class unless you ask for more. Ask it to read only open to-dos, or up to 100 per class.
 - **A due date is wrong:** the professor moved it. Ask the assistant to change the to-do's due date.
 
 ## Questions people ask
