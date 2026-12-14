@@ -10,7 +10,7 @@ plugin:
 checked: "3.18"
 ---
 
-Leantime is where your priorities and progress live: what matters, what's done and what's still to do. When you work with AI agents, they work from that same plan. You decide what each agent does. The agents do the work and report back. You spend less time tracking work and more time doing it.
+Leantime is a shared plan for you and your AI agents, tied to why the work matters. It holds your priorities and progress: what matters, what's done and what's still to do. Agents take work from the plan and report back into it. They log their decisions with the reasons (see [Keep a decision log your AI assistant can read](/ai/decision-log/)). You decide what each agent does, and you review what it did. You spend less time tracking work and more time doing it.
 
 Use the agents you already have. Claude and ChatGPT work, and so do coding agents like Codex. They connect through Leantime's [MCP server](/installation/leantime-mcp/). It's on in Leantime Cloud. On your own server, it needs the MCP Server plugin.
 
@@ -18,7 +18,7 @@ Use the agents you already have. Claude and ChatGPT work, and so do coding agent
 
 You stay in charge of the plan. The agents work inside it:
 
-- **You set the direction.** Your projects, milestones and goals say what matters. An agent reads them before it starts.
+- **You set the direction.** Your projects, milestones and goals say what matters and why. An agent reads them before it starts.
 - **Each agent has its own to-do list.** Tag to-dos for an agent, like `agent-docs`. It only works on to-dos with its tag. So several agents can share a project (see [Give each AI agent its own to-do list](/ai/agent-todo-lists/)).
 - **Agents report as they go.** An agent comments on the to-do with its plan, what it did and what it decided. The work and its history stay in one place.
 - **You review.** When an agent is done, it hands the to-do back to you in **Waiting for Approval**. It's finished when you say so.
@@ -37,7 +37,7 @@ Where it suits you. Each place does its own job:
 - **On your phone:** the [Leantime app](/using-leantime/mobile-app/) is for your own day. See what's due, focus on one to-do and track time.
 - **In Leantime:** the board, the timeline and the reports show the whole picture.
 
-Project setup and settings stay in Leantime.
+Once your assistant is connected, you can run your day from it without logging in to Leantime. Project setup and settings stay in Leantime.
 
 ## Do I have to use AI?
 

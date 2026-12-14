@@ -6,7 +6,7 @@ head:
     content: "AI with Leantime: MCP, L.E.O. and AI-assisted setup"
 ---
 
-Leantime holds your priorities and progress: what matters, what's done and what's still to do. If you work with AI, your assistants and agents can work from that same plan. Each agent can have its own to-dos, report as it works and hand work back for you to review. You spend less time tracking and more time doing the work.
+Leantime holds your priorities and progress: what matters, why it matters, what's done and what's still to do. If you work with AI, it's a shared plan for you and your agents. Agents take work from it and report back into it. They log their decisions with the reasons, and you review what they did. Once your assistant is connected, you can run your day from it without logging in to Leantime. You spend less time tracking and more time doing the work.
 
 AI is your choice. Leantime works fully without it (see [Do I have to use AI?](#do-i-have-to-use-ai)).
 
