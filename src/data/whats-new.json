@@ -722,6 +722,40 @@
   "mobile": [
     {
       "version": "1.1.0",
+      "update": 7,
+      "released": "2026-12-12",
+      "items": [
+        {
+          "title": "Your one thing, on the web",
+          "text": "The one thing you choose each morning also shows in the Weekly Planner on the web. Your workspace needs the Weekly Planner and Leantime 3.18 or later. Choose it at the top of Today.",
+          "link": "/using-leantime/mobile-app-how-to/#how-do-i-choose-my-one-thing-for-today"
+        }
+      ]
+    },
+    {
+      "version": "1.1.0",
+      "update": 6,
+      "released": "2026-12-12",
+      "items": [
+        {
+          "title": "Tags on tasks",
+          "text": "Add or remove tags on a task, then filter your tasks by tag. On a task, under Tags. To filter, use the filter icon on Tasks.",
+          "link": "/using-leantime/mobile-app-how-to/#how-do-i-update-or-finish-a-task"
+        },
+        {
+          "title": "Finished work, by project",
+          "text": "This month now lists what you finished under each project. Go to You → Progress and swipe to This month.",
+          "link": "/using-leantime/mobile-app-how-to/#how-do-i-see-what-i-did-this-week"
+        },
+        {
+          "title": "Recent projects first",
+          "text": "The projects you worked on most recently come first. Starred projects stay at the top. Under You → Your Projects.",
+          "link": "/using-leantime/mobile-app-how-to/#how-do-i-see-how-a-project-is-going"
+        }
+      ]
+    },
+    {
+      "version": "1.1.0",
       "update": 5,
       "released": "2026-12-10",
       "items": [

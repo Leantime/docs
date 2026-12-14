@@ -71,6 +71,7 @@ Tap the task to open it.
 - **Finish it:** tap **Done**. Tap it again to reopen the task.
 - **Change the status:** tap the status, for example **In Progress**, and pick another one from your project's statuses.
 - **Change the details:** tap the priority or effort at the top, or **Due Date**, **Milestone**, **Assignee** or **Collaborators**. **Edit** changes the description. Subtasks are below. Tap one to tick it off.
+- **Tags:** tap **Tags** to add or remove them. Tap **Done** at the top right when you're finished. **Collaborators** works the same way.
 - **Comment:** scroll down to **Comments**, write your comment and tap send. Tap **React** under a comment to react to it.
 - **Files:** attached files are listed under the comments. Tap one to open it in your browser. Add files in the browser.
 
@@ -80,7 +81,7 @@ The task saves each change right away. If a change can't be saved, the app puts 
 
 **Tasks** lists your open tasks from every project, grouped into Overdue, Today and later. Tasks you only collaborate on are in their own **Collaborating** group. The chips at the top narrow the list: **All**, **Quick Wins**, **Today**, **Tomorrow**, **This Week**, **Overdue** and **Done**.
 
-At the top right, the magnifier searches your tasks. The arrows change the order.
+At the top right, the magnifier searches your tasks. The filter icon narrows the list by priority, tag or project. The arrows change the order.
 
 To finish a task without opening it, swipe it right and tap **Done**. Tap **Undo** within about five seconds if you didn't mean to.
 
@@ -92,7 +93,7 @@ Open **You → Your Projects**. Each project shows:
 - **Project progress:** how much of it is done, like "51% complete".
 - **Its team,** as avatars.
 
-Tap the star next to a project to keep it at the top. Starred projects come first.
+Tap the star next to a project to keep it at the top. Starred projects come first, then the projects you worked on most recently.
 
 ![Your Projects: three projects, each with its status, its progress as a percentage and its team](/_images/using-leantime/leantime-mobile-app-your-projects-progress.webp)
 
@@ -108,7 +109,7 @@ Open **You → Progress** and swipe to **This week**. It shows one card for each
 - the tasks in progress
 - the project's next milestone
 
-**Present** shows where you stand right now, and **This month** what you closed and helped with. Progress is only in the app and is just for you.
+**Present** shows where you stand right now. **This month** lists what you finished, under each project. Progress is only in the app and is just for you.
 
 ## How do I track my time?
 
