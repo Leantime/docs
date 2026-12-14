@@ -17,7 +17,7 @@ glance:
   result: "Small steps with effort sizes under your to-do, one picked for right now and on your calendar"
 ---
 
-Some to-dos are too big to start. You know what to do, and you still can't begin. That's task paralysis, and it isn't laziness. (If the to-do isn't too big but just doesn't matter to you, see [Find a reason to start a to-do you keep putting off](/ai/find-your-why/).) Your AI assistant can work backwards from the finished result to a first step small enough to do now. Then it picks the step that fits the energy you have, not the energy you wish you had.
+Some to-dos are too big to start. You know what to do, and you still can't begin. That's task paralysis, and it isn't laziness. (If the to-do isn't too big but just doesn't matter to you, see [Find a reason to start a to-do you keep putting off](/ai/find-your-why/).) Your AI assistant can help you beat it. It works backwards from the finished result to a first step small enough to do now. Then it picks the step that fits the energy you have, not the energy you wish you had.
 
 ## Work backwards from done
 
