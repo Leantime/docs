@@ -35,23 +35,17 @@ On Leantime Cloud, there's nothing to buy. The marketplace plugins are already i
 
 ## I bought a bundle. Which key do I use?
 
-**Each plugin in a bundle has its own license key. Each key only installs its own plugin.** Install the plugins one at a time:
+Either one. Each plugin in a bundle has its own license key. Your bundle key works for every plugin in the bundle too. Install the plugins one at a time:
 
 1. In **Company → Leantime Apps**, open the plugin's own card, not the bundle's. A bundle's card has no **Install** button.
-2. Paste the key for that plugin, and click **Install**.
-3. Repeat for the next plugin, with its key.
-
-A key for the bundle as a whole doesn't install anything. If Leantime doesn't accept a key, check that it's the one for the plugin you're installing.
+2. Paste the plugin's key or your bundle key, and click **Install**.
+3. Repeat for the next plugin.
 
 ### Do new plugins get added to my bundle?
 
-Yes, while your updates and support plan is active. When we add a plugin to a bundle, you get it at your bundle's size at no extra cost. Install it with its own key. You find it in **My Account → License Keys** on [marketplace.leantime.io](https://marketplace.leantime.io/).
+Yes, while your updates and support plan is active. When we add a plugin to a bundle, you get it at your bundle's size at no extra cost. Install it with your bundle key. Or use its own key from **My Account → License Keys** on [marketplace.leantime.io](https://marketplace.leantime.io/).
 
 Has your plan ended? Renew it in **My Account → Subscriptions**. Then you get the plugins added since it ended (see [Do I have to pay every year?](#do-i-have-to-pay-every-year)).
-
-### I bought a plugin that's already in my bundle. Can I get a refund?
-
-Yes. [Contact us](https://marketplace.leantime.io/contact/) and we'll refund it.
 
 ## Do I have to pay every year?
 
@@ -102,12 +96,9 @@ Upgrade in your account on the marketplace. You get credit for what you paid bef
 
 To switch from single plugins to a bundle, [contact us](https://marketplace.leantime.io/contact/). You can't do it from your account. We'll credit what you paid.
 
-## I chose the wrong number of users. What can I do?
+## I bought the wrong plugin or the wrong number of users. What can I do?
 
-It depends on which way it's wrong:
-
-- **Too few users:** upgrade to a bigger size in your marketplace account. You only pay for the step up.
-- **Too many users, or the wrong plugin:** [contact us](https://marketplace.leantime.io/contact/) and we'll sort it out.
+To move to a bigger size, upgrade in your marketplace account. You only pay for the step up. For anything else, [contact us](https://marketplace.leantime.io/contact/) and we'll sort it out.
 
 ## Where do I find my license key later?
 

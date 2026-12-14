@@ -57,7 +57,7 @@ For the details, see [What happens when we have more users than the license allo
 
 Usually yes. A bundle has all the plugins, including new ones like [Custom Roles](/plugins/custom-roles/) and the [Weekly Planner](/plugins/weekly-planner/). It often costs less than single plugins. Plugins we add later come with it while your updates plan is active. See [Do new plugins get added to my bundle?](/installation/buy-plugins/#do-new-plugins-get-added-to-my-bundle) The biggest bundle is for up to 50 users. For more than 50 users, buy single plugins.
 
-You get a separate key for each plugin in the bundle (see [I bought a bundle. Is there one key for all the plugins?](#i-bought-a-bundle-is-there-one-key-for-all-the-plugins)).
+Your bundle key installs every plugin in the bundle (see [I bought a bundle. Is there one key for all the plugins?](#i-bought-a-bundle-is-there-one-key-for-all-the-plugins)).
 
 ### I bought single plugins. Can I switch to a bundle?
 
@@ -75,7 +75,7 @@ In the email with your order receipt from [marketplace.leantime.io](https://mark
 
 ### I bought a bundle. Is there one key for all the plugins?
 
-No. A bundle gives you a separate license key for each plugin in it. You install each plugin on its own with its own key. The install screen takes one plugin's key at a time.
+Yes. Your bundle key works for every plugin in the bundle. Each plugin also has its own key. Use either one. You still install each plugin on its own (see [I bought a bundle. Which key do I use?](/installation/buy-plugins/#i-bought-a-bundle-which-key-do-i-use)).
 
 ### Where do I enter the license key?
 
