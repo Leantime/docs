@@ -19,7 +19,8 @@ const DOCS_DIR = new URL('./src/content/docs/', import.meta.url);
 const pageExists = (slug) =>
 	['.md', '.mdx', '/index.md', '/index.mdx'].some((ext) => existsSync(new URL(slug + ext, DOCS_DIR)));
 const USE_LEANTIME_GROUPS = [
-	['Your day', ['my-work-dashboard', 'weekly-planner', 'search', 'calendars', 'timesheets|Time tracking', 'notes', 'notifications', 'reminders', 'account-settings|Your account', 'keyboard-shortcuts', 'accessibility', 'mobile-app|On your phone', 'mobile-app-how-to|Everyday tasks in the app']],
+	['Your day', ['my-work-dashboard', 'weekly-planner', 'search', 'calendars', 'timesheets|Time tracking', 'notes', 'notifications', 'reminders']],
+	['Your account and phone', ['account-settings|Your account', 'mobile-app|On your phone', 'mobile-app-how-to|Everyday tasks in the app', 'keyboard-shortcuts', 'accessibility']],
 	['Plan and track', ['managing-projects', 'task-management|To-Dos', 'swimlanes|Kanban swimlanes', 'tags', 'custom-fields|Custom Fields', 'roadmap-planning|Milestones', 'sprints', 'goals']],
 	['Above your projects', ['programs', 'strategies']],
 	['Think', ['idea-management|Ideas', 'blueprints', 'whiteboards', 'retrospectives']],
@@ -98,14 +99,14 @@ const useLeantimeGroups = USE_LEANTIME_GROUPS.map(([label, pages]) => ({
 })).filter((group) => group.items.length > 0);
 
 // AI, plugins and project management concepts, in reading order. Pages appear once their file exists.
-// The AI recipes sit in their own group inside AI with Leantime, at AI_RECIPES_LABEL's place:
+// AI with Leantime is its own top-level group. The AI guides sit in it at AI_GUIDES_SLOT's place, one level down:
 // AI guides (ai/guides), then one collapsed group per section of that page (src/lib/recipe-groups.mjs, which the
 // breadcrumbs in src/routeData.ts read too). Every page in ai/ must be in a group or in AI_PAGES.
-const AI_RECIPES_LABEL = 'What your AI assistant can do';
+const AI_GUIDES_SLOT = 'AI guides and their groups';
 const AI_PAGES = [
 	'ai|Overview',
 	'ai/use-leantime-from-your-ai-assistant',
-	AI_RECIPES_LABEL,
+	AI_GUIDES_SLOT,
 	'ai/leantime-cloud-ai|L.E.O. in Leantime Cloud',
 	'installation/leantime-mcp|MCP server: connect your assistant',
 	'ai/working-with-ai',
@@ -119,7 +120,7 @@ const aiRecipeItems = [
 ];
 const placedAiPages = new Set([
 	AI_RECIPES_PAGE,
-	...AI_PAGES.map((entry) => entry.split('|')[0]),
+	...AI_PAGES.filter((entry) => entry !== AI_GUIDES_SLOT).map((entry) => entry.split('|')[0]),
 	...AI_RECIPE_GROUPS.flatMap((group) => group.items.map((entry) => entry.split('|')[0])),
 ]);
 const unplacedAiPages = readdirSync(new URL('ai/', DOCS_DIR))
@@ -130,12 +131,16 @@ if (unplacedAiPages.length) {
 	throw new Error(`Add ${unplacedAiPages.join(', ')} to a group in src/lib/recipe-groups.mjs (or to AI_PAGES in astro.config.mjs).`);
 }
 const aiItems = AI_PAGES.flatMap((entry) => {
-	if (entry !== AI_RECIPES_LABEL) return menuEntries([entry]);
-	return aiRecipeItems.length ? [{ label: AI_RECIPES_LABEL, items: aiRecipeItems }] : [];
+	if (entry !== AI_GUIDES_SLOT) return menuEntries([entry]);
+	return aiRecipeItems;
 });
+// Plugins sit under Self-host Leantime: on Leantime Cloud they're already on, and how to use each one is under Use Leantime.
 const PLUGIN_PAGES = [
 	'installation/using-plugins|Overview',
-	'plugins/whats-new|Plugin updates',
+	'installation/buy-plugins|Buying plugins',
+	'installation/plugin-installation|Installing plugins',
+	'installation/plugin-licenses|Licenses and updates',
+	'plugins/whats-new|What\'s new in plugins',
 	'plugins/strategy-pro',
 	'plugins/programs',
 	'plugins/whiteboards',
@@ -398,9 +403,11 @@ export default defineConfig({
 					label: 'Use Leantime',
 					items: [
 						...useLeantimeGroups,
-						{ label: 'AI with Leantime', items: aiItems },
-						{ label: 'Plugins', items: menuEntries(PLUGIN_PAGES) },
 					],
+				},
+				{
+					label: 'AI with Leantime',
+					items: aiItems,
 				},
 				{
 					label: 'Project management concepts',
@@ -433,9 +440,6 @@ export default defineConfig({
 							items: [
 								{ label: 'Overview', slug: 'installation/configuration' },
 								{ label: 'Email', slug: 'installation/email-configuration' },
-								...menuEntries(['installation/buy-plugins|Buying plugins']),
-								{ label: 'Installing plugins', slug: 'installation/plugin-installation' },
-								{ label: 'Plugin licenses & updates', slug: 'installation/plugin-licenses' },
 								{ label: 'Authentication', slug: 'installation/authentication-configuration' },
 								{ label: 'Keycloak SSO', slug: 'installation/keycloak-sso' },
 								...menuEntries(['installation/reverse-proxy|Reverse proxy']), // appears once docs#102 is converted
@@ -443,6 +447,7 @@ export default defineConfig({
 								{ label: 'Mobile app', slug: 'installation/mobile-app-setup' },
 							],
 						},
+						{ label: 'Plugins', items: menuEntries(PLUGIN_PAGES) },
 						...menuEntries(['installation/security-checklist|Secure your server']),
 						{ label: 'Backup & Restore', slug: 'installation/backup-restore' },
 						{ label: 'Move to a new server', slug: 'installation/move-server' },
@@ -504,8 +509,8 @@ export default defineConfig({
 						'- For bugs, use GitHub issues at https://github.com/Leantime/leantime/issues. Report security issues privately as described at https://docs.leantime.io/development/security/.',
 					].join('\n'),
 					customSets: [
-						{ label: 'Self-hosting', description: 'install, configure, upgrade, back up and troubleshoot self-hosted Leantime', paths: ['installation/**'] },
-						{ label: 'Using Leantime', description: 'user guides, AI and MCP, plugins and project management concepts', paths: ['using-leantime/**', 'getting-started/**', 'knowledge-base/**', 'ai/**', 'plugins/**', 'blueprints/**', 'installation/leantime-mcp', 'installation/using-plugins'] },
+						{ label: 'Self-hosting', description: 'install, configure, upgrade, back up and troubleshoot self-hosted Leantime, and buy and install plugins', paths: ['installation/**', 'plugins/**'] },
+						{ label: 'Using Leantime', description: 'user guides, AI and MCP, and project management concepts', paths: ['using-leantime/**', 'getting-started/**', 'knowledge-base/**', 'ai/**', 'blueprints/**', 'installation/leantime-mcp'] },
 						{ label: 'AI and recipes', description: 'use Claude, ChatGPT or another AI assistant with Leantime: the MCP server, what it can do, and step-by-step recipes', paths: ['ai/**', 'installation/leantime-mcp'] },
 						{ label: 'Developers', description: 'JSON-RPC API, CLI, plugin development and event hooks', paths: ['api', 'api/usage', 'development/**', 'technical/**', 'installation/development'] },
 					],

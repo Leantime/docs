@@ -30,6 +30,8 @@ Yes, with the numbers. The assistant adds up the hours your team logged on each 
 - [Track every grant across your programs](/ai/grant-tracking/)
 - [Report time and effort on a grant](/ai/time-and-effort-reporting/)
 
+All the grant guides are together in [AI for grant writing and reporting](/ai/guides/#ai-for-grant-writing-and-reporting).
+
 ## Can AI make a logic model or a strategic plan?
 
 It can draft one from what you already wrote. The assistant reads a grant proposal or a theory of change and pulls out the parts. Then it sets up the goals and the work in Leantime, so the plan tracks real progress.

@@ -116,7 +116,7 @@ For ADHD and other neurodivergent minds, and for anyone who finds starting hard.
 
 ## AI for nonprofits
 
-For the reports and plans boards and funders ask for. Most of these use strategies and programs, which come with the Strategy Pro and Programs plugins. Both are on in Leantime Cloud. For an overview, see [How to use AI for nonprofit work with Leantime](/ai/ai-for-nonprofits/).
+For the reports and plans boards and funders ask for. Most of these use strategies and programs, which come with the Strategy Pro and Programs plugins. Both are on in Leantime Cloud. For an overview, see [How to use AI for nonprofit work with Leantime](/ai/ai-for-nonprofits/). For grant applications and funder reports, see [AI for grant writing and reporting](#ai-for-grant-writing-and-reporting).
 
 | You want | Guide | Also needs |
 | --- | --- | --- |
@@ -126,9 +126,11 @@ For the reports and plans boards and funders ask for. Most of these use strategi
 | A one-page board report for the quarter, with the strategy report attached as a PDF | [Prepare a quarterly board report](/ai/board-report/) <span class="lt-pills"><span class="lt-pill lt-pill-time">About 10 min</span></span> | <span class="lt-pill">Strategy Pro</span> <span class="lt-pill">Programs</span> |
 | Your theory of change as real work: milestones for outputs, to-dos for activities and goals for outcomes | [Turn your theory of change into a work plan](/ai/theory-of-change-to-work-plan/) <span class="lt-pills"><span class="lt-pill lt-pill-time">About 10 min</span></span> | <span class="lt-pill">Programs</span> |
 
-## AI for grant writing
+<span id="ai-for-grant-writing"></span>
 
-For grant writing and grant management. These guides take on the slow parts. For the application: the logic model, the evaluation plan and the budget. Once you're funded: progress reports, tracking and effort reporting.
+## AI for grant writing and reporting
+
+For grant writing and grant reporting. They work for nonprofits, universities and research labs. These guides take on the slow parts. For the application: the logic model, the evaluation plan and the budget. Once you're funded: progress reports, tracking and effort reporting.
 
 | You want | Guide | Also needs |
 | --- | --- | --- |
@@ -143,7 +145,7 @@ For grant writing and grant management. These guides take on the slow parts. For
 
 ## AI for research
 
-For theses, research projects and grant-funded studies, often run by one person with a deadline far away.
+For theses, research projects and grant-funded studies, often run by one person with a deadline far away. Grant work like effort reporting is in [AI for grant writing and reporting](#ai-for-grant-writing-and-reporting).
 
 | You want | Guide | Also needs |
 | --- | --- | --- |
