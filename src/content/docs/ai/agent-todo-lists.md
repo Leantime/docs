@@ -64,34 +64,29 @@ You are the agent for the tag "agent-site" in the Leantime project
 "Website Redesign".
 
 Finding your to-dos:
-- Look up the project's statuses first: the to-do list shows them
-  as numbers.
 - Your to-dos are the open ones tagged "agent-site". Leave every
   other to-do alone.
 - Skip the ones that are "Blocked" or "Waiting for Approval".
-- Work in this order: highest priority first, then the earliest due
-  date, then the oldest.
+- Start with the most urgent.
 
 Working on a to-do:
 1. Read its description and all its comments first.
 2. Set it to "In Progress", and add a comment with your plan.
 3. Do the work. Put the result in a comment: the text, a summary,
    or a link.
-4. Set it to "Waiting for Approval". Never set "Done".
+4. Set it to "Waiting for Approval".
 5. If you can't do it, or something is unclear, add a comment with
    your question, set it to "Blocked", and go on to the next one.
 
 Don't change who a to-do is assigned to, its tags or its description.
-Start every comment with "Claude:". Write comments in HTML, with
-paragraphs and lists.
+Start every comment with "Claude:".
 ```
 
 Why some of these rules matter:
 
 - **"Start every comment with Claude:"** The agent signs in as you, so its comments show your name. Use the agent's name, so the team can tell its comments apart.
-- **"Don't change its tags or its description."** When an agent changes tags, it sends the whole list. It can drop tags someone else added. Comments keep the agent's work separate from what you wrote.
-- **"Write comments in HTML."** Line breaks in plain text can run together into one paragraph in Leantime.
-- **"Never set Done."** Done is your call, after you've reviewed the work.
+- **"Don't change its tags or its description."** Comments keep the agent's work separate from what you and your team wrote.
+- **"Waiting for Approval."** You look at the work before it counts as done. Rather let the agent close its own to-dos? Change "Waiting for Approval" to "Done" in the rules.
 
 ## Step 3: Set it up on your platform
 
@@ -173,7 +168,7 @@ Open the project's to-dos and look at **Waiting for Approval** and **Blocked**, 
 
 ## Good to know
 
-- **Name the project.** The assistant's to-do tools can't filter by tag yet. The agent reads the project's open to-dos instead and keeps the ones with its tag. Across all your projects, a search returns 20 to-dos unless the agent asks for more.
+- **Tags match whole.** On Leantime Cloud or Leantime 3.18 with MCP Server 2.2.0, the agent finds its to-dos by tag across your projects. The tag `agent` doesn't match `agent-done`. A search returns 20 to-dos unless the agent asks for more. With many to-dos, name the project or ask for more. On older versions, name the project: the agent reads its open to-dos and keeps the ones with its tag.
 - **The agent works as you.** It sees and changes what your account can. The to-dos' history shows your name. To give an agent its own name, connect it with its own Leantime user (see [Running an AI agent as a team member](/installation/leantime-mcp/#running-an-ai-agent-as-a-team-member)). That user counts like any other: toward your Leantime Cloud plan and your plugin licenses.
 - **Running several agents at once?** Give each one its own name: its own user, or the agent's name at the start of each comment, as in the rules above. Have each agent clean up only what it created, never "everything since" a point in time. Another agent may have added things in between.
 - **One tag, one agent.** Setting a to-do to In Progress tells other agents it's taken, but it doesn't lock it. Two agents with the same tag can both start on the same to-do. The last change wins. Keep each agent's tag its own.
@@ -183,7 +178,8 @@ Open the project's to-dos and look at **Waiting for Approval** and **Blocked**, 
 ## Related
 
 - [Run a team of AI agents that hand work to each other](/ai/agents-hand-off/): agents leave work for each other
+- [Keep a decision log your AI assistant can read](/ai/decision-log/): agents read and write the why
 - [Hand to-dos to a coding agent](/ai/coding-agent/)
-- [How to use AI for the project work you already do](/ai/recipes/): more recipes
+- [AI guides for Leantime](/ai/guides/): more guides
 - [Use Leantime from your AI assistant](/ai/use-leantime-from-your-ai-assistant/)
 - [MCP server: connect your own assistant](/installation/leantime-mcp/)

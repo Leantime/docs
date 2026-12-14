@@ -49,6 +49,8 @@ Tap **Choose today's must-do** on Today. The app asks **What's your one thing to
 
 Your choice becomes due today and sits at the top of Today as **Today's must-do**. Tap **Start** on the card to start working on it (later it says **Resume**, or **Continue** while the timer runs). Tap the card to open the task. To change your one thing, tap **★ Today's must-do** at the top of the card.
 
+With Leantime 3.18 or later and the [Weekly Planner](/using-leantime/weekly-planner/), your one thing also shows on the web. It's first in today's column of the Weekly Planner, marked **⭐ Your one thing** (see [How does it work with my one thing from the phone?](/using-leantime/weekly-planner/#how-does-it-work-with-my-one-thing-from-the-phone)). A new phone, or the app after a reinstall, picks it back up.
+
 If your phone doesn't allow Leantime notifications yet, the app asks **Want a nudge each morning?** It asks the first time you confirm. The nudge opens this screen at the start of your work day. With Leantime 3.17 or later, it only comes when something is coming up. Tap **Turn on**, or **Not now**. If you've already said no to notifications on your iPhone, the button is **Open Settings** instead. Allow them there.
 
 ## How do I add a task?

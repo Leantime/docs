@@ -51,7 +51,7 @@ To read it yourself without posting it, leave out the last four lines of the req
 
 > A scheduled run that reads Leantime was tested in Claude. Posting the summary on a schedule wasn't. Read the first few summaries it posts before you rely on it.
 
-1. **Add Leantime as a connector in Claude** (see [Add Leantime as a connector in Claude](/ai/recipes/#add-leantime-as-a-connector-in-claude)). A scheduled task runs in the cloud. It uses the connectors of your Claude account, not a Leantime connection you added in Claude Code on your computer.
+1. **Add Leantime as a connector in Claude** (see [Add Leantime as a connector in Claude](/ai/guides/#add-leantime-as-a-connector-in-claude)). A scheduled task runs in the cloud. It uses the connectors of your Claude account, not a Leantime connection you added in Claude Code on your computer.
 2. **In a Claude chat, ask for it on a schedule.** Start with when, like "Every Friday at 3pm," then give it instructions like these (see [Have your AI assistant check in on a schedule](/ai/assistant-on-a-schedule/)). If you work in Claude Code, you can create it at [claude.ai/code/routines](https://claude.ai/code/routines) or with `/schedule` instead.
 
 ```
@@ -92,7 +92,7 @@ Good to know:
 
 ## Related
 
-- [How to use AI for the project work you already do](/ai/recipes/): more recipes
+- [AI guides for Leantime](/ai/guides/): more guides
 - [Get a standup report every morning](/ai/standup-report/)
 - [Use Leantime from your AI assistant: routines worth keeping](/ai/use-leantime-from-your-ai-assistant/#routines-worth-keeping)
 - [Projects: what's on the project overview](/using-leantime/managing-projects/#whats-on-the-project-overview)

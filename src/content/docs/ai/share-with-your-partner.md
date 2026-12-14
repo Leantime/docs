@@ -27,7 +27,7 @@ Running a home together means a lot of small jobs that are easy to drop: the den
    Create a Leantime project called "Home".
    ```
 
-2. **Invite your partner from the project's Team tab.** Open the project, then **Team**, and click **Create new user**. The project is already ticked in the form, so they join its team. They get an email to set their password. The assistant can't invite people yet. See [How do I add someone to a project?](/using-leantime/user-management/#how-do-i-add-someone-to-a-project)
+2. **Invite your partner.** The assistant explains what an invite means first. Then it asks you to confirm, and Sam gets an email to set a password. Ask it: "Invite sam@example.com to the Home project as an Editor." Inviting from chat needs Leantime Cloud or Leantime 3.18 with MCP Server 2.2.0. Or use **Create new user** on the project's **Team** tab (see [How do I add someone to a project?](/using-leantime/user-management/#how-do-i-add-someone-to-a-project)).
 
    Already in Leantime? Ask the assistant instead: "Add Sam to the Home project." Sam is told they were added.
 
@@ -60,7 +60,7 @@ To keep an eye on one of your partner's to-dos too, ask: "Remind me about Sam's 
 - "What did Sam finish since Sunday?"
 - "Move the gutters to next weekend."
 
-Your partner can connect their own AI assistant the same way (see [Connect your assistant](/ai/recipes/#connect-your-assistant)). Then they can ask it the same questions.
+Your partner can connect their own AI assistant the same way (see [Connect your assistant](/ai/guides/#connect-your-assistant)). Then they can ask it the same questions.
 
 ## What can go wrong?
 
@@ -70,7 +70,7 @@ Your partner can connect their own AI assistant the same way (see [Connect your 
 
 ## Related
 
-- [How to use AI for the project work you already do](/ai/recipes/): more recipes
+- [AI guides for Leantime](/ai/guides/): more guides
 - [Plan a party or a wedding](/ai/plan-a-party/)
 - [Keep track of bills and money dates](/ai/bills-and-money-dates/)
 - [Run a home project, on your own or with a contractor](/ai/home-project/)

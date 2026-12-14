@@ -44,7 +44,7 @@ export const collections = {
 				alsoNeeds: z
 					.array(
 						z.object({
-							need: z.enum(['photos', 'schedule', 'files', 'gmail', 'coding-agent', 'recurring-tasks', 'caldav']),
+							need: z.enum(['photos', 'schedule', 'files', 'gmail', 'coding-agent', 'recurring-tasks', 'caldav', 'strategy-pro', 'programs']),
 							/** What it's for, when the recipe works without it, e.g. "for bills that repeat". */
 							for: z.string().optional(),
 							/** What to do without it, e.g. "add each bill as its own to-do". */

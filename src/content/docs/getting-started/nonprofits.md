@@ -31,6 +31,8 @@ A Logic Model shows how your work leads to change: the **Inputs** you invest, th
 
 How to fill one out, step by step: [Logic Model](/blueprints/logic-model/). New to logic models? See [What is a logic model?](/knowledge-base/logic-model/)
 
+Need one on paper for a grant? Get the [free logic model template](https://leantime.io/logic-model-template/) in Word, Google Docs or PDF.
+
 ## How do I track outcomes for funders?
 
 - **Turn outcomes into goals with a number:** families served each month, volunteers trained, pantries open. Link each goal to the milestones that are meant to move it (see [Goals](/using-leantime/goals/)).
@@ -42,6 +44,21 @@ How to fill one out, step by step: [Logic Model](/blueprints/logic-model/). New 
 
 - **Volunteers** who do the work need the **Editor** role on the projects they help with. Set their **Employment type** to **Volunteer** and the hours they can give on their profile, so programs plan with them (see [How do I set how many hours someone works?](/using-leantime/user-management/#how-do-i-set-how-many-hours-someone-works)).
 - **Partners or funders** who only follow along can be **Read Only** or **Commenter**. Add them to a [client](/using-leantime/managing-clients/) for their organization. Then set their projects to **Everyone assigned to this client**, so they see only what's theirs.
+
+## How can AI help with grant reports and plans?
+
+Leantime connects Claude, ChatGPT or another AI assistant to your real goals, hours and milestones. The assistant then drafts the reports and plans funders ask for from what actually happened. See [How to use AI for nonprofit work with Leantime](/ai/ai-for-nonprofits/), or go straight to a guide:
+
+- [Build your impact report from the year's work](/ai/impact-report/)
+- [Prepare a quarterly board report](/ai/board-report/)
+- [Fill your grant budget template from logged hours](/ai/grant-budget-from-hours/)
+- [Track every grant across your programs](/ai/grant-tracking/)
+- [Write a grant progress report from your program](/ai/grant-progress-report/)
+- [Set strategic plan goals that add up](/ai/strategic-plan-goals/)
+- [Draft an evaluation plan from your logic model](/ai/evaluation-plan/)
+- [Plan staff and volunteer hours across programs](/ai/staff-and-volunteer-hours/)
+- [Fill in a logic model from your grant proposal](/ai/logic-model-from-grant-proposal/)
+- [Turn your theory of change into a work plan](/ai/theory-of-change-to-work-plan/)
 
 ## Tips for non-profits
 

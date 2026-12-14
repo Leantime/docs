@@ -229,4 +229,85 @@ The file content response, 403 if unauthorized, or 404 if not found.
 
 
 ---
+### `leantime.rpc.Files.Files.attachFileContent`
 
+Attaches a file you send to a to-do, a project or a doc.
+
+```json
+{
+    "method": "leantime.rpc.Files.Files.attachFileContent",
+    "jsonrpc": "2.0",
+    "id": 1,
+    "params": {
+        "module": string,
+        "moduleId": int,
+        "fileName": string,
+        "base64Content": string,
+    }
+}
+```
+
+**Parameters:**
+
+| Parameter | Type | Description |
+|-----------|------|-------------|
+| `module` | **string** | `ticket`, `project` or `wiki`. |
+| `moduleId` | **int** | The to-do, project or doc id. |
+| `fileName` | **string** | The name to show, with its extension, like `quote.pdf`. |
+| `base64Content` | **string** | The file's contents, base64-encoded. |
+
+
+**Returns:**
+The stored file (with fileId), a message saying why not, or false.
+```json
+{
+    "jsonrpc": "2.0",
+    "id": 1,
+    "result": array|string|false
+}
+```
+
+
+
+---
+### `leantime.rpc.Files.Files.attachFileFromUrl`
+
+Attaches a file from a link to a to-do, a project or a doc.
+
+```json
+{
+    "method": "leantime.rpc.Files.Files.attachFileFromUrl",
+    "jsonrpc": "2.0",
+    "id": 1,
+    "params": {
+        "module": string,
+        "moduleId": int,
+        "url": string,
+        "fileName": string|null,
+    }
+}
+```
+
+**Parameters:**
+
+| Parameter | Type | Description |
+|-----------|------|-------------|
+| `module` | **string** | `ticket`, `project` or `wiki`. |
+| `moduleId` | **int** | The to-do, project or doc id. |
+| `url` | **string** | An http(s) link to the file. |
+| `fileName` | **string\|null** | The name to show. Default: the link's file name. |
+
+
+**Returns:**
+The stored file (with fileId), a message saying why not, or false.
+```json
+{
+    "jsonrpc": "2.0",
+    "id": 1,
+    "result": array|string|false
+}
+```
+
+
+
+---

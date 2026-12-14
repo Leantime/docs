@@ -7,17 +7,19 @@ head:
 plugin:
   name: "Custom Fields"
   url: "https://marketplace.leantime.io/product/leantime-customfields/"
+checked: "3.18"
 ---
 
 The Custom Fields plugin lets you add your own fields to to-dos. They hold the details your team tracks that Leantime doesn't have a field for: a budget code, a cost estimate, which client contact asked for it.
 
-![A to-do's Custom Fields tab in Leantime, with a Food type choice and an Estimated cost of 850, and the Save Fields button](/_images/plugins/leantime-custom-fields-todo.webp)
+![A to-do's Custom Fields tab in Leantime, with a Food type choice and an Estimated cost of 850, and the Save button](/_images/plugins/leantime-custom-fields-todo.webp)
 
 ## What does it add?
 
-- **Your own fields on to-dos:** text, longer text, numbers, a choice from a list, checkboxes, radio buttons and on/off. See [Which field types can I use?](/using-leantime/custom-fields/#which-field-types-can-i-use)
+- **Your own fields on to-dos:** short and long text, numbers, dropdowns, checkboxes, radio buttons and yes or no. See [Which field types can I use?](/using-leantime/custom-fields/#which-field-types-can-i-use)
 - **Fields for every project or only some:** show a field in one project, all but one, or on one to-do. See [How do I show a field only on some to-dos?](/using-leantime/custom-fields/#how-do-i-show-a-field-only-on-some-to-dos)
 - **A Custom Fields tab** on each to-do, where people fill them in. See [How do I fill in custom fields on a to-do?](/using-leantime/custom-fields/#how-do-i-fill-in-custom-fields-on-a-to-do)
+- **Custom fields in the import,** from Leantime 3.18 and Custom Fields 1.7.0. Fill them from a column, or make a new field from one. See [Can I import custom field values?](/using-leantime/custom-fields/#can-i-import-custom-field-values)
 
 ## Do I have it on Leantime Cloud?
 
@@ -25,7 +27,7 @@ Yes. Custom Fields is already on in every Leantime Cloud workspace. To start, se
 
 ## How do I install it on my own server?
 
-- **Leantime version:** 3.13 or later. To check yours, click the **?** (help) icon at the top right. The version is under **System**.
+- **Leantime version:** 3.15 or a later 3.x version. To check yours, click the **?** (help) icon at the top right. The version is under **System**.
 - **Get a license:** on the Leantime Marketplace it's called [Custom Fields](https://marketplace.leantime.io/product/leantime-customfields/). The license is sized by the number of users in your Leantime (see [What counts as a user?](/installation/plugin-licenses/#what-counts-as-a-user-for-a-plugin-license)).
 - **Install it** from **Company → Leantime Apps** with the license key (see [Installing from the Marketplace](/installation/plugin-installation/#installing-from-the-marketplace)), or upload it by hand (see [Manual plugin installation](/installation/plugin-installation/#manual-plugin-installation)).
 - **Nothing else to set up:** Custom Fields has no settings in `.env` and no scheduled jobs. Leantime creates the plugin's tables when you install it.
@@ -44,8 +46,8 @@ Setting up fields needs the Administrator or Owner role. Filling them in on a to
 ## What if something goes wrong?
 
 - **There's no Custom Fields under Company:** check that the plugin is switched on under **Company → Leantime Apps → My Apps**, and that you're an Administrator or Owner.
-- **A field doesn't show on a to-do:** check its **Display Conditions**. A field with no conditions shows nowhere (see [How do I show a field only on some to-dos?](/using-leantime/custom-fields/#how-do-i-show-a-field-only-on-some-to-dos)).
-- **There's no Date field type:** not yet. Custom Fields has Text, Textarea, Select, Checkbox, Radio, Number and Boolean fields (see [Which field types can I use?](/using-leantime/custom-fields/#which-field-types-can-i-use)).
+- **A field doesn't show on a to-do:** check its rules under **Show on**. A field with no rules shows nowhere (see [How do I show a field only on some to-dos?](/using-leantime/custom-fields/#how-do-i-show-a-field-only-on-some-to-dos)).
+- **There's no date field:** not yet. Custom Fields has Short text, Long text, Dropdown, Checkboxes, Radio buttons, Number and Yes or no fields (see [Which field types can I use?](/using-leantime/custom-fields/#which-field-types-can-i-use)).
 - **The plugin switched itself off:** your Leantime has more users than the license allows, or the plugin kept causing errors. See [Plugin licenses, updates and problems](/installation/plugin-licenses/#what-happens-when-we-have-more-users-than-the-license-allows).
 
 ## Related

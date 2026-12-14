@@ -23,7 +23,7 @@ glance:
 
 Bills, renewals and tax dates are easy to forget because they come up once a month or once a year. Give your AI assistant the list. It makes a to-do for each one with its due date, and your morning summary reminds you before each one is due.
 
-This recipe keeps track of dates. It doesn't move money, and the assistant gives no financial advice.
+This guide keeps track of dates. It doesn't move money, and the assistant gives no financial advice.
 
 ## What to ask
 
@@ -57,7 +57,13 @@ We tested this: a bill due in 2 days showed up in the morning summary as soon as
 
 ## Bills that repeat
 
-The assistant can't make a to-do repeat yet. Set that up in Leantime:
+Ask the assistant to make a bill repeat:
+
+```
+Make the electricity bill repeat every month on the 9th.
+```
+
+It needs the Recurring Tasks plugin. It also needs Leantime Cloud or Leantime 3.18 with MCP Server 2.2.0. You can also set it up in Leantime:
 
 1. **Open the bill's to-do** and click **Recurring** (↻) next to **Due Date**.
 2. **Switch on Repeat Task.**
@@ -101,7 +107,7 @@ What you tell the assistant goes to your AI provider. Leave out account numbers,
 
 ## Related
 
-- [How to use AI for the project work you already do](/ai/recipes/): more recipes
+- [AI guides for Leantime](/ai/guides/): more guides
 - [Share home plans with your partner](/ai/share-with-your-partner/): split the bills between you
 - [See your plans in your phone's calendar](/ai/plans-in-your-phone-calendar/)
 - [Turn timesheets into an invoice](/ai/invoice-from-timesheets/): for money you're owed for work

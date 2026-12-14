@@ -7,6 +7,7 @@ import starlightLinksValidator from 'starlight-links-validator';
 import starlightLlmsTxt from 'starlight-llms-txt';
 import imageSize from './src/lib/image-size.mjs';
 import noTranslateCode from './src/lib/no-translate.mjs';
+import { AI_RECIPE_GROUPS, AI_RECIPES_PAGE, AI_RECIPES_LABEL as AI_RECIPES_PAGE_LABEL } from './src/lib/recipe-groups.mjs';
 
 const SITE = 'https://docs.leantime.io';
 
@@ -18,12 +19,12 @@ const DOCS_DIR = new URL('./src/content/docs/', import.meta.url);
 const pageExists = (slug) =>
 	['.md', '.mdx', '/index.md', '/index.mdx'].some((ext) => existsSync(new URL(slug + ext, DOCS_DIR)));
 const USE_LEANTIME_GROUPS = [
-	['Your day', ['my-work-dashboard', 'search', 'calendars', 'timesheets|Time tracking', 'notes', 'notifications', 'reminders', 'account-settings|Your account', 'keyboard-shortcuts', 'accessibility', 'mobile-app|On your phone', 'mobile-app-how-to|Everyday tasks in the app']],
+	['Your day', ['my-work-dashboard', 'weekly-planner', 'search', 'calendars', 'timesheets|Time tracking', 'notes', 'notifications', 'reminders', 'account-settings|Your account', 'keyboard-shortcuts', 'accessibility', 'mobile-app|On your phone', 'mobile-app-how-to|Everyday tasks in the app']],
 	['Plan and track', ['managing-projects', 'task-management|To-Dos', 'swimlanes|Kanban swimlanes', 'tags', 'custom-fields|Custom Fields', 'roadmap-planning|Milestones', 'sprints', 'goals']],
 	['Above your projects', ['programs', 'strategies']],
 	['Think', ['idea-management|Ideas', 'blueprints', 'whiteboards', 'retrospectives']],
 	['Write and share', ['comments|Comments and @mentions', 'docs', 'files', 'reports']],
-	['Your team and company', ['managing-clients', 'user-management', 'company-settings', 'integrations|Chat tool updates', 'import-csv', 'export-data|Export your data']],
+	['Your team and company', ['managing-clients', 'user-management', 'custom-roles', 'company-settings', 'integrations|Chat tool updates', 'import-csv', 'export-data|Export your data']],
 ];
 // using-leantime pages that sit in another menu group instead (the Leantime Cloud group).
 const PLACED_ELSEWHERE = ['delete-cloud-account', 'cloud-billing', 'cloud-security'];
@@ -97,38 +98,10 @@ const useLeantimeGroups = USE_LEANTIME_GROUPS.map(([label, pages]) => ({
 })).filter((group) => group.items.length > 0);
 
 // AI, plugins and project management concepts, in reading order. Pages appear once their file exists.
-// The AI recipes sit in their own group inside AI with Leantime, at AI_RECIPES_LABEL's place.
+// The AI recipes sit in their own group inside AI with Leantime, at AI_RECIPES_LABEL's place:
+// AI guides (ai/guides), then one collapsed group per section of that page (src/lib/recipe-groups.mjs, which the
+// breadcrumbs in src/routeData.ts read too). Every page in ai/ must be in a group or in AI_PAGES.
 const AI_RECIPES_LABEL = 'What your AI assistant can do';
-const AI_RECIPES = [
-	'ai/recipes|All recipes',
-	'ai/assistant-on-a-schedule|On a schedule',
-	'ai/meeting-notes-to-todos|Notes to to-dos',
-	'ai/photo-to-todos|A photo of your list to to-dos',
-	'ai/plan-to-milestone|A plan to a milestone',
-	'ai/standup-report|A standup report every morning',
-	'ai/weekly-summary|A weekly project summary',
-	'ai/log-finished-work|Log your time',
-	'ai/coding-agent|To-dos for a coding agent',
-	'ai/agent-todo-lists|A to-do list for each agent',
-	'ai/agents-hand-off|Agents that hand off work',
-	'ai/emails-to-tasks|Emails to tasks',
-	'ai/project-for-someone-else|A project for a teammate',
-	'ai/goals-check-in|Goals and a weekly check-in',
-	'ai/brain-dump-to-project|A brain dump to a project',
-	'ai/get-unstuck|Get unstuck',
-	'ai/set-up-my-week|Plan your week',
-	'ai/find-your-why|Find a reason to start',
-	'ai/research-timeline-to-milestones|A thesis or grant timeline',
-	'ai/research-goal-numbers|Research progress as a number',
-	'ai/advisor-meeting-to-todos|Advisor meetings to to-dos',
-	'ai/research-update|A research update',
-	'ai/invoice-from-timesheets|An invoice from timesheets',
-	'ai/plan-a-party|A party or a wedding',
-	'ai/bills-and-money-dates|Bills and money dates',
-	'ai/home-project|A home project',
-	'ai/share-with-your-partner|Home plans with your partner',
-	'ai/plans-in-your-phone-calendar|Plans in your phone calendar',
-];
 const AI_PAGES = [
 	'ai|Overview',
 	'ai/use-leantime-from-your-ai-assistant',
@@ -138,7 +111,24 @@ const AI_PAGES = [
 	'ai/working-with-ai',
 	'ai/glossary|Glossary',
 ];
-const aiRecipeItems = menuEntries(AI_RECIPES);
+const aiRecipeItems = [
+	...menuEntries([`${AI_RECIPES_PAGE}|${AI_RECIPES_PAGE_LABEL}`]),
+	...AI_RECIPE_GROUPS.map((group) => ({ label: group.label, collapsed: true, items: menuEntries(group.items) })).filter(
+		(group) => group.items.length > 0,
+	),
+];
+const placedAiPages = new Set([
+	AI_RECIPES_PAGE,
+	...AI_PAGES.map((entry) => entry.split('|')[0]),
+	...AI_RECIPE_GROUPS.flatMap((group) => group.items.map((entry) => entry.split('|')[0])),
+]);
+const unplacedAiPages = readdirSync(new URL('ai/', DOCS_DIR))
+	.filter((file) => /\.mdx?$/.test(file) && !/^index\.mdx?$/.test(file))
+	.map((file) => `ai/${file.replace(/\.mdx?$/, '')}`)
+	.filter((page) => !placedAiPages.has(page));
+if (unplacedAiPages.length) {
+	throw new Error(`Add ${unplacedAiPages.join(', ')} to a group in src/lib/recipe-groups.mjs (or to AI_PAGES in astro.config.mjs).`);
+}
 const aiItems = AI_PAGES.flatMap((entry) => {
 	if (entry !== AI_RECIPES_LABEL) return menuEntries([entry]);
 	return aiRecipeItems.length ? [{ label: AI_RECIPES_LABEL, items: aiRecipeItems }] : [];
@@ -154,7 +144,9 @@ const PLUGIN_PAGES = [
 	'plugins/notes',
 	'plugins/pomodoro',
 	'plugins/daily-intentions',
+	'plugins/weekly-planner',
 	'plugins/advanced-authentication',
+	'plugins/custom-roles',
 	'plugins/caldav|CalDAV Calendar Sync',
 ];
 const CONCEPT_PAGES = [
@@ -316,6 +308,8 @@ export default defineConfig({
 	// Pages that moved after the first docsify-to-Starlight conversion. Old docsify hash links
 	// (/#/ai/keycloak-sso) reach these paths through legacyRedirect first.
 	redirects: {
+		// Leantime 3.18 moved the Reminders service into Notifications (leantime.rpc.Notifications.Reminders).
+		'/api/classes/leantime/domain/reminders/services/reminders': '/api/classes/leantime/domain/notifications/services/reminders/',
 		'/ai/keycloak-sso': '/installation/keycloak-sso/',
 		// Pages retired in docs#136. Old walkthroughs with Leantime 2.x screenshots: creating projects is on Projects,
 		// the research board is the Blueprints templates (Lean Canvas, Project Value Canvas, Insights), and
@@ -336,8 +330,9 @@ export default defineConfig({
 		'/installation/advanced': '/installation/other-methods/',
 		'/installation/plugin-configuration': '/plugins/advanced-authentication/',
 		'/installation/quick-installation': '/installation/package-installation/',
-		// Everyday workflows became the AI recipes; its two workflows have their own pages now.
-		'/ai/everyday-workflows': '/ai/recipes/',
+		// Everyday workflows became the AI guides page; its two workflows have their own pages now.
+		'/ai/everyday-workflows': '/ai/guides/',
+		'/ai/recipes': '/ai/guides/',
 	},
 	integrations: [
 		// Starlight adds this itself unless it's listed here. It's listed to leave out the search page
@@ -504,7 +499,7 @@ export default defineConfig({
 						'- Roles, from least to most access: Read Only, Commenter, Editor, Manager, Administrator, Owner.',
 						'- Plugins (for example AdvancedAuth, MCP Server, Leantime Strategies, Custom Fields) come from the marketplace at marketplace.leantime.io when you self-host; most are paid and need a license key. Leantime Cloud includes them, except Advanced Authentication, which is self-hosted only. OpenID Connect and LDAP sign-in are also self-hosted only.',
 						'- The AI features inside Leantime are only on Leantime Cloud. Connecting your own AI assistant through the MCP Server works on Cloud and self-hosted.',
-						'- To use an AI assistant (Claude, ChatGPT or any assistant that supports MCP) for project work in Leantime, start at https://docs.leantime.io/ai/recipes/: what the assistant can do, requests to copy, and step-by-step recipes. Setup is at https://docs.leantime.io/installation/leantime-mcp/.',
+						'- To use an AI assistant (Claude, ChatGPT or any assistant that supports MCP) for project work in Leantime, start at https://docs.leantime.io/ai/guides/: what the assistant can do, requests to copy, and step-by-step guides. Setup is at https://docs.leantime.io/installation/leantime-mcp/.',
 						'- Every page is also available as Markdown: add `.md` to the page path, e.g. https://docs.leantime.io/installation/docker.md',
 						'- For bugs, use GitHub issues at https://github.com/Leantime/leantime/issues. Report security issues privately as described at https://docs.leantime.io/development/security/.',
 					].join('\n'),

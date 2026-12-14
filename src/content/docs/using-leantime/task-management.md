@@ -6,14 +6,16 @@ head:
     content: "To-dos (tasks) in Leantime: kanban, subtasks and sprints"
 ---
 
-To-Dos are the work in a project. Each one has an owner, a status, a priority and a size. It can also belong to a milestone. Open **To-Dos** in a project's menu to see them as a [Kanban](/knowledge-base/kanban/) board, a table or a list. Break bigger to-dos into subtasks, add collaborators who need to follow along, and group the board into swimlanes when it gets busy.
+To-Dos are the work in a Leantime project. Each one has an owner, a status, a priority and a size. It can also belong to a milestone. Open **To-Dos** in a project's menu to see them as a [Kanban](/knowledge-base/kanban/) board, a table or a list. Break bigger to-dos into subtasks, add collaborators who need to follow along, and group the board into swimlanes when it gets busy.
 
 ![Leantime's to-dos Kanban board: columns New, Blocked, In Progress, Waiting for Approval and Done, with New outlined](/_images/using-leantime/leantime-todos-kanban-board.webp)
 
 ## How do I add a to-do in Leantime?
 
+Use **+ New**, or add one straight into a column:
+
 - **From anywhere on the page:** click **+ New → Add To-Do**. A window opens where you fill in everything at once.
-- **Straight into a column:** click **Add To-Do** at the top of a Kanban column, type the title and press **Enter**. **Shift+Enter** saves it and starts the next one. **Esc** cancels (see [Keyboard shortcuts](/using-leantime/keyboard-shortcuts/)). The to-do starts in that column's status and is assigned to you.
+- **Straight into a column:** click the **+** next to a Kanban column's name. It shows when you point at the column. On a board grouped with **Group By**, each swimlane has its own **+** at the top of each column. Before Leantime 3.18, it's **Add To-Do** at the top of the column. Type the title and press **Enter**. **Shift+Enter** saves it and starts the next one. **Esc** cancels (see [Keyboard shortcuts](/using-leantime/keyboard-shortcuts/)). The to-do starts in that column's status and is assigned to you.
 - **In the List view:** type in the **Create new task** box.
 
 Adding to-dos needs the Editor role or higher.
@@ -54,8 +56,10 @@ If several people each do a separate part, give each part its own subtask and as
 
 ## How do I break a to-do into subtasks?
 
+Add them at the bottom of the to-do:
+
 1. **Open the to-do** and scroll to **Subtasks**.
-2. **Click Add Task,** type what needs doing, and click **Save**.
+2. **Click + Add Subtask** (**Add Task** before Leantime 3.18), type what needs doing, and click **Save**.
 
 ![A to-do's Subtasks section: Add Task (outlined), and two subtasks with their effort and status](/_images/using-leantime/leantime-todo-subtasks.webp)
 
@@ -82,6 +86,7 @@ Leantime links to-dos in one way: a subtask belongs to its parent (**Related To*
 
 - **A time-boxed to-do is planned too.** Both kinds put the to-do on your calendar for the days they cover.
 - **The Due Date is separate.** It's when the to-do has to be done, not when you'll work on it.
+- **To plan a whole week at once,** use the [Weekly Planner](/using-leantime/weekly-planner/). Putting a to-do on a day there sets its **Work Start** date.
 - **Only time-boxed to-dos count** toward **Time boxed tasks completed** on [My Work](/using-leantime/my-work-dashboard/). To time-box a to-do quickly, drag it from **My ToDos** onto a time in the calendar there.
 - **All-day "Planned:" items are new in Leantime 3.17.** Before 3.17, every planned to-do showed as "Planned Edit:". To hide them, open **My Calendar**, then **Calendar Settings**. Under **Planned days**, clear **Show planned days on my calendar**.
 
@@ -131,7 +136,7 @@ Yes, for the details your team tracks that Leantime doesn't have a field for, li
 
 Switch between them at the top left of the To-Dos page. Leantime opens the one you used last.
 
-- **Kanban:** a column per status. Drag a card to change its status. Change a card's milestone, effort, priority or assignee from its chips, without opening it. **Cards** chooses what each card shows and how cards are sorted.
+- **Kanban:** a column per status. Drag a card to change its status. Change a card's milestone, effort, priority or assignee from its chips, without opening it. **Board settings**, the gear at the top right, chooses what each card shows and how cards are sorted (before Leantime 3.18, the **Cards** menu). Click a column's name to highlight that column. Click it again to show all columns the same.
 - **Table:** one row per to-do, with columns you can sort and hide (**Columns**), and **Export** to a CSV file.
 - **List:** to-dos on the left. Click one to edit it on the right.
 
@@ -171,6 +176,8 @@ Open the to-do's **⋮** menu and choose **Move To-Do**, then pick the project. 
 
 Open the to-do's **⋮** menu. It's on its card on the board or at the top of the to-do. Choose **Delete To-Do**, then click **Yes, delete!** Deleting can't be undone. You need the Editor role or higher.
 
+Does the to-do have subtasks? From Leantime 3.18, tick **Also delete its subtasks** to delete them with it. Nothing is deleted if you can't delete all of them, or if one has time logged.
+
 **"Task has timesheets attached":** Leantime doesn't delete a to-do that has time logged on it. This keeps the hours in your timesheets and reports. Either delete its time entries first, or move the to-do to the **Archived** status instead. You can delete your own entries (see [How do I fill in a week at a time?](/using-leantime/timesheets/#how-do-i-fill-in-a-week-at-a-time)). Someone else's entries can only be deleted by them or by a Company Manager, Administrator or Owner. Those roles use **Company → All Timesheets** (see [How do I see everyone's time?](/using-leantime/timesheets/#how-do-i-see-everyones-time)). Archived to-dos are hidden from the board and keep their hours.
 
 ### Can I delete several to-dos at once?
@@ -191,6 +198,8 @@ Sprints are optional. Use the menu next to **To-Dos** at the top of the page to 
 
 ## Who can do what with to-dos?
 
+It depends on your role:
+
 | Role | To-dos |
 | --- | --- |
 | Read Only | See them |
@@ -202,7 +211,7 @@ See [User Management](/using-leantime/user-management/) for the roles.
 
 ## Can an AI assistant create and update to-dos?
 
-Yes. Connected to Leantime, an assistant like Claude can turn your notes or a meeting's notes into assigned to-dos, report on what's done and blocked, or work through the to-dos you tag for it. See [How to use AI for the project work you already do](/ai/recipes/), for example [Turn meeting notes into to-dos](/ai/meeting-notes-to-todos/) and [Hand to-dos to a coding agent](/ai/coding-agent/).
+Yes. Connected to Leantime, an assistant like Claude can turn your notes or a meeting's notes into assigned to-dos, report on what's done and blocked, or work through the to-dos you tag for it. See [AI guides for Leantime](/ai/guides/), for example [Turn meeting notes into to-dos](/ai/meeting-notes-to-todos/) and [Hand to-dos to a coding agent](/ai/coding-agent/).
 
 ## Related
 

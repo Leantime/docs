@@ -42,7 +42,7 @@ Once you say yes, the assistant:
 - **Links each milestone to the one before it,** so the timeline shows the order. It creates the milestones first, then sets the links.
 - **Adds each deadline as a to-do** with its due date and assigns it to you.
 
-If the project doesn't exist yet, ask the assistant to create it first. A personal project doesn't need a client: say "none" if it asks.
+If the project doesn't exist yet, ask the assistant to create it first. If the assistant asks which client the project is for, say "none" for a personal project. It then goes under the default client from **Company Settings**. With no default client set, it has no client. Before Leantime 3.18, every project needs a client. Pick one.
 
 ## Get reminded earlier for the big deadlines
 
@@ -73,6 +73,7 @@ If one of them still won't start, see [Get unstuck: find the first step that fit
 
 ## Related
 
+- [Turn your specific aims into milestones](/ai/specific-aims-to-milestones/): start from your aims instead of a timeline
 - [Track research progress with a number](/ai/research-goal-numbers/)
 - [Turn advisor or funder meetings into to-dos](/ai/advisor-meeting-to-todos/)
 - [Draft a research update and post it to the project](/ai/research-update/)

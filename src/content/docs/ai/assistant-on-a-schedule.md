@@ -12,7 +12,7 @@ glance:
   minutes: 2
   level: "Beginner"
   needs:
-    - "Leantime added as a connector in your assistant's account (see [Connect your assistant](/ai/recipes/#connect-your-assistant))"
+    - "Leantime added as a connector in your assistant's account (see [Connect your assistant](/ai/guides/#connect-your-assistant))"
     - "An assistant that can run on a schedule, like Claude"
   where:
     - "A chat with your AI assistant"
@@ -30,7 +30,7 @@ It depends on what you want back.
 
 ## Set one up in Claude
 
-1. **Add Leantime as a connector in your Claude account** (see [Add Leantime as a connector in Claude](/ai/recipes/#add-leantime-as-a-connector-in-claude)). A scheduled check runs in the cloud. It can't use a Leantime connection you added only in Claude Code on your computer.
+1. **Add Leantime as a connector in your Claude account** (see [Add Leantime as a connector in Claude](/ai/guides/#add-leantime-as-a-connector-in-claude)). A scheduled check runs in the cloud. It can't use a Leantime connection you added only in Claude Code on your computer.
 2. **In any Claude chat, ask for it in plain words.** Say when, what to check and what to send back:
 
    ```
@@ -57,7 +57,7 @@ We tested this with a one-time check. The answer appeared in the chat 10 minutes
 
 An answer in your chat is only for you. To share it with your partner, your team or a client, have the assistant post it in Leantime:
 
-- **As a project update** on the project's overview. The project's team is told about it. The [standup](/ai/standup-report/) and [weekly summary](/ai/weekly-summary/) recipes work this way.
+- **As a project update** on the project's overview. The project's team is told about it. The [standup](/ai/standup-report/) and [weekly summary](/ai/weekly-summary/) guides work this way.
 - **As a comment** on a to-do, like "Weekly money check". @mention the people who should see it, like `@Sam`. Everyone you @mention is told (see [How do I @mention someone?](/using-leantime/comments/#how-do-i-mention-someone)).
 
 Then everyone gets it the way they get any Leantime news: in the bell, by email or in the Leantime phone app. This writes to Leantime, so leave out "only read" for this part.
@@ -86,7 +86,7 @@ Other assistants can run on a schedule too. We haven't tested them with Leantime
 
 ## Related
 
-- [How to use AI for the project work you already do](/ai/recipes/): recipes that use a schedule
+- [AI guides for Leantime](/ai/guides/): guides that use a schedule
 - [Get a standup report every morning](/ai/standup-report/)
 - [Get a weekly project summary](/ai/weekly-summary/)
 - [Reminders and your morning summary](/using-leantime/reminders/)

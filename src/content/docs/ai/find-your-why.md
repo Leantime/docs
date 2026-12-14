@@ -19,7 +19,7 @@ glance:
 
 Some to-dos aren't too big. They just don't matter to you, so they never start. A reason you care about can change that. Learning French is a chore. Learning the French words in a croissant recipe, then baking a batch, is a Saturday you'd look forward to.
 
-The reason has to be yours. A reason someone hands you rarely sticks, and it can make a to-do feel heavier. So in this recipe your AI assistant doesn't tell you why a to-do matters. It asks, waits for your answer, and only offers an idea as a question when you're stuck.
+The reason has to be yours. A reason someone hands you rarely sticks, and it can make a to-do feel heavier. So in this guide your AI assistant doesn't tell you why a to-do matters. It asks, waits for your answer, and only offers an idea as a question when you're stuck.
 
 ## Tell the assistant what you care about
 

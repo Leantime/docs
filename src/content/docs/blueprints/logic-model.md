@@ -3,7 +3,7 @@ title: "Logic Model"
 description: "Fill out a logic model in Leantime: inputs, activities, outputs, outcomes and impact, with examples, then connect it to programs, milestones and goals."
 head:
   - tag: title
-    content: "Logic model template: how to fill one out in Leantime"
+    content: "How to build a logic model in Leantime"
 ---
 
 A logic model shows how your work leads to change: what you put in, what you do, what that produces, what changes because of it, and the difference you're working toward. Funders often ask for one. It's also a good way to check that a program's plan holds together.
@@ -13,6 +13,8 @@ In Leantime, the Logic Model is a board in every project. With the [Strategy Pro
 ![Leantime's Logic Model board for an after-school tutoring project, with cards in Inputs, Activities, Outputs, Outcomes and Impact](/_images/blueprints/leantime-logic-model-board.webp)
 
 To start one, open **Think → Blueprints** in the project and click **Logic Model** (see [Blueprints](/using-leantime/blueprints/)). New to logic models? [What is a logic model?](/knowledge-base/logic-model/) explains the idea.
+
+Need a blank one for a grant? Get the [free logic model template](https://leantime.io/logic-model-template/) in Word, Google Docs or PDF.
 
 ## What goes in each column?
 
@@ -132,6 +134,7 @@ The Logic Model follows the same permissions as other [Blueprints](/using-leanti
 ## Related
 
 - [What is a logic model?](/knowledge-base/logic-model/)
+- [Free logic model template, with filled-in examples](https://leantime.io/logic-model-template/)
 - [Project management for non-profits](/getting-started/nonprofits/)
 - [Strategies](/using-leantime/strategies/)
 - [Strategy Pro](/plugins/strategy-pro/)
