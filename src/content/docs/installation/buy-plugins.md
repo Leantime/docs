@@ -43,6 +43,16 @@ On Leantime Cloud, there's nothing to buy. The marketplace plugins are already i
 
 A key for the bundle as a whole doesn't install anything. If Leantime doesn't accept a key, check that it's the one for the plugin you're installing.
 
+### Do new plugins get added to my bundle?
+
+Yes, while your updates and support plan is active. When we add a plugin to a bundle, you get it at your bundle's size at no extra cost. Install it with its own key. You find it in **My Account → License Keys** on [marketplace.leantime.io](https://marketplace.leantime.io/).
+
+Has your plan ended? Renew it in **My Account → Subscriptions**. Then you get the plugins added since it ended (see [Do I have to pay every year?](#do-i-have-to-pay-every-year)).
+
+### I bought a plugin that's already in my bundle. Can I get a refund?
+
+Yes. [Contact us](https://marketplace.leantime.io/contact/) and we'll refund it.
+
 ## Do I have to pay every year?
 
 No. Your license is a one-time purchase. You can keep using it with no obligation to continue.
@@ -91,6 +101,11 @@ Email [support@leantime.io](mailto:support@leantime.io) and tell us about your o
 Upgrade in your account on the marketplace. You get credit for what you paid before, so you only pay for the step up. If the upgrade doesn't work from your account, [contact the marketplace](https://marketplace.leantime.io/contact/) and we'll help.
 
 To switch from single plugins to a bundle, [contact us](https://marketplace.leantime.io/contact/). You can't do it from your account. We'll credit what you paid.
+
+## I chose the wrong number of users. What can I do?
+
+- **Too few users:** upgrade to a bigger size in your marketplace account. You only pay for the step up.
+- **Too many users, or the wrong plugin:** [contact us](https://marketplace.leantime.io/contact/) and we'll sort it out.
 
 ## Where do I find my license key later?
 
