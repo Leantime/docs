@@ -80,7 +80,7 @@ For step-by-step help with each of these, see [Everyday tasks in the Leantime ap
 - **Now:** a timer for one to-do. Count up while you work, or count down a set length (Pomodoro style). Pause and resume. Then stop and log the time to the to-do, even if you only worked for five minutes. It also offers short moments to breathe.
 - **Notes:** your notes, kept with your projects.
 - **Docs:** read your projects' docs. To write or change them, use the browser (see [How do I read a project's docs?](/using-leantime/mobile-app-how-to/#how-do-i-read-a-projects-docs)).
-- **You:** your calendar, timesheet, inbox and settings, plus **Progress**. There, swipe between **Present** (where you stand right now), **This week** (a card for each project you worked in: what you finished, what's in progress and the next milestone) and **This month** (what you closed and helped with). Progress is only in the app and is just for you.
+- **You:** your calendar, timesheet, inbox and settings, plus **Progress**. There, swipe between **Present**, **This week** and **This month** (see [How do I see what I did this week?](/using-leantime/mobile-app-how-to/#how-do-i-see-what-i-did-this-week)). Progress is only in the app and is just for you.
 - **Plan tomorrow:** pick a few to-dos for the next day. They move to tomorrow's date.
 
 ![Plan Tomorrow: a short list of suggested to-dos to move to tomorrow](/_images/using-leantime/leantime-mobile-app-plan-tomorrow.webp)
@@ -135,7 +135,7 @@ Open **You → Settings → Reminders**. What you see there depends on your Lean
 - **With an older Leantime:** **Morning cue**, a gentle start to the day at the **Time** you choose.
 - **Plan tomorrow**, on every server: an evening nudge to pick tomorrow's to-dos. It's off until you turn it on.
 
-The app also tells you when a focus timer ends: **Timer done**, with how long it was and which task it was for. On Android, a running timer also stays in your notifications, where you can pause or resume it. If your phone doesn't allow Leantime notifications, the Reminders section says so and offers **Open phone Settings**. Turn them on under **Notifications → Leantime**.
+When a focus timer ends, the app shows **Timer done** with its length and its task. On Android, a running timer also stays in your notifications. You can pause or resume it there. If your phone doesn't allow Leantime notifications, the Reminders section says so and offers **Open phone Settings**. Turn them on under **Notifications → Leantime**.
 
 ## What does the app's error message mean?
 

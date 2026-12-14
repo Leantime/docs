@@ -121,7 +121,7 @@ There are three ways. They all end up in your Leantime timesheet.
 
 **Use the Now tab.** **Now** has three modes at the top:
 
-- **Timer** counts down a set time: 15, 25, 45 or 60 minutes. With **−** and **+**, you can set anything from 5 to 120 minutes in steps of 5. When it ends, the time is logged to the task you picked. An alert says **Timer done**, how long it was and which task it was for, like "Your 25 minutes on Write the newsletter are up." It stays in your notifications until you clear it. To finish early, tap **Stop & log**. Tap **Discard** to log nothing.
+- **Timer** counts down a set time: 15, 25, 45 or 60 minutes. With **−** and **+**, you can set anything from 5 to 120 minutes in steps of 5. When it ends, the time is logged to the task you picked. An alert says **Timer done** with its length and its task. For example: "Your 25 minutes on Write the newsletter are up." It stays in your notifications until you clear it. To finish early, tap **Stop & log**. Tap **Discard** to log nothing.
 - **Track** counts up for as long as you work. Less than a minute isn't logged. A session of 8 hours or more asks first, in case you forgot to stop: **Log it**, **Fix the hours** or **Discard**.
 - **Breathe** guides four rounds of box breathing: in, hold, out and hold, four seconds each. Use it for a pause between tasks.
 
