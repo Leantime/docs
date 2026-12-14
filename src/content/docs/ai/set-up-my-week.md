@@ -41,12 +41,13 @@ The assistant looks at your to-dos, your calendar and what's coming up, the same
 >
 > Nothing on Wednesday: you have meetings from 10 to 4.
 
-Say what to change, then "Go ahead." The assistant blocks the time in Leantime. Each block becomes the to-do's **Work Start** and **Work End**, so it shows on your calendar. With the [Weekly Planner](/using-leantime/weekly-planner/), it also shows on its day there. Due dates stay as they are. They say when something has to be done. The plan says when you'll do it.
+Say what to change, then "Go ahead." The assistant adds each block as a [time box](/knowledge-base/timeboxing/) in Leantime. The time box is the to-do's **Work Start** and **Work End**, so it shows on your calendar. With the [Weekly Planner](/using-leantime/weekly-planner/), it also shows on its day there. Due dates stay as they are. They say when something has to be done. The plan says when you'll do it.
 
 Good to know:
 
 - **Leave gaps.** A plan with every hour filled breaks by Tuesday. "No more than three hours a day" or "nothing after 3 pm" keeps room for what comes up.
 - **Times are in your time zone.** Say times the way you'd say them, like "Tuesday at 2". From Leantime 3.18 the assistant reads them back in your time zone too. On older versions it may show UTC. A to-do due late in the day can then look like the next day.
+- **A time box doesn't log time.** Start the timer when you start the work. Or ask the assistant to log the time afterwards (see [Time tracking](/using-leantime/timesheets/#how-do-i-start-a-timer-on-a-to-do)).
 - **To see the plan in your phone's calendar,** see [See your plans in your phone's calendar](/ai/plans-in-your-phone-calendar/).
 
 ## Each morning: one thing
