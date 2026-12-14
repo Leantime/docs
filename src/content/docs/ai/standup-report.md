@@ -120,7 +120,7 @@ If a to-do appears that wasn't finished recently, ask the assistant to leave it 
 - **Keep blocked to-dos explained.** The report can only say why something is blocked if someone wrote it in a comment. A rule like "when you set a to-do to Blocked, add a comment" makes the report much more useful.
 - **Time needs logging, and the right role.** The hours come from the project's timesheets (see [Time tracking](/using-leantime/timesheets/)). Time nobody logged doesn't show. Seeing everyone's time needs the Company Manager role or higher. As an Editor, leave out "with the hours logged on them" and the Time line, or ask only for your own hours.
 - **Statuses differ per project.** If your project uses other names, like "Review" instead of "Waiting for Approval", use them in the request.
-- **Formatting:** from Leantime 3.18, a project update keeps its bullets, bold and line breaks. On older versions, ask for "paragraphs and bulleted lists". Line breaks in plain text can run together into one paragraph.
+- **Formatting:** from Leantime 3.18 a project update keeps its bullets, bold and line breaks. On older versions, ask for "paragraphs and bulleted lists". Line breaks in plain text can run together into one paragraph.
 
 ## Related
 
