@@ -19,6 +19,7 @@ glance:
   needs:
     - "An AI assistant connected to Leantime"
     - "A strategy, with the programs or projects that do the work under it"
+    - "For linking goals from chat: Leantime Cloud, or 3.18 with MCP Server 2.2.0"
   result: "Your strategic plan's goals on the strategy, a goal on each program that counts toward one of them, and numbers that add up on their own"
 ---
 
@@ -59,11 +60,11 @@ Let each strategy goal add up the program goals under it. Then link
 each program goal to the strategy goal it reports into.
 ```
 
-The assistant sets each strategy goal to **Link & Report**. Its **Current Value** then becomes the sum of the goals linked to it. Then it links each program goal. In Leantime, the same settings are **Dependency Reporting** on the strategy goal and **Which goal will this report into?** on the program goal.
+The assistant sets each strategy goal to **Link & Report**. Its **Current Value** then becomes the sum of the goals linked to it. Then it links each program goal. In Leantime, the same settings are **Dependency Reporting** on the strategy goal and **Which goal will this report into?** on the program goal. On versions before 3.18, set them there yourself.
 
 ![A project goal in Leantime with Which goal will this report into? set to a strategy goal](/_images/plugins/leantime-goal-reports-into.webp)
 
-The assistant can already list the strategy goals a program can link to. Ask "Which strategy goals can the program After-School Tutoring report into?" when you're not sure. See [How do my projects' goals count toward the strategy?](/using-leantime/strategies/#how-do-my-projects-goals-count-toward-the-strategy)
+The assistant can also list the strategy goals a program can link to. Ask "Which strategy goals can the program After-School Tutoring report into?" when you're not sure. See [How do my projects' goals count toward the strategy?](/using-leantime/strategies/#how-do-my-projects-goals-count-toward-the-strategy)
 
 ## Check in on the plan
 

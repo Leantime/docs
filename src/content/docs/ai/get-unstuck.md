@@ -7,7 +7,7 @@ head:
 plugin:
   name: "MCP Server"
   url: "https://marketplace.leantime.io/product/mcp-server/"
-checked: "3.17"
+checked: "3.18"
 glance:
   minutes: 5
   level: "Beginner"
@@ -39,6 +39,8 @@ The assistant reads the to-do, plans the steps from the finished result back to 
 > 3. Add what changed for the client (M)
 > 4. Read them out loud and cut what drags (S)
 
+Want the steps on your calendar too? Add "Then put them on my calendar in order, starting tomorrow at 9." On Leantime Cloud or Leantime 3.18 with MCP Server 2.2.0, each step lands in your free time during the working day. Each one comes after the one before. A step that doesn't fit moves to the next day.
+
 Good to know:
 
 - **Small steps keep their minutes from Leantime 3.18.** When the assistant adds the steps together, "15 minutes" is saved as a quarter of an hour. One step added on its own only takes whole hours. So does every step before 3.18. For those, ask for an effort size like XS instead.
@@ -53,7 +55,7 @@ Tag the steps: low-energy for the ones I could do tired,
 deep-focus for the ones that need a clear head.
 ```
 
-The assistant adds the tags after it creates the steps. Tagging this way replaces any tags a step already had, so tag new steps, or tell it which tags to keep.
+The assistant adds the tags after it creates the steps. From Leantime 3.18 it keeps any tags a step already has. On older versions, tagging replaces them, so tag new steps or say which tags to keep.
 
 ## Pick the step that fits right now
 
@@ -62,7 +64,9 @@ I have low energy and about 30 minutes. Which one step fits?
 Tell me why, and put it on my calendar at 2 pm today.
 ```
 
-The assistant picks a step by its effort and tags, explains why, and blocks the time on your calendar in Leantime. To see it in your phone's calendar too, see [See your plans in your phone's calendar](/ai/plans-in-your-phone-calendar/).
+The assistant picks a step by its effort and tags, explains why, and blocks the time on your calendar in Leantime.
+
+Not sure which to-do to pick at all? Ask "Which of my to-dos should I start with?" On Leantime Cloud or Leantime 3.18 with MCP Server 2.2.0, the assistant gets your open to-dos from Leantime in the order to work on them. Then it suggests the first one that fits your energy. To see it in your phone's calendar too, see [See your plans in your phone's calendar](/ai/plans-in-your-phone-calendar/).
 
 ## Mark steps done as you go
 
