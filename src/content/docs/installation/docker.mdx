@@ -202,7 +202,7 @@ The Leantime image checks itself. Every 30 seconds it calls `http://localhost:80
 
 The example Docker Compose file checks the database too, with `mysqladmin ping` every 10 seconds. Leantime starts only once the database is healthy (`depends_on` with `condition: service_healthy`). The first start can take minutes on slow storage. Failed checks in the first 5 minutes don't count.
 
-For your own check, like an uptime monitor or a load balancer, use `http://<your server>:8080/health`. It returns `{"status":"ok"}`, or an error when the database can't be reached.
+Want your own check, like an uptime monitor? Use `http://<your server>:8080/health`. It returns `{"status":"ok"}`, or an error when the database can't be reached.
 
 Is the container unhealthy? See [The container is unhealthy, or nginx keeps restarting](/installation/docker-troubleshooting/#the-container-is-unhealthy-or-nginx-keeps-restarting).
 
