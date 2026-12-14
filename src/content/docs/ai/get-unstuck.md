@@ -19,7 +19,7 @@ glance:
 
 Some to-dos are too big to start. You know what to do, and you still can't begin. That's task paralysis, and it isn't laziness. Your AI assistant can help you beat it. It works backwards from the finished result to a first step small enough to do now. Then it picks the step that fits the energy you have, not the energy you wish you had.
 
-If the to-do isn't too big but just doesn't matter to you, see [Find a reason to start a to-do you keep putting off](/ai/find-your-why/).
+Not too big, just hard to care about? [Find a reason to start it](/ai/find-your-why/) instead.
 
 ## Work backwards from done
 
