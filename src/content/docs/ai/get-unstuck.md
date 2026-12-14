@@ -45,13 +45,16 @@ The steps show under the to-do's **Subtasks** with their effort sizes:
 
 ![A to-do's subtasks in Leantime: four small steps for training someone on a new till, each with an effort size from XS to M](/_images/ai/leantime-ai-get-unstuck-steps.webp)
 
-Want the steps on your calendar too? Ask for it:
+Want the steps on your calendar too? Say so when you say yes to the list:
 
 ```
-Put the steps on my calendar in order, starting tomorrow at 9.
+Looks good. Add the steps and put them on my calendar in order,
+starting tomorrow at 9.
 ```
 
 On Leantime Cloud or 3.18 with MCP Server 2.2.0, each step becomes a [time box](/knowledge-base/timeboxing/). It goes in your free time during the working day. It shows at its time on your calendar and in the [Weekly Planner](/using-leantime/weekly-planner/). Each one comes after the one before. A step that doesn't fit moves to the next day.
+
+Steps already added? Give the assistant a time for each one, like "Step 1 tomorrow at 9 for 15 minutes." Don't ask it to add the steps again. That makes copies.
 
 Good to know:
 
@@ -129,7 +132,7 @@ The assistant counts to-dos marked done in each week. It's a rough count: Leanti
 - **The assistant can't find the to-do:** name the project, or give the to-do's number (#123).
 - **The steps come out too big:** ask for steps it would size XS, or "small enough to start in five minutes".
 - **You want to delete a step:** ask the assistant to delete that subtask. It asks you to confirm first. (Leantime Cloud, or Leantime 3.18 with MCP Server 2.2.0 or later. On older versions, delete it in Leantime.)
-- **Tags you had are gone:** adding tags through the assistant replaces a to-do's tags. Ask it to add them back.
+- **Tags you had are gone:** before Leantime 3.18, adding tags through the assistant replaces a to-do's tags. Ask it to add them back.
 
 ## Related
 
