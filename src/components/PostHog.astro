@@ -10,9 +10,15 @@
  * Addresses in events (the page, the referrer) have the search page's words (?q=) cleaned first,
  * like the search events themselves (src/lib/search-privacy.ts).
  *
- * Every event carries `site: 'docs'`, so the docs can be told apart from the other
- * leantime.io sites in the same PostHog project. The cookie keeps its default scope
- * (all of leantime.io), so a visit from the blog or the marketplace stays one journey.
+ * The project is "leantime-cloud", which also holds leantime.io, accounts.leantime.io
+ * (sign-up) and the Cloud workspaces. Every event carries `site: 'docs'`, so the docs can
+ * be told apart from those sites. The cookie keeps its default scope (all of leantime.io),
+ * so the blog, the docs and sign-up stay one journey. Session recording is off for the
+ * docs; the project records the Cloud app.
+ *
+ * Not started on local previews and tests (localhost, 127.0.0.1, [::1], *.localhost), so
+ * they never reach the project. The page feedback, search and What's new events check for
+ * window.posthog and send nothing there.
  */
 ---
 
@@ -28,11 +34,16 @@
 		}
 	};
 
+	const host = location.hostname;
+	const isLocal =
+		host === 'localhost' || host === '127.0.0.1' || host === '[::1]' || host === '::1' || host.endsWith('.localhost');
+
 	const w = window as unknown as { posthog?: typeof posthog };
-	if (!w.posthog) {
-		posthog.init('phc_s6qjt57sEV4HnmCgzCbMJhLx3fPynr288LESXVE4gaVA', {
+	if (!w.posthog && !isLocal) {
+		posthog.init('phc_nCSwDWK3q5Rv6SdEBdvrq4hCTfM9Sjzt9CfivMXYnnaG', {
 			api_host: 'https://eu.i.posthog.com',
 			defaults: '2026-08-30',
+			disable_session_recording: true,
 			loaded: (ph) => ph.register({ site: 'docs' }),
 			before_send: (event) => {
 				if (event) {
