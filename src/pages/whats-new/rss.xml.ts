@@ -1,6 +1,6 @@
 import type { APIRoute } from 'astro';
 import data from '../../data/whats-new.json';
-import { pluginHistory, isSecurityRelease, marketplaceUrl, PLUGIN_UPDATES_PATH } from '../../lib/plugin-updates';
+import { pluginHistory, isSecurityRelease, marketplaceUrl, MARKETPLACE_HOME, PLUGIN_UPDATES_PATH } from '../../lib/plugin-updates';
 
 /**
  * The What's new feed, /whats-new/rss.xml: one entry per Leantime release, plugin release and mobile
@@ -111,31 +111,64 @@ export const GET: APIRoute = async () => {
 	// this feed. Older history is on the Plugin updates page only: adding it here would post every old
 	// release to the Discord and Slack channels that follow the feed. Guids stay as first published.
 	const PLUGIN_FEED_FROM = '2026-11-20';
+	// From this day on, a day's plugin releases share one entry, so a release day posts one message to
+	// the channels that follow the feed, not one per plugin (Dec 13, 2026 posted eleven). A security
+	// release still gets its own entry, and so does a day with a single release. Earlier releases keep
+	// their own entries and guids, so nothing is posted twice. A release added to a day that was already
+	// posted shows in the feed but isn't posted again (same guid).
+	const PLUGIN_GROUP_FROM = '2026-12-14';
 	const pluginPage = `${SITE}${PLUGIN_UPDATES_PATH}`;
-	const plugins: Entry[] = pluginHistory().flatMap((p) =>
-		p.releases
-			.filter((r) => r.released >= PLUGIN_FEED_FROM)
-			.map((r) => {
-				const link = `${pluginPage}#${p.id}`;
-				const security = isSecurityRelease(r);
-				return {
-					date: r.released,
-					order: 1,
-					title: `Plugin · ${p.name} ${r.version}${security ? ': security fix' : ''}`,
-					category: 'Plugin',
-					guid: `plugin-${p.feedKey ?? p.id}-${r.version}`,
-					link,
-					parts: [
-						`<p><strong>Plugin update</strong>${r.needs ? ` · needs Leantime ${esc(r.needs)} or later` : ''}${r.updateBefore ? ` · update it before Leantime ${esc(r.updateBefore)}` : ''}</p>`,
-						`<p>${html(r.text)}</p>`,
-						...(r.details ? [`<p>${html(r.details)}</p>`] : []),
-						...(r.security ? [`<p><strong>Security:</strong> ${html(r.security)}</p>`] : []),
-						// No blanket "update after Leantime": some releases must go first (see the text above).
-						`<p><a href="${esc(link)}">Every ${esc(p.name)} release</a> · <a href="${esc(marketplaceUrl(p.marketplace, p.id, 'plugin-updates-rss'))}">${esc(p.name)} on the marketplace</a> · Update it in <strong>My Apps</strong> (see <a href="${SITE}/installation/plugin-licenses/#how-do-plugin-updates-work">How do plugin updates work?</a>)</p>`,
-					],
-				};
-			}),
-	);
+	const updateHow = `Update it in <strong>My Apps</strong> (see <a href="${SITE}/installation/plugin-licenses/#how-do-plugin-updates-work">How do plugin updates work?</a>)`;
+	const releases = pluginHistory().flatMap((p) => p.releases.filter((r) => r.released >= PLUGIN_FEED_FROM).map((r) => ({ p, r })));
+	const groupedDays = new Map<string, typeof releases>();
+	for (const x of releases) {
+		if (x.r.released < PLUGIN_GROUP_FROM || isSecurityRelease(x.r)) continue;
+		groupedDays.set(x.r.released, [...(groupedDays.get(x.r.released) ?? []), x]);
+	}
+	for (const [day, list] of groupedDays) if (list.length < 2) groupedDays.delete(day);
+
+	const single: Entry[] = releases
+		.filter(({ r }) => !(groupedDays.get(r.released)?.some((x) => x.r === r)))
+		.map(({ p, r }) => {
+			const link = `${pluginPage}#${p.id}`;
+			const security = isSecurityRelease(r);
+			return {
+				date: r.released,
+				order: 1,
+				title: `Plugin · ${p.name} ${r.version}${security ? ': security fix' : ''}`,
+				category: 'Plugin',
+				guid: `plugin-${p.feedKey ?? p.id}-${r.version}`,
+				link,
+				parts: [
+					`<p><strong>Plugin update</strong>${r.needs ? ` · needs Leantime ${esc(r.needs)} or later` : ''}${r.updateBefore ? ` · update it before Leantime ${esc(r.updateBefore)}` : ''}</p>`,
+					`<p>${html(r.text)}</p>`,
+					...(r.details ? [`<p>${html(r.details)}</p>`] : []),
+					...(r.security ? [`<p><strong>Security:</strong> ${html(r.security)}</p>`] : []),
+					// No blanket "update after Leantime": some releases must go first (see the text above).
+					`<p><a href="${esc(link)}">Every ${esc(p.name)} release</a> · <a href="${esc(marketplaceUrl(p.marketplace, p.id, 'plugin-updates-rss'))}">${esc(p.name)} on the marketplace</a> · ${updateHow}</p>`,
+				],
+			};
+		});
+
+	const grouped: Entry[] = [...groupedDays].map(([day, list]) => {
+		const names = list.map(({ p, r }) => `${p.name} ${r.version}`);
+		return {
+			date: day,
+			order: 1,
+			title: `Plugin updates · ${names.length > 3 ? `${names.slice(0, 2).join(', ')} and ${names.length - 2} more` : names.join(', ')}`,
+			category: 'Plugin',
+			guid: `plugin-releases-${day}`,
+			link: pluginPage,
+			parts: [
+				`<p><strong>Plugin updates</strong> · ${list.length} plugins</p>`,
+				`<ul>${list
+					.map(({ p, r }) => `<li><strong><a href="${esc(`${pluginPage}#${p.id}`)}">${esc(p.name)} ${esc(r.version)}</a></strong>${r.needs ? ` (needs Leantime ${esc(r.needs)})` : ''}${r.updateBefore ? ` (update it before Leantime ${esc(r.updateBefore)})` : ''}: ${html(r.text)}</li>`)
+					.join('')}</ul>`,
+				`<p><a href="${esc(pluginPage)}">Every plugin release</a> · <a href="${esc(MARKETPLACE_HOME)}">Leantime Marketplace</a> · ${updateHow.replace('Update it', 'Update them')}</p>`,
+			],
+		};
+	});
+	const plugins: Entry[] = [...single, ...grouped];
 
 	// Mobile app releases and updates, as the app's own What's new names them ("1.1.0 update 4").
 	const mobile: Entry[] = ((data as { mobile?: MobileEntry[] }).mobile ?? []).map((m) => {
