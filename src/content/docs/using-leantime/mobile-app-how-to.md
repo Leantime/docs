@@ -29,7 +29,7 @@ Then, in this order unless you change it:
 - **Schedule:** today's calendar events.
 - **Quick Wins:** up to three small tasks (size XS or smaller) due in the next seven days, overdue ones included. Tap the shuffle button for others.
 - **Today:** to-dos due today or planned for today. A to-do you planned says **Planned**, or shows its time if it has one.
-- **Tomorrow:** how many to-dos are due or planned for tomorrow, like **2 due or planned for tomorrow**. Tap it to see them. **Plan more for tomorrow** is below it (see [How do I plan tomorrow?](#how-do-i-plan-tomorrow)).
+- **Tomorrow:** how many to-dos are due or planned for tomorrow, like **2 due or planned for tomorrow**. **Plan more for tomorrow** is below it (see [How do I plan tomorrow?](#how-do-i-plan-tomorrow)).
 - **Tasks to Consider:** up to three tasks with no due date that are Critical or High priority, or were added in the last seven days.
 - **Overdue**, folded until you tap it.
 - **Done Today**, at the end: the tasks you finished today.
@@ -89,7 +89,7 @@ A to-do can have two dates. The **due date** is when it has to be done. The **pl
 
 ![The Planned choices: Today, Tomorrow, Pick a day and No day](/_images/using-leantime/leantime-mobile-app-plan-choices.webp)
 
-The to-do then shows on **Today** on that day, marked **Planned**.
+The to-do then shows on **Today** on that day, marked **Planned** (unless it's also due that day).
 
 ![Today in the app: a card marked Planned, then 2 due or planned for tomorrow and Plan more for tomorrow](/_images/using-leantime/leantime-mobile-app-today-planned.webp)
 
