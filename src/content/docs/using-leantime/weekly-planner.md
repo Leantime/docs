@@ -130,7 +130,9 @@ If you use the [Leantime mobile app](/using-leantime/mobile-app/), the one thing
 - **Today's column shows with it,** even when today isn't one of your days.
 - **It needs Leantime 3.18 or later** and the latest app.
 
-Choosing your one thing in the app makes it due today. The Weekly Planner itself never changes due dates.
+Choosing your one thing in the app plans it for today. Its due date stays the same. The Weekly Planner itself never changes due dates.
+
+You can also plan any to-do for a day from the phone. It shows on that day here (see [How do I plan a to-do for a day?](/using-leantime/mobile-app-how-to/#how-do-i-plan-a-to-do-for-a-day)).
 
 ## How do I change the look and the order?
 
