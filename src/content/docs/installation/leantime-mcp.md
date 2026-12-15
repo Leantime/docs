@@ -160,11 +160,11 @@ You're back in Claude, and Leantime is connected. A connector you add on claude.
 
 ### ChatGPT
 
-> Tested with ChatGPT on the web and Leantime Cloud in December 2026. Connecting, reading projects and adding a to-do all worked, and so did the [Get unstuck](/ai/get-unstuck/) recipe. OpenAI moves this setting often. If it has moved, see [Connecting custom MCP servers in ChatGPT](https://help.openai.com/en/articles/12584461-connecting-custom-mcp-servers-in-chatgpt).
+> Tested with ChatGPT on the web and Leantime Cloud in December 2026. Connecting, reading projects and adding a to-do all worked. So did the [Get unstuck](/ai/get-unstuck/) recipe. OpenAI moves this setting often. If it has moved, see [Connecting custom MCP servers in ChatGPT](https://help.openai.com/en/articles/12584461-connecting-custom-mcp-servers-in-chatgpt).
 
-1. In ChatGPT, open **Plugins**, click **Add** at the top right and choose **Add custom MCP server**.
+1. In ChatGPT, open **Plugins**. Click **Add** at the top right and choose **Add custom MCP server**.
 2. Name it "Leantime" and enter `https://your-leantime-url/mcp` under **Connection**. Leave **Authentication** on **OAuth**. ChatGPT finds Leantime's sign-in by itself and registers on its own.
-3. Read ChatGPT's warning about custom servers, tick **I understand and want to continue**, and click **Create as a plugin**.
+3. Read ChatGPT's warning about custom servers. Tick **I understand and want to continue** and click **Create as a plugin**.
 4. Leantime opens: sign in, then click **Allow access**. Leantime warns that it hasn't verified the app: that's expected (see the next section).
 
 To use it, start a chat and click **+**. Pick **Leantime**, then ask something like "List my Leantime projects." Before ChatGPT adds or changes anything in Leantime, it shows the change and waits for you to approve it.
