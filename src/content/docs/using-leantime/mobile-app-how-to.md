@@ -177,7 +177,7 @@ Reminders arrive in your **morning summary**: what's coming up, once a day by pu
 
 On Today, tap the question in the **Tomorrow** section, like **What will you work on tomorrow?** (or **Plan more for tomorrow** when tomorrow already has tasks). The app suggests a few tasks. Tick the ones you want to work on tomorrow, or tap **New task for tomorrow**. **Show all … tasks** and the magnifier find others. Tap **Add … to tomorrow** at the bottom. The tasks you picked are planned for tomorrow. Their due dates stay the same. To-dos with a set time aren't offered. (With Leantime 3.16 or older, the tasks move to tomorrow's date instead.)
 
-![Plan Tomorrow: a short list of suggested to-dos to move to tomorrow](/_images/using-leantime/leantime-mobile-app-plan-tomorrow.webp)
+![Plan Tomorrow: a short list of suggested to-dos to plan for tomorrow](/_images/using-leantime/leantime-mobile-app-plan-tomorrow.webp)
 
 ## How do I take a note?
 
