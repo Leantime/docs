@@ -68,7 +68,8 @@ const recipe = isRecipe(id, entry.data);
 			document.body.append(lightbox);
 		}
 		const big = lightbox.querySelector('img')!;
-		big.src = img.currentSrc || img.src;
+		// The full-size file, not the smaller copy the page picked from srcset.
+		big.src = img.getAttribute('src') || img.currentSrc;
 		big.alt = img.alt;
 		lightbox.setAttribute('aria-label', img.alt || 'Screenshot');
 		lightbox.showModal();

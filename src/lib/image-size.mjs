@@ -5,16 +5,52 @@
 // The first screenshot on a page is usually in view when the page opens, so it loads right away with
 // high priority; every screenshot after it loads lazily, as the reader scrolls towards it.
 //
+// Wide screenshots (most are taken at 2x, up to 2560 pixels) also get smaller copies, 640 to 1920
+// pixels wide, written next to the original in the built site as name-640w.webp. The srcset lets a
+// phone download a copy that fits its screen instead of the full file. The full size stays at the
+// original address, and the click-to-zoom view opens that.
+//
 // Images stay in public/_images, so their addresses (and names) don't change. This runs on the built
 // HTML (after `astro build`), because the default Markdown processor doesn't run rehype plugins.
-import { readdir, readFile, writeFile } from 'node:fs/promises';
+import { readdir, readFile, writeFile, mkdir } from 'node:fs/promises';
 import { existsSync } from 'node:fs';
-import { join } from 'node:path';
+import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import sharp from 'sharp';
 
 const IMG = /<img\b[^>]*\bsrc="(\/_images\/[^"?#]+)[^"]*"[^>]*>/g;
 const sizes = new Map();
+const copies = new Map();
+
+// Widths of the smaller copies. Only those narrower than the original are made.
+const COPY_WIDTHS = [640, 960, 1280, 1920];
+// The docs column is 40rem wide (custom.css); on phones the image fills the screen width.
+const SIZES = '(min-width: 50rem) 40rem, 100vw';
+
+/** Makes the smaller copies of one WebP screenshot once, and returns its srcset (or null). */
+function copiesOf(publicDir, outDir, src, width) {
+	if (!copies.has(src)) {
+		const widths = COPY_WIDTHS.filter((w) => w < width * 0.9);
+		copies.set(
+			src,
+			!/\.webp$/i.test(src) || !widths.length
+				? Promise.resolve(null)
+				: (async () => {
+						const file = join(publicDir, decodeURI(src));
+						const made = [];
+						for (const w of widths) {
+							const name = src.replace(/\.webp$/i, `-${w}w.webp`);
+							const out = join(outDir, decodeURI(name));
+							await mkdir(dirname(out), { recursive: true });
+							await sharp(file).resize({ width: w }).webp({ quality: 80 }).toFile(out);
+							made.push(`${name} ${w}w`);
+						}
+						return [...made, `${src} ${width}w`].join(', ');
+					})().catch(() => null),
+		);
+	}
+	return copies.get(src);
+}
 
 function sizeOf(publicDir, src) {
 	if (!sizes.has(src)) {
@@ -42,7 +78,7 @@ async function htmlFiles(dir) {
 	return out;
 }
 
-async function sizePage(html, publicDir) {
+async function sizePage(html, publicDir, outDir) {
 	const tags = [...html.matchAll(IMG)];
 	if (!tags.length) return null;
 	let first = true;
@@ -62,6 +98,11 @@ async function sizePage(html, publicDir) {
 		if (!/\sdecoding=/.test(tag)) extra.push('decoding="async"');
 		// Small inline icons (the integration logos next to headings) don't count as the page's first screenshot.
 		const isIcon = /class="[^"]*heading-icon/.test(tag);
+		if (!isIcon && !/\ssrcset=/.test(tag)) {
+			const size = await sizeOf(publicDir, m[1]);
+			const srcset = size ? await copiesOf(publicDir, outDir, m[1], size.width) : null;
+			if (srcset) extra.push(`srcset="${srcset}"`, `sizes="${SIZES}"`);
+		}
 		if (first && !isIcon) {
 			if (!/\sfetchpriority=/.test(tag)) extra.push('fetchpriority="high"');
 			first = false;
@@ -86,16 +127,18 @@ export default function imageSize() {
 			},
 			'astro:build:done': async ({ dir, logger }) => {
 				let pages = 0;
-				for (const file of await htmlFiles(fileURLToPath(dir))) {
+				const outDir = fileURLToPath(dir);
+				for (const file of await htmlFiles(outDir)) {
 					const html = await readFile(file, 'utf8');
-					const sized = await sizePage(html, publicDir);
+					const sized = await sizePage(html, publicDir, outDir);
 					if (sized && sized !== html) {
 						await writeFile(file, sized);
 						pages++;
 					}
 				}
 				const missing = [...sizes].length;
-				logger.info(`Sized and lazy-loaded the screenshots on ${pages} pages (${missing} images).`);
+				const made = (await Promise.all(copies.values())).filter(Boolean).length;
+				logger.info(`Sized and lazy-loaded the screenshots on ${pages} pages (${missing} images, ${made} with smaller copies).`);
 			},
 		},
 	};
