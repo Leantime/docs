@@ -46,7 +46,7 @@ first coat 11:30 to 1:30. Second coat Sunday 10am to noon.
 
 ![Leantime's calendar for Saturday: buy paint at 9, tape and prep at 10, first coat at 11:30](/_images/ai/leantime-ai-home-project-steps-calendar.webp)
 
-**Give a time for each step, or how long each one takes.** With only the lengths, the assistant puts the steps in your order, one after the other, between 9am and 6pm. That needs Leantime Cloud or Leantime 3.18 with MCP Server 2.2.0. On older versions, give a time for each step, or the steps may end up in the wrong order.
+**Give a time for each step, or how long each one takes.** Give only the lengths, and the assistant puts the steps in your order. They go one after the other, between 9am and 6pm. That needs Leantime Cloud or Leantime 3.18 with MCP Server 2.2.0. On older versions, give a time for each step. Otherwise the steps may end up in the wrong order.
 
 A few more things to ask:
 

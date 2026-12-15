@@ -42,7 +42,7 @@ To see your promises at a glance, you can also tag them:
 Tag the two promises "promised".
 ```
 
-On Leantime Cloud or Leantime 3.18 with MCP Server 2.2.0, the assistant adds the tag and keeps the other tags the to-dos have. You can also ask for the tag in your first request. On older versions, the assistant adds the tag after it creates the to-dos, and it replaces any tags they already had.
+On Leantime Cloud or Leantime 3.18 with MCP Server 2.2.0, the assistant adds the tag and keeps the other tags the to-dos have. You can also ask for the tag in your first request. On older versions, the assistant adds the tag after it creates the to-dos. It replaces any tags they already had.
 
 For more on turning notes into to-dos, see [Turn your notes into to-dos](/ai/meeting-notes-to-todos/).
 

@@ -70,7 +70,7 @@ work with them.
 Why some of these rules matter:
 
 - **"Start every comment with your tag."** If your agents sign in as you, every comment shows your name. The tag tells you which agent wrote it.
-- **"Log it as a decision."** The next agent, and you, can see why something was done, not only what. See [Keep a decision log your AI assistant can read](/ai/decision-log/).
+- **"Log it as a decision."** You and the next agent can see why something was done, not only what. See [Keep a decision log your AI assistant can read](/ai/decision-log/).
 - **"What's true when it's done."** It tells the next agent when to stop, and it tells you how to check without asking.
 - **"Waiting for Approval."** You look at the work before it counts as done. Rather let the agent close its own to-dos? Change "Waiting for Approval" to "Done" in the rules.
 
