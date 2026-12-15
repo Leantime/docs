@@ -7,7 +7,7 @@ head:
 plugin:
   name: "MCP Server"
   url: "https://marketplace.leantime.io/product/mcp-server/"
-checked: "3.17"
+checked: "3.18"
 glance:
   minutes: 5
   level: "Beginner"
@@ -42,7 +42,7 @@ Once you say yes, the assistant:
 - **Links each milestone to the one before it,** so the timeline shows the order. It creates the milestones first, then sets the links.
 - **Adds each deadline as a to-do** with its due date and assigns it to you.
 
-If the project doesn't exist yet, ask the assistant to create it first. If the assistant asks which client the project is for, say "none" for a personal project. It then goes under the default client from **Company Settings**. With no default client set, it has no client. Before Leantime 3.18, every project needs a client. Pick one.
+If the project doesn't exist yet, ask the assistant to create it first. It may ask which client the project is for. On Leantime Cloud or Leantime 3.18 with MCP Server 2.2.0, say "none" for a personal project. It then goes under the default client from **Company Settings**. With no default client set, it has no client. On older versions, every project needs a client. Pick one.
 
 ## Get reminded earlier for the big deadlines
 

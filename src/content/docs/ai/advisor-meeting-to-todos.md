@@ -7,7 +7,7 @@ head:
 plugin:
   name: "MCP Server"
   url: "https://marketplace.leantime.io/product/mcp-server/"
-checked: "3.17"
+checked: "3.18"
 glance:
   minutes: 2
   level: "Beginner"
@@ -42,7 +42,7 @@ To see your promises at a glance, you can also tag them:
 Tag the two promises "promised".
 ```
 
-The assistant adds the tag after it creates the to-dos. Tagging this way replaces any tags they already had.
+On Leantime Cloud or Leantime 3.18 with MCP Server 2.2.0, the assistant adds the tag and keeps the other tags the to-dos have. You can also ask for the tag in your first request. On older versions, the assistant adds the tag after it creates the to-dos. It replaces any tags they already had.
 
 For more on turning notes into to-dos, see [Turn your notes into to-dos](/ai/meeting-notes-to-todos/).
 
@@ -53,11 +53,11 @@ What did I promise Dr. Okafor? Which of those are done and which
 are still open?
 ```
 
-The assistant looks for the note in your to-dos and tells you which are done. You walk into the meeting with an answer, or send a short email first.
+The assistant looks for the note or the tag in your to-dos and tells you which are done. You walk into the meeting with an answer, or send a short email first.
 
 ## What if something goes wrong?
 
-- **The assistant doesn't find your promises:** search finds words in the title and description. Use the same wording every time, like "Promised to Dr. Okafor".
+- **The assistant doesn't find your promises:** search finds words in the title and description. Use the same wording every time, like "Promised to Dr. Okafor". If you tagged them, ask for the to-dos tagged "promised".
 - **A to-do landed in the wrong project:** name the project in your request, and the assistant puts them there.
 - **A note had no date:** the assistant leaves the due date empty or asks you. Say "No date" or give one.
 

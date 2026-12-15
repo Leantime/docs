@@ -7,7 +7,7 @@ head:
 plugin:
   name: "MCP Server"
   url: "https://marketplace.leantime.io/product/mcp-server/"
-checked: "3.17"
+checked: "3.18"
 glance:
   minutes: 10
   level: "Beginner"
@@ -46,7 +46,7 @@ first coat 11:30 to 1:30. Second coat Sunday 10am to noon.
 
 ![Leantime's calendar for Saturday: buy paint at 9, tape and prep at 10, first coat at 11:30](/_images/ai/leantime-ai-home-project-steps-calendar.webp)
 
-**Give a time for each step.** If you only ask the assistant to "schedule them", it may put the steps in the wrong order in the current version.
+**Give a time for each step, or how long each one takes.** Give only the lengths, and the assistant puts the steps in your order. They go one after the other, between 9am and 6pm. That needs Leantime Cloud or Leantime 3.18 with MCP Server 2.2.0. On older versions, give a time for each step. Otherwise the steps may end up in the wrong order.
 
 A few more things to ask:
 
@@ -66,6 +66,8 @@ Share the project with them, so you both see the same to-dos and dates:
    Add Alex to the Bathroom project. Give Alex the plumbing and
    tiling to-dos, and add me to each so I can follow along.
    ```
+
+   An invite from chat already puts Alex on the project. Until Alex accepts the invite, the assistant can't add them to other projects. So name every project in the invite.
 
 Alex is told about the project and about each to-do. Questions and photos go in comments on the to-do, so they stay with the work. Ask the assistant "What did Alex comment on this week?" to catch up.
 

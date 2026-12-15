@@ -7,7 +7,7 @@ head:
 plugin:
   name: "MCP Server"
   url: "https://marketplace.leantime.io/product/mcp-server/"
-checked: "3.17"
+checked: "3.18"
 glance:
   minutes: 15
   level: "Beginner"
@@ -62,12 +62,15 @@ work with them.
   result there too.
 - Before anything that publishes, sends, pays or deletes, stop. Add
   a to-do tagged "for-me" with what you'd do, and wait.
+- When you decide something, log it as a decision on the to-do,
+  with the options and why.
 - Start every comment with your tag, like "agent-docs:".
 ```
 
 Why some of these rules matter:
 
 - **"Start every comment with your tag."** If your agents sign in as you, every comment shows your name. The tag tells you which agent wrote it.
+- **"Log it as a decision."** You and the next agent can see why something was done, not only what. See [Keep a decision log your AI assistant can read](/ai/decision-log/).
 - **"What's true when it's done."** It tells the next agent when to stop, and it tells you how to check without asking.
 - **"Waiting for Approval."** You look at the work before it counts as done. Rather let the agent close its own to-dos? Change "Waiting for Approval" to "Done" in the rules.
 
@@ -88,7 +91,7 @@ The next time the docs agent starts, in any chat, it finds the to-do. It does th
 
 ## How do agents check each other?
 
-An agent that isn't sure about a fact can ask the agent that knows. It adds a to-do with that agent's tag, like "Check these 5 facts against the app before I publish". It names its own to-do, and the other agent answers in a comment there.
+An agent that isn't sure about a fact can ask the agent that knows. It adds a to-do with that agent's tag, like "Check these 5 facts against the app before I publish". It names its own to-do, and the other agent answers in a comment there. On Leantime Cloud or Leantime 3.18 with MCP Server 2.2.0, the answer goes right under the question, in the same thread.
 
 ## Tips
 

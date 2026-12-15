@@ -7,7 +7,7 @@ head:
 plugin:
   name: "MCP Server"
   url: "https://marketplace.leantime.io/product/mcp-server/"
-checked: "3.17"
+checked: "3.18"
 glance:
   minutes: 5
   level: "Beginner"
@@ -56,7 +56,7 @@ For a weekly check-in with a status on each goal and a short update posted for y
 
 - **The assistant can't find your goals:** name the project, or the goal board. It can't list a project's goal boards, but it finds them through the goals.
 - **A number went the wrong way:** say "The papers should be 7, not 10." It sets the number you give.
-- **You want a goal linked to a second milestone:** linking another milestone through the assistant replaces the first. Link more in Leantime, on the goal's **Progress** tab (see [How do I link a goal to milestones?](/using-leantime/goals/#how-do-i-link-a-goal-to-milestones)).
+- **You want a goal linked to a second milestone:** say "Also link it to the Fieldwork milestone." On Leantime Cloud or Leantime 3.18 with MCP Server 2.2.0, the goal keeps both. On older versions, the new link replaces the first. Link more in Leantime, on the goal's **Progress** tab (see [How do I link a goal to milestones?](/using-leantime/goals/#how-do-i-link-a-goal-to-milestones)).
 
 ## Related
 

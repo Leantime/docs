@@ -7,7 +7,7 @@ head:
 plugin:
   name: "MCP Server"
   url: "https://marketplace.leantime.io/product/mcp-server/"
-checked: "3.17"
+checked: "3.18"
 alsoNeeds:
   - need: coding-agent
 glance:
@@ -72,9 +72,9 @@ Start every comment with "Claude:".
 
 Why some of these rules matter:
 
-- **"Exactly agent."** So the agent skips to-dos it already finished (`agent-done`) or has a question on (`agent-question`).
+- **"Exactly agent."** So the agent skips to-dos it already finished (`agent-done`) or has a question on (`agent-question`). On Leantime Cloud or Leantime 3.18 with MCP Server 2.2.0, tags already match whole, so `agent` never finds `agent-done`. The rule still helps on older versions.
 - **"Start every comment with Claude:"** The agent signs in as you, so its comments show your name. The prefix tells the team which comments the agent wrote.
-- **"Keep the to-do's other tags."** So tags someone else added, like `accessibility`, stay on the to-do.
+- **"Keep the to-do's other tags."** So tags someone else added, like `accessibility`, stay on the to-do. On Leantime Cloud or Leantime 3.18 with MCP Server 2.2.0, the agent swaps one tag and leaves the others as they are.
 - **"Waiting for Approval."** You review the pull request before the to-do counts as done. Rather let the agent close its own to-dos? Change "Waiting for Approval" to "Done" in the rules.
 
 ## Step 3: Start the agent

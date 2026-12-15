@@ -7,7 +7,7 @@ head:
 plugin:
   name: "MCP Server"
   url: "https://marketplace.leantime.io/product/mcp-server/"
-checked: "3.17"
+checked: "3.18"
 glance:
   minutes: 1
   level: "Beginner"
@@ -99,7 +99,7 @@ Use one tag per kind of meeting, like `launch-checkin` or `client-weekly`, rathe
 - **Name the project.** The assistant doesn't have to guess. It checks that the people are on that project's team.
 - **Use first names.** If two people share a name, or someone isn't on the team, the assistant asks. Add people to the team first. Leantime won't assign a to-do to someone who isn't on the project's team, unless they can see the project anyway (Administrators, Owners, or everyone the project's access setting lets in). The assistant can do that too (see [Add or remove people from a project's team](/ai/project-for-someone-else/#add-or-remove-people-from-a-projects-team)).
 - **Relative dates are fine.** "Fri" or "by next week" become dates. The assistant shows them in the list so you can check.
-- **Ask for paragraphs and a list in the update.** Line breaks in plain text can run together into one paragraph in Leantime. Asking for "paragraphs and a bulleted list" gives a readable update.
+- **Ask for paragraphs and a list in the update.** On Leantime Cloud or Leantime 3.18 with MCP Server 2.2.0, the update keeps the line breaks and bullet points. On older versions, they can run together into one paragraph. Asking for "paragraphs and a bulleted list" gives a readable update on any version.
 - **Set the status of the update.** Add "status green" (On Track), "yellow" (At Risk) or "red" (Off Track). The project's overview and its [report](/using-leantime/reports/) show the status of the latest update.
 - **Check the tags and priorities.** On Leantime Cloud or Leantime 3.18 with MCP Server 2.2.0, the assistant sets them when it creates each to-do. On older versions, it sets them in a second step. If they're missing in the list, ask: "set the priority and the inbox tag on the to-dos you just created".
 

@@ -7,7 +7,7 @@ head:
 plugin:
   name: "MCP Server"
   url: "https://marketplace.leantime.io/product/mcp-server/"
-checked: "3.17"
+checked: "3.18"
 alsoNeeds:
   - need: strategy-pro
     for: "for the strategy and its Logic Model"
@@ -17,6 +17,7 @@ glance:
   needs:
     - "An AI assistant connected to Leantime"
     - "Goals with a number to track, and a logic model if you have one"
+    - "For the Logic Model: Leantime Cloud, or 3.18 with MCP Server 2.2.0"
   result: "An evaluation plan as a table: each outcome, how you'll measure it, the data source, how often and who owns it"
 ---
 
