@@ -51,11 +51,15 @@ Which to-dos you picked for the week is only yours. Nobody else sees your list.
 
 ## How do I plan my week?
 
-Pick a few to-dos, then put each one on a day. It takes four steps:
+Pick a few to-dos, then put each one on a day. Due dates stay as they are. Your plan says when you'll do the work.
+
+![How to plan the week: 1, Leantime suggests to-dos, like Quick wins and Due next week, each with a + and Add all. 2, you pick the day: drag a to-do onto Monday to Friday, or leave it under Any time. Due dates stay put. Your plan says when you'll do the work.](/_images/using-leantime/leantime-weekly-planner-flow.webp)
+
+It takes four steps:
 
 1. **Open the week.** Go to **My Work → Weekly Planner**. To plan ahead, click the arrow at the top right to see next week.
 2. **Pick to-dos.** Under **Ideas for this week**, click **+** next to a to-do. It moves to **Any time**. **Add all** adds a whole group.
-3. **Put each one on a day.** Drag it from **Any time** onto the day you plan to work on it.
+3. **Put each one on a day.** Drag it from **Any time** onto the day you plan to work on it. You can also drag an idea straight onto a day.
 4. **Order the day.** Drag to-dos up or down within a day.
 
 To move a to-do to another day, drag it there. To keep it for the week without a day, drag it back to **Any time**. That clears its **Work Start** date.
