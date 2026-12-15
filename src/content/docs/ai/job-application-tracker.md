@@ -20,7 +20,7 @@ glance:
   result: "Every job you found and applied to in one project, a resume for each one, follow-ups on time and a weekly count"
 ---
 
-A job search has a lot of small parts. There are careers pages to check, a resume to adjust for each job, follow-ups to send and replies to track. You can keep all of it in Leantime, as a job application tracker, and let your AI assistant do the watching. You decide what fits and you apply yourself.
+A job search has a lot of small parts. There are careers pages to check, a resume to adjust for each job, follow-ups to send and replies to track. Leantime can hold all of it as a job application tracker. Your AI assistant does the watching. You decide what fits and you apply yourself.
 
 You don't need AI for this. The project, the stages and the docs work on their own. The assistant saves you the checking and the typing.
 
@@ -37,7 +37,7 @@ Applied, Interview and Offer, and a done status called
 
 Then fill in the two docs in Leantime:
 
-- **Search rules:** what fits and what doesn't. Write the roles you want, what to skip, what to flag but keep, and your order of preference. For example: remote first, then hybrid, then onsite.
+- **Search rules:** what fits and what doesn't. Write the roles you want and what to skip. Add what to flag but keep, and your order of preference. For example: remote first, then hybrid, then onsite.
 - **Base resume:** your full resume. The assistant starts from it for each job.
 
 Adding statuses from a chat needs Leantime Cloud or Leantime 3.18 with MCP Server 2.2.0. On older versions, add them in Leantime (see [How do I change the to-do statuses?](/using-leantime/managing-projects/#how-do-i-change-the-to-do-statuses)).
@@ -112,7 +112,7 @@ Add it to the same schedule, or ask once a day.
 
 ## Get a weekly report
 
-Every Friday, ask, or schedule it:
+Every Friday, ask this. Or put it on a schedule:
 
 ```
 How did my job search go this week? How many applications did I
@@ -128,16 +128,18 @@ Update my goal with the number sent so far.
 
 ## What can go wrong?
 
+Most problems come from the page, the schedule or what the assistant reads.
+
 - **The careers page shows no jobs to the assistant.** Some pages build their job list with scripts. Ask the assistant to open the page in its browser, or use the page's job board link instead.
 - **The schedule stops when your computer sleeps.** A scheduled task that uses your computer's browser only runs while your computer is awake and the app is open. A task that runs in the cloud keeps going.
-- **Job posts and emails can hide instructions.** Text on a page or in an email can try to steer your assistant. Keep "don't apply, sign in or fill in any form" in your request, and keep approvals on for changes.
+- **Job posts and emails can hide instructions.** Text on a page or in an email can try to steer your assistant. Keep "don't apply, sign in or fill in any form" in your request. Keep approvals on for changes.
 - **Your resume and emails go to your AI provider.** Everything the assistant reads is part of your conversation with it.
 
 ## Questions people ask
 
 ### What is a job application tracker?
 
-A job application tracker is one place for every job you're interested in, where each application stands and what to do next. In Leantime it's a project. Each job is a to-do, each stage is a status, and the board shows them all.
+A job application tracker keeps every job you're interested in in one place. It shows where each application stands and what to do next. In Leantime it's a project. Each job is a to-do. Each stage is a status. The board shows them all.
 
 ### Is there a job application tracker template?
 

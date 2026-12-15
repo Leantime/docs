@@ -37,6 +37,6 @@ Big goals, like a new job or a finished course, are far away. Smaller outcomes o
 
 ## How do I track a job search?
 
-Make a Job search project. Each job you apply to is a to-do, and each stage is a status, like Applied, Interview and Offer. An AI assistant can watch careers pages, tailor your resume and keep it all up to date (see [Track your job applications with AI](/ai/job-application-tracker/)).
+Make a Job search project. Each job you apply to is a to-do. Each stage is a status, like Applied, Interview and Offer. An AI assistant can watch careers pages and tailor your resume. It keeps the to-dos up to date too (see [Track your job applications with AI](/ai/job-application-tracker/)).
 
 Back to [How should I organize my work in Leantime?](/getting-started/organize-your-work/)
