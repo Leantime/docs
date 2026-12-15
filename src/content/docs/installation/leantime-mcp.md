@@ -572,7 +572,7 @@ The assistant works best when you are specific about **which project** and **wha
 
 **Status names are per project.** Each project can have its own statuses. If "move to In Review" doesn't work, ask "what statuses does this project have?" first.
 
-**Questions about Leantime itself?** Your assistant can read these docs. Give it https://docs.leantime.io/llms.txt. For one page, replace the slash at the end of its address with `.md`, like `https://docs.leantime.io/installation/docker.md` (see [Working with AI assistants](/ai/working-with-ai/)).
+**Questions about Leantime itself?** Your assistant can read these docs. Give it https://docs.leantime.io/llms.txt. For one page, end its address with `.md` instead of the slash: `https://docs.leantime.io/installation/docker.md`. See [Working with AI assistants](/ai/working-with-ai/).
 
 ### What to ask
 
