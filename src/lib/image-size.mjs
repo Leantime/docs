@@ -24,8 +24,8 @@ const copies = new Map();
 
 // Widths of the smaller copies. Only those narrower than the original are made.
 const COPY_WIDTHS = [640, 960, 1280, 1920];
-// The content column: 56rem on wide screens, 40rem from 50rem up, the full width on phones.
-const SIZES = '(min-width: 72rem) 56rem, (min-width: 50rem) 40rem, 100vw';
+// The docs column is 40rem wide (custom.css); on phones the image fills the screen width.
+const SIZES = '(min-width: 50rem) 40rem, 100vw';
 
 /** Makes the smaller copies of one WebP screenshot once, and returns its srcset (or null). */
 function copiesOf(publicDir, outDir, src, width) {
