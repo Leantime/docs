@@ -28,12 +28,13 @@ Then, in this order unless you change it:
 
 - **Schedule:** today's calendar events.
 - **Quick Wins:** up to three small tasks (size XS or smaller) due in the next seven days, overdue ones included. Tap the shuffle button for others.
-- **Due Today** and **Tomorrow**.
+- **Today:** to-dos due today or planned for today. A to-do you planned says **Planned**, or shows its time if it has one.
+- **Tomorrow:** how many to-dos are due or planned for tomorrow, like **2 due or planned for tomorrow**. **Plan more for tomorrow** is below it (see [How do I plan tomorrow?](#how-do-i-plan-tomorrow)).
 - **Tasks to Consider:** up to three tasks with no due date that are Critical or High priority, or were added in the last seven days.
 - **Overdue**, folded until you tap it.
 - **Done Today**, at the end: the tasks you finished today.
 
-On the Quick Wins, Due Today and Tasks to Consider cards, swipe left and tap **Start** to start working on a task, or swipe right and tap **Done** to finish it.
+On the Quick Wins, Today and Tasks to Consider cards, swipe left and tap **Start** to start working on a task, or swipe right and tap **Done** to finish it.
 
 To change the order or hide sections, tap the gear at the top right (**Customize Today**). Changes save as you make them. **Reset to default** brings back the original layout.
 
@@ -47,7 +48,7 @@ Tap **Choose today's must-do** on Today. The app asks **What's your one thing to
 2. Or, under **Something else?**, use **Choose from all tasks** or **Add a new task**. With Leantime 3.17 or later, **See everything coming up** shows the days ahead first.
 3. Tap **That's today**. (The button reads **Choose your one thing** until you've picked. It reads **Still the plan** if you open the screen again and keep the same task.)
 
-Your choice becomes due today and sits at the top of Today as **Today's must-do**. Tap **Start** on the card to start working on it (later it says **Resume**, or **Continue** while the timer runs). Tap the card to open the task. To change your one thing, tap **★ Today's must-do** at the top of the card.
+Your choice is planned for today and sits at the top of Today as **Today's must-do**. Its due date stays the same. (With Leantime 3.16 or older, your choice becomes due today instead.) Tap **Start** on the card to start working on it (later it says **Resume**, or **Continue** while the timer runs). Tap the card to open the task. To change your one thing, tap **★ Today's must-do** at the top of the card.
 
 With Leantime 3.18 or later and the [Weekly Planner](/using-leantime/weekly-planner/), your one thing also shows on the web. It's first in today's column of the Weekly Planner, marked **⭐ Your one thing** (see [How does it work with my one thing from the phone?](/using-leantime/weekly-planner/#how-does-it-work-with-my-one-thing-from-the-phone)). A new phone, or the app after a reinstall, picks it back up.
 
@@ -76,6 +77,26 @@ Tap the task to open it.
 - **Files:** attached files are listed under the comments. Tap one to open it in your browser. Add files in the browser.
 
 The task saves each change right away. If a change can't be saved, the app puts the old value back and tells you.
+
+## How do I plan a to-do for a day?
+
+A to-do can have two dates. The **due date** is when it has to be done. The **plan** is the day you'll work on it. Planning never changes the due date.
+
+![A to-do in the app: due tomorrow, Dec 15, and planned for Today](/_images/using-leantime/leantime-mobile-app-planned-row.webp)
+
+1. Open the to-do. **Planned** is under **Due Date**.
+2. Tap **Planned** and pick **Today**, **Tomorrow** or **Pick a day**. **No day** takes the plan away.
+
+![The Planned choices: Today, Tomorrow, Pick a day and No day](/_images/using-leantime/leantime-mobile-app-plan-choices.webp)
+
+The to-do then shows on **Today** on that day, marked **Planned** (unless it's also due that day).
+
+![Today in the app: a card marked Planned, then 2 due or planned for tomorrow and Plan more for tomorrow](/_images/using-leantime/leantime-mobile-app-today-planned.webp)
+
+- **It's the same plan as on the web.** With the [Weekly Planner](/using-leantime/weekly-planner/), a to-do you plan on the phone shows on that day in the Weekly Planner. A to-do you plan there shows here.
+- **This week on the web shows as No day.** The app only knows days. A to-do under **Any time** in the Weekly Planner says **No day** in the app.
+- **A to-do with a set time** shows it, like **Wed, Dec 16 · 10:00–11:00 AM**. Change the time on the web.
+- **It needs Leantime 3.17 or later** on your server. On older servers, **Planned** says the server needs a newer version.
 
 ## How do I find my tasks?
 
@@ -154,9 +175,9 @@ Reminders arrive in your **morning summary**: what's coming up, once a day by pu
 
 ## How do I plan tomorrow?
 
-On Today, tap the question in the **Tomorrow** section, like **What will you work on tomorrow?** (or **Plan more for tomorrow** when tomorrow already has tasks). The app suggests a few tasks. Tick the ones you want to work on tomorrow, or tap **New task for tomorrow**. **Show all … tasks** and the magnifier find others. Tap **Add … to tomorrow** at the bottom. The tasks you picked move to tomorrow's date.
+On Today, tap the question in the **Tomorrow** section, like **What will you work on tomorrow?** (or **Plan more for tomorrow** when tomorrow already has tasks). The app suggests a few tasks. Tick the ones you want to work on tomorrow, or tap **New task for tomorrow**. **Show all … tasks** and the magnifier find others. Tap **Add … to tomorrow** at the bottom. The tasks you picked are planned for tomorrow. Their due dates stay the same. To-dos with a set time aren't offered. (With Leantime 3.16 or older, the tasks move to tomorrow's date instead.)
 
-![Plan Tomorrow: a short list of suggested to-dos to move to tomorrow](/_images/using-leantime/leantime-mobile-app-plan-tomorrow.webp)
+![Plan Tomorrow: a short list of suggested to-dos to plan for tomorrow](/_images/using-leantime/leantime-mobile-app-plan-tomorrow.webp)
 
 ## How do I take a note?
 

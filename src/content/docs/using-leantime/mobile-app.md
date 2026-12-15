@@ -81,9 +81,9 @@ For step-by-step help with each of these, see [Everyday tasks in the Leantime ap
 - **Notes:** your notes, kept with your projects.
 - **Docs:** read your projects' docs. To write or change them, use the browser (see [How do I read a project's docs?](/using-leantime/mobile-app-how-to/#how-do-i-read-a-projects-docs)).
 - **You:** your calendar, timesheet, inbox and settings, plus **Progress**. It has **Present**, **This week** and **This month** (see [what you did this week](/using-leantime/mobile-app-how-to/#how-do-i-see-what-i-did-this-week)). Progress is only in the app and is just for you.
-- **Plan tomorrow:** pick a few to-dos for the next day. They move to tomorrow's date.
+- **Plan your days:** plan a to-do for today, tomorrow or another day. Or pick a few for tomorrow with **Plan more for tomorrow**. With Leantime 3.17 or later, due dates stay the same. It's the same plan as the [Weekly Planner](/using-leantime/weekly-planner/) on the web (see [How do I plan a to-do for a day?](/using-leantime/mobile-app-how-to/#how-do-i-plan-a-to-do-for-a-day)).
 
-![Plan Tomorrow: a short list of suggested to-dos to move to tomorrow](/_images/using-leantime/leantime-mobile-app-plan-tomorrow.webp)
+![Planning in the app in three steps. 1, plan it for a day: a to-do's Planned choices, Today, Tomorrow, Pick a day or No day. 2, see it on Today: the to-do is marked Planned, and a line shows 2 due or planned for tomorrow. 3, start your one thing: Today's must-do at the top with Start. The same plan as the Weekly Planner. Due dates stay put.](/_images/using-leantime/leantime-mobile-app-planning-flow.webp)
 
 What you can change follows your [role](/using-leantime/user-management/) in the workspace:
 
