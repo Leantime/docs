@@ -291,6 +291,7 @@ A few, and they apply to every guide:
 - **The assistant works as you.** It sees and changes only what your Leantime account can. Everything it does shows your name. To have an assistant work under its own name, see [Running an AI agent as a team member](/installation/leantime-mcp/#running-an-ai-agent-as-a-team-member).
 - **Self-hosted Leantime needs the MCP Server plugin.** For Claude on the web and scheduled tasks, it also has to be reachable from the internet.
 - **What you share goes to your AI provider.** The notes, emails and to-dos the assistant reads are part of your conversation with it. Check that this is allowed for your team.
+- **Text it reads can hide instructions.** An email, a web page or a comment can contain lines written to steer an assistant. This is called prompt injection. Assistants try to ignore them, but they can miss some. Keep approvals on for changes, especially in guides that read emails or web pages.
 - **It asks before it deletes.** From Leantime 3.18, the assistant can delete a to-do, but only after you confirm. Archiving keeps the to-do, so ask for that when you're not sure.
 - **Check its work at first.** Until you trust a guide, ask the assistant to show you its changes first.
 
