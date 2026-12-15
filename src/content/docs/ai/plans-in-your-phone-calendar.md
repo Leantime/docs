@@ -7,7 +7,7 @@ head:
 plugin:
   name: "CalDAV Calendar Sync"
   url: "https://marketplace.leantime.io/product/caldav-calendar-sync/"
-checked: "3.17"
+checked: "3.18"
 alsoNeeds:
   - need: caldav
     for: "to add and change events from your calendar app"
@@ -76,7 +76,7 @@ Once your calendar is connected, plan in plain words and check your phone:
 
 ## What can go wrong?
 
-- **An event's time changed to all day:** in the current version, the assistant does this when it changes an event. Change event times in Leantime or in your calendar app. Creating and deleting events through the assistant works.
+- **An event's time changed to all day:** before Leantime 3.18, the assistant does this when it changes an event. On older versions, change event times in Leantime or in your calendar app.
 - **Changes are slow to show up in Google Calendar:** subscriptions refresh on Google's schedule, which can take hours.
 - **The iPhone can't connect:** use the app password, not your Leantime password. Check the address ends in `/caldav/server/`.
 

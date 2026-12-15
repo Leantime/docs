@@ -7,7 +7,7 @@ head:
 plugin:
   name: "MCP Server"
   url: "https://marketplace.leantime.io/product/mcp-server/"
-checked: "3.17"
+checked: "3.18"
 glance:
   minutes: 5
   level: "Beginner"
@@ -46,7 +46,7 @@ Add these to Home:
 Show me the list first.
 ```
 
-Sam is told about each to-do the assistant gives them. You can also send a photo of the list on the fridge (see [Turn a photo of your whiteboard or notebook into to-dos](/ai/photo-to-todos/)).
+Sam gets one notice for the to-dos the assistant gives them. You can also send a photo of the list on the fridge (see [Turn a photo of your whiteboard or notebook into to-dos](/ai/photo-to-todos/)).
 
 ## Each of you is reminded
 
@@ -65,6 +65,7 @@ Your partner can connect their own AI assistant the same way (see [Connect your 
 ## What can go wrong?
 
 - **Your partner can't be given a to-do:** they need to be on the project's team first. Ask the assistant to add them, then try again.
+- **Your partner can't be added to another project yet:** they need to accept the invite first. Until then, they're only on the projects named in the invite.
 - **An event you add is only on your calendar.** Each person's calendar shows their own events and their own to-dos. Need a date you both see, like a school play? Give each of you a to-do with that due date.
 - **Your partner can't change to-dos:** their role needs to be **Editor** or higher. See [Roles](/using-leantime/user-management/#roles).
 

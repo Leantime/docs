@@ -7,7 +7,7 @@ head:
 plugin:
   name: "MCP Server"
   url: "https://marketplace.leantime.io/product/mcp-server/"
-checked: "3.17"
+checked: "3.18"
 ---
 
 You can use an AI assistant like Claude or ChatGPT for nonprofit work by connecting it to Leantime. Leantime holds your programs, goals, milestones and hours. The assistant reads them and drafts the reports, budgets and plans funders and boards ask for. You check each draft before it goes anywhere.

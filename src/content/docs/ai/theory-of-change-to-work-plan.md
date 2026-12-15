@@ -7,7 +7,7 @@ head:
 plugin:
   name: "MCP Server"
   url: "https://marketplace.leantime.io/product/mcp-server/"
-checked: "3.17"
+checked: "3.18"
 alsoNeeds:
   - need: programs
     for: "for work that spans several projects"
@@ -19,6 +19,7 @@ glance:
     - "An AI assistant connected to Leantime"
     - "Your theory of change as a document or pasted text"
     - "A project for the work, and the Editor role or higher"
+    - "For the assistant to create a program: Leantime Cloud, or 3.18 with MCP Server 2.2.0"
   result: "A work plan in Leantime: a milestone for each output, to-dos for each activity and a goal with a target for each outcome"
 ---
 

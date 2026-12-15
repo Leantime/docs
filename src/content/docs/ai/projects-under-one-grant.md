@@ -7,7 +7,7 @@ head:
 plugin:
   name: "MCP Server"
   url: "https://marketplace.leantime.io/product/mcp-server/"
-checked: "3.17"
+checked: "3.18"
 alsoNeeds:
   - need: programs
     for: "for a program that holds the grant's projects"
@@ -18,10 +18,11 @@ glance:
     - "An AI assistant connected to Leantime"
     - "Your grant summary or award letter"
     - "The Company Manager role or higher, to add projects and their teams"
+    - "For the assistant to create the program: Leantime Cloud, or 3.18 with MCP Server 2.2.0"
   result: "A program for the grant, a project for each work stream with yearly milestones, goals for each aim and first to-dos"
 ---
 
-You can set up a multi-part grant with an AI assistant like Claude in Leantime. You create one program for the grant. The assistant reads your grant summary and builds the rest. It adds a project for each work stream and yearly milestones. Then it adds a goal for each aim and the first to-dos.
+You can set up a multi-part grant with an AI assistant like Claude in Leantime. First, create one program for the grant. The assistant reads your grant summary and builds the rest. It adds a project for each work stream and yearly milestones. Then it adds a goal for each aim and the first to-dos.
 
 A grant with field work, analysis and outreach is three projects that answer to one funder. In Leantime they sit under one program, so you see the whole grant and each part. Leantime connects your AI assistant to your real goals, hours and milestones. That way later reports come straight from this setup.
 
@@ -64,7 +65,7 @@ Change anything that's off, then say "Go ahead." The assistant creates the proje
 Add Ana to field work and analysis, and Ben to outreach.
 ```
 
-People need to be on a project's team before to-dos can be assigned to them. If you add the team first, ask the assistant to assign the first to-dos afterward.
+People need to be on a project's team before to-dos can be assigned to them. If you add the team after the to-dos, ask the assistant to assign the first to-dos then.
 
 ## What should I check?
 

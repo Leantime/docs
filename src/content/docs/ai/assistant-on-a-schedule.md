@@ -58,7 +58,7 @@ We tested this with a one-time check. The answer appeared in the chat 10 minutes
 An answer in your chat is only for you. To share it with your partner, your team or a client, have the assistant post it in Leantime:
 
 - **As a project update** on the project's overview. The project's team is told about it. The [standup](/ai/standup-report/) and [weekly summary](/ai/weekly-summary/) guides work this way.
-- **As a comment** on a to-do, like "Weekly money check". @mention the people who should see it, like `@Sam`. Everyone you @mention is told (see [How do I @mention someone?](/using-leantime/comments/#how-do-i-mention-someone)).
+- **As a comment** on a to-do, like "Weekly money check". Leantime tells the team as it does for any comment. An @mention the assistant writes, like `@Sam`, is only text: it doesn't tell Sam. To be sure someone sees it, give them the to-do. Or @mention them yourself in Leantime (see [How do I @mention someone?](/using-leantime/comments/#how-do-i-mention-someone)).
 
 Then everyone gets it the way they get any Leantime news: in the bell, by email or in the Leantime phone app. This writes to Leantime, so leave out "only read" for this part.
 

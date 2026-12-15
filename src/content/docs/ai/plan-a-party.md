@@ -7,7 +7,7 @@ head:
 plugin:
   name: "MCP Server"
   url: "https://marketplace.leantime.io/product/mcp-server/"
-checked: "3.17"
+checked: "3.18"
 glance:
   minutes: 5
   level: "Beginner"
@@ -96,7 +96,7 @@ On Leantime Cloud or 3.18 with MCP Server 2.2.0, the assistant can also do these
 - **Give the date and the time.** The assistant counts the due dates back from the day.
 - **Say how much notice you need.** "Invitations 6 weeks before" works better than letting the assistant guess.
 - **Ask what's left:** "What's still open for the party, and what's due this week?"
-- **Change the plan in plain words:** "The party moves to Sunday. Move every due date by one day." Then move the party event in Leantime (see below).
+- **Change the plan in plain words:** "The party moves to Sunday. Move the party and every due date by one day." Before Leantime 3.18, move the party event in Leantime yourself (see below).
 
 ## What can go wrong?
 

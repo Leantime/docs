@@ -7,7 +7,7 @@ head:
 plugin:
   name: "MCP Server"
   url: "https://marketplace.leantime.io/product/mcp-server/"
-checked: "3.17"
+checked: "3.18"
 glance:
   minutes: 5
   level: "Beginner"
@@ -122,7 +122,7 @@ Not every to-do connects to something you love. For those, other things help:
 
 - **The assistant tells you the reason instead of asking:** say "Ask me first, and wait for my answer."
 - **It can't name the milestone:** to-do searches show it as "Untitled Milestone" with a number. Ask it to look the milestone up by that number.
-- **The new line runs into the text above it in Leantime:** ask the assistant to start the line as a new paragraph.
+- **The new line runs into the text above it in Leantime:** ask the assistant to start the line as a new paragraph. This only happens before Leantime 3.18.
 - **The assistant changed the to-do's text:** it rewrites the whole description to add the line. Ask it to put back what was there. That's why the request says "keep the text that's already there".
 - **The description has images, links or formatting:** add the line yourself in Leantime, so nothing gets lost when the description is saved again.
 

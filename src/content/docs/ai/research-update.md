@@ -7,7 +7,7 @@ head:
 plugin:
   name: "MCP Server"
   url: "https://marketplace.leantime.io/product/mcp-server/"
-checked: "3.17"
+checked: "3.18"
 glance:
   minutes: 5
   level: "Beginner"
@@ -43,7 +43,7 @@ Change anything that's wrong. You know your work. The assistant only knows what'
 Good to know:
 
 - **"What I finished" is a rough list.** Leantime gives the assistant the date each to-do last changed, not the date it was finished. Check the list before you post.
-- **Read the counts from the to-dos, not the project summary.** If you ask how many to-dos are done, the assistant may read the project overview's summary. That summary can count milestones as to-dos. Ask it to count the done to-dos instead.
+- **On older versions, count from the to-dos.** On Leantime Cloud or Leantime 3.18 with MCP Server 2.2.0, the project summary counts only to-dos. On older versions it can count milestones as to-dos too. Then ask the assistant to count the done to-dos instead.
 
 ## Post it on the project
 

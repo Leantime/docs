@@ -7,6 +7,7 @@ head:
 plugin:
   name: "MCP Server"
   url: "https://marketplace.leantime.io/product/mcp-server/"
+checked: "3.18"
 ---
 
 If you already work with an AI assistant like Claude or ChatGPT, Leantime can be part of that conversation. Connect it once. Then you can tell the assistant what happened in your own words. It creates the to-dos, assigns them, moves them along or sets up a new project, right there in the chat. You don't have to switch over to Leantime just to keep it up to date.

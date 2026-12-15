@@ -7,7 +7,7 @@ head:
 plugin:
   name: "MCP Server"
   url: "https://marketplace.leantime.io/product/mcp-server/"
-checked: "3.17"
+checked: "3.18"
 alsoNeeds:
   - need: files
     for: "for the spreadsheet"
@@ -35,7 +35,7 @@ For the City Youth Grant, total the hours each person logged on the
 projects "Fall 2026 Tutoring Term" and "Volunteer Tutor Recruitment",
 by month, for October to December. Then show each person's share:
 hours on these projects out of all the hours they logged that month.
-Put it in a table.
+Look up each person separately. Put it in a table.
 ```
 
 The assistant reads the hours on the grant's projects and each person's hours across all projects. It writes something like:
