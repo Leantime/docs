@@ -28,7 +28,7 @@ Leantime Cloud also has a built-in assistant called [L.E.O.](/ai/leantime-cloud-
 - [Glossary](/ai/glossary/): the words for servers, Docker, configuration and sign-in, in plain language.
 - [Set up Keycloak single sign-on (with an AI assistant)](/installation/keycloak-sso/): a complete walkthrough an AI assistant carried out, including the errors it hit.
 
-Every page of these docs has a plain Markdown version for AI assistants: add `.md` to the page address.
+Every page of these docs has a plain Markdown version for AI assistants. Replace the slash at the end of the address with `.md`, like `https://docs.leantime.io/installation/docker.md`.
 
 ## Do I have to use AI?
 
