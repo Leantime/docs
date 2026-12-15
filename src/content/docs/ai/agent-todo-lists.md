@@ -41,7 +41,7 @@ On the Kanban board, filtered by the agent's tag, you see each to-do move across
 
 ![A Leantime Kanban board filtered by the agent-site tag after a run: two to-dos Blocked and two Waiting for Approval](/_images/ai/leantime-ai-agent-kanban.webp)
 
-**The agent works in order.** On Leantime Cloud or Leantime 3.18 with MCP Server 2.2.0, Leantime gives the agent its to-dos in order. To-dos in a milestone that's in progress come first. Then come the most urgent: by priority, size and due date. Blocked to-dos come last, and to-dos planned for a later day wait until that day. On older versions, the agent sorts them itself: by priority, then due date. Either way, it skips anything Blocked or Waiting for Approval.
+**The agent works in order.** On Leantime Cloud or Leantime 3.18 with MCP Server 2.2.0, Leantime gives the agent its to-dos in order. To-dos in a milestone that's in progress come first. Then come to-dos already In Progress, then the rest. Within each group, the most urgent come first: by priority, size and due date. Blocked to-dos come last, and to-dos planned for a later day wait until that day. On older versions, the agent sorts them itself: by priority, then due date. Either way, it skips anything Blocked or Waiting for Approval.
 
 ## Step 1: Tag the to-dos
 

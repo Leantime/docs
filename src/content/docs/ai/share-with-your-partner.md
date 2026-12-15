@@ -46,7 +46,7 @@ Add these to Home:
 Show me the list first.
 ```
 
-Sam gets one notice for the to-dos the assistant gives them. You can also send a photo of the list on the fridge (see [Turn a photo of your whiteboard or notebook into to-dos](/ai/photo-to-todos/)).
+On Leantime Cloud or Leantime 3.18, Sam gets one notice for the to-dos the assistant gives them. On older versions, Sam gets one for each to-do. You can also send a photo of the list on the fridge (see [Turn a photo of your whiteboard or notebook into to-dos](/ai/photo-to-todos/)).
 
 ## Each of you is reminded
 
