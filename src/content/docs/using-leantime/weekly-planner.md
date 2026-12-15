@@ -150,7 +150,7 @@ Click the gear at the top right. Every change saves right away.
 
 ### Does the Weekly Planner change due dates?
 
-No. It only sets and clears the **Work Start** date. Due dates stay as they are. Only the mobile app changes one: choosing your one thing there makes it due today.
+No. It only sets and clears the **Work Start** date. Due dates stay as they are. Choosing your one thing in the mobile app, or planning from it, doesn't change them either.
 
 ### Can my team see my plan?
 
