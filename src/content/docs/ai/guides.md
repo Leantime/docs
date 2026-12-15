@@ -21,6 +21,11 @@ Each guide below is one job, start to finish: what to ask, what you get back and
 Copy one of these into your assistant. Change the project names to yours.
 
 ```
+Here's my plan. Set it up as a project in Leantime: a milestone for
+each phase and the to-dos under each one. Show me the plan first.
+```
+
+```
 What's due this week across my projects? Put the overdue ones first.
 ```
 

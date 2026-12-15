@@ -15,7 +15,7 @@ Leantime writes errors to the `storage/logs/` folder inside the Leantime folder,
 By default only errors are logged. For more detail, set `LEAN_DEBUG = 1` in `config/.env`, try again, then set it back to `0`. Debug mode shows internal details, so don't leave it on.
 
 :::tip
-Stuck? Paste the error line into your AI assistant together with this page's Markdown copy (add `.md` to the page address). Remove passwords and secrets first.
+Stuck? Paste the error line into your AI assistant, with this page's Markdown copy. For the copy, end the address with `.md` instead of the slash. Remove passwords and secrets first.
 :::
 
 ## Installing
