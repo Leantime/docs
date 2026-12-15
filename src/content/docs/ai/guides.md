@@ -183,7 +183,7 @@ Leantime isn't only for work. At home, the same assistant can be your personal a
 | A renovation or build with phases and steps on your calendar, on your own or shared with your contractor | [Run a home project, on your own or with a contractor](/ai/home-project/) <span class="lt-pills"><span class="lt-pill lt-pill-time">About 10 min</span></span> | — |
 | One household project with your partner, the jobs split between you and each of you reminded | [Share home plans with your partner](/ai/share-with-your-partner/) <span class="lt-pills"><span class="lt-pill lt-pill-time">About 5 min</span></span> | — |
 | What you plan in Leantime in Apple Calendar, Google Calendar or on your Android phone | [See your plans in your phone's calendar](/ai/plans-in-your-phone-calendar/) <span class="lt-pills"><span class="lt-pill lt-pill-time">About 10 min</span></span> | <span class="lt-pill">CalDAV</span> |
-| A job search in one place: new jobs from careers pages, a resume for each one, follow-ups and a weekly count | [Track your job applications with AI](/ai/job-application-tracker/) <span class="lt-pills"><span class="lt-pill lt-pill-time">About 20 min</span></span> | — |
+| A job search in one place: new jobs from careers pages, a resume for each one, follow-ups and a weekly count | [Track your job applications with AI](/ai/job-application-tracker/) <span class="lt-pills"><span class="lt-pill lt-pill-time">About 20 min</span></span> | <span class="lt-pill">Schedule</span> |
 
 ## What can the assistant do in Leantime?
 

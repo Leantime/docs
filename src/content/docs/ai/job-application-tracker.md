@@ -8,12 +8,16 @@ plugin:
   name: "MCP Server"
   url: "https://marketplace.leantime.io/product/mcp-server/"
 checked: "3.18"
+alsoNeeds:
+  - need: schedule
+    for: "for the careers-page watch"
+    without: "ask for a check yourself each morning"
 glance:
   minutes: 20
   level: "Beginner"
   needs:
-    - "An AI assistant connected to Leantime"
-    - "For the careers-page watch: an assistant that can open web pages and run on a schedule, like Claude"
+    - "Leantime Cloud, or Leantime 3.18 with MCP Server 2.2.0, so the assistant can read and write your docs"
+    - "For the careers-page watch: an assistant that can open web pages"
   where:
     - "A chat with your AI assistant"
     - "Leantime, for the board and the docs"
@@ -40,7 +44,7 @@ Then fill in the two docs in Leantime:
 - **Search rules:** what fits and what doesn't. Write the roles you want and what to skip. Add what to flag but keep, and your order of preference. For example: remote first, then hybrid, then onsite.
 - **Base resume:** your full resume. The assistant starts from it for each job.
 
-Adding statuses from a chat needs Leantime Cloud or Leantime 3.18 with MCP Server 2.2.0. On older versions, add them in Leantime (see [How do I change the to-do statuses?](/using-leantime/managing-projects/#how-do-i-change-the-to-do-statuses)).
+This guide needs Leantime Cloud, or Leantime 3.18 with MCP Server 2.2.0. On older versions, the assistant can't add statuses or read and write docs. You can still add the statuses in Leantime (see [How do I change the to-do statuses?](/using-leantime/managing-projects/#how-do-i-change-the-to-do-statuses)) and track your to-dos with the assistant.
 
 ### Set your search focus
 
