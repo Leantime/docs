@@ -105,6 +105,7 @@ export const AI_RECIPE_GROUPS = [
 			'ai/home-project|A home project',
 			'ai/share-with-your-partner|Home plans with your partner',
 			'ai/plans-in-your-phone-calendar|Plans in your phone calendar',
+			'ai/job-application-tracker|A job application tracker',
 		],
 	},
 ];
