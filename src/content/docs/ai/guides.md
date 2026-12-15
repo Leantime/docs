@@ -85,6 +85,7 @@ Every guide needs Leantime connected to your AI assistant (see [Connect your ass
 | What's on your mind, or a meeting's action items, to become assigned to-dos | [Turn your notes into to-dos](/ai/meeting-notes-to-todos/) <span class="lt-pills"><span class="lt-pill lt-pill-time">About 1 min</span></span> | — |
 | Your whiteboard, notebook page or sticky notes to become to-dos, without typing them again | [Turn a photo of your whiteboard or notebook into to-dos](/ai/photo-to-todos/) <span class="lt-pills"><span class="lt-pill lt-pill-time">About 1 min</span></span> | <span class="lt-pill">Photos</span> |
 | A plan you made in the chat to become one milestone, with an owner, a due date and a "you should see" for each step | [Turn a plan into a milestone you can track](/ai/plan-to-milestone/) <span class="lt-pills"><span class="lt-pill lt-pill-time">About 5 min</span></span> | — |
+| A feature idea turned into a spec doc, a milestone for each phase and tagged to-dos your team and AI agents work from | [Plan a new feature with your AI assistant](/ai/plan-a-feature/) <span class="lt-pills"><span class="lt-pill lt-pill-time">About 15 min</span></span> | — |
 | A short report every morning: what got done, what's in progress, what's blocked, and the time logged | [Get a standup report every morning](/ai/standup-report/) <span class="lt-pills"><span class="lt-pill lt-pill-time">About 10 min</span></span> | <span class="lt-pill">Schedule</span> |
 | A weekly summary posted for the team, your manager or a client: done, blocked, coming up, milestones and decisions | [Get a weekly project summary](/ai/weekly-summary/) <span class="lt-pills"><span class="lt-pill lt-pill-time">About 10 min</span></span> | <span class="lt-pill">Schedule</span> |
 | To log your time from a chat: work you already finished, a timer while you work, and your hours for the week | [Log your time and the work you already did](/ai/log-finished-work/) <span class="lt-pills"><span class="lt-pill lt-pill-time">About 2 min</span></span> | <span class="lt-pill">Gmail</span> |
@@ -158,6 +159,16 @@ For theses, research projects and grant-funded studies, often run by one person 
 | A number for your progress, like papers read or words written, updated from a chat | [Track research progress with a number](/ai/research-goal-numbers/) <span class="lt-pills"><span class="lt-pill lt-pill-time">About 5 min</span></span> | — |
 | Your advisor or funder meeting notes as to-dos, with what you promised marked and easy to find | [Turn advisor or funder meetings into to-dos](/ai/advisor-meeting-to-todos/) <span class="lt-pills"><span class="lt-pill lt-pill-time">About 2 min</span></span> | — |
 | A short research update drafted from your own work, and posted on the project | [Draft a research update and post it to the project](/ai/research-update/) <span class="lt-pills"><span class="lt-pill lt-pill-time">About 5 min</span></span> | — |
+
+## AI for students and teachers
+
+For classes, exams and group projects. Each class is one project with the whole semester in it. To set up Leantime for a class, see [Set up Leantime for a class](/getting-started/teaching/).
+
+| You want | Guide | Also needs |
+| --- | --- | --- |
+| Your syllabus as a semester plan: units and exams as milestones, readings and assignments as to-dos with due dates | [Turn your syllabus into a semester plan](/ai/syllabus-to-semester-plan/) <span class="lt-pills"><span class="lt-pill lt-pill-time">About 10 min</span></span> | — |
+| What's due this week across all your classes, a time to do each one and reminders before the big ones | [Track every assignment with your AI assistant](/ai/assignment-tracker/) <span class="lt-pills"><span class="lt-pill lt-pill-time">About 5 min</span></span> | — |
+| A course built from your syllabus: units and exams as milestones, prep and grading as to-dos, ready to copy next term | [Plan a course from your syllabus](/ai/course-plan-from-syllabus/) <span class="lt-pills"><span class="lt-pill lt-pill-time">About 15 min</span></span> | <span class="lt-pill">Programs</span> |
 
 <span id="ai-for-personal-use"></span>
 

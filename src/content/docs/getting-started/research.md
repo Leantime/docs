@@ -58,4 +58,6 @@ Yes. Connect Claude, ChatGPT or another assistant to Leantime. These guides then
 - [Turn your specific aims into milestones](/ai/specific-aims-to-milestones/)
 - [Set up several projects under one grant](/ai/projects-under-one-grant/)
 
+Teaching a course? See [Set up Leantime for a class](/getting-started/teaching/).
+
 Back to [How should I organize my work in Leantime?](/getting-started/organize-your-work/)

@@ -49,6 +49,7 @@ const WORK_TYPES = [
 	'getting-started/product-and-game-development|Product and game development',
 	'getting-started/nonprofits|Non-profits and NGOs',
 	'getting-started/research|Research and academic work',
+	'getting-started/teaching|Teaching and courses',
 	'getting-started/your-own-work|Your own work',
 ];
 const START_HERE = [
