@@ -59,6 +59,8 @@ No. Tags have no list or settings of their own: they live on each to-do, idea or
 | Track a value for every to-do, like a budget code or a cost | A [custom field](/using-leantime/custom-fields/) |
 | Label work loosely, with as many labels as you like | Tags |
 
+For a worked example, see [Track friction work and find the breaks behind it](/using-leantime/friction-work/). It uses two tags on each to-do to count what keeps breaking.
+
 ## Can I import tags?
 
 Yes. A **Tags** column in a CSV file fills in the to-dos' tags. See [Import from Jira, Trello, Asana or a spreadsheet](/using-leantime/import-csv/).

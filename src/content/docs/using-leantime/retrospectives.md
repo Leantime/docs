@@ -36,6 +36,7 @@ Retrospectives is one of the [Blueprints](/using-leantime/blueprints/). From a b
 
 ## Related
 
+- [Track friction work](/using-leantime/friction-work/): count the work that only exists because something broke
 - [Agile](/knowledge-base/agile/): reflecting and adjusting after each cycle
 - [Lean](/knowledge-base/whatislean/): continuous improvement
 - [Milestones](/using-leantime/roadmap-planning/)

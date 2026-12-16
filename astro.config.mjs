@@ -23,7 +23,7 @@ const USE_LEANTIME_GROUPS = [
 	['Your account and phone', ['account-settings|Your account', 'mobile-app|On your phone', 'mobile-app-how-to|Everyday tasks in the app', 'keyboard-shortcuts', 'accessibility']],
 	['Plan and track', ['managing-projects', 'task-management|To-Dos', 'swimlanes|Kanban swimlanes', 'tags', 'custom-fields|Custom Fields', 'roadmap-planning|Milestones', 'sprints', 'goals']],
 	['Above your projects', ['programs', 'strategies']],
-	['Think', ['idea-management|Ideas', 'blueprints', 'whiteboards', 'retrospectives']],
+	['Think', ['idea-management|Ideas', 'blueprints', 'whiteboards', 'retrospectives', 'friction-work|Friction work']],
 	['Write and share', ['comments|Comments and @mentions', 'docs', 'files', 'reports']],
 	['Your team and company', ['managing-clients', 'user-management', 'custom-roles', 'company-settings', 'integrations|Chat tool updates', 'import-csv', 'export-data|Export your data']],
 ];
