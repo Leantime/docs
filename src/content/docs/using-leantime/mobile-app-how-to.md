@@ -50,7 +50,7 @@ Tap **Choose today's must-do** on Today. The app asks **What's your one thing to
 
 Your choice is planned for today and sits at the top of Today as **Today's must-do**. Its due date stays the same. (With Leantime 3.16 or older, your choice becomes due today instead.) Tap **Start** on the card to start working on it (later it says **Resume**, or **Continue** while the timer runs). Tap the card to open the task. To change your one thing, tap **★ Today's must-do** at the top of the card.
 
-Your one thing and your morning review use the timezone in your Leantime profile, not your phone's clock. So does which to-dos count as due today. If you travel, change it in Leantime under **My Profile → Settings → Timezone** (see [Account settings](/using-leantime/account-settings/)). Until you've set one, the app uses your phone's.
+Your one thing and your morning review use the timezone in your Leantime profile, not your phone's clock. That timezone also decides which to-dos count as due today. If you travel, change it in Leantime under **My Profile → Settings → Timezone** (see [Account settings](/using-leantime/account-settings/)). Until you've set one, the app uses your phone's.
 
 With Leantime 3.18 or later and the [Weekly Planner](/using-leantime/weekly-planner/), your one thing also shows on the web. It's first in today's column of the Weekly Planner, marked **⭐ Your one thing** (see [How does it work with my one thing from the phone?](/using-leantime/weekly-planner/#how-does-it-work-with-my-one-thing-from-the-phone)). A new phone, or the app after a reinstall, picks it back up.
 
