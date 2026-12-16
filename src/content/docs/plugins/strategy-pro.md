@@ -9,7 +9,7 @@ plugin:
   url: "https://marketplace.leantime.io/product/leantime-strategies/"
 ---
 
-Strategy Pro adds strategies to Leantime: a place above your programs and projects for what your organization is working toward, with goals you can measure and the work that moves them.
+Strategy Pro adds strategies to Leantime: a place above your programs and projects for what your organization is working toward, with goals you can measure and the work that moves them. The strategy and its execution stay in one place.
 
 ![Leantime's Strategy Overview: a card for each focus area with its goals, and the programs and projects under the strategy](/_images/plugins/leantime-strategy-overview.webp)
 

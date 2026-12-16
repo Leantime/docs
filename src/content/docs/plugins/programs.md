@@ -9,7 +9,7 @@ plugin:
   url: "https://marketplace.leantime.io/product/leantime-program-plans/"
 ---
 
-The Programs plugin adds programs to Leantime: a group of projects that work toward the same result, with all their to-dos, milestones, people and goals in one place.
+The Programs plugin adds program management to Leantime. A program is a group of projects that work toward the same result, with all their to-dos, milestones, people and goals in one place.
 
 On the Leantime Marketplace it's called **Program Plans**. Some screens say "Plan" where they mean a program, like **Plan Settings**.
 
