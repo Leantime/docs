@@ -37,7 +37,7 @@ Never set a customer project or your internal projects to **Everyone in this org
 ## Tips for client work in Leantime
 
 - **Track time per project** if you bill by the hour (see [Time tracking](/using-leantime/timesheets/)).
-- **Copy a project** for work you repeat, like onboarding a new customer (see [How do I copy or duplicate a project in Leantime?](/using-leantime/managing-projects/#how-do-i-copy-or-duplicate-a-project-in-leantime)).
+- **Copy a project** for work you repeat, like onboarding a new customer (see [How do I copy a project or use it as a template?](/using-leantime/managing-projects/#how-do-i-copy-a-project-or-use-it-as-a-template)).
 - **Mark the projects you're busy with this week as favorites** (the star), so they sit at the top of your Project Hub. To see only one customer's projects, choose the customer under **All Clients**.
 - **Several projects for one big customer?** A [program](/using-leantime/programs/) groups them, so you can see the whole account in one place.
 
