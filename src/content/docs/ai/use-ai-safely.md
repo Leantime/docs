@@ -10,7 +10,7 @@ plugin:
 checked: "3.18"
 ---
 
-Your AI assistant and your agents work from the same plan you do, and you stay in charge of it. Assistants are good at the busywork: logs, check-ins, summaries and first steps. These steps keep that help from turning into surprises. This page puts them in one place: the MCP security best practices for Leantime. Most take a minute to set up.
+Your AI assistant and your agents work from the same plan you do, and you stay in charge of it. Assistants are good at the busywork: [logging your work](/ai/log-finished-work/), [check-ins on your goals](/ai/goals-check-in/), [standups](/ai/standup-report/) and [weekly summaries](/ai/weekly-summary/), and [finding the first step](/ai/get-unstuck/). These steps keep that help from turning into surprises. This page puts them in one place: the MCP security best practices for Leantime. Most take a minute to set up.
 
 You stay in the loop. With approvals on, your assistant asks before it changes things. When an agent or a schedule runs on its own, you set its limits first. It reports back so you can review what it did.
 
