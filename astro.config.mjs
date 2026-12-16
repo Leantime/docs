@@ -52,8 +52,11 @@ const WORK_TYPES = [
 	'getting-started/teaching|Teaching and courses',
 	'getting-started/your-own-work|Your own work',
 ];
+// Self-hosting next to the header's Sign up (Leantime Cloud): the download page on leantime.io.
+const DOWNLOAD_LABEL = 'Download Leantime';
 const START_HERE = [
 	'getting-started/get-started',
+	DOWNLOAD_LABEL,
 	'getting-started/features',
 	'getting-started/organize-your-work',
 	WORK_TYPES_LABEL,
@@ -67,6 +70,7 @@ const menuEntries = (entries) =>
 		.map(([slug, menuLabel]) => (menuLabel ? { slug, label: menuLabel } : { slug }));
 const workTypeItems = menuEntries(WORK_TYPES);
 const startHereItems = START_HERE.flatMap((entry) => {
+	if (entry === DOWNLOAD_LABEL) return [{ label: DOWNLOAD_LABEL, link: 'https://leantime.io/download-leantime/' }];
 	if (entry !== WORK_TYPES_LABEL) return menuEntries([entry]);
 	return workTypeItems.length ? [{ label: WORK_TYPES_LABEL, items: workTypeItems }] : [];
 });

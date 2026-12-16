@@ -8,9 +8,9 @@
  * - theme and text style together behind one "Display" button;
  * - a "Star" button with the repository's star count (src/lib/stars.ts). GitHub and Discord
  *   are also in the mobile menu;
- * - two ways to get Leantime, side by side and alike: Download (run it on your own server) and
- *   Sign up (Leantime Cloud, the same sign-up form as leantime.io). Wide screens only: the header
- *   has no room on phones, where the menu's Self-host Leantime and Leantime Cloud groups lead there.
+ * - one "Sign up" button for Leantime Cloud (the same sign-up form as leantime.io's Sign Up).
+ *   Self-hosting is one step away: Download Leantime in the Start here menu group and Install
+ *   with Docker on the home page. Wide screens only: on phones the menu leads to both.
  */
 import { Icon } from '@astrojs/starlight/components';
 import Search from 'virtual:starlight/components/Search';
@@ -62,24 +62,14 @@ import { RELEASE_URL, SHORT_VERSION } from '../lib/version';
 			{STARS_SHORT && <span class="lt-star-count">{STARS_SHORT}</span>}
 		</a>
 
-		<nav class="lt-get" aria-label="Get Leantime">
-			<a
-				class="lt-pill"
-				href="https://leantime.io/download-leantime/"
-				title="Download Leantime and run it on your own server"
-				data-ph-capture-attribute-cta="docs-header-download"
-			>
-				Download
-			</a>
-			<a
-				class="lt-pill"
-				href="https://accounts.leantime.io/accounts/register"
-				title="Sign up for Leantime Cloud"
-				data-ph-capture-attribute-cta="docs-header-signup"
-			>
-				Sign up
-			</a>
-		</nav>
+		<a
+			class="lt-signup"
+			href="https://accounts.leantime.io/accounts/register"
+			title="Sign up for Leantime Cloud"
+			data-ph-capture-attribute-cta="docs-header-signup"
+		>
+			Sign up
+		</a>
 	</div>
 </div>
 
@@ -236,9 +226,8 @@ import { RELEASE_URL, SHORT_VERSION } from '../lib/version';
 		color: var(--sl-color-gray-3);
 	}
 
-	/* Star on GitHub, Download and Sign up: pills like Display. The star count sits after a divider. */
-	.lt-star,
-	.lt-pill {
+	/* Star on GitHub: a pill like Display, with the star count after a divider. */
+	.lt-star {
 		align-items: center;
 		gap: 0.4rem;
 		height: 2.25rem;
@@ -250,30 +239,36 @@ import { RELEASE_URL, SHORT_VERSION } from '../lib/version';
 		text-decoration: none;
 		white-space: nowrap;
 	}
-	.lt-star:hover,
-	.lt-pill:hover {
+	.lt-star:hover {
 		border-color: var(--sl-color-gray-2);
 		color: var(--sl-color-white);
 	}
-	.lt-pill {
-		font-weight: 400;
-	}
-	.lt-get {
+	/* Sign up: the one filled button, in the accent color like the home page's main button. */
+	.lt-signup {
 		display: none;
-		gap: 0.5rem;
+		align-items: center;
+		height: 2.25rem;
+		padding-inline: 0.9rem;
+		border-radius: 999px;
+		background-color: var(--sl-color-text-accent);
+		color: var(--sl-color-black);
+		font-size: var(--sl-text-sm);
+		font-weight: 600;
+		text-decoration: none;
+		white-space: nowrap;
 	}
-	@media (min-width: 64rem) {
-		.lt-get {
-			display: flex;
-		}
-		.lt-pill {
-			display: inline-flex;
-		}
+	.lt-signup:hover {
+		background-color: var(--sl-color-white);
+		color: var(--sl-color-black);
 	}
-	.lt-star:focus-visible,
-	.lt-pill:focus-visible {
+	.lt-signup:focus-visible {
 		outline: 2px solid var(--sl-color-text-accent);
 		outline-offset: 2px;
+	}
+	@media (min-width: 64rem) {
+		.lt-signup {
+			display: inline-flex;
+		}
 	}
 	.lt-star-count {
 		padding-inline-start: 0.5rem;
