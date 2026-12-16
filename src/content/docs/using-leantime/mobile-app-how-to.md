@@ -50,6 +50,8 @@ Tap **Choose today's must-do** on Today. The app asks **What's your one thing to
 
 Your choice is planned for today and sits at the top of Today as **Today's must-do**. Its due date stays the same. (With Leantime 3.16 or older, your choice becomes due today instead.) Tap **Start** on the card to start working on it (later it says **Resume**, or **Continue** while the timer runs). Tap the card to open the task. To change your one thing, tap **★ Today's must-do** at the top of the card.
 
+Your one thing and your morning review use the timezone in your Leantime profile, not your phone's clock. That timezone also decides which to-dos count as due today. If you travel, change it in Leantime under **My Profile → Settings → Timezone** (see [Account settings](/using-leantime/account-settings/)). Until you've set one, the app uses your phone's.
+
 With Leantime 3.18 or later and the [Weekly Planner](/using-leantime/weekly-planner/), your one thing also shows on the web. It's first in today's column of the Weekly Planner, marked **⭐ Your one thing** (see [How does it work with my one thing from the phone?](/using-leantime/weekly-planner/#how-does-it-work-with-my-one-thing-from-the-phone)). A new phone, or the app after a reinstall, picks it back up.
 
 If your phone doesn't allow Leantime notifications yet, the app asks **Want a nudge each morning?** It asks the first time you confirm. The nudge opens this screen at the start of your work day. With Leantime 3.17 or later, it only comes when something is coming up. Tap **Turn on**, or **Not now**. If you've already said no to notifications on your iPhone, the button is **Open Settings** instead. Allow them there.
@@ -67,13 +69,15 @@ If your phone doesn't allow Leantime notifications yet, the app asks **Want a nu
 
 Tap the task to open it.
 
-![A to-do in the app: priority and effort, the Done button, and its due date, milestone, assignee and collaborators](/_images/using-leantime/leantime-mobile-app-todo-details.webp)
+![A to-do in the app: priority and effort, the Done button, then Due Date, Planned, Assignee and Milestone as rows, and + People and + Tags as buttons](/_images/using-leantime/leantime-mobile-app-todo-details.webp)
 
 - **Finish it:** tap **Done**. Tap it again to reopen the task.
 - **Change the status:** tap the status, for example **In Progress**, and pick another one from your project's statuses.
-- **Change the details:** tap the priority or effort at the top, or **Due Date**, **Milestone**, **Assignee** or **Collaborators**. **Edit** changes the description. Subtasks are below. Tap one to tick it off.
-- **Tags:** tap **Tags** to add or remove them. Tap **Done** at the top right when you're finished. **Collaborators** works the same way.
-- **Comment:** scroll down to **Comments**, write your comment and tap send. Tap **React** under a comment to react to it.
+- **Change the details:** tap the priority or effort at the top, or a row under **Details**, like **Due Date**, **Planned** or **Assignee**. **Edit** changes the description. Subtasks are below. Tap one to tick it off.
+- **Add a detail:** a milestone, people or tags that aren't set yet are small buttons at the end of **Details**: **+ Milestone**, **+ People** and **+ Tags**. Tap one to add it. Once it's set, it's a row like the others.
+- **People and tags:** **People** are the to-do's collaborators. Pick or remove people or tags, then tap **Done** at the top right.
+- **Comment:** scroll down to **Comments**, write your comment and tap send.
+- **React to a comment:** tap **React** under it and pick an emoji. Reactions show as the emoji and a count, like 👍 2. Tap a reaction to give the same one, or **+** to pick another. You have one reaction per comment. Tap yours again to take it back. People on the project see reactions in the app and on the web (see [How do I react to a comment?](/using-leantime/comments/#how-do-i-react-to-a-comment)).
 - **Files:** attached files are listed under the comments. Tap one to open it in your browser. Add files in the browser.
 
 The task saves each change right away. If a change can't be saved, the app puts the old value back and tells you.
