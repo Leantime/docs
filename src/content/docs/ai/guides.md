@@ -296,6 +296,8 @@ A few, and they apply to every guide:
 - **It asks before it deletes.** From Leantime 3.18, the assistant can delete a to-do, but only after you confirm. Archiving keeps the to-do, so ask for that when you're not sure.
 - **Check its work at first.** Until you trust a guide, ask the assistant to show you its changes first.
 
+For every safety step in one place, see [Use AI assistants and agents safely](/ai/use-ai-safely/).
+
 ## Related
 
 - [Use Leantime from your AI assistant](/ai/use-leantime-from-your-ai-assistant/): shorter examples and routines
