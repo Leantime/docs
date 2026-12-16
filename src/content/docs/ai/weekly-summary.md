@@ -20,7 +20,7 @@ glance:
   result: "A project update with the week's summary and a green, yellow or red status"
 ---
 
-Your AI assistant can write a project's weekly summary from what's in Leantime: what got done, what's waiting for approval or blocked, what's due next week, how the milestones are doing, what was decided and the time logged. It posts the summary as a project update. Then the team, your manager or a client can read where the project stands without a meeting. Ask for it on Friday, or have Claude write it every Friday on a schedule.
+Your AI assistant can write a project's weekly summary, or status report, from what's in Leantime: what got done, what's waiting for approval or blocked, what's due next week, how the milestones are doing, what was decided and the time logged. It posts the summary as a project update. Then the team, your manager or a client can read where the project stands without a meeting. Ask for it on Friday, or have Claude write it every Friday on a schedule.
 
 ## Ask for it on Friday
 

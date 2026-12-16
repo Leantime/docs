@@ -17,7 +17,7 @@ glance:
   result: "Milestones in order on the project's timeline, deadlines as to-dos, and earlier reminders for the ones that matter most"
 ---
 
-A thesis or a grant runs for months or years. The plan lives in an application PDF or an email from your advisor, and the deadlines sneak up. Your AI assistant can turn that plan into [milestones](/using-leantime/roadmap-planning/) in Leantime and set them in order. It adds the hard deadlines as to-dos with reminders.
+A thesis, a dissertation or a grant runs for months or years. The plan lives in an application PDF or an email from your advisor, and the deadlines sneak up. Your AI assistant can turn that plan into [milestones](/using-leantime/roadmap-planning/) in Leantime and set them in order. It adds the hard deadlines as to-dos with reminders.
 
 ## Give the assistant your timeline
 

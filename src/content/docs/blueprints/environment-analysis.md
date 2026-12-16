@@ -6,7 +6,7 @@ head:
     content: "Environment analysis (PESTLE) template for projects"
 ---
 
-An environment analysis looks at the world around your project: the trends and changes you don't control, but that can help or hurt it. Leantime's board uses the six areas of a PESTLE analysis.
+An environment analysis (also called an environmental analysis) looks at the world around your project: the trends and changes you don't control, but that can help or hurt it. Leantime's board uses the six areas of a PESTLE analysis.
 
 ![Leantime's Environment Analysis (PESTLE) board: cards under Political, Economic, Societal, Technological, Legal and Ecological](/_images/blueprints/leantime-pestle-environment-analysis.webp)
 

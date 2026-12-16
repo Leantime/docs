@@ -17,7 +17,7 @@ glance:
   result: "A shared project where you both see everything, and each of you is reminded about your own to-dos"
 ---
 
-Running a home together means a lot of small jobs that are easy to drop: the dentist, the car service, the school forms, the gutters. Keep them in one Leantime project you both see. Your AI assistant splits the jobs between you, and Leantime reminds each of you about your own.
+Running a home together means a lot of small jobs that are easy to drop: the dentist, the car service, the school forms, the gutters. Keep them in one shared to-do list for the two of you: a Leantime project you both see. Your AI assistant splits the jobs between you, and Leantime reminds each of you about your own.
 
 ## Set it up once
 

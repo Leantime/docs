@@ -19,7 +19,7 @@ glance:
   result: "A to-do for each item on the board or page, with its due date, priority and a reminder"
 ---
 
-If you plan on a whiteboard, in a notebook or on sticky notes, you don't have to type it all again. Take a photo and send it to your AI assistant. It reads the handwriting, checks with you what it couldn't read, and creates the to-dos in Leantime, with due dates, priorities and reminders.
+If you plan on a whiteboard, in a notebook or on sticky notes, you don't have to type it all again. Take a photo and send it to your AI assistant. It reads the handwriting, turns it into text, checks with you what it couldn't read, and creates the to-dos in Leantime, with due dates, priorities and reminders.
 
 ## What to ask
 

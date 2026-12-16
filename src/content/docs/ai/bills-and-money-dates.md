@@ -23,7 +23,7 @@ glance:
 
 Bills, renewals and tax dates are easy to forget because they come up once a month or once a year. Give your AI assistant the list. It makes a to-do for each one with its due date, and your morning summary reminds you before each one is due.
 
-This guide keeps track of dates. It doesn't move money, and the assistant gives no financial advice.
+It works as a bill due date tracker: it keeps track of dates. It doesn't move money, and the assistant gives no financial advice.
 
 ## What to ask
 

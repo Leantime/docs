@@ -25,7 +25,7 @@ A lot of work is done before anyone writes it down. Someone asks for help, you f
 
 Tell your assistant what you finished. It adds each piece of work as a to-do that's already **Done**, logs the time on it and tags it. Do it at the end of the day, or right after a busy hour.
 
-You can also log time as you work. Start a timer on a to-do from the chat and stop it when you're done. Then ask how many hours you logged this week.
+You can also track time as you work. Start a timer on a to-do from the chat and stop it when you're done. Then ask how many hours you logged this week.
 
 ## Ask at the end of the day
 

@@ -20,7 +20,7 @@ glance:
   result: "Goals with milestones and to-dos, updated numbers every week, and a check-in under Project Updates"
 ---
 
-Your AI assistant can turn what you want a project to achieve into [goals](/using-leantime/goals/) in Leantime, each with a number to move. It can also plan the milestones and to-dos that should move it. Then, once a week, it can update the numbers, flag the goals that are falling behind, and post a short check-in on the project for your team.
+Your AI assistant can turn what you want a project to achieve into [goals](/using-leantime/goals/) in Leantime, each with a number to move. It can also plan the milestones and to-dos that should move it. Then, once a week, it can update the numbers, flag the goals that are falling behind, and post a short check-in on the project for your team. If you use OKRs, this is your weekly OKR check-in.
 
 ## Set up your goals
 

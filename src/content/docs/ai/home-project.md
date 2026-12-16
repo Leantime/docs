@@ -18,7 +18,7 @@ glance:
   result: "A project for the work, with phases as milestones, to-dos, and the steps on your calendar"
 ---
 
-A renovation, a new kitchen or a house build has phases, people and dates that depend on each other. Your AI assistant can set it all up in Leantime. If you do the work yourself, it puts the steps on your calendar. If you hire someone, you can share the project with them.
+A renovation, a new kitchen or a house build has phases, people and dates that depend on each other. Your AI assistant can set it all up in Leantime, as your home renovation planner. If you do the work yourself, it puts the steps on your calendar. If you hire someone, you can share the project with them.
 
 ## What to ask
 

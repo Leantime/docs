@@ -17,7 +17,7 @@ glance:
   result: "What's due this week across your classes, a time for each one on your calendar, and reminders before the big ones"
 ---
 
-Five classes means five places to check what's due. Your AI assistant can check all of them at once in Leantime. Ask what's due and plan when you'll do it. Then mark it done. It all happens in a chat.
+Five classes means five places to check what's due. Your AI assistant can check all of them at once in Leantime. Ask what's due and plan when you'll do it. Then mark it done. Leantime becomes your assignment tracker, and it all happens in a chat.
 
 It starts where [Turn your syllabus into a semester plan](/ai/syllabus-to-semester-plan/) ends. Each class is a project, and your assignments are to-dos.
 

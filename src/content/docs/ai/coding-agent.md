@@ -19,7 +19,7 @@ glance:
   result: "To-dos worked on by the agent, with its plan, result and pull request link in the comments, waiting for your review"
 ---
 
-A coding agent like Claude Code can work through to-dos in Leantime. You tag the to-dos you want it to do with `agent`. The agent finds them and comments with its plan. It does the work, then comments with the result and a link to the pull request. It moves the to-do to **Waiting for Approval** for you to review. The to-do stays assigned to the person who's responsible for it. The tags show where each one is.
+A coding agent like Claude Code can work through to-dos in Leantime. You tag the to-dos you want it to do with `agent`. The agent finds them and comments with its plan. It does the work, then comments with the result and a link to the pull request. It moves the to-do to **Waiting for Approval** for you to review. The to-do stays assigned to the person who's responsible for it. The tags show where each one is. That's the whole coding agent workflow: you tag, it works, you review.
 
 Running several agents, or one that isn't a coding agent, like Claude or ChatGPT in the chat or on a schedule? See [Give each AI agent its own to-do list](/ai/agent-todo-lists/).
 
