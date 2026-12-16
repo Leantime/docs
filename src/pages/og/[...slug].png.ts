@@ -14,7 +14,7 @@ import { sectionOf, type SectionKey } from '../../lib/sections';
 export const getStaticPaths = (async () => {
 	const paths = [];
 	// Not the home page, and not drafts: a card would publish a draft's title.
-	for (const entry of await getCollection('docs', (entry) => entry.id !== '' && entry.id !== 'index' && !entry.data.draft)) {
+	for (const entry of await getCollection('docs', (entry) => entry.id !== '' && entry.id !== 'index' && entry.id !== '404' && !entry.data.draft)) {
 		if (await pageImage(entry.body, entry.data.previewImage, entry.data.title)) continue;
 		paths.push({
 			params: { slug: entry.id },

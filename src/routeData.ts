@@ -108,7 +108,8 @@ export const onRequest = defineRouteMiddleware(async (context) => {
 
 	collapseMenu(route.sidebar as unknown as SidebarEntry[], isHome);
 
-	if (isHome) {
+	// The 404 page gets nothing below either: no Markdown copy, card or breadcrumbs exist for it.
+	if (isHome || id === '404') {
 		return;
 	}
 
