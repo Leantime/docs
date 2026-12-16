@@ -1,8 +1,11 @@
 ---
 /**
  * PostHog analytics (EU Cloud). The project token is PostHog's public, write-only key,
- * meant for use in web pages. Anonymous visitors get no person profiles
- * (person_profiles defaults to 'identified_only').
+ * meant for use in web pages.
+ *
+ * Cookieless: nothing is stored in the visitor's browser (no cookie, no localStorage), so the
+ * docs need no cookie banner. PostHog counts visitors with a privacy-preserving hash made on
+ * its servers (the project has cookieless tracking on). No person profiles are made.
  *
  * Exposed as window.posthog so the page feedback buttons (Footer.astro) can send
  * their answer to it.
@@ -12,9 +15,9 @@
  *
  * The project is "leantime-cloud", which also holds leantime.io, accounts.leantime.io
  * (sign-up) and the Cloud workspaces. Every event carries `site: 'docs'`, so the docs can
- * be told apart from those sites. The cookie keeps its default scope (all of leantime.io),
- * so the blog, the docs and sign-up stay one journey. Session recording is off for the
- * docs; the project records the Cloud app.
+ * be told apart from those sites. With no cookie, a docs visit is not linked to the same
+ * person's visits on the other sites. Session recording is off for the docs; the project
+ * records the Cloud app.
  *
  * Not started on local previews and tests (localhost, 127.0.0.1, [::1], *.localhost), so
  * they never reach the project. The page feedback, search and What's new events check for
@@ -43,6 +46,8 @@
 		posthog.init('phc_nCSwDWK3q5Rv6SdEBdvrq4hCTfM9Sjzt9CfivMXYnnaG', {
 			api_host: 'https://eu.i.posthog.com',
 			defaults: '2026-08-30',
+			cookieless_mode: 'always',
+			person_profiles: 'never',
 			disable_session_recording: true,
 			loaded: (ph) => ph.register({ site: 'docs' }),
 			before_send: (event) => {
