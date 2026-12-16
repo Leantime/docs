@@ -3,7 +3,7 @@ title: "Retrospectives"
 description: "Run a retrospective in Leantime at the end of a sprint, milestone or project: what went well, what didn't, and what to change."
 ---
 
-A retrospective is a short look back with the team after a sprint, a milestone or an event. It asks what worked, what didn't and what to try next time. Leantime gives each project a Retrospective board to collect the answers and keep them for later.
+A retrospective (often called an agile retrospective) is a short look back with the team after a sprint, a milestone or an event. It asks what worked, what didn't and what to try next time. Leantime gives each project a Retrospective board to collect the answers and keep them for later.
 
 ![A Leantime retrospective board: two cards each under Continue, Stop and Start, with Add New in Start outlined](/_images/using-leantime/leantime-retrospective-board.webp)
 

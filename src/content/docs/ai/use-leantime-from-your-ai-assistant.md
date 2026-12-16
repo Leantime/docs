@@ -10,7 +10,7 @@ plugin:
 checked: "3.18"
 ---
 
-If you already work with an AI assistant like Claude or ChatGPT, Leantime can be part of that conversation. Connect it once. Then you can tell the assistant what happened in your own words. It creates the to-dos, assigns them, moves them along or sets up a new project, right there in the chat. You don't have to switch over to Leantime just to keep it up to date.
+If you already work with an AI assistant like Claude or ChatGPT, Leantime can be part of that conversation. Connect it once. Then you can tell the assistant what happened in your own words. It creates the to-dos, assigns them, moves them along or sets up a new project, right there in the chat. You don't have to switch over to Leantime just to keep it up to date. It's project management with Claude or ChatGPT, from the chat.
 
 Leantime still holds your priorities and progress. Your assistant reads and updates them for you. Your morning summary tells you what's due, and the phone app lets you review your day. Open Leantime when you want the whole picture, like the board or the timeline.
 

@@ -9,7 +9,7 @@ plugin:
   url: "https://marketplace.leantime.io/product/leantime-strategies/"
 ---
 
-A strategy is what your organization is working toward over the next year or more, like "Feed more families in Riverside". A strategy gives it a place of its own above your projects: focus areas, goals you can measure, and the programs and projects that do the work.
+A strategy is what your organization is working toward over the next year or more, like "Feed more families in Riverside". A strategy gives it a place of its own above your projects: focus areas, goals you can measure, and the programs and projects that do the work. That's strategy execution you can follow week by week.
 
 Use it when several projects serve the same bigger aim, and you want to see whether that aim is moving. For one project on its own, [project goals](/using-leantime/goals/) are enough.
 

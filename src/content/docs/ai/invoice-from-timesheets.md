@@ -24,7 +24,7 @@ glance:
   result: "An invoice for the billable time, and the time marked **Invoiced** in Leantime"
 ---
 
-Your AI assistant can turn the time your team logged in Leantime into an invoice: the billable hours per person or per to-do, your rates, and the client's details, as a spreadsheet or a PDF. It shows you the lines and the total first, and makes the file once you agree. Then you mark the time as invoiced in Leantime, so it isn't billed twice.
+Your AI assistant can turn the time your team logged in Leantime into an invoice: the billable hours per person or per to-do, your rates, and the client's details, as a spreadsheet or a PDF. It shows you the lines and the total first, and makes the file once you agree. Then you mark the time as invoiced in Leantime, so it isn't billed twice. It's an AI invoice generator that starts from the hours you really logged.
 
 ## Which way should I use?
 

@@ -6,7 +6,7 @@ head:
     content: "Leantime for MSPs, agencies, consultancies and dev firms"
 ---
 
-For managed service providers (MSPs), agencies, consultancies and development firms: you do work for customers, and you also run your own business. The setup below keeps each customer's work separate, lets customers follow their own projects if you want them to, and keeps your internal work in the same place.
+For managed service providers (MSPs), agencies, consultancies and development firms: you do work for customers, and you also run your own business. The project management setup below keeps each customer's work separate, lets customers follow their own projects if you want them to, and keeps your internal work in the same place.
 
 ## How should an agency or MSP set up Leantime?
 

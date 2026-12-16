@@ -9,7 +9,7 @@ plugin:
   url: "https://marketplace.leantime.io/product/leantime-program-plans/"
 ---
 
-A program groups projects that work toward the same result, like "Community Pantries" with a project for each new pantry. A program gives the group a place of its own: every project's to-dos on one board, every milestone on one timeline, and shared goals and sprints.
+A program groups projects that work toward the same result, like "Community Pantries" with a project for each new pantry. For program management, a program gives the group a place of its own: every project's to-dos on one board, every milestone on one timeline, and shared goals and sprints.
 
 Use it when you run several related projects and keep switching between them to see where things stand.
 

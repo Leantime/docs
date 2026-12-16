@@ -10,7 +10,7 @@ plugin:
   url: "https://marketplace.leantime.io/product/advanced-auth/"
 ---
 
-Advanced Authentication lets your team sign in to a self-hosted Leantime with the accounts they already have: Google, Microsoft, GitHub, Okta, SAML 2.0 and more. It's also what lets the Leantime mobile app sign in to your server.
+Advanced Authentication lets your team sign in to a self-hosted Leantime with the accounts they already have: Google, Microsoft, GitHub, Okta, SAML 2.0 single sign-on (SSO) and more. It's also what lets the Leantime mobile app sign in to your server.
 
 ## What does it add?
 

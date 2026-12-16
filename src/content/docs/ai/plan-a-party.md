@@ -18,7 +18,7 @@ glance:
   result: "A project for the party, with milestones, to-dos counted back from the date, reminders and the party on your calendar"
 ---
 
-A birthday, a holiday party or a wedding is a project with a fixed date. Tell your AI assistant the date and what needs doing. It sets up the whole plan in Leantime and counts the dates back from the day.
+A birthday, a holiday party or a wedding is a project with a fixed date. Tell your AI assistant the date and what needs doing. It sets up the whole plan in Leantime: a party planning checklist, with the dates counted back from the day.
 
 ## What to ask
 

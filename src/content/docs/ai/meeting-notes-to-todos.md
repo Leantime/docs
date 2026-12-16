@@ -17,7 +17,7 @@ glance:
   result: "Assigned to-dos with due dates, priorities and a tag, and for a meeting, a project update with the decisions"
 ---
 
-Paste your notes into Claude or ChatGPT: a list of everything on your mind, the notes from a meeting, or the points from an email. Your assistant reaches Leantime through its MCP server. It turns each item into a to-do in your project, with the person, the due date and a priority. It shows you the list first, and creates the to-dos once you say yes.
+Paste your notes into Claude or ChatGPT: a list of everything on your mind, the notes from a meeting, or the points from an email. Your assistant reaches Leantime through its MCP server. It turns each action item into a to-do in your project, with the person, the due date and a priority. It shows you the list first, and creates the to-dos once you say yes.
 
 ## Connect your assistant
 

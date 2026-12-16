@@ -22,7 +22,7 @@ glance:
   result: "A course project with a milestone for each unit and exam, the prep and grading under each one, and the syllabus as a doc"
 ---
 
-Teaching a course is a project that repeats every term. Your AI assistant can build it in Leantime from the syllabus you already have. You build the course once. Next term you copy it, and the dates move to the new start.
+Teaching a course is a project that repeats every term. Your AI assistant can build it in Leantime from the syllabus you already have. You build the course once, and it becomes your course template. Next term you copy it, and the dates move to the new start.
 
 Each course is one project:
 

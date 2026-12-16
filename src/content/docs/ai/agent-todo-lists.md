@@ -20,7 +20,7 @@ glance:
   result: "Tagged to-dos worked through in order, each with the agent's plan and result in its comments, waiting for your review"
 ---
 
-Tag to-dos for an AI agent, and it works through them in Leantime. It finds the to-dos with its tag, chooses the order, comments as it goes, and hands the finished work back to you for review. With one tag per agent, several agents can work in the same projects without taking each other's work. It works with any assistant connected to Leantime's MCP server, such as Claude, ChatGPT, Claude Code, Codex, Cursor, VS Code with GitHub Copilot or Windsurf.
+Tag to-dos for an AI agent, and it works through them in Leantime. It finds the to-dos with its tag, chooses the order, comments as it goes, and hands the finished work back to you for review. With one tag per agent, several agents can work in the same projects without taking each other's work. It's a simple way to manage AI agents next to your own work. It works with any assistant connected to Leantime's MCP server, such as Claude, ChatGPT, Claude Code, Codex, Cursor, VS Code with GitHub Copilot or Windsurf.
 
 For a coding agent that works in a code repository and opens pull requests, see [Hand to-dos to a coding agent](/ai/coding-agent/). It uses the same idea, with the steps for branches and reviews.
 
