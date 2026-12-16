@@ -54,7 +54,7 @@ All of these must be enabled:
 - Session
 - SimpleXML
 - Tokenizer
-- Zip
+- Zip (`zip`), to install and update plugins
 
 Run `php -m` on the server to list the extensions that are enabled.
 

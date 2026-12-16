@@ -370,8 +370,19 @@ You see this in **Leantime Apps** when the marketplace didn't accept the install
 
 1. Check the key and your number of active users (see [License Key Not Recognized](#license-key-not-recognized)).
 2. Check that your server can reach `https://marketplace.leantime.io`. A firewall or proxy can block it.
-3. Look in `storage/logs/leantime-*.log` for the full error.
+3. Look in `storage/logs/leantime-*.log` for the full error. If it says `Class "ZipArchive" not found`, see the next question.
 4. Still stuck? [Contact the marketplace](https://marketplace.leantime.io/contact/) with the plugin name and your Leantime version.
+
+### Class "ZipArchive" not found
+
+The install stops while Leantime unpacks the plugin. Your server's PHP doesn't have the `zip` extension, which Leantime needs (see [Which PHP extensions does Leantime need?](/installation/system-requirements/#which-php-extensions-does-leantime-need)). Every plugin fails the same way until it's there.
+
+1. Install the extension for your PHP version. On Debian or Ubuntu with PHP 8.3, that's `sudo apt install php8.3-zip`. On shared hosting, turn on `zip` in the PHP settings of your control panel.
+2. Restart PHP-FPM or your web server.
+3. Check it: `php -m` lists `zip`.
+4. Install the plugin again.
+
+The official Docker image already has the extension.
 
 ### "There was a problem enabling the plugin"
 
