@@ -108,6 +108,7 @@ const AI_PAGES = [
 	'ai|Overview',
 	'ai/use-leantime-from-your-ai-assistant',
 	'ai/agents|How Leantime works with AI agents',
+	'ai/use-ai-safely|Use AI assistants and agents safely',
 	AI_GUIDES_SLOT,
 	'ai/leantime-cloud-ai|L.E.O. in Leantime Cloud',
 	'installation/leantime-mcp|MCP server: connect your assistant',
