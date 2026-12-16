@@ -58,3 +58,7 @@ Each page is static HTML with its own title, description, canonical URL and stru
 Old docsify links (`/#/installation/docker`, `?id=section`) are redirected in the browser.
 
 Section folders with no page of their own (`/installation/`, `/using-leantime/`, …) redirect to a page in that section. The list is the `map` at the top of `nginx.conf`. If a section gets its own page, delete its line there (see CONTRIBUTING.md).
+
+## License
+
+The documentation is licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Code examples may be used without credit. The generated API reference in `src/content/docs/api/classes` follows Leantime's AGPLv3 license. Contributions are licensed under CC BY 4.0 too. See [LICENSE](LICENSE).
