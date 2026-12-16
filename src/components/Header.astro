@@ -8,9 +8,10 @@
  * - theme and text style together behind one "Display" button;
  * - a "Star" button with the repository's star count (src/lib/stars.ts). GitHub and Discord
  *   are also in the mobile menu;
- * - one "Sign up" button for Leantime Cloud (the same sign-up form as leantime.io's Sign Up).
- *   Self-hosting is one step away: Download Leantime in the Start here menu group and Install
- *   with Docker on the home page. Wide screens only: on phones the menu leads to both.
+ * - one "Try for free" button for Leantime Cloud's free trial (the same sign-up form as
+ *   leantime.io's trial buttons), on every screen size; "Try free" on phones. Self-hosting is one
+ *   step away: Download Leantime in the Start here menu group and Install with Docker on the
+ *   home page. PostHog's click tracking records clicks with cta "docs-header-trial".
  */
 import { Icon } from '@astrojs/starlight/components';
 import Search from 'virtual:starlight/components/Search';
@@ -65,10 +66,10 @@ import { RELEASE_URL, SHORT_VERSION } from '../lib/version';
 		<a
 			class="lt-signup"
 			href="https://accounts.leantime.io/accounts/register"
-			title="Sign up for Leantime Cloud"
-			data-ph-capture-attribute-cta="docs-header-signup"
+			title="Try Leantime Cloud free for 14 days"
+			data-ph-capture-attribute-cta="docs-header-trial"
 		>
-			Sign up
+			<span>Try<span class="lt-signup-for"> for</span> free</span>
 		</a>
 	</div>
 </div>
@@ -243,9 +244,9 @@ import { RELEASE_URL, SHORT_VERSION } from '../lib/version';
 		border-color: var(--sl-color-gray-2);
 		color: var(--sl-color-white);
 	}
-	/* Sign up: the one filled button, in the accent color like the home page's main button. */
+	/* Try for free: the one filled button, in the accent color like the home page's main button. */
 	.lt-signup {
-		display: none;
+		display: inline-flex;
 		align-items: center;
 		height: 2.25rem;
 		padding-inline: 0.9rem;
@@ -265,9 +266,38 @@ import { RELEASE_URL, SHORT_VERSION } from '../lib/version';
 		outline: 2px solid var(--sl-color-text-accent);
 		outline-offset: 2px;
 	}
-	@media (min-width: 64rem) {
+	/* Phones: "Try free", a smaller button and logo, tighter gaps and no version pill, so the
+	   logo, search, the button and Starlight's menu button fit on one line. On the narrowest
+	   phones the button doesn't fit: the menu's Try Leantime Cloud link is there instead. */
+	@media (max-width: 30rem) {
+		.lt-header {
+			gap: 0.5rem;
+		}
+		.lt-brand {
+			gap: 0.45rem;
+		}
+		.lt-brand :global(.site-title img) {
+			height: 1.6rem;
+			width: auto;
+		}
+		.lt-docs-label {
+			padding-inline-start: 0.45rem;
+		}
+		.lt-tools {
+			gap: 0.35rem;
+		}
 		.lt-signup {
-			display: inline-flex;
+			height: 2rem;
+			padding-inline: 0.7rem;
+		}
+		.lt-signup-for,
+		.lt-version {
+			display: none;
+		}
+	}
+	@media (max-width: 21rem) {
+		.lt-signup {
+			display: none;
 		}
 	}
 	.lt-star-count {
