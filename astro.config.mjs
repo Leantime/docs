@@ -518,6 +518,8 @@ export default defineConfig({
 						{ label: 'Developers', description: 'JSON-RPC API, CLI, plugin development and event hooks', paths: ['api', 'api/usage', 'development/**', 'technical/**', 'installation/development'] },
 					],
 					demote: ['api/classes/**', 'technical/hooks'],
+					// The "page not found" page isn't documentation.
+					exclude: ['404'],
 					optionalLinks: [
 						{ label: 'Leantime website', url: 'https://leantime.io/', description: 'product overview, pricing and Leantime Cloud' },
 						{ label: 'Source code', url: 'https://github.com/Leantime/leantime', description: 'the open source repository' },

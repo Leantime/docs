@@ -15,7 +15,7 @@ const SITE = 'https://docs.leantime.io';
  */
 export const getStaticPaths: GetStaticPaths = async () => {
 	// The home page's id is '' (and 'index' in some Starlight versions); skip both.
-	const entries = await getCollection('docs', (entry) => entry.id !== '' && entry.id !== 'index' && !entry.data.draft);
+	const entries = await getCollection('docs', (entry) => entry.id !== '' && entry.id !== 'index' && entry.id !== '404' && !entry.data.draft);
 	return entries.map((entry) => ({ params: { slug: entry.id }, props: { entry } }));
 };
 
