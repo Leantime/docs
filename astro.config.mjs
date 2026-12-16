@@ -463,7 +463,7 @@ export default defineConfig({
 					label: 'Leantime Cloud',
 					items: [
 						// Cloud pages (account, billing, what's included, support hours) once they're written.
-						{ label: 'Try Leantime Cloud', link: 'https://leantime.io/pricing/' },
+						{ label: 'Try Leantime Cloud', link: 'https://accounts.leantime.io/accounts/register' },
 						...menuEntries(['using-leantime/cloud-billing|Billing and plans']),
 						...menuEntries(['using-leantime/cloud-security|Security and privacy']),
 						...menuEntries(['using-leantime/delete-cloud-account|Delete your account']),
