@@ -10,9 +10,13 @@ plugin:
 checked: "3.18"
 ---
 
-Your AI assistant and your agents work from the same plan you do, and you stay in charge of it. They see what you allow and hand work back for your review. Everything they do leaves a record. This page puts the safety steps in one place: the MCP security best practices for Leantime. Most take a minute to set up.
+Your AI assistant and your agents work from the same plan you do, and you stay in charge of it. Assistants are good at the busywork: logs, check-ins, summaries and first steps. These steps keep that help from turning into surprises. This page puts them in one place: the MCP security best practices for Leantime. Most take a minute to set up.
+
+You stay in the loop. Your assistant asks before it changes things when approvals are on. When an agent or a schedule runs on its own, you set its limits first. It reports back so you can review what it did.
 
 AI is optional. Leantime works fully without it, and you can remove an assistant's access any time (see [Remove access you don't use](#remove-access-you-dont-use)).
+
+This page is about assistants you connect. For the assistant built into Leantime Cloud, see [L.E.O. in Leantime Cloud](/ai/leantime-cloud-ai/).
 
 ## Your assistant works as you
 
@@ -28,10 +32,11 @@ See [Running an AI agent as a team member](/installation/leantime-mcp/#running-a
 
 ## Keep approvals on
 
-Most assistants ask before they change anything. Keep that on, at least until you trust a guide:
+Most assistants can ask before they change anything. Keep that on, at least until you trust a guide:
 
 - **Leave approvals on for changes and deletes.** Leantime tells your assistant which actions only read and which add or change data. So it knows when to ask.
 - **Deleting a to-do asks first.** On Leantime Cloud or Leantime 3.18 with MCP Server 2.2.0, the assistant confirms with you before it deletes. Archiving keeps the to-do, so ask for that when you're not sure.
+- **Other deletes don't ask.** Deleting a calendar event or a resource doesn't ask first, so keep approvals on for deletes.
 - **Ask to see the plan first.** "Show me what you'd change, then wait for my OK" works with every assistant.
 
 ## Watch for hidden instructions
@@ -50,11 +55,11 @@ Each MCP server you add tells your assistant what its tools do. A server you don
 - **Remove servers you don't use.** Fewer servers means fewer places for surprises.
 - **Watch what's asked when you connect.** Leantime shows the app's name and asks you to allow access. Only allow it if you just started connecting from that app.
 
-## Keep tokens like passwords
+## Keep tokens and passwords private
 
-A token can do everything its user can.
+A token can do everything its user can, and so can a password.
 
-- **Never paste a token into a chat,** a doc or a code repository.
+- **Never paste them into a chat,** a doc or a code repository. That means passwords, API keys, tokens and full exports of your team's data.
 - **Use one token per assistant or agent,** so you can remove one without breaking the others.
 - **Prefer signing in** where your assistant supports it, like Claude and ChatGPT. There's no token to keep safe.
 
@@ -79,6 +84,7 @@ See [Have your AI assistant check in on a schedule](/ai/assistant-on-a-schedule/
 
 Leantime keeps a record, so you can check the work:
 
+- **Check that the work still moves your goal.** Assistants can lose focus and drift into side work. Your goals, milestones and the to-dos you gave them keep the work pointed at what matters. Check the work against them, and point the agent back when it drifts.
 - **Comments show the plan and the result,** with the agent's name or tag.
 - **Decisions are logged with their options and reasons** (see [Keep a decision log your AI assistant can read](/ai/decision-log/)).
 - **Waiting for Approval** holds finished work until you say it's done.
@@ -96,7 +102,7 @@ See [How Leantime works with your AI agents](/ai/agents/).
 
 ### Is MCP safe to use with Leantime?
 
-Yes, with the same care as any app that acts for you. Leantime's MCP server works with your permissions, and your assistant asks before it changes things. The steps on this page cover the rest. Give agents limited users, keep approvals on, connect only trusted servers and keep tokens private.
+Yes, with the same care as any app that acts for you. Your assistant should ask before it changes anything. Leantime asks you to confirm before it deletes a to-do or invites someone. Keep approvals on in your assistant so it asks for every other change too. Give agents limited users, connect only trusted servers and keep tokens private.
 
 ### What are the main MCP security risks?
 
