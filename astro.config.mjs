@@ -308,12 +308,24 @@ document.addEventListener('DOMContentLoaded',tables);window.addEventListener('re
 
 const crisp = `window.$crisp=[];window.CRISP_WEBSITE_ID="-K4sjRan9gm59MvONQG-";(function(){var d=document,s=d.createElement("script");s.src="https://client.crisp.chat/l.js";s.async=1;d.getElementsByTagName("head")[0].appendChild(s);})();`;
 
-// The page address and referrer go to Google Analytics with the search page's words (?q=) cleaned
-// the same way as src/lib/search-privacy.ts, so an email or token typed into search isn't sent.
+// Analytics get the page address with the search page's words (?q=) cleaned the same way as
+// src/lib/search-privacy.ts, so an email or token typed into search isn't sent. u(address) cleans one.
+const cleanAddress = `function c(t){return t.trim().replace(/\\S+@\\S+\\.\\S+/g,'[email]').replace(/\\S{30,}/g,function(w){return /^[A-Z_]+$/.test(w)?w:'[long text]';}).replace(/\\s+/g,' ').slice(0,100);}
+function u(v){try{var x=new URL(v);var q=x.searchParams.get('q');if(q===null)return v;x.searchParams.set('q',c(q));return x.toString();}catch(e){return v;}}`;
+
+// Google Analytics gets the cleaned page address and referrer.
 const gtag = `window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());
-(function(){function c(t){return t.trim().replace(/\\S+@\\S+\\.\\S+/g,'[email]').replace(/\\S{30,}/g,function(w){return /^[A-Z_]+$/.test(w)?w:'[long text]';}).replace(/\\s+/g,' ').slice(0,100);}
-function u(v){try{var x=new URL(v);var q=x.searchParams.get('q');if(q===null)return v;x.searchParams.set('q',c(q));return x.toString();}catch(e){return v;}}
+(function(){${cleanAddress}
 var o={page_location:u(location.href)};if(document.referrer)o.page_referrer=u(document.referrer);gtag('config','G-FKZP7LPS4X',o);})();`;
+
+// Ahrefs Web Analytics: cookieless visitor counts, same key as leantime.io. It reports the cleaned page
+// address (data-page-location). The referrer can't hold search words: the search page sends only
+// its origin (src/pages/search.astro). Not loaded on local previews, like PostHog.
+const ahrefs = `(function(){var h=location.hostname;if(h==='localhost'||h==='127.0.0.1'||h==='[::1]'||h==='::1'||h.endsWith('.localhost'))return;
+${cleanAddress}
+var s=document.createElement('script');s.async=true;s.src='https://analytics.ahrefs.com/analytics.js';
+s.setAttribute('data-key','KwMOgn/djxjyxKE5XtW8qg');s.setAttribute('data-page-location',u(location.href));
+document.head.appendChild(s);})();`;
 
 export default defineConfig({
 	site: SITE,
@@ -396,6 +408,7 @@ export default defineConfig({
 				{ tag: 'script', attrs: { async: true, src: 'https://www.googletagmanager.com/gtag/js?id=G-FKZP7LPS4X' } },
 				{ tag: 'script', content: gtag },
 				{ tag: 'script', content: crisp },
+				{ tag: 'script', content: ahrefs },
 			],
 			// The menu is sorted by who it's for: everyone (Start here, Use Leantime), people who run
 			// their own Leantime (Self-host), Leantime Cloud customers, and developers (Build on).
