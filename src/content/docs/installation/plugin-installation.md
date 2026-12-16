@@ -377,10 +377,11 @@ You see this in **Leantime Apps** when the marketplace didn't accept the install
 
 The install stops while Leantime unpacks the plugin. Your server's PHP doesn't have the `zip` extension, which Leantime needs (see [Which PHP extensions does Leantime need?](/installation/system-requirements/#which-php-extensions-does-leantime-need)). Every plugin fails the same way until it's there.
 
-1. Install the extension for your PHP version. On Debian or Ubuntu with PHP 8.3, that's `sudo apt install php8.3-zip`. On shared hosting, turn on `zip` in the PHP settings of your control panel.
+1. Install the extension for the PHP version your web server runs. That can be a different version than the `php` command on the command line. On Debian or Ubuntu with PHP 8.3, that's `sudo apt install php8.3-zip`. On shared hosting, turn on `zip` in the PHP settings of your control panel.
 2. Restart PHP-FPM or your web server.
-3. Check it: `php -m` lists `zip`.
-4. Install the plugin again.
+3. Install the plugin again.
+
+Same error? Your web server's PHP still doesn't have `zip`. `php -m` only checks the command-line PHP. It can list `zip` while your web server's PHP doesn't have it.
 
 The official Docker image already has the extension.
 
