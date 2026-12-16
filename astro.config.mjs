@@ -396,6 +396,8 @@ export default defineConfig({
 				{ tag: 'script', attrs: { async: true, src: 'https://www.googletagmanager.com/gtag/js?id=G-FKZP7LPS4X' } },
 				{ tag: 'script', content: gtag },
 				{ tag: 'script', content: crisp },
+				// Ahrefs Web Analytics: cookieless visitor counts, shared key with leantime.io.
+				{ tag: 'script', attrs: { async: true, src: 'https://analytics.ahrefs.com/analytics.js', 'data-key': 'KwMOgn/djxjyxKE5XtW8qg' } },
 			],
 			// The menu is sorted by who it's for: everyone (Start here, Use Leantime), people who run
 			// their own Leantime (Self-host), Leantime Cloud customers, and developers (Build on).
