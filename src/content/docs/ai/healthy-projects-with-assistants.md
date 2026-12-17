@@ -101,7 +101,9 @@ Click the filter button at the top of **My ToDos** and choose the project. Choos
 
 ## When should steps be subtasks?
 
-Use subtasks when several steps make up one piece of work. The to-do shows once in **My ToDos**, and its steps fold under it. Ten separate to-dos for one piece of work make ten lines in your list. Ask your assistant: "Add this as one to-do, with each step as a subtask." To add subtasks yourself, see [How do I break a to-do into subtasks?](/using-leantime/task-management/#how-do-i-break-a-to-do-into-subtasks)
+Use subtasks when several steps make up one piece of work. The work stays together as one to-do, with its steps on it. Ten separate to-dos for one piece of work look like ten pieces of work. Ask your assistant: "Add this as one to-do, with each step as a subtask." To add subtasks yourself, see [How do I break a to-do into subtasks?](/using-leantime/task-management/#how-do-i-break-a-to-do-into-subtasks)
+
+In **My ToDos**, subtasks fold under their to-do when it's in your list too, in the same group. Group by **Project** to keep them together. Grouped by **Due Dates** or **Priority**, a subtask with a different date or priority shows on its own line. So does a subtask whose to-do isn't assigned to you or is already Done.
 
 ## What if something goes wrong?
 
