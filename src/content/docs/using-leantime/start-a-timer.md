@@ -70,7 +70,7 @@ No. You have one timer at a time. While it runs, other to-dos show **Timer set o
 
 ## How do I start it with the Pomodoro timer?
 
-Drag a to-do from **My ToDos** onto **Drop a task here to start timer**. Then the Pomodoro play button also starts the to-do's timer, and pause stops it. The Pomodoro timer is on My Work. It's on in Leantime Cloud. On your own server, install the [Pomodoro timer](/plugins/pomodoro/) plugin first.
+Drag a to-do from **My ToDos** onto **Drop a task here to start timer**. Then click the Pomodoro play button. It starts the countdown and the to-do's timer. Pause pauses the countdown and stops the to-do's timer. The Pomodoro timer is on My Work. It's on in Leantime Cloud. On your own server, install the [Pomodoro timer](/plugins/pomodoro/) plugin first.
 
 ![The Pomodoro Timer on Leantime's My Work dashboard: 25:00, the play and reset buttons, and a drop zone to start the timer on a task](/_images/plugins/leantime-pomodoro-timer-widget.webp)
 
