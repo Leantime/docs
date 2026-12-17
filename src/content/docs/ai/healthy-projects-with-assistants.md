@@ -49,7 +49,7 @@ On Leantime Cloud or Leantime 3.18 with MCP Server 2.2.0, the assistant finds ta
 
 ## What rules should I give my assistant?
 
-Put these rules in your assistant's standing instructions, like a Claude project's instructions or `CLAUDE.md`. [Step 3: Set it up on your platform](/ai/agent-todo-lists/#step-3-set-it-up-on-your-platform) shows where. Change the tag to yours:
+Put these rules in your assistant's standing instructions, like a Claude project's instructions or `CLAUDE.md`. [Step 3: Set it up on your platform](/ai/agent-todo-lists/#step-3-set-it-up-on-your-platform) shows where. Change the tag to yours. If your project renamed its statuses, like **Review** instead of **Waiting for Approval**, use your names:
 
 ```
 ## Keeping my Leantime to-dos tidy
