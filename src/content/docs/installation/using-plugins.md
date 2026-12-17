@@ -44,7 +44,7 @@ Plugins add features to Leantime. Each one does one job, like planning a strateg
 
 ### Sign in and connect other tools
 
-- **[Advanced Authentication](/plugins/advanced-authentication/)** (Leantime 3.10.2+): sign in with Google, Microsoft and other providers. Use the [Leantime Mobile](https://leantime.io/mobile) app, including phone notifications (see [Set up the mobile app](/installation/mobile-app-setup/) and [Leantime on your phone](/using-leantime/mobile-app/)). Self-hosted only.
+- **[Advanced Authentication](/plugins/advanced-authentication/)** (Leantime 3.10.2+): sign in with Google, Microsoft and other providers. Use the [Leantime Mobile](https://leantime.io/mobile/) app, including phone notifications (see [Set up the mobile app](/installation/mobile-app-setup/) and [Leantime on your phone](/using-leantime/mobile-app/)). Self-hosted only.
 - **[MCP Server](/installation/leantime-mcp/)** (Leantime 3.13+): let AI assistants like Claude work with your Leantime projects.
 - **[CalDAV Calendar Sync](/plugins/caldav/)** (Leantime 3.13.3+): sync your calendar both ways with Apple Calendar, Nextcloud and other CalDAV apps. Free.
 

@@ -484,7 +484,7 @@ export default defineConfig({
 						...menuEntries(['using-leantime/cloud-billing|Billing and plans']),
 						...menuEntries(['using-leantime/cloud-security|Security and privacy']),
 						...menuEntries(['using-leantime/delete-cloud-account|Delete your account']),
-						{ label: 'Cloud help and support', link: 'https://support.leantime.io/' },
+						{ label: 'Contact support', link: 'mailto:support@leantime.io' },
 					],
 				},
 				{

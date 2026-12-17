@@ -32,4 +32,4 @@ Every page of these docs has a plain Markdown version for AI assistants. Replace
 
 ## Do I have to use AI?
 
-No. Leantime works fully without AI, and the open source edition has no AI built in. Connecting an assistant is your choice, and you can remove its access any time. Questions about the AI features in Leantime Cloud? [Contact support](https://support.leantime.io/).
+No. Leantime works fully without AI, and the open source edition has no AI built in. Connecting an assistant is your choice, and you can remove its access any time. Questions about the AI features in Leantime Cloud? Ask us in the chat at the bottom right of this page, or email [support@leantime.io](mailto:support@leantime.io).

@@ -40,7 +40,7 @@ On your own server, yes. Two ways are built into Leantime, for the browser:
 
 See [Authentication](/installation/authentication-configuration/). Sign-in buttons, SAML and the phone app need the [Advanced Authentication](/plugins/advanced-authentication/) plugin.
 
-On Leantime Cloud, ask [support](https://support.leantime.io/) about sign-in with your university account.
+On Leantime Cloud, ask us about sign-in with your university account. Use the chat at the bottom right of this page, or email [support@leantime.io](mailto:support@leantime.io).
 
 ## Which role does each person get?
 

@@ -41,7 +41,7 @@ Once your assistant is connected, you can run your day from it without logging i
 
 ## Do I have to use AI?
 
-No. Leantime works fully without AI, and the open source edition has no AI built in. Connecting an assistant or an agent is your choice. You can remove its access any time. Questions about the AI features in Leantime Cloud? [Contact support](https://support.leantime.io/).
+No. Leantime works fully without AI, and the open source edition has no AI built in. Connecting an assistant or an agent is your choice. You can remove its access any time. Questions about the AI features in Leantime Cloud? Ask us in the chat at the bottom right of this page, or email [support@leantime.io](mailto:support@leantime.io).
 
 ## Guides
 
