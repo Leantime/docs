@@ -29,7 +29,7 @@ My ToDos lists the to-dos assigned to you, from every project.
 - **Start a timer** with the play button on the to-do, and stop it the same way (see [Time tracking](/using-leantime/timesheets/)).
 - **Add a to-do** with the **+** button next to a group.
 
-AI assistants filling your list? See [Keep your to-do list tidy when AI assistants work with you](/ai/tidy-todos-with-assistants/).
+AI assistants filling your list? See [Keep your projects healthy when AI assistants work with you](/ai/healthy-projects-with-assistants/).
 
 ![The My ToDos widget's Group By menu: Due Dates, Project and Priority](/_images/using-leantime/leantime-my-work-todos-group-by.webp)
 

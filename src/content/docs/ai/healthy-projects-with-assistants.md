@@ -1,9 +1,9 @@
 ---
-title: "Keep your to-do list tidy when AI assistants work with you"
-description: "AI assistants add to-dos fast. Decide who owns them, close them when the work is done, tag them and tidy up weekly, so My ToDos shows only your work."
+title: "Keep your projects healthy when AI assistants work with you"
+description: "AI assistants add to-dos fast. Decide who owns them, review their work before it counts as done, tag it and tidy up each week to keep projects healthy."
 head:
   - tag: title
-    content: "Keep your Leantime to-do list tidy when AI does the work"
+    content: "Keep Leantime projects healthy when you work with AI"
 plugin:
   name: "MCP Server"
   url: "https://marketplace.leantime.io/product/mcp-server/"
@@ -16,10 +16,10 @@ glance:
   where:
     - "Your assistant's standing instructions, for its rules"
     - "Leantime, in the **My ToDos** widget on **My Work**"
-  result: "A to-do list that holds only work someone still has to do, and a weekly tidy-up that you approve"
+  result: "Projects where every open to-do is work someone still has to do, and a weekly tidy-up that you approve"
 ---
 
-AI assistants can add to-dos in Leantime faster than anyone closes them. Give your assistant a few rules: who owns what it adds, when to close it and how to tag it. Then tidy up once a week. Your **My ToDos** list keeps showing only the work you still have to do. A short list is also easier to read and quicker to load.
+AI assistants can add to-dos in Leantime faster than anyone closes them. A healthy project shows what's left to do, who does it and what's stuck. Give your assistant a few rules: who owns what it adds, who decides it's done and how to tag it. Then tidy up once a week. Your projects and your **My ToDos** list keep showing the work that's really left.
 
 These tips work with any assistant connected to Leantime's MCP server, such as Claude, ChatGPT, Claude Code, Codex or Cursor.
 
@@ -34,16 +34,16 @@ Assign a to-do to the person who has to do something next. Every open to-do assi
 | Work the assistant does itself | Nobody. Tag it for the assistant instead. |
 | A record of work that's already finished | Nobody, and add it as **Done** |
 
-## When should the assistant close a to-do?
+## Who decides a to-do is done?
 
-The assistant should set a to-do to **Done** as soon as the work is finished. An open to-do stays in someone's list, even when nothing is left to do. A to-do is not a good place to keep a record open.
+You do. When the assistant finishes a to-do, it sets it to **Waiting for Approval**. The result goes in a comment. You look, then set it to **Done** (see [Review the work](/ai/agent-todo-lists/#step-5-review-the-work)). Don't leave finished work open. An open to-do says there's still work to do, so it makes the project look further behind than it is.
 
-- **Records of finished work:** the assistant adds them as **Done** straight away. That's how [Log your time and the work you already did](/ai/log-finished-work/) works.
-- **Work you want to check first:** the assistant sets it to **Waiting for Approval**. You set it to **Done** after you look (see [Review the work](/ai/agent-todo-lists/#step-5-review-the-work)).
+- **Work you already finished:** tell the assistant what you did. It can add the to-do as **Done** straight away. You did the work, so it's your call. That's how [Log your time and the work you already did](/ai/log-finished-work/) works.
+- **Want the assistant to close its own to-dos?** Change "Waiting for Approval" to "Done" in its rules. Do this only for work you don't need to check.
 
 ## How do I find everything one assistant added?
 
-Give each assistant its own tag, like `assistant-claude` or `agent-docs`. The assistant adds its tag to every to-do it creates. Then ask your assistant for the to-dos with that tag, like "List the open to-dos tagged assistant-claude". With one tag per assistant, you can check or clean up one assistant's work in one go. [Give each AI agent its own to-do list](/ai/agent-todo-lists/) shows how to work with tags.
+Give each assistant its own tag, like `assistant-claude` or `agent-docs`. The assistant adds its tag to every to-do it creates. To see them in one project, open its **To-Dos** and click **Filter**. Type the tag as the **Search Term** (see [How do I find everything with a tag?](/using-leantime/tags/#how-do-i-find-everything-with-a-tag)). For all your projects at once, ask your assistant: "List the open to-dos tagged assistant-claude." With one tag per assistant, you can check or clean up one assistant's work in one go. [Give each AI agent its own to-do list](/ai/agent-todo-lists/) shows how to work with tags.
 
 On Leantime Cloud or Leantime 3.18 with MCP Server 2.2.0, the assistant finds tagged to-dos across all your projects. On older versions, name the project too.
 
@@ -56,9 +56,9 @@ Put these rules in your assistant's standing instructions, like a Claude project
 
 - Assign a to-do only to the person who has to do something next.
   Leave work you do yourself unassigned.
-- When you finish the work on a to-do, set it to "Done". If I asked
-  to review it first, set it to "Waiting for Approval".
-- To record work you already did, add the to-do as "Done".
+- When you finish the work on a to-do, set it to "Waiting for
+  Approval" and put the result in a comment. I set it to "Done".
+- When I tell you about work I already finished, add it as "Done".
 - Tag every to-do you add with "assistant-claude".
 - Put the steps of one piece of work in subtasks of one to-do.
 - Never delete a to-do. Suggest archiving it, and wait for my OK.
@@ -93,7 +93,7 @@ An assistant should ask what changed, not read every to-do each time. Ask things
 - "What changed in my projects since yesterday?"
 - "How many to-dos are in progress, and which ones changed this week?"
 
-Leantime answers these with a short summary. That's quicker than a list of every to-do, and it puts less load on your Leantime. Put the same rule in your assistant's standing instructions, so scheduled runs follow it too.
+Leantime answers these with a short summary: what moved, what's stuck and what's waiting on you. A list of every to-do hides that in the details. Put the same rule in your assistant's standing instructions, so scheduled runs follow it too.
 
 ## How do I see one project in My ToDos?
 

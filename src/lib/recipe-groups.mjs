@@ -38,7 +38,7 @@ export const AI_RECIPE_GROUPS = [
 			'ai/agent-todo-lists|A to-do list for each agent',
 			'ai/agents-hand-off|Agents that hand off work',
 			'ai/decision-log|A decision log',
-			'ai/tidy-todos-with-assistants|A tidy to-do list',
+			'ai/healthy-projects-with-assistants|Healthy projects with AI',
 		],
 	},
 	{
