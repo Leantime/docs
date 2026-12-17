@@ -88,7 +88,7 @@ Start my timer on the Leantime to-do "Order compostable cups".
 Stop my timer.
 ```
 
-It's the same timer, so it shows at the top of the page in Leantime. You can stop it there too. To log work you already finished, see [Log your time and the work you already did](/ai/log-finished-work/).
+It's the same timer, so it shows at the top of the page in Leantime. You can stop it there too. This works when your assistant connects with your own sign-in or personal token. With a shared API key, the timer runs for the API user instead (see [Running an AI agent as a team member](/installation/leantime-mcp/#running-an-ai-agent-as-a-team-member)). To log work you already finished, see [Log your time and the work you already did](/ai/log-finished-work/).
 
 ## How do I start it on my phone?
 
