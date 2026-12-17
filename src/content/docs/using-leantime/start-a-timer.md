@@ -94,7 +94,7 @@ It's the same timer, so it shows at the top of the page in Leantime. You can sto
 
 Open **You → Time** in the Leantime app and tap **Punch In**. Then pick the task. This is the same timer as **Start Work** in Leantime. Tap **Punch Out** to stop it. You can also stop a timer here that you started on your computer.
 
-The app also has its own timers. **Start Work** on a task opens the **Now** tab on **Track**. The **Now** tab also has a countdown **Timer**. These run on your phone. Leantime and your assistant can't see or stop them. The time is logged when you tap **Stop & log** (see [How do I track my time?](/using-leantime/mobile-app-how-to/#how-do-i-track-my-time)).
+The app also has its own timers. **Start Work** on a task opens the **Now** tab on **Track**. The **Now** tab also has a countdown **Timer**. These run on your phone. Leantime and your assistant can't see or stop them. **Track** logs the time when you tap **Stop & log**. The countdown logs it by itself when it ends. To end it early, tap **Stop & log**. See [How do I track my time?](/using-leantime/mobile-app-how-to/#how-do-i-track-my-time)
 
 ![The app's Track tab: a timer at 00:00 to tap to start, and the to-do it tracks](/_images/using-leantime/leantime-mobile-app-track-time.webp)
 
@@ -103,7 +103,7 @@ The app also has its own timers. **Start Work** on a task opens the **Now** tab 
 The time goes on the to-do and into your timesheet when you stop the timer. Good to know:
 
 - **It's logged as General, billable.** Change the type afterwards in **List View** of your timesheet (see [What types of work are there?](/using-leantime/timesheets/#what-types-of-work-are-there)).
-- **Very short sessions aren't logged.** Leantime rounds the time to hundredths of an hour. A timer stopped in under 54 seconds saves nothing.
+- **Very short sessions aren't logged.** Leantime rounds the time to hundredths of an hour. A timer stopped in under 54 seconds saves nothing. On your phone, **Track** needs at least a minute.
 - **You see it on the to-do.** Its **Time Tracking** tab shows the logged hours against the plan.
 
 ## What if something goes wrong?
@@ -112,7 +112,7 @@ Most timer problems come from a switched-off setting or a timer that ran too sho
 
 - **There's no Start Work in the menu.** Time tracking may be switched off for the project (see [Can I switch time tracking off for a project?](/using-leantime/timesheets/#can-i-switch-time-tracking-off-for-a-project)). Read Only and Commenter users can't log time either.
 - **I forgot to stop the timer.** Stop it, then fix the hours in your timesheet (see [How do I fill in a week at a time?](/using-leantime/timesheets/#how-do-i-fill-in-a-week-at-a-time)).
-- **The time didn't show up.** Check that you stopped the timer after 54 seconds or more. A timer on your phone's **Now** tab logs only when you tap **Stop & log**.
+- **The time didn't show up.** A timer stopped in under 54 seconds logs nothing. On your phone, **Track** needs at least a minute. It logs only when you tap **Stop & log**.
 - **Still stuck?** Click the chat button at the bottom right of this page.
 
 ## Related
