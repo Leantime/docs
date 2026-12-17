@@ -37,7 +37,7 @@ If you can't find it, ask your IT team to release it. Ask them to allow emails f
 | Email | What to do |
 |---|---|
 | **Password reset** | Click **Forgot password?** on the sign-in page again. The link works for one hour, so use the newest email. |
-| **Invitation** | Ask the person who invited you to open your profile in **User Management** and click **Resend Invite**. They can also click **Copy Invitation Link** and send you the link another way (see [How do I invite people?](/using-leantime/user-management/)). |
+| **Invitation** | Ask an administrator of your Leantime to open your profile in **User Management** and click **Resend Invite**. They can also click **Copy Invitation Link** and send you the link another way (see [How do I invite people?](/using-leantime/user-management/)). |
 | **Leantime Cloud sign-up** | The sign-up page can't send this email again. Ask us in the chat at the bottom right of this page, or email [support@leantime.io](mailto:support@leantime.io). Include your workspace address, like `yourteam.leantime.io`. |
 | **Notifications** | Check your notification settings (see [Why aren't Leantime notification emails arriving?](/using-leantime/notifications/#why-arent-leantime-notification-emails-arriving)). |
 
