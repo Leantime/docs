@@ -28,10 +28,10 @@ Start the timer where you already are. Every way below logs to the same timeshee
 | On the board, table or list | The to-do's ⋮ menu → **Start Work** | Yes |
 | In an open to-do | The ⋮ menu at the top right → **Start Work** | Yes |
 | On My Work | The play button next to a to-do in **My ToDos** | Yes |
-| In a focus session | Drop a to-do on the **Pomodoro Timer** | Yes |
+| In a focus session | Drop a to-do on the **Pomodoro Timer**, then click play | Yes |
 | In a chat with your AI assistant | "Start my timer on …" | Yes |
 | On your phone | **You → Time → Punch In** | Yes |
-| On your phone | **Start Work** on a task, or the **Now** tab | No, it runs on your phone |
+| On your phone | **Start Work** on a task, or the **Now** tab | No. It runs on your phone but still logs to your timesheet |
 
 ## How do I start it from a to-do's menu?
 
