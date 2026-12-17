@@ -65,7 +65,7 @@ When you write a strategy, start with two questions: what are you trying to acco
 - a **deadline**: grant submission, end of semester;
 - a **release**: version 1.2, the demo build.
 
-In Leantime, a milestone works best as a stage with a clear result: "Customer discovery" rather than "Phase 1". It has a due date. Its to-dos are the work that gets you there. As a rule of thumb, a milestone lasts one to three months and holds five to fifteen to-dos of one to five days each. The [Leantime support article on milestones](https://support.leantime.io/en/article/managing-milestones-in-leantime-your-path-to-tangible-project-success-ol8dnp/) goes deeper into planning them.
+In Leantime, a milestone works best as a stage with a clear result: "Customer discovery" rather than "Phase 1". It has a due date. Its to-dos are the work that gets you there. As a rule of thumb, a milestone lasts one to three months and holds five to fifteen to-dos of one to five days each. [Roadmap and milestones](/using-leantime/roadmap-planning/) goes deeper into planning them.
 
 **Outcomes** are the smaller wins inside a stage. A student writing a semester paper might split it into an introduction, research, a draft and edits. Each finished part is an outcome: proof that the work is moving, long before the paper is done. Seeing outcomes complete is what keeps a long stretch of work from feeling endless. There are three ways to track them:
 
