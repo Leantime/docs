@@ -38,7 +38,7 @@ If you can't find it, ask your IT team to release it. Ask them to allow emails f
 |---|---|
 | **Password reset** | Click **Forgot password?** on the sign-in page again. The link works for one hour, so use the newest email. |
 | **Invitation** | Ask the person who invited you to open your profile in **User Management** and click **Resend Invite**. They can also click **Copy Invitation Link** and send you the link another way (see [How do I invite people?](/using-leantime/user-management/)). |
-| **Leantime Cloud sign-up** | The sign-up page can't send this email again. Email [support@leantime.io](mailto:support@leantime.io) with your workspace address, like `yourteam.leantime.io`. |
+| **Leantime Cloud sign-up** | The sign-up page can't send this email again. Ask us in the chat at the bottom right of this page, or email [support@leantime.io](mailto:support@leantime.io). Include your workspace address, like `yourteam.leantime.io`. |
 | **Notifications** | Check your notification settings (see [Why aren't Leantime notification emails arriving?](/using-leantime/notifications/#why-arent-leantime-notification-emails-arriving)). |
 
 ## Why does nobody get emails from our Leantime?
@@ -47,5 +47,6 @@ If you run Leantime on your own server, it sends email through your own mail ser
 
 ## What if something goes wrong?
 
+- **Chat with us:** click the chat button at the bottom right of this page.
 - **Leantime Cloud:** email [support@leantime.io](mailto:support@leantime.io) from the address you use with Leantime.
 - **Your own server:** see [Email and SMTP configuration](/installation/email-configuration/), or ask in the [community chat](https://discord.gg/4zMzJtAq9z).
