@@ -19,7 +19,7 @@ Everyone who works in Leantime has a user account with a role. The role decides 
 5. **Optional:** choose a **Client**, and tick the projects they should join under **Project Assignment**.
 6. **Click Invite User.**
 
-Leantime emails them an invitation. They set their own password when they accept it. Until then, their status is **Invited**. To send the invitation again, or to copy the link and send it yourself, open their profile and use **Resend Invite** or **Copy Invitation Link**.
+Leantime emails them an invitation. They set their own password when they accept it. Until then, their status is **Invited**. To send the invitation again, or to copy the link and send it yourself, open their profile and use **Resend Invite** or **Copy Invitation Link**. If the invitation never arrives, see [Not getting emails from Leantime](/using-leantime/missing-emails/).
 
 User Management needs the Administrator role or higher. A Company Manager can invite people from a project's **Team** tab instead (see below).
 

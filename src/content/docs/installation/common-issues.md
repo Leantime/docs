@@ -114,7 +114,7 @@ An old version removed cache folders. Running the update as root then left the n
 
    With `LEAN_DEBUG = 1`, the conversation with the mail server is written to the log.
 
-See [Email and SMTP configuration](/installation/email-configuration/) for provider examples.
+See [Email and SMTP configuration](/installation/email-configuration/) for provider examples. If only some people miss emails, their company's email filter may be holding them (see [Not getting emails from Leantime](/using-leantime/missing-emails/)).
 
 ### I can't upload files
 

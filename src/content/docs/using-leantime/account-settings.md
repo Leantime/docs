@@ -48,7 +48,7 @@ A password needs at least 8 characters, with an uppercase letter, a lowercase le
 
 In Leantime 3.16 and later, changing your password also disconnects the apps you connected by signing in, like an AI assistant connected with OAuth. Connect them again afterwards (see [Which apps are connected?](/installation/leantime-mcp/#which-apps-are-connected)). Personal access tokens you created yourself keep working.
 
-Forgot your password? Click **Forgot password?** on the sign-in page. Leantime emails you a link to set a new one.
+Forgot your password? Click **Forgot password?** on the sign-in page. Leantime emails you a link to set a new one. No email? See [Not getting emails from Leantime](/using-leantime/missing-emails/).
 
 If your company signs you in with LDAP or single sign-on, you can't change your password here. Change it in your company's sign-in system.
 
