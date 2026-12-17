@@ -78,7 +78,7 @@ Don't change anything until I answer.
 
 Reply with your choices, like "Archive 1 to 12, set 14 to Done, keep the rest". The assistant makes the changes.
 
-A search returns 20 to-dos at a time, so a long backlog comes in batches. Ask "Are there more?" and work through the next 20 the same way.
+A search returns 20 to-dos unless the assistant asks for more. With a long backlog, add "Look at up to 50" to the request. To-dos you set to Done or archive drop off the next list. The ones you keep stay on it, so tell the assistant to skip them next time.
 
 Archive a to-do when nobody needs it anymore. Archived to-dos leave your lists and the board, but nothing is lost. Their comments, files and logged time stay. To bring one back, set it to any other status (see [How do I archive a to-do?](/using-leantime/task-management/#how-do-i-archive-a-to-do)).
 
