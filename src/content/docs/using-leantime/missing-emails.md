@@ -17,13 +17,13 @@ glance:
 
 Most missing Leantime emails are in a spam or junk folder, or held by a company email filter. Check those first. Then get a new email: ask for a new password reset link, or ask your admin to resend your invitation.
 
-## Where do I look first?
+## Why didn't I get an email from Leantime?
 
-1. **Search your inbox for Leantime.** Also look in the spam or junk folder.
+1. **Search your inbox for Leantime.** Also look in the spam or junk folder. Gmail may put it under **Updates** or **Promotions**.
 2. **Wait five minutes.** Some email filters check new mail before they deliver it.
 3. **Check the address.** A typo in your email address sends the email to someone else. Ask your admin which address Leantime has for you.
 
-## Why does my work email hold back Leantime emails?
+## Why does my work email block Leantime emails?
 
 Many companies scan email before it reaches you. The scan can put an email in quarantine. You won't see it in your inbox or in your junk folder.
 
