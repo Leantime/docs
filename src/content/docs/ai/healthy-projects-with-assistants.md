@@ -45,7 +45,7 @@ You do. When the assistant finishes a to-do, it sets it to **Waiting for Approva
 
 Give each assistant its own tag, like `assistant-claude` or `agent-docs`. The assistant adds its tag to every to-do it creates. To see them in one project, open its **To-Dos** and click **Filter**. Type the tag as the **Search Term** (see [How do I find everything with a tag?](/using-leantime/tags/#how-do-i-find-everything-with-a-tag)). For all your projects at once, ask your assistant: "List the open to-dos tagged assistant-claude." With one tag per assistant, you can check or clean up one assistant's work in one go. [Give each AI agent its own to-do list](/ai/agent-todo-lists/) shows how to work with tags.
 
-On Leantime Cloud or Leantime 3.18 with MCP Server 2.2.0, the assistant finds tagged to-dos across all your projects. On older versions, name the project too.
+On Leantime Cloud or Leantime 3.18 with MCP Server 2.2.0, the assistant finds tagged to-dos across all your projects. A search returns 20 to-dos unless the assistant asks for more. On older versions, name the project too.
 
 ## What rules should I give my assistant?
 
@@ -77,6 +77,8 @@ Don't change anything until I answer.
 ```
 
 Reply with your choices, like "Archive 1 to 12, set 14 to Done, keep the rest". The assistant makes the changes.
+
+A search returns 20 to-dos at a time, so a long backlog comes in batches. Ask "Are there more?" and work through the next 20 the same way.
 
 Archive a to-do when nobody needs it anymore. Archived to-dos leave your lists and the board, but nothing is lost. Their comments, files and logged time stay. To bring one back, set it to any other status (see [How do I archive a to-do?](/using-leantime/task-management/#how-do-i-archive-a-to-do)).
 
