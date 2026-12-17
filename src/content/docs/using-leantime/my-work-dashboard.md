@@ -26,7 +26,7 @@ My ToDos lists the to-dos assigned to you, from every project.
 - **Show one project** with the filter button next to it.
 - **Change a to-do's status** with the colored status button on the to-do.
 - **Edit, move, add a subtask, log time or delete** from the **⋮** menu on the to-do.
-- **Start a timer** with the play button on the to-do, and stop it the same way (see [Time tracking](/using-leantime/timesheets/)).
+- **Start a timer** with the play button on the to-do, and stop it the same way (see [All the ways to start a timer](/using-leantime/start-a-timer/)).
 - **Add a to-do** with the **+** button next to a group.
 
 AI assistants filling your list? See [Keep your projects healthy when AI assistants work with you](/ai/healthy-projects-with-assistants/).

@@ -12,6 +12,8 @@ There are three ways to log time. They all end up in the same timesheets.
 
 ## How do I start a timer on a to-do?
 
+Start it from the to-do's ⋮ menu.
+
 1. **Open the to-do's ⋮ menu**, on its card or at the top right of the open to-do.
 2. **Click Start Work** under **Track Time**.
 
@@ -25,6 +27,8 @@ Good to know:
 - **Very short sessions aren't logged.** Leantime rounds the time to hundredths of an hour. If you stop the timer in under 54 seconds, nothing is saved. From 54 seconds on, it saves at least 0.02 hours.
 - **Moving the to-do to a Done status stops its timer** and logs the time.
 - **On My Work,** the play button on a to-do in **My ToDos** starts and stops the same timer.
+
+You can also start it with the Pomodoro timer, from your AI assistant or on your phone. See [All the ways to start a timer](/using-leantime/start-a-timer/).
 
 ## How do I log time on a to-do afterwards?
 
@@ -93,13 +97,11 @@ Yes. In the project's **Project Settings**, open the **Modules** tab and switch 
 
 - **[Reports](/using-leantime/reports/)** show the hours logged on a project, and per milestone.
 - In a [program](/using-leantime/programs/#how-do-i-plan-peoples-time-with-resources), the **Resources** page compares each person's booked hours with the time they've logged this week.
-
-With the Pomodoro plugin, you can also drop a to-do onto the Pomodoro timer on My Work. Its play and pause buttons then start and stop this same timer (see [Can it log my time to a to-do?](/using-leantime/my-work-dashboard/#can-it-log-my-time-to-a-to-do)).
-
-On your phone, the Leantime app tracks time too: **Start Work** on a to-do, the **Now** timer, or **Log Time** (see [Everyday tasks in the Leantime app](/using-leantime/mobile-app-how-to/#how-do-i-track-my-time)). It's the same timesheet.
+- **On your phone,** the Leantime app logs to the same timesheet (see [Everyday tasks in the Leantime app](/using-leantime/mobile-app-how-to/#how-do-i-track-my-time)).
 
 ## Related
 
+- [All the ways to start a timer](/using-leantime/start-a-timer/)
 - [My Work Dashboard](/using-leantime/my-work-dashboard/)
 - [To-Dos](/using-leantime/task-management/)
 - [Projects](/using-leantime/managing-projects/#how-do-i-switch-features-on-or-off-for-a-project)

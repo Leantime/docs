@@ -19,7 +19,7 @@ const DOCS_DIR = new URL('./src/content/docs/', import.meta.url);
 const pageExists = (slug) =>
 	['.md', '.mdx', '/index.md', '/index.mdx'].some((ext) => existsSync(new URL(slug + ext, DOCS_DIR)));
 const USE_LEANTIME_GROUPS = [
-	['Your day', ['my-work-dashboard', 'weekly-planner', 'search', 'calendars', 'timesheets|Time tracking', 'notes', 'notifications', 'reminders']],
+	['Your day', ['my-work-dashboard', 'weekly-planner', 'search', 'calendars', 'timesheets|Time tracking', 'start-a-timer|Start a timer', 'notes', 'notifications', 'reminders']],
 	['Your account and phone', ['account-settings|Your account', 'missing-emails|Missing emails', 'mobile-app|On your phone', 'mobile-app-how-to|Everyday tasks in the app', 'keyboard-shortcuts', 'accessibility']],
 	['Plan and track', ['managing-projects', 'task-management|To-Dos', 'swimlanes|Kanban swimlanes', 'tags', 'custom-fields|Custom Fields', 'roadmap-planning|Milestones', 'sprints', 'goals']],
 	['Above your projects', ['programs', 'strategies']],

@@ -142,5 +142,6 @@ More limits that apply to every guide are on [AI guides for Leantime](/ai/guides
 - [AI guides for Leantime](/ai/guides/): more guides
 - [Turn your notes into to-dos](/ai/meeting-notes-to-todos/)
 - [Time tracking](/using-leantime/timesheets/)
+- [All the ways to start a timer](/using-leantime/start-a-timer/)
 - [Leantime mobile app: how to](/using-leantime/mobile-app-how-to/)
 - [Tags](/using-leantime/tags/)
