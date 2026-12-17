@@ -273,7 +273,7 @@ Three ways:
 2. **On the to-do:** open its **Time Tracking** tab and enter the hours.
 3. **A week at a time:** click **My Work**, then **Timesheets**.
 
-See [Time tracking](/using-leantime/timesheets/).
+See [Time tracking](/using-leantime/timesheets/). For every way to start the timer, see [All the ways to start a timer](/using-leantime/start-a-timer/).
 
 ### Why doesn't my timesheet show all projects?
 
