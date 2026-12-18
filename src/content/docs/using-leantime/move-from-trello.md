@@ -83,9 +83,9 @@ Trello has an official MCP server, and so does Leantime. Connect both to an AI a
 1. **Connect both to your assistant.** In Claude, add both as connectors.
 2. **Ask it to copy one board.** For example:
 
-   > Read my Trello board "Website". Create a Leantime project with the same name. Add each card as a to-do with its description, due date and assignee. Make the labels tags and the checklist items subtasks. Use the Trello list as the status. If a list has no matching status, tell me which ones and use the closest status for now. Show me the plan before you create anything.
+   > Read my Trello board "Website". Create a Leantime project with the same name. Add each card as a to-do with its description, due date and assignee. Make the labels tags and the checklist items subtasks. Use the Trello list as the status, and add a status for any list that doesn't have one. Show me the plan before you create anything.
 
-3. **Check the plan, then let it start.** The assistant can't add statuses. If it names lists without a match, add those statuses to the new project (see [How do I change the to-do statuses?](/using-leantime/managing-projects/#how-do-i-change-the-to-do-statuses)). Then ask it to move those to-dos. The assistant only sees and changes what your accounts can. Approve each step if your assistant asks.
+3. **Check the plan, then let it start.** Adding statuses needs the Company Manager role or higher. On your own server, it also needs Leantime 3.18 and MCP Server 2.2.0 or later. If the assistant can't add them, add them yourself (see [How do I change the to-do statuses?](/using-leantime/managing-projects/#how-do-i-change-the-to-do-statuses)). Then ask it to move those to-dos. The assistant only sees and changes what your accounts can. Approve each step if your assistant asks.
 4. **Check the copy.** Ask: "Compare the Trello board and the Leantime project. Which cards are missing or different?" Then open the project's [Kanban board](/knowledge-base/kanban/) and look for yourself.
 
 **Tips:**
