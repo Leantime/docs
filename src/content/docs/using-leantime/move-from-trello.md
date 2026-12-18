@@ -67,7 +67,7 @@ Trello's CSV export isn't on every Trello plan (see [Trello's guide to exporting
    - Next to **Members**, choose **Assigned To**.
    - Next to **List Name**, choose **Status**.
    - Under **Project for these to-dos**, choose the project you made for this board.
-5. **Check the rows.** Trello's **Members** column has Trello usernames, which Leantime doesn't know. Leantime marks those rows. In the file, replace each username with the person's email address or full name in Leantime. Keep one person per card, since a to-do has one assignee. Then upload the file again.
+5. **Pick a person for each Trello member.** Trello's **Members** column has Trello usernames, which Leantime doesn't know. So Leantime asks **Who are these people in Leantime?** Pick the Leantime person for each one. A card with several members shows them together. Pick one, since a to-do has one assignee.
 6. **Pick a status for each list.** Leantime asks about lists that aren't a status of the project, like **To Do** or **Doing**. Choose one for each, then import.
 
 Trello's CSV has no comments, so they stay in Trello. Every option on these steps is in [Import from Jira, Trello, Asana, Excel or CSV](/using-leantime/import-csv/).
