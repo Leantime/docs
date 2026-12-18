@@ -25,7 +25,7 @@ const USE_LEANTIME_GROUPS = [
 	['Above your projects', ['programs', 'strategies']],
 	['Think', ['idea-management|Ideas', 'blueprints', 'whiteboards', 'retrospectives']],
 	['Write and share', ['comments|Comments and @mentions', 'docs', 'files', 'reports']],
-	['Your team and company', ['managing-clients', 'user-management', 'custom-roles', 'company-settings', 'integrations|Chat tool updates', 'import-csv', 'export-data|Export your data']],
+	['Your team and company', ['managing-clients', 'user-management', 'custom-roles', 'company-settings', 'integrations|Chat tool updates', 'import-csv', 'move-from-trello', 'export-data|Export your data']],
 ];
 // using-leantime pages that sit in another menu group instead (the Leantime Cloud group).
 const PLACED_ELSEWHERE = ['delete-cloud-account', 'cloud-billing', 'cloud-security'];
