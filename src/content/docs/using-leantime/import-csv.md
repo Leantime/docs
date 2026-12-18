@@ -48,7 +48,7 @@ People don't get one email per row. Each person gets one summary per project. Fo
 | Tool | Where to find the export |
 |---|---|
 | Jira | Filters → **Export** → **Export Excel CSV (all fields)** |
-| Trello | Board menu → **Print, export and share** → **Export as CSV** (Premium and Enterprise only; on other plans, see [Move from Trello to Leantime](/using-leantime/move-from-trello/)) |
+| Trello | Board menu → **Print, export and share** → **Export as CSV** (not on every Trello plan; without it, see [Move from Trello to Leantime](/using-leantime/move-from-trello/)) |
 | Asana | Project menu → **Export/Print** → **CSV** |
 | Excel | Use the file as it is (`.xlsx`), or **Save as** → **CSV UTF-8** |
 | Google Sheets | **File** → **Download** → **Microsoft Excel (.xlsx)** or **Comma-separated values (.csv)** |

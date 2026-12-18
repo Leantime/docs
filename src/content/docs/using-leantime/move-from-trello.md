@@ -20,14 +20,16 @@ glance:
 
 There are two ways to move a Trello board into Leantime:
 
-| Way | Works on | Best for |
+| Way | Works for | Best for |
 |---|---|---|
-| [Export a CSV and import it](#move-a-board-with-a-csv-file) | Trello Premium and Enterprise | A few boards, and you want to check every column before anything comes in |
-| [Let an AI assistant copy it](#let-an-ai-assistant-copy-your-boards) | Every Trello plan, free included | Free and Standard Trello plans, many boards, or checklists you want as subtasks |
+| [Export a CSV and import it](#move-a-board-with-a-csv-file) | Boards Trello can export as CSV | A few boards, and you want to check every column first |
+| [Let an AI assistant copy it](#let-an-ai-assistant-copy-your-boards) | Any Trello board | Boards without a CSV export, many boards, or checklists you want as subtasks |
 
-Both ways bring one board into one Leantime project. Start with your smallest board, check it, then move the rest.
+Both ways bring one board into one Leantime project. Start with your smallest board and check it. Then move the rest.
 
 ## How does a Trello board look in Leantime?
+
+Each board becomes a project, and each card becomes a to-do:
 
 | In Trello | In Leantime |
 |---|---|
@@ -42,18 +44,21 @@ Both ways bring one board into one Leantime project. Start with your smallest bo
 
 ## What doesn't move from Trello?
 
+Most of a board moves. These parts stay in Trello:
+
 - **Automations and Power-Ups.** Trello's automations (Butler rules) and Power-Ups don't move to any other tool. Write down the ones you use. For cards that come back on a schedule, use [repeating to-dos](/using-leantime/task-management/#how-do-i-make-a-to-do-repeat) in Leantime.
 - **Attachments.** Files on Trello cards don't come across. Download the ones you need first.
+- **Archived cards, in a CSV.** Trello leaves archived cards out of its CSV export. Send the ones you need back to the board before you export.
 
 ## Before you start
 
-- **Add your team to Leantime first.** To-dos are assigned by email address or full name, so people need an account (see [How do I add someone to Leantime?](/using-leantime/user-management/#how-do-i-add-someone-to-leantime)).
+- **Add your team to Leantime first.** To-dos are assigned by email address or full name. So people need an account first (see [How do I add someone to Leantime?](/using-leantime/user-management/#how-do-i-add-someone-to-leantime)).
 
 ## Move a board with a CSV file
 
-Trello exports a board as CSV only on Premium and Enterprise plans. On Free and Standard, Trello exports JSON, which the Leantime import doesn't read. Use an [AI assistant](#let-an-ai-assistant-copy-your-boards) instead.
+Trello's CSV export isn't on every Trello plan (see [Trello's guide to exporting data](https://support.atlassian.com/trello/docs/exporting-data-from-trello/)). Without it, Trello exports JSON. The Leantime import doesn't read JSON, so use an [AI assistant](#let-an-ai-assistant-copy-your-boards) instead.
 
-1. **Export the board in Trello.** Open the board menu, then **Print, export and share** → **Export as CSV**.
+1. **Export the board in Trello.** Open the board menu. Then choose **Print, export and share** → **Export as CSV**.
 2. **Open the import in Leantime.** In the company menu, open **Administration → Integrations**. Under **CSV & Excel Import**, click **Import CSV or Excel** and drop the file on the page.
 3. **Choose To-Dos** under **What is each row of this file?**
 4. **Match the columns.** Click **Match the columns for me**. It puts **Card Name** into **Title**, and labels into **Tags**. Then check these:
@@ -63,18 +68,18 @@ Trello exports a board as CSV only on Premium and Enterprise plans. On Free and 
    - Under **Project**, choose the project for this board.
 5. **Check the rows.** Fix what Leantime asks about, then import.
 
-Trello's CSV has no comments, so they stay in Trello. For every option on these steps, see [Import from Jira, Trello, Asana, Excel or CSV](/using-leantime/import-csv/).
+Trello's CSV has no comments, so they stay in Trello. Every option on these steps is in [Import from Jira, Trello, Asana, Excel or CSV](/using-leantime/import-csv/).
 
 ## Let an AI assistant copy your boards
 
-Trello has an official MCP server, and so does Leantime. With both connected, an AI assistant such as Claude or ChatGPT can read a Trello board and create the same cards in Leantime. This works on every Trello plan.
+Trello has an official MCP server, and so does Leantime. Connect both to an AI assistant such as Claude or ChatGPT. It reads a Trello board and creates the same cards in Leantime. This works for any Trello board.
 
 **You need:**
 
 - **Leantime's MCP server.** It's included on Leantime Cloud. When you host Leantime yourself, it's the [MCP Server plugin](https://marketplace.leantime.io/product/mcp-server/). See [MCP server: connect AI assistants to Leantime](/installation/leantime-mcp/).
 - **Trello's MCP server.** Follow [Trello's guide to connecting AI assistants](https://support.atlassian.com/trello/docs/connect-trello-to-ai-assistants-with-trello-mcp/).
 
-1. **Connect both to your assistant.** In Claude, for example, add both as connectors.
+1. **Connect both to your assistant.** In Claude, add both as connectors.
 2. **Ask it to copy one board.** For example:
 
    > Read my Trello board "Website". Create a Leantime project with the same name. Add each card as a to-do with its description, due date and assignee. Make the labels tags and the checklist items subtasks. Use the Trello list as the status, and add a status where none fits. Show me the plan before you create anything.
@@ -95,6 +100,8 @@ Trello has an official MCP server, and so does Leantime. With both connected, an
 - **Set up the plan around the board.** Leantime adds what Trello doesn't have: [milestones](/using-leantime/roadmap-planning/), [goals](/using-leantime/goals/) and a [weekly plan](/using-leantime/weekly-planner/).
 
 ## What if something goes wrong?
+
+Most problems come from a row the import skipped or a connection that isn't set up:
 
 - **Some rows didn't import.** See [Why didn't everything import?](/using-leantime/import-csv/#why-didnt-everything-import)
 - **The assistant can't see Leantime or Trello.** Check both connections first. See [MCP server: connect AI assistants to Leantime](/installation/leantime-mcp/).
