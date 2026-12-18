@@ -53,6 +53,7 @@ Most of a board moves. These parts stay in Trello:
 ## Before you start
 
 - **Add your team to Leantime first.** To-dos are assigned by email address or full name. So people need an account first (see [How do I add someone to Leantime?](/using-leantime/user-management/#how-do-i-add-someone-to-leantime)).
+- **For a CSV, create the project first.** Trello's CSV has no project column, so the import puts every card in a project you pick. Create one for the board (see [How do I create a project in Leantime?](/using-leantime/managing-projects/#how-do-i-create-a-project-in-leantime)). Then add the board's members to its team (see [How do I add people to a project?](/using-leantime/managing-projects/#how-do-i-add-people-to-a-project)). An AI assistant creates the project for you.
 
 ## Move a board with a CSV file
 
@@ -65,7 +66,7 @@ Trello's CSV export isn't on every Trello plan (see [Trello's guide to exporting
    - **List Name** goes into **Status**. Leantime asks about list names that aren't a status yet.
    - **Members** goes into **Assigned To**.
    - **Due Date** goes into **Due Date**.
-   - Under **Project**, choose the project for this board.
+   - Under **Project for these to-dos**, choose the project you made for this board.
 5. **Check the rows.** Fix what Leantime asks about, then import.
 
 Trello's CSV has no comments, so they stay in Trello. Every option on these steps is in [Import from Jira, Trello, Asana, Excel or CSV](/using-leantime/import-csv/).
