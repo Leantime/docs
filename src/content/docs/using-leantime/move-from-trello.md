@@ -62,12 +62,12 @@ Trello's CSV export isn't on every Trello plan (see [Trello's guide to exporting
 1. **Export the board in Trello.** Open the board menu. Then choose **Print, export and share** → **Export as CSV**.
 2. **Open the import in Leantime.** In the company menu, open **Administration → Integrations**. Under **CSV & Excel Import**, click **Import CSV or Excel** and drop the file on the page.
 3. **Choose To-Dos** under **What is each row of this file?**
-4. **Match the columns.** Click **Match the columns for me**. It puts **Card Name** into **Title**, and labels into **Tags**. Then check these:
-   - **List Name** goes into **Status**. Leantime asks about list names that aren't a status yet.
-   - **Members** goes into **Assigned To**.
-   - **Due Date** goes into **Due Date**.
+4. **Match the columns.** Click **Match the columns for me**. It matches **Card Name**, **Card Description**, **Labels**, **Due Date** and **Start Date**. Then choose these yourself:
+   - Next to **Members**, choose **Assigned To**.
+   - Next to **List Name**, choose **Status**.
    - Under **Project for these to-dos**, choose the project you made for this board.
-5. **Check the rows.** Fix what Leantime asks about, then import.
+5. **Check the rows.** A card with more than one member can't come in as it is. Leantime assigns one person per to-do. Keep one name in that cell of the file, then upload it again.
+6. **Pick a status for each list.** Leantime asks about lists that aren't a status of the project, like **To Do** or **Doing**. Choose one for each, then import.
 
 Trello's CSV has no comments, so they stay in Trello. Every option on these steps is in [Import from Jira, Trello, Asana, Excel or CSV](/using-leantime/import-csv/).
 
