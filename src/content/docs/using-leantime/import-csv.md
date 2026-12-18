@@ -48,7 +48,7 @@ People don't get one email per row. Each person gets one summary per project. Fo
 | Tool | Where to find the export |
 |---|---|
 | Jira | Filters → **Export** → **Export Excel CSV (all fields)** |
-| Trello | Board menu → **Print, export and share** → **Export as CSV** (not on every Trello plan) |
+| Trello | Board menu → **Print, export and share** → **Export as CSV** (Premium and Enterprise only; on other plans, see [Move from Trello to Leantime](/using-leantime/move-from-trello/)) |
 | Asana | Project menu → **Export/Print** → **CSV** |
 | Excel | Use the file as it is (`.xlsx`), or **Save as** → **CSV UTF-8** |
 | Google Sheets | **File** → **Download** → **Microsoft Excel (.xlsx)** or **Comma-separated values (.csv)** |
@@ -234,6 +234,7 @@ Yes, with the [MCP Server](/installation/leantime-mcp/). Ask your assistant to m
 ## Related
 
 - [Users and roles](/using-leantime/user-management/): add your team before you import their to-dos.
+- [Move from Trello to Leantime](/using-leantime/move-from-trello/): a CSV or an AI assistant, step by step.
 - [Projects](/using-leantime/managing-projects/)
 - [Export your data](/using-leantime/export-data/)
 - [Move Leantime to a new server](/installation/move-server/)
