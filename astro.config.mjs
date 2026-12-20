@@ -174,9 +174,10 @@ const CONCEPT_PAGES = [
 ];
 
 /**
- * Site-wide structured data: who publishes the docs, the product they describe and its source code.
+ * Site-wide structured data: who publishes the docs and the docs site itself.
  * The Organization @id matches the one on leantime.io, so search engines join the two sites.
- * Per-page data (TechArticle / APIReference, BreadcrumbList, FAQPage) is added in src/routeData.ts.
+ * The product and its source code (src/lib/software-schema.ts) are on the home page only, and
+ * per-page data (TechArticle / APIReference, BreadcrumbList, FAQPage) is added in src/routeData.ts.
  */
 const siteSchema = {
 	'@context': 'https://schema.org',
@@ -204,47 +205,6 @@ const siteSchema = {
 			inLanguage: 'en',
 			about: { '@id': 'https://leantime.io/#software' },
 			publisher: { '@id': 'https://leantime.io/#organization' },
-		},
-		{
-			'@type': 'SoftwareApplication',
-			'@id': 'https://leantime.io/#software',
-			name: 'Leantime',
-			description:
-				'Open source project management system for non-project managers. Combines strategy, planning and execution, and is designed for people with ADHD, dyslexia and autism. Self-hosted or cloud.',
-			applicationCategory: 'BusinessApplication',
-			applicationSubCategory: 'Project management software',
-			operatingSystem: 'Linux, Windows, macOS (Docker, or PHP 8.2+ with MySQL or MariaDB)',
-			softwareRequirements: 'PHP 8.2 or later and MySQL 8.0+ or MariaDB 10.6+, or Docker',
-			featureList: [
-				'Task management with kanban boards, lists and Gantt timelines',
-				'Milestones, sprints and roadmaps',
-				'Goals and strategy boards (Lean Canvas, SWOT, idea boards)',
-				'Timesheets and time tracking',
-				'Docs and wiki',
-				'Single sign-on with OpenID Connect and LDAP',
-				'JSON-RPC API and MCP server for AI assistants',
-				'Plugins and marketplace',
-			],
-			keywords: 'open source project management, self-hosted project management, kanban, agile, scrum, Jira alternative, Asana alternative, ClickUp alternative, neurodiversity-friendly',
-			url: 'https://leantime.io/',
-			downloadUrl: 'https://github.com/Leantime/leantime/releases',
-			installUrl: `${SITE}/installation/installation-types/`,
-			license: 'https://www.gnu.org/licenses/agpl-3.0.en.html',
-			isAccessibleForFree: true,
-			offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD', description: 'Free and open source to self-host' },
-			publisher: { '@id': 'https://leantime.io/#organization' },
-			sameAs: ['https://github.com/Leantime/leantime', 'https://hub.docker.com/r/leantime/leantime'],
-		},
-		{
-			'@type': 'SoftwareSourceCode',
-			'@id': 'https://github.com/Leantime/leantime#code',
-			name: 'Leantime',
-			codeRepository: 'https://github.com/Leantime/leantime',
-			programmingLanguage: ['PHP', 'JavaScript'],
-			runtimePlatform: 'PHP 8.2+',
-			license: 'https://www.gnu.org/licenses/agpl-3.0.en.html',
-			targetProduct: { '@id': 'https://leantime.io/#software' },
-			author: { '@id': 'https://leantime.io/#organization' },
 		},
 	],
 };
