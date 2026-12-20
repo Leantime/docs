@@ -1,9 +1,9 @@
 ---
 title: "Set up Authelia single sign-on (SSO)"
-description: "Connect self-hosted Leantime to Authelia with OpenID Connect: the client in configuration.yml, the two settings Leantime needs and the LEAN_OIDC variables."
+description: "Set up Authelia SSO for self-hosted Leantime with OpenID Connect (OIDC): the client for configuration.yml, the two settings Leantime needs and LEAN_OIDC."
 head:
   - tag: title
-    content: "Set up Authelia single sign-on (SSO) for Leantime"
+    content: "Authelia SSO for Leantime: OIDC client configuration"
 edition: self-hosted
 checked: "3.18"
 glance:
@@ -27,7 +27,7 @@ Two Authelia defaults block the sign-in, and both are fixed in the client below:
 - Authelia doesn't put the email address in the ID token. Leantime reads the email from there.
 
 :::note
-Checked with Leantime 3.18 and Authelia 4.39. The errors you're most likely to see are in [What can go wrong?](#what-can-go-wrong)
+Checked with Leantime 3.18 and Authelia 4.39. The errors you're most likely to see are in [Errors and how to fix them](#errors-and-how-to-fix-them)
 :::
 
 ## How does Authelia sign-in work?
@@ -121,27 +121,24 @@ Then apply the settings. With Docker Compose, run `docker compose up -d`. With `
 3. Authelia shows a **Consent Request** for Leantime, with openid, profile and email. Click **Accept**. You land on the Leantime dashboard.
 4. As an administrator, open **Company → User Management** in Leantime. The new person is there with their first and last name and the default role. Change their role or add them to projects as usual.
 
-## What can go wrong?
+## Errors and how to fix them
 
-### "Failed to retrieve tokens: … invalid_client …"
-
+### Why does Leantime say "Failed to retrieve tokens: … invalid_client …"?
 The client doesn't have `token_endpoint_auth_method: 'client_secret_post'`. Authelia's log says the same: the request used `client_secret_post`, but the client only supports `client_secret_basic`. Add the line and restart Authelia. This also shows when `LEAN_OIDC_CLIENT_SECRET` doesn't match the hash in Authelia.
 
-### "Unable to read email to log you in"
-
+### Why does Leantime say "Unable to read email to log you in"?
 The client has no claims policy that puts the email in the ID token. Add `claims_policies` and `claims_policy` as in step 2. It also shows when the person has no email address in Authelia.
 
-### "The received provider … does not match the local setting …"
-
+### Why does Leantime say "The received provider … does not match the local setting …"?
 `LEAN_OIDC_PROVIDER_URL` isn't exactly Authelia's address. Copy `issuer` from `https://auth.example.com/.well-known/openid-configuration`.
 
-### The OIDC Login button doesn't appear
+### Why doesn't the OIDC Login button appear?
 
 `LEAN_OIDC_ENABLE` isn't `true`, or the container wasn't recreated after you changed `.env`.
 
-## Using an AI assistant for this
+## Can an AI assistant set this up?
 
-Authelia is set up in a YAML file. So an AI assistant that can edit files (Claude Code, Cursor, Codex or similar) can do most of this. A chat assistant (Claude, ChatGPT) can write the client block for you. Either way, give it the facts first, so it doesn't guess setting names.
+Yes. Authelia is set up in a YAML file. So an AI assistant that can edit files (Claude Code, Cursor, Codex or similar) can do most of this. A chat assistant (Claude, ChatGPT) can write the client block for you. Either way, give it the facts first, so it doesn't guess setting names.
 
 **1. Give it this guide.** Give it the Markdown address `https://docs.leantime.io/installation/authelia-sso.md`, or open that address and paste the text into the chat.
 
