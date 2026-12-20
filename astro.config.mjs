@@ -412,6 +412,7 @@ export default defineConfig({
 								{ label: 'Portainer', slug: 'installation/portainer' },
 								{ label: 'Unraid', slug: 'installation/unraid' },
 								{ label: 'TrueNAS, Raspberry Pi', slug: 'installation/other-methods' },
+								{ label: 'With Nextcloud', slug: 'installation/nextcloud' },
 								...menuEntries(['installation/one-click-installs|One-click installs']),
 							],
 						},
