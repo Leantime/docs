@@ -1,9 +1,9 @@
 ---
 title: "Set up LDAP sign-in with lldap or OpenLDAP"
-description: "Let people sign in to self-hosted Leantime with their lldap or OpenLDAP accounts: the LEAN_LDAP settings, names, roles from groups, and the OpenLDAP fixes."
+description: "LDAP sign-in (SSO) for self-hosted Leantime with lldap or OpenLDAP: the LEAN_LDAP settings, names, roles from groups and the OpenLDAP memberOf fixes."
 head:
   - tag: title
-    content: "Leantime LDAP sign-in with lldap or OpenLDAP"
+    content: "LDAP SSO for Leantime with lldap or OpenLDAP"
 edition: self-hosted
 checked: "3.18"
 glance:
@@ -24,7 +24,7 @@ Leantime can check sign-ins against your LDAP directory. People type their direc
 This guide covers lldap and OpenLDAP. For Active Directory, see [LDAP Configuration](/installation/authentication-configuration/#ldap-configuration).
 
 :::note
-Checked with Leantime 3.18, lldap 0.6 and OpenLDAP 2.6. The catches are in [What can go wrong?](#what-can-go-wrong)
+Checked with Leantime 3.18, lldap 0.6 and OpenLDAP 2.6. The catches are in [Errors and how to fix them](#errors-and-how-to-fix-them)
 :::
 
 ## How does LDAP sign-in work?
@@ -121,21 +121,21 @@ You should see a `memberOf:` line for each group.
 2. Type a directory **username** (not the email address) and its password, and click **Login**. You land on the Leantime dashboard.
 3. As an administrator, open **Company → User Management**. The person is there with their first and last name, and the role from their group.
 
-## What can go wrong?
+## Errors and how to fix them
 
-### "Username or password incorrect!" with the right password
+### Why does Leantime say "Username or password incorrect!" with the right password?
 
 - The person typed their email address. With lldap and OpenLDAP, only the username works.
 - `LEAN_LDAP_DN` doesn't point to where people are. Leantime looks for `uid=<username>,<LEAN_LDAP_DN>`.
 - Leantime can't reach the server. Turn on `LEAN_DEBUG=1`: LDAP errors only reach the log in debug mode.
 
-### Everyone gets the default role
+### Why does everyone get the default role?
 
 - OpenLDAP: the memberOf overlay is off, or people can't read their own `memberOf` (step 3).
 - The `ldapRole` text doesn't appear in the person's `memberOf` values.
 - The account already existed. Leantime gives roles from groups **only when it creates the account**. Later group changes, including removal from an admin group, don't change the role. Change it in [User Management](/using-leantime/user-management/#how-do-i-change-someones-role-or-details).
 
-### New accounts have the full name as first name
+### Why do new accounts have the full name as first name?
 
 `LEAN_LDAP_KEYS` is missing or doesn't name `givenname` and `sn`. Fix existing accounts in User Management.
 
@@ -143,9 +143,9 @@ You should see a `memberOf:` line for each group.
 
 Yes. Accounts that exist only in Leantime still sign in with their Leantime email and password. An example is the owner account from the installation. Leantime tries the directory first, then its own accounts. Keep one such administrator account, so you can get in when the directory is down.
 
-## Using an AI assistant for this
+## Can an AI assistant set this up?
 
-An AI assistant that can edit files (Claude Code, Cursor, Codex or similar) can do most of this. A chat assistant (Claude, ChatGPT) can write the settings and LDIF for you. Either way, give it the facts first, so it doesn't guess setting names.
+Yes. An AI assistant that can edit files (Claude Code, Cursor, Codex or similar) can do most of this. A chat assistant (Claude, ChatGPT) can write the settings and LDIF for you. Either way, give it the facts first, so it doesn't guess setting names.
 
 **1. Give it this guide.** Give it the Markdown address `https://docs.leantime.io/installation/ldap-sso.md`, or open that address and paste the text into the chat.
 
