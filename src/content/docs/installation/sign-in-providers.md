@@ -34,7 +34,8 @@ Google, Microsoft Entra ID, GitHub and Active Directory have settings on the [Au
 
 ## Which one should I use?
 
-- **You already run one of them:** use it. Your team keeps one account for everything.
+Use the one your team already has. If you're choosing a new one, pick by what you need:
+
 - **You want passkeys and little to run:** Pocket ID is small, and people sign in without passwords.
 - **You need groups, many apps and fine-grained rules:** Keycloak or Authentik.
 - **You already use Nextcloud for your team:** let Nextcloud be the provider.
