@@ -68,9 +68,14 @@ Leantime finds the account by email address, so it refuses addresses that the pr
 1. Open **Administration → Configuration** and the **Email** tab.
 2. Turn on **Treat new addresses as verified** and click **Save**.
 
-This counts for addresses added from now on. Add people after you turn it on. For accounts that already exist, let people verify their address by email. That needs Pocket ID to send emails (**Enable emails** on the same tab).
+This counts for addresses added from now on, including people who sign up themselves. Add people after you turn it on. For accounts that already exist, let people verify their address by email. That needs **Enable emails** on the same tab, with your mail server, and then **Email verification** set to **Optional**. Click **Save**.
 
-**Also turn off self-service email changes.** Pocket ID lets people change their own email address by default. With **Treat new addresses as verified** on, someone could change theirs to a colleague's address and sign in to Leantime as that colleague. Open the **General** tab and turn off **Self-service account editing**.
+**Make sure only admins set addresses.** With **Treat new addresses as verified** on, anyone who can set their own address could use a colleague's address and sign in to Leantime as that colleague. Before you turn it on:
+
+- On the **Sign-up** tab, set **Who can sign up** to **Only admins**.
+- On the **General** tab, turn off **Self-service account editing**.
+
+If people should sign up or edit their own accounts, leave **Treat new addresses as verified** off. Use real email verification instead.
 
 ## Step 4: Connect Leantime to Pocket ID
 
@@ -90,7 +95,7 @@ LEAN_OIDC_DEFAULT_ROLE = 20
 - `LEAN_OIDC_CREATE_USER = true` creates a Leantime account the first time someone signs in. With `false`, only people who already have a Leantime account with the same email can sign in.
 - `LEAN_OIDC_DEFAULT_ROLE` is the role for new accounts: 5 Read Only, 10 Commenter, 20 Editor, 30 Company Manager, 40 Administrator.
 
-Then apply the settings. In Docker, run `docker compose up -d`. A restart alone keeps the old settings. On a server, reload PHP-FPM or your web server.
+Then apply the settings. With Docker Compose, run `docker compose up -d`. With `docker run`, start a new container with the settings, as for an [update](/installation/docker/#how-do-i-update-leantime-in-docker). A restart alone keeps the old settings. On a server, reload PHP-FPM or your web server.
 
 ## Step 5: Test it
 
