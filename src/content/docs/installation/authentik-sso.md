@@ -1,9 +1,9 @@
 ---
 title: "Set up Authentik single sign-on (SSO)"
-description: "Connect self-hosted Leantime to Authentik with OpenID Connect, no plugin needed: create the application, fix the email check and set the LEAN_OIDC variables."
+description: "Set up Authentik SSO for self-hosted Leantime with OpenID Connect (OIDC): create the application, send verified emails and set the LEAN_OIDC variables."
 head:
   - tag: title
-    content: "Set up Authentik single sign-on (SSO) for Leantime"
+    content: "Authentik SSO for Leantime: OIDC setup guide"
 edition: self-hosted
 checked: "3.18"
 glance:
@@ -24,7 +24,7 @@ Your team can sign in to Leantime with their Authentik accounts. Leantime's buil
 One Authentik default blocks the first sign-in. It marks every email address as unverified, and Leantime refuses those. Step 2 fixes that.
 
 :::note
-Checked with Leantime 3.18 and Authentik 2026.11. The errors you're most likely to see are in [What can go wrong?](#what-can-go-wrong)
+Checked with Leantime 3.18 and Authentik 2026.11. The errors you're most likely to see are in [Errors and how to fix them](#errors-and-how-to-fix-them)
 :::
 
 ## How does Authentik sign-in work?
@@ -109,31 +109,29 @@ Then apply the settings. With Docker Compose, run `docker compose up -d`. With `
 
 **Names:** Authentik sends a person's full name, not first and last name apart. So Leantime puts the whole name in **First name** and leaves **Last name** empty. An administrator can change it in [User Management](/using-leantime/user-management/#how-do-i-change-someones-role-or-details).
 
-## What can go wrong?
+## Errors and how to fix them
 
-### "Your identity provider reports that the email address of your account is not verified."
-
+### Why does Leantime say "Your identity provider reports that the email address of your account is not verified."?
 The provider still uses Authentik's default email mapping. Replace it as in step 2. Keep only one email mapping on the provider.
 
-### "The received provider … does not match the local setting …"
-
+### Why does Leantime say "The received provider … does not match the local setting …"?
 `LEAN_OIDC_PROVIDER_URL` isn't exactly the issuer. Copy **OpenID Configuration Issuer** from the provider's page in Authentik and paste it as the setting.
 
-### Authentik says the redirect URI is invalid
+### Why does Authentik say the redirect URI is invalid?
 
 The callback address in **Redirect URIs/Origins** doesn't match Leantime's. Check `LEAN_APP_URL`: Leantime builds the callback from it, so `http://` versus `https://` or a missing port makes them differ.
 
-### Errors like "Undefined array key kid" or "JWT could not be decoded"
+### What do "Undefined array key kid" and "JWT could not be decoded" mean?
 
 The provider has no **Signing Key**, an elliptic-curve (EC) one, or an **Encryption Key**. Choose an RSA signing key, like **authentik Self-signed Certificate**, and leave **Encryption Key** empty.
 
-### The OIDC Login button doesn't appear
+### Why doesn't the OIDC Login button appear?
 
 `LEAN_OIDC_ENABLE` isn't `true`, or the container wasn't recreated after you changed `.env`.
 
-## Using an AI assistant for this
+## Can an AI assistant set this up?
 
-An AI assistant that can run commands (Claude Code, Cursor, Codex or similar) can do most of this setup. A chat assistant (Claude, ChatGPT) can guide you step by step. Either way, give it the facts first, so it doesn't guess setting names.
+Yes. An AI assistant that can run commands (Claude Code, Cursor, Codex or similar) can do most of this setup. A chat assistant (Claude, ChatGPT) can guide you step by step. Either way, give it the facts first, so it doesn't guess setting names.
 
 **1. Give it this guide.** Give it the Markdown address `https://docs.leantime.io/installation/authentik-sso.md`, or open that address and paste the text into the chat.
 
