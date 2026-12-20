@@ -106,7 +106,7 @@ Then apply the settings. With Docker Compose, run `docker compose up -d`. With `
 
 ## Errors and how to fix them
 
-### Why does Leantime say "Your identity provider reports that the email address of your account is not verified."?
+### Why does Leantime say "Your identity provider reports that the email address of your account is not verified"?
 The person's address in Pocket ID isn't verified. Turn on **Treat new addresses as verified** before you add people (step 3), or let them verify their address by email.
 
 ### Why does the sign-in fail with "Redirect URL is using an insecure protocol"?
