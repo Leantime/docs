@@ -77,7 +77,7 @@ lldap needs nothing here. A plain OpenLDAP doesn't send `memberOf`, so roles fro
 
 1. **Turn on the memberOf overlay.** This example is for groups of type `groupOfUniqueNames`. For `groupOfNames`, use `groupOfNames` and `member`:
 
-   ```ldif
+   ```text
    dn: cn=module{0},cn=config
    changetype: modify
    add: olcModuleLoad
@@ -98,7 +98,7 @@ lldap needs nothing here. A plain OpenLDAP doesn't send `memberOf`, so roles fro
 
 2. **Let people read their own groups.** Leantime reads the entry as the person who signs in. If your access rules list the attributes people may read, add `memberOf`. For example, add this rule before the final `to * by * none`:
 
-   ```ldif
+   ```text
    dn: olcDatabase={1}mdb,cn=config
    changetype: modify
    add: olcAccess
