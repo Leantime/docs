@@ -104,6 +104,32 @@ Nextcloud marks the address as unverified. Change **Email Verified Flag** (step 
 
 `LEAN_OIDC_ENABLE` isn't `true`, or the container wasn't recreated after you changed `.env`.
 
+## Using an AI assistant for this
+
+An AI assistant that can run commands (Claude Code, Cursor, Codex or similar) can do most of this setup. A chat assistant (Claude, ChatGPT) can guide you step by step. Either way, give it the facts first, so it doesn't guess setting names.
+
+**1. Give it this guide.** Give it the Markdown address `https://docs.leantime.io/installation/nextcloud-sso.md`, or open that address and paste the text into the chat.
+
+**2. Tell it your setup.** For example:
+
+```text
+I want my team to sign in to our self-hosted Leantime with Nextcloud, using
+Leantime's built-in OIDC support. Follow the guide I pasted.
+
+- Leantime 3.18 runs in Docker Compose at https://projects.example.com
+- Nextcloud 35 runs at https://cloud.example.com
+- New users should get a Leantime account as Editor.
+
+Walk me through it one step at a time and wait for me to confirm each step.
+Use only setting names and menu labels from the guide. Remember the two
+app settings in step 2. Don't ask me for
+the client secret; I'll put it into .env myself.
+```
+
+**3. When something fails, give it the exact error.** Copy the message from Leantime's login page or the last lines of `docker compose logs leantime`, and ask what it means according to the guide.
+
+**What not to paste into an AI chat:** the client secret, your `.env` file with passwords, admin passwords, or tokens. Replace them with `<client secret>` and so on. The assistant doesn't need them to help.
+
 ## Does this work with the Leantime mobile app?
 
 Yes. The app shows **Sign in with SSO** when your server uses Leantime's built-in OIDC sign-in. It also needs the [Advanced Authentication](/plugins/advanced-authentication/) plugin on your server. See [Set up the mobile app on a self-hosted server](/installation/mobile-app-setup/#how-does-my-team-sign-in).
