@@ -171,5 +171,6 @@ Yes. The app shows **Sign in with SSO** when your server uses Leantime's built-i
 ## Related
 
 - [Authentication: OIDC, LDAP and single sign-on](/installation/authentication-configuration/): every OIDC setting
+- [Authelia's own Leantime integration guide](https://www.authelia.com/integration/openid-connect/clients/leantime/): the same two settings, from Authelia's side
 - [Set up Keycloak single sign-on](/installation/keycloak-sso/)
 - [Run Leantime behind a reverse proxy](/installation/reverse-proxy/)
