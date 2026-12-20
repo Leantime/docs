@@ -177,6 +177,8 @@ These two settings don't stop project integrations, personal webhooks or phone n
 
 Installing and updating marketplace plugins needs a connection to `marketplace.leantime.io`. The daily license check doesn't: if Leantime can't reach the marketplace, it skips the check and the plugin stays on (see [When does Leantime check licenses?](/installation/plugin-licenses/#when-does-leantime-check-licenses)).
 
+Running Leantime only inside a VPN? See [Run Leantime on a VPN or private network](/installation/private-network/).
+
 ## Found a security issue?
 
 Report it privately, as described in [Report a security issue](/development/security/).
