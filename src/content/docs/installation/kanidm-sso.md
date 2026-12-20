@@ -108,7 +108,7 @@ LEAN_OIDC_FIELD_FIRSTNAME = 'name'
 - `LEAN_OIDC_CREATE_USER = true` creates a Leantime account the first time someone signs in. With `false`, only people who already have a Leantime account with the same email can sign in.
 - `LEAN_OIDC_DEFAULT_ROLE` is the role for new accounts: 5 Read Only, 10 Commenter, 20 Editor, 30 Company Manager, 40 Administrator.
 
-Then apply the settings. In Docker, run `docker compose up -d`. A restart alone keeps the old settings. On a server, reload PHP-FPM or your web server.
+Then apply the settings. With Docker Compose, run `docker compose up -d`. With `docker run`, start a new container with the settings, as for an [update](/installation/docker/#how-do-i-update-leantime-in-docker). A restart alone keeps the old settings. On a server, reload PHP-FPM or your web server.
 
 ## Step 4: Test it
 
