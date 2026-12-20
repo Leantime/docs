@@ -58,5 +58,6 @@ Everyone. Each person connects their own calendar apps and calendar servers, and
 ## Related
 
 - [Calendars](/using-leantime/calendars/)
+- [Use Leantime with Nextcloud](/installation/nextcloud/)
 - [Installing plugins](/installation/plugin-installation/)
 - [All plugins](/installation/using-plugins/)

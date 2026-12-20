@@ -144,6 +144,8 @@ With the [CalDAV Calendar Sync](/plugins/caldav/) plugin, Leantime syncs your ev
 
 Changes you make in Leantime go out right away. Leantime checks the server for changes every 15 minutes. Events deleted on the server disappear from Leantime on the next check. Repeating events come in as every occurrence from 60 days back to a year ahead. You can connect several servers. Each keeps its own settings.
 
+Running Leantime next to your own Nextcloud? See [Use Leantime with Nextcloud](/installation/nextcloud/).
+
 ## Which views can I use?
 
 Choose **Day**, **Week**, **Month** or **Year** in the menu at the top. **today** jumps back to the current date. The arrows move back and forward. Leantime remembers the view you used last.
