@@ -119,7 +119,7 @@ Then apply the settings. With Docker Compose, run `docker compose up -d`. With `
 
 ## Errors and how to fix them
 
-### Why does Leantime say "Your identity provider signs tokens with an EC (elliptic-curve) key, which Leantime does not support yet."?
+### Why does Leantime say "Your identity provider signs tokens with an EC (elliptic-curve) key, which Leantime does not support yet"?
 The client still signs with ES256. Run the command in step 2, then sign in again.
 
 ### Why does Leantime say "The received provider … does not match the local setting …"?
