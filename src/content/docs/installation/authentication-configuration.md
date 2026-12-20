@@ -98,6 +98,10 @@ LEAN_OIDC_CLIENT_SECRET=your-client-secret
 
 **Authentik 2025.10 and later:** The default `email` scope mapping reports every email as unverified (`email_verified: false`). Leantime then refuses the login. Replace it on the provider with a custom mapping that returns `email_verified` (see Authentik's [verify email address](https://docs.goauthentik.io/add-secure-apps/providers/oauth2/verify-email-address/) guide), or set `LEAN_OIDC_REQUIRE_VERIFIED_EMAIL=false` if every Authentik address is trusted.
 
+#### Nextcloud
+
+Nextcloud can be the provider with its **OIDC Identity Provider** app. Set `LEAN_OIDC_PROVIDER_URL` to Nextcloud's address. In the app's settings, choose **Always include scope claims** and **Set to always verified**, or the login fails. For every step, see [Sign in to Leantime with Nextcloud](/installation/nextcloud-sso/).
+
 #### Google / Google Workspace
 
 ```env
