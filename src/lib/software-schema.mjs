@@ -15,8 +15,9 @@ export const softwareSchema = [
 			'Open source project management system for non-project managers. Combines strategy, planning and execution, and is designed for people with ADHD, dyslexia and autism. Self-hosted or cloud.',
 		applicationCategory: 'BusinessApplication',
 		applicationSubCategory: 'Project management software',
-		operatingSystem: 'Linux, Windows, macOS (Docker, or PHP 8.2+ with MySQL or MariaDB)',
-		softwareRequirements: 'PHP 8.2 or later and MySQL 8.0+ or MariaDB 10.6+, or Docker',
+		operatingSystem: 'Linux, Windows, macOS',
+		softwareRequirements:
+			'PHP 8.2 or later, or Docker. A database: MySQL 8.0+, MariaDB 10.6+ or PostgreSQL (from Leantime 3.7).',
 		featureList: [
 			'Task management with kanban boards, lists and Gantt timelines',
 			'Milestones, sprints and roadmaps',
