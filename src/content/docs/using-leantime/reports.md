@@ -38,8 +38,8 @@ Open the project, open **Data Room** in the left menu and click **Reports**. The
 ![Delivery Metrics: planned, remaining and logged hours, open to-dos, and the Cumulative Flow chart with its switch outlined](/_images/using-leantime/leantime-reports-cumulative-flow.webp)
 
 - **Summary:** planned hours, hours left, logged hours and open to-dos.
-- **Cumulative Flow:** how many to-dos were new, in progress and done on each day. Switch between **Number of To-Dos**, **Effort** and **Hours** above the chart. A band that keeps growing while **Done** stays flat means work is piling up.
-- **Sprint Burndown:** the work left in the sprint you pick, day by day. It shows when the project has [sprints](/using-leantime/sprints/#how-do-i-follow-a-sprints-progress).
+- **Cumulative Flow:** how many to-dos were new, in progress and done on each day. Switch between **Number of To-Dos**, **Effort** and **Hours** above the chart. A band that keeps growing while **Done** stays flat means work is piling up. See [how to read a cumulative flow diagram](/knowledge-base/cumulative-flow-diagram/#how-do-i-read-a-cumulative-flow-diagram).
+- **Sprint Burndown:** the work left in the sprint you pick, day by day. It shows when the project has [sprints](/using-leantime/sprints/#how-do-i-follow-a-sprints-progress). See [how to read a burndown chart](/knowledge-base/burndown-chart/#how-do-i-read-a-burndown-chart).
 - **Project Progress:** done and open to-dos as a ring.
 - **Milestones:** each milestone's due date and progress.
 

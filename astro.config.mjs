@@ -167,6 +167,8 @@ const CONCEPT_PAGES = [
 	'knowledge-base/agile|Agile',
 	'knowledge-base/scrum',
 	'knowledge-base/kanban',
+	'knowledge-base/burndown-chart|Burndown charts',
+	'knowledge-base/cumulative-flow-diagram|Cumulative flow diagrams',
 	'knowledge-base/phasesofproject',
 	'knowledge-base/idea-development',
 	'knowledge-base/logic-model|Logic models',
