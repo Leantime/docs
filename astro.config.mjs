@@ -422,6 +422,7 @@ export default defineConfig({
 								{ label: 'Overview', slug: 'installation/configuration' },
 								{ label: 'Email', slug: 'installation/email-configuration' },
 								{ label: 'Authentication', slug: 'installation/authentication-configuration' },
+								{ label: 'Single sign-on providers', slug: 'installation/sign-in-providers' },
 								{ label: 'Keycloak SSO', slug: 'installation/keycloak-sso' },
 								...menuEntries(['installation/reverse-proxy|Reverse proxy']), // appears once docs#102 is converted
 								...menuEntries(['installation/scheduled-jobs-and-redis|Scheduled jobs and Redis']),
