@@ -52,7 +52,7 @@ Give Leantime and Nextcloud each their own subdomain, like `projects.example.com
    }
    ```
 
-   The Leantime container listens on port 8080. Nextcloud's `nextcloud` image (Apache) listens on port 80. Configurations for nginx, Apache, Traefik and Cloudflare are in [Run Leantime behind a reverse proxy](/installation/reverse-proxy/).
+   The Leantime container listens on port 8080. Nextcloud's `nextcloud` image (Apache) listens on port 80. Caddy has to be on the same Docker network as both apps. The official Leantime setup uses the `leantime-net` network. Add Caddy to it and to Nextcloud's network. Configurations for nginx, Apache, Traefik and Cloudflare are in [Run Leantime behind a reverse proxy](/installation/reverse-proxy/).
 3. **Tell Leantime its address.** Set `LEAN_APP_URL = 'https://projects.example.com'` and `LEAN_SESSION_SECURE = true` (see [Which Leantime settings go with it?](/installation/reverse-proxy/#which-leantime-settings-go-with-it)).
 4. **Set up Nextcloud's side of the proxy** with Nextcloud's own [reverse proxy guide](https://docs.nextcloud.com/server/latest/admin_manual/configuration_server/reverse_proxy_configuration.html). Nextcloud All-in-One has [a guide of its own](https://github.com/nextcloud/all-in-one/blob/main/reverse-proxy.md).
 
@@ -61,7 +61,7 @@ Give Leantime and Nextcloud each their own subdomain, like `projects.example.com
 The free [CalDAV Calendar Sync](/plugins/caldav/) plugin syncs your Leantime events both ways with a Nextcloud calendar. The short version:
 
 1. **Check your Leantime version.** You need 3.13.3 or later. Click the **?** (help) icon at the top right. The version is under **System**.
-2. **Get the plugin** from the Leantime Marketplace, as [CalDAV Calendar Sync](https://marketplace.leantime.io/product/caldav-calendar-sync/). Install it under **Company → Leantime Apps** with the license key you get by email.
+2. **Get the plugin** from the Leantime Marketplace, as [CalDAV Calendar Sync](https://marketplace.leantime.io/product/caldav-calendar-sync/). Install it under **Company → Leantime Apps** with the license key you get by email. Then open **My Apps** and click **Enable** next to it.
 3. **Connect your Nextcloud calendar.** Open **My Calendar → Calendar Settings → CalDAV Accounts** and click **Add CalDAV Account**. Enter your Nextcloud address, the calendar's address and your Nextcloud username. If you use two-factor authentication in Nextcloud, use an app password from Nextcloud.
 
 Every field is explained in [How do I sync with Nextcloud or another calendar server?](/using-leantime/calendars/#how-do-i-sync-with-nextcloud-or-another-calendar-server)
