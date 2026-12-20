@@ -35,6 +35,8 @@ It works for agents too. Several AI agents can share your projects. Each gets it
 
 This page is the setup. For what to ask once you're connected, see [Use Leantime from your AI assistant](/ai/use-leantime-from-your-ai-assistant/).
 
+On your own server? [Get the MCP Server plugin in the Leantime Marketplace](https://marketplace.leantime.io/product/mcp-server/). It's already on in Leantime Cloud.
+
 **On this page**
 
 1. [What is the Leantime MCP server?](#what-is-the-leantime-mcp-server)

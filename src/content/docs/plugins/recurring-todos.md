@@ -11,6 +11,8 @@ plugin:
 
 The Recurring Tasks plugin repeats a to-do on a schedule, like restocking every Monday or a report at the end of every month. You set it up once instead of adding it again each time.
 
+On your own server? [Get Recurring Tasks in the Leantime Marketplace](https://marketplace.leantime.io/product/recurring-tasks/).
+
 ![Recurring to-do settings in Leantime: repeat every week on Monday, triggered on the due date, creating a new task each time](/_images/plugins/leantime-recurring-tasks-settings.webp)
 
 ## What does it add?

@@ -12,6 +12,8 @@ checked: "3.18"
 
 The Custom Fields plugin lets you add your own fields to to-dos. They hold the details your team tracks that Leantime doesn't have a field for: a budget code, a cost estimate, which client contact asked for it.
 
+On your own server? [Get Custom Fields in the Leantime Marketplace](https://marketplace.leantime.io/product/leantime-customfields/).
+
 ![A to-do's Custom Fields tab in Leantime, with a Food type choice and an Estimated cost of 850, and the Save button](/_images/plugins/leantime-custom-fields-todo.webp)
 
 ## What does it add?

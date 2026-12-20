@@ -22,6 +22,8 @@ glance:
 
 The Weekly Planner plugin gives everyone in Leantime their own plan for the week. Each person picks the to-dos they'd like to get to. Then they put each one on the day they plan to work on it. Due dates never change.
 
+On your own server? [Get Weekly Planner in the Leantime Marketplace](https://marketplace.leantime.io/product/weekly-planner/).
+
 ![Leantime's Weekly Planner: next week with to-dos on Monday to Friday, two with a set time, and three under Any time](/_images/plugins/leantime-weekly-planner-plugin.webp)
 
 ## What does it add?

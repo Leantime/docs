@@ -12,6 +12,8 @@ checked: "3.16"
 
 The free CalDAV Calendar Sync plugin syncs your Leantime calendar both ways with the calendars you already use, through the open CalDAV standard. Your Leantime events show up in Apple Calendar, Thunderbird or on your Android phone. Your Nextcloud or other calendar server stays in step with Leantime.
 
+On your own server? [Get CalDAV Calendar Sync in the Leantime Marketplace](https://marketplace.leantime.io/product/caldav-calendar-sync/).
+
 ![Leantime's CalDAV Integration page: Add CalDAV Account, the supported servers, and the server address with App passwords, outlined](/_images/plugins/leantime-caldav-calendar-sync.webp)
 
 ## What does it add?
