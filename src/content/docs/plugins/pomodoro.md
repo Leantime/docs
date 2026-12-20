@@ -11,6 +11,8 @@ plugin:
 
 The Pomodoro plugin puts a focus timer on the My Work dashboard: work on one thing for 25 minutes, then take a short break. It can log the time to the to-do you're working on.
 
+On your own server? [Get Pomodoro Timer in the Leantime Marketplace](https://marketplace.leantime.io/product/leantime-pomodoro/).
+
 ![The Pomodoro Timer on Leantime's My Work dashboard: 25:00, the play and reset buttons, and a drop zone to start the timer on a task](/_images/plugins/leantime-pomodoro-timer-widget.webp)
 
 ## What does it add?

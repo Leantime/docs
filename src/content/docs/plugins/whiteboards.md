@@ -11,6 +11,8 @@ plugin:
 
 The Whiteboards plugin adds a blank canvas to every project. It's for anything that's easier to draw than to write: a floor plan, a process, an org chart, a rough screen layout.
 
+On your own server? [Get Whiteboards in the Leantime Marketplace](https://marketplace.leantime.io/product/leantime-whiteboards/).
+
 ![A Leantime whiteboard: a pantry floor plan from Intake desk through Dry goods and Fresh produce to Checkout, with the Library button outlined](/_images/plugins/leantime-whiteboard-editor.webp)
 
 ## What does it add?

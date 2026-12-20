@@ -11,6 +11,8 @@ plugin:
 
 The Programs plugin adds program management to Leantime. A program is a group of projects that work toward the same result. Their to-dos, milestones, people and goals are in one place.
 
+On your own server? [Get Program Plans in the Leantime Marketplace](https://marketplace.leantime.io/product/leantime-program-plans/).
+
 On the Leantime Marketplace it's called **Program Plans**. Some screens say "Plan" where they mean a program, like **Plan Settings**.
 
 ![A program's Projects page in Leantime: two pantry projects in the New column, with Add Project outlined](/_images/plugins/leantime-program-projects.webp)

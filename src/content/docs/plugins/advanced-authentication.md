@@ -12,6 +12,8 @@ plugin:
 
 Advanced Authentication lets your team sign in to a self-hosted Leantime with the accounts they already have: Google, Microsoft, GitHub, Okta, SAML 2.0 single sign-on (SSO) and more. It's also what lets the Leantime mobile app sign in to your server.
 
+[Get Advanced Authentication in the Leantime Marketplace](https://marketplace.leantime.io/product/advanced-auth/).
+
 ## What does it add?
 
 - **The Leantime Mobile app.** On a self-hosted server, the app for [iPhone](https://apps.apple.com/app/leantime-mobile/id6773767264) and [Android](https://play.google.com/store/apps/details?id=io.leantime.mobile) can't sign in without this plugin. That goes for passwords and for sign-in providers. With it, your team signs in on their phones and two-factor authentication works there too. You can also turn on phone notifications (see [Set up the mobile app on a self-hosted server](/installation/mobile-app-setup/)).

@@ -22,6 +22,8 @@ glance:
 
 The Custom Roles plugin lets administrators make their own roles in Leantime and choose exactly what each role can do. It's for teams where the six built-in roles are almost right, but not quite.
 
+On your own server? [Get Custom Roles in the Leantime Marketplace](https://marketplace.leantime.io/product/custom-roles/).
+
 ![Leantime's Roles & Permissions page: the built-in roles and three custom roles with what they're based on and who has them, and Recent changes on the right](/_images/plugins/leantime-custom-roles-plugin.webp)
 
 ## What does it add?
