@@ -1,9 +1,9 @@
 ---
 title: "Set up Pocket ID single sign-on (SSO)"
-description: "Let your team sign in to self-hosted Leantime with Pocket ID and passkeys: add the client, allow people, send verified emails and set the LEAN_OIDC variables."
+description: "Set up Pocket ID SSO for self-hosted Leantime with OpenID Connect (OIDC) and passkeys: add the client, allow people, verify emails, set LEAN_OIDC."
 head:
   - tag: title
-    content: "Set up Pocket ID single sign-on (SSO) for Leantime"
+    content: "Pocket ID SSO for Leantime: OIDC with passkeys"
 edition: self-hosted
 checked: "3.18"
 glance:
@@ -24,7 +24,7 @@ Pocket ID is a small, self-hosted sign-in service. People sign in with passkeys 
 Three things are easy to miss. Pocket ID and Leantime both have to be on `https://` addresses. A new client lets no one sign in until you allow people. And Leantime only accepts verified email addresses (step 3).
 
 :::note
-Checked with Leantime 3.18 and Pocket ID 3.3. The errors you're most likely to see are in [What can go wrong?](#what-can-go-wrong)
+Checked with Leantime 3.18 and Pocket ID 3.3. The errors you're most likely to see are in [Errors and how to fix them](#errors-and-how-to-fix-them)
 :::
 
 ## How does Pocket ID sign-in work?
@@ -104,31 +104,29 @@ Then apply the settings. With Docker Compose, run `docker compose up -d`. With `
 3. Pocket ID asks once: "Allow access. Leantime wants to use your account." Click **Continue to Leantime**. You land on the Leantime dashboard.
 4. As an administrator, open **Company → User Management** in Leantime. The new person is there with their first and last name and the default role. Change their role or add them to projects as usual.
 
-## What can go wrong?
+## Errors and how to fix them
 
-### "Your identity provider reports that the email address of your account is not verified."
-
+### Why does Leantime say "Your identity provider reports that the email address of your account is not verified."?
 The person's address in Pocket ID isn't verified. Turn on **Treat new addresses as verified** before you add people (step 3), or let them verify their address by email.
 
-### The sign-in fails and Leantime's log says "Redirect URL is using an insecure protocol"
+### Why does the sign-in fail with "Redirect URL is using an insecure protocol"?
 
 Leantime's callback is on `http://`. Pocket ID only accepts `https://` callbacks. Put Leantime on HTTPS and set `LEAN_APP_URL` to the `https://` address. Then update **Callback URLs** in Pocket ID.
 
-### Pocket ID shows "Something went wrong" and asks for HTTPS
+### Why does Pocket ID say "Something went wrong" and ask for HTTPS?
 
 Pocket ID itself runs on an `http://` address. Open it over HTTPS and set its `APP_URL` to that address.
 
-### "The received provider … does not match the local setting …"
-
+### Why does Leantime say "The received provider … does not match the local setting …"?
 `LEAN_OIDC_PROVIDER_URL` isn't exactly the issuer. Copy **Issuer** from the client's **Connection details** in Pocket ID.
 
-### The OIDC Login button doesn't appear
+### Why doesn't the OIDC Login button appear?
 
 `LEAN_OIDC_ENABLE` isn't `true`, or the container wasn't recreated after you changed `.env`.
 
-## Using an AI assistant for this
+## Can an AI assistant set this up?
 
-An AI assistant that can run commands (Claude Code, Cursor, Codex or similar) can do most of this setup. A chat assistant (Claude, ChatGPT) can guide you step by step. Either way, give it the facts first, so it doesn't guess setting names.
+Yes. An AI assistant that can run commands (Claude Code, Cursor, Codex or similar) can do most of this setup. A chat assistant (Claude, ChatGPT) can guide you step by step. Either way, give it the facts first, so it doesn't guess setting names.
 
 **1. Give it this guide.** Give it the Markdown address `https://docs.leantime.io/installation/pocket-id-sso.md`, or open that address and paste the text into the chat.
 
