@@ -35,9 +35,9 @@ Nextcloud keeps your files and Leantime keeps your projects. Your events can be 
 | Your events | Both. The CalDAV plugin keeps them in step. |
 | Due to-dos and planned work | Leantime. Nextcloud can show them read-only (see [Can I see my Leantime to-dos in my Nextcloud calendar?](#can-i-see-my-leantime-to-dos-in-my-nextcloud-calendar)). |
 
-## How do I run them side by side?
+## How do I run Leantime and Nextcloud side by side?
 
-Give each app its own subdomain, like `projects.example.com` for Leantime and `cloud.example.com` for Nextcloud. One reverse proxy in front of both holds the certificates. It sends each address to the right app.
+Give Leantime and Nextcloud each their own subdomain, like `projects.example.com` for Leantime and `cloud.example.com` for Nextcloud. One reverse proxy in front of both holds the certificates. It sends each address to the right app.
 
 1. **Install Leantime with Docker,** as in [Install Leantime with Docker](/installation/docker/). Nextcloud has its own Docker images, so both can run on the same server.
 2. **Point your reverse proxy at both apps.** With Caddy in the same Docker Compose project, for example:
@@ -104,9 +104,9 @@ The subscription also has your Leantime events. If you sync events too, they sho
 
 Yes. It costs nothing on the Leantime Marketplace. You still choose a size for your number of active users (see [What does "up to 3 users" mean?](/installation/plugin-licenses/#what-does-up-to-3-users-mean)). Then you get a license key by email.
 
-### Does it work with other calendar servers?
+### Does the CalDAV plugin work with other calendar servers?
 
-Yes. The plugin works with any CalDAV server, such as ownCloud, Baikal or Radicale. Calendar apps can also connect to Leantime directly (see [How do I see Leantime in my calendar app?](/using-leantime/calendars/#how-do-i-see-leantime-in-my-calendar-app-with-caldav)).
+Yes. Leantime's CalDAV plugin works with any CalDAV server, such as ownCloud, Baikal or Radicale. Calendar apps can also connect to Leantime directly (see [How do I see Leantime in my calendar app?](/using-leantime/calendars/#how-do-i-see-leantime-in-my-calendar-app-with-caldav)).
 
 ## Related
 
