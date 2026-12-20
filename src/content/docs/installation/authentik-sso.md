@@ -111,7 +111,7 @@ Then apply the settings. With Docker Compose, run `docker compose up -d`. With `
 
 ## Errors and how to fix them
 
-### Why does Leantime say "Your identity provider reports that the email address of your account is not verified."?
+### Why does Leantime say "Your identity provider reports that the email address of your account is not verified"?
 The provider still uses Authentik's default email mapping. Replace it as in step 2. Keep only one email mapping on the provider.
 
 ### Why does Leantime say "The received provider … does not match the local setting …"?
