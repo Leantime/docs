@@ -50,7 +50,7 @@ When someone clicks **OIDC Login**, Leantime sends them to Authentik. They sign 
    - Leave **Client Type** on **Confidential**.
    - Copy the **Client ID** and the **Client Secret**. Treat the secret like a password.
    - Under **Redirect URIs/Origins (RegEx)**, click **Add entry**. Leave **Strict** and **Authorization**, and enter `https://projects.example.com/oidc/callback`.
-   - Leave **Signing Key** on **authentik Self-signed Certificate**. Leantime needs signed tokens.
+   - Leave **Signing Key** on **authentik Self-signed Certificate**. Leantime needs tokens signed with an RSA key (RS256), and this certificate is one.
    - Click **Next**.
 6. **Configure Bindings:** click **Next**. Without bindings, everyone in Authentik can use Leantime.
 7. **Review and Submit Application:** click **Create Application**, then **Finish**.
@@ -98,7 +98,7 @@ LEAN_OIDC_DEFAULT_ROLE = 20
 - `LEAN_OIDC_CREATE_USER = true` creates a Leantime account the first time someone signs in. With `false`, only people who already have a Leantime account with the same email can sign in.
 - `LEAN_OIDC_DEFAULT_ROLE` is the role for new accounts: 5 Read Only, 10 Commenter, 20 Editor, 30 Company Manager, 40 Administrator.
 
-Then apply the settings. In Docker, run `docker compose up -d`. A restart alone keeps the old settings. On a server, reload PHP-FPM or your web server.
+Then apply the settings. With Docker Compose, run `docker compose up -d`. With `docker run`, start a new container with the settings, as for an [update](/installation/docker/#how-do-i-update-leantime-in-docker). A restart alone keeps the old settings. On a server, reload PHP-FPM or your web server.
 
 ## Step 4: Test it
 
@@ -125,7 +125,7 @@ The callback address in **Redirect URIs/Origins** doesn't match Leantime's. Chec
 
 ### Errors like "Undefined array key kid" or "JWT could not be decoded"
 
-The provider has no **Signing Key**, or it has an **Encryption Key**. Choose a signing key and leave **Encryption Key** empty.
+The provider has no **Signing Key**, an elliptic-curve (EC) one, or an **Encryption Key**. Choose an RSA signing key, like **authentik Self-signed Certificate**, and leave **Encryption Key** empty.
 
 ### The OIDC Login button doesn't appear
 
