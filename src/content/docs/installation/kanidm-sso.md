@@ -1,9 +1,9 @@
 ---
 title: "Set up Kanidm single sign-on (SSO)"
-description: "Connect self-hosted Leantime to Kanidm with OpenID Connect: the kanidm commands for the client, the RS256 switch Leantime needs and the LEAN_OIDC variables."
+description: "Set up Kanidm SSO for self-hosted Leantime with OpenID Connect (OIDC): the kanidm oauth2 commands, the RS256 switch Leantime needs and LEAN_OIDC."
 head:
   - tag: title
-    content: "Set up Kanidm single sign-on (SSO) for Leantime"
+    content: "Kanidm SSO for Leantime: OAuth2 and OIDC setup"
 edition: self-hosted
 checked: "3.18"
 glance:
@@ -23,7 +23,7 @@ Your team can sign in to Leantime with their Kanidm accounts. Leantime's built-i
 One Kanidm default blocks the sign-in: Kanidm signs with elliptic-curve keys (ES256), and Leantime needs RSA (RS256). Step 2 switches that for Leantime's client only.
 
 :::note
-Checked with Leantime 3.18 and Kanidm 1.12. The errors you're most likely to see are in [What can go wrong?](#what-can-go-wrong)
+Checked with Leantime 3.18 and Kanidm 1.12. The errors you're most likely to see are in [Errors and how to fix them](#errors-and-how-to-fix-them)
 :::
 
 ## How does Kanidm sign-in work?
@@ -117,27 +117,25 @@ Then apply the settings. With Docker Compose, run `docker compose up -d`. With `
 3. Kanidm asks once: "Consent to Proceed to Leantime". Click **Proceed**. You land on the Leantime dashboard.
 4. As an administrator, open **Company → User Management** in Leantime. The new person is there with the default role. Change their role or add them to projects as usual.
 
-## What can go wrong?
+## Errors and how to fix them
 
-### "Your identity provider signs tokens with an EC (elliptic-curve) key, which Leantime does not support yet."
-
+### Why does Leantime say "Your identity provider signs tokens with an EC (elliptic-curve) key, which Leantime does not support yet."?
 The client still signs with ES256. Run the command in step 2, then sign in again.
 
-### "The received provider … does not match the local setting …"
-
+### Why does Leantime say "The received provider … does not match the local setting …"?
 `LEAN_OIDC_PROVIDER_URL` isn't exactly the issuer. It must end in `/oauth2/openid/` and the client name. Copy `issuer` from the client's `/.well-known/openid-configuration` address.
 
-### New accounts have no name
+### Why do new accounts have no name?
 
 Set `LEAN_OIDC_FIELD_FIRSTNAME = 'name'` (step 3). Fix accounts that already exist in [User Management](/using-leantime/user-management/#how-do-i-change-someones-role-or-details).
 
-### The OIDC Login button doesn't appear
+### Why doesn't the OIDC Login button appear?
 
 `LEAN_OIDC_ENABLE` isn't `true`, or the container wasn't recreated after you changed `.env`.
 
-## Using an AI assistant for this
+## Can an AI assistant set this up?
 
-Kanidm is set up with commands, so an AI assistant that can run commands (Claude Code, Cursor, Codex or similar) can do most of this. A chat assistant (Claude, ChatGPT) can give you each command to run. Either way, give it the facts first, so it doesn't guess setting names.
+Yes. Kanidm is set up with commands, so an AI assistant that can run commands (Claude Code, Cursor, Codex or similar) can do most of this. A chat assistant (Claude, ChatGPT) can give you each command to run. Either way, give it the facts first, so it doesn't guess setting names.
 
 **1. Give it this guide.** Give it the Markdown address `https://docs.leantime.io/installation/kanidm-sso.md`, or open that address and paste the text into the chat.
 
