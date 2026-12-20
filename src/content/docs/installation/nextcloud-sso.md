@@ -91,7 +91,7 @@ Then apply the settings. With Docker Compose, run `docker compose up -d`. With `
 ### Why does Leantime say "Unable to read email to log you in"?
 **Always Include Scope Claims** is still on its default. Choose **Always include scope claims** (step 2). This also shows when the Nextcloud account has no email address.
 
-### Why does Leantime say "Your identity provider reports that the email address of your account is not verified."?
+### Why does Leantime say "Your identity provider reports that the email address of your account is not verified"?
 Nextcloud marks the address as unverified. Change **Email Verified Flag** (step 2). Only if you fully trust every address can you skip the check in Leantime instead, with `LEAN_OIDC_REQUIRE_VERIFIED_EMAIL = false`.
 
 ### Why does Leantime say "The received provider … does not match the local setting …"?
