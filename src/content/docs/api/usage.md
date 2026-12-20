@@ -206,6 +206,7 @@ If you host Leantime yourself, change the limit with `LEAN_RATELIMIT_API` in you
 
 ## Related
 
+- [Link commits and pull requests to to-dos](/api/link-commits/): a CI step for GitHub, GitLab or Bitbucket
 - [MCP server: connect your AI assistant](/installation/leantime-mcp/)
 - [API reference](/api/)
 - [Company Settings](/using-leantime/company-settings/)

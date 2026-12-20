@@ -111,6 +111,7 @@ Open the project's to-dos and look at **Waiting for Approval**, or ask your assi
 - **Statuses differ per project.** If your project calls it "Review" instead of "Waiting for Approval", change the rules to match.
 - **Other coding agents** like Cursor, VS Code with GitHub Copilot or Codex connect with a token (see [Step 3: Connect your AI assistant](/installation/leantime-mcp/#step-3-connect-your-ai-assistant)). Put the same rules in their instructions file.
 - **Start small.** One or two tagged to-dos at a time are easier to review than ten.
+- **Work people push themselves** can be linked too. A CI step comments the pull request on the to-do (see [Link commits and pull requests to to-dos](/api/link-commits/)).
 
 ## Related
 
