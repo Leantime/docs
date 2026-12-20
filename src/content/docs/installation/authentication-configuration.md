@@ -100,7 +100,7 @@ LEAN_OIDC_CLIENT_SECRET=your-client-secret
 
 #### Nextcloud
 
-Nextcloud can be the provider with its **OIDC Identity Provider** app. Set `LEAN_OIDC_PROVIDER_URL` to Nextcloud's address. In the app's settings, choose **Always include scope claims** and **Set to always verified**, or the login fails. For every step, see [Sign in to Leantime with Nextcloud](/installation/nextcloud-sso/).
+Nextcloud can be the provider with its **OIDC Identity Provider** app. Set `LEAN_OIDC_PROVIDER_URL` to Nextcloud's address. In the app's settings, choose **Always include scope claims**, or the login fails. Addresses must also count as verified: choose **Set to always verified** only when administrators set everyone's address, and **Use Nextcloud account information** otherwise. For every step, see [Sign in to Leantime with Nextcloud](/installation/nextcloud-sso/).
 
 #### Google / Google Workspace
 
