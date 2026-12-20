@@ -45,10 +45,10 @@ Moving to a new server? Bring the database, the uploaded files, the `app/Plugins
 Yes. The Leantime app works while the phone is connected to the VPN. Your server needs three things:
 
 - **The [Advanced Authentication](/plugins/advanced-authentication/) plugin.** The app signs in through it.
-- **A certificate from a public authority.** Phones don't accept self-signed certificates. Tailscale's HTTPS certificates for `ts.net` names come from Let's Encrypt, so they work.
+- **A certificate the phones trust.** Phones don't accept self-signed certificates. A certificate from a public authority works everywhere. Tailscale's HTTPS certificates for `ts.net` names come from Let's Encrypt, so they work.
 - **The full address, with the port if it has one.** Enter it in the app, like `https://leantime.your-tailnet.ts.net:8443`. Set `LEAN_APP_URL` to the same address. Company logins and the links in notifications use it.
 
-**On another VPN?** Use a domain you own and get a Let's Encrypt certificate with a DNS challenge. It works for a server the internet can't reach. Your DNS provider needs an API for it (see Let's Encrypt's [challenge types](https://letsencrypt.org/docs/challenge-types/#dns-01-challenge)). A certificate from your own authority only works on phones that have it installed.
+**On another VPN?** Use a domain you own and get a Let's Encrypt certificate with a DNS challenge. It works for a server the internet can't reach. You add a DNS record to prove the domain is yours. If your DNS provider has an API, renewals can run on their own (see Let's Encrypt's [challenge types](https://letsencrypt.org/docs/challenge-types/#dns-01-challenge)). Or use a certificate from your own authority, installed and trusted on each phone.
 
 The rest of the setup is in [Set up the mobile app on a self-hosted server](/installation/mobile-app-setup/).
 
@@ -70,7 +70,7 @@ To allow a server, list it in Leantime's `.env` file. Use host names, IP address
 LEAN_OUTBOUND_ALLOWED_HOSTS = 'nextcloud.your-tailnet.ts.net,192.168.1.0/24'
 ```
 
-This needs Leantime 3.17 or later. List only the servers Leantime needs, not your whole network.
+This needs Leantime 3.17 or later. In Docker, run `docker compose up -d` afterwards, because a restart keeps the old settings. List only the servers Leantime needs, not your whole network.
 
 ## Can AI assistants reach Leantime on the VPN?
 
@@ -81,7 +81,7 @@ Some can. Claude and ChatGPT connect from their own servers, not from your compu
 A tunnel is the opposite of a VPN. It puts Leantime on the internet without opening ports on your server. Anyone with the address can reach your login page. So with a tunnel:
 
 - The mobile app and phone notifications work without a VPN.
-- Claude and ChatGPT can reach Leantime.
+- Claude and ChatGPT can reach Leantime. Claude only connects on the standard HTTPS port, so use an address without a port like `:8443` (see [MCP troubleshooting](/installation/leantime-mcp/#troubleshooting)).
 - Leantime needs the same care as any public server. Go through [Secure your Leantime server](/installation/security-checklist/): your own `LEAN_SESSION_PASSWORD`, two-factor authentication, sign-in limits and updates.
 
 **To keep it private, put a sign-in wall like Cloudflare Access in front.** Without one, a tunnel only hides your server's address. The wall also stops the mobile app and AI assistants. Let their paths through (see [Let the mobile app and AI assistants through a sign-in wall](/installation/reverse-proxy/#let-the-mobile-app-and-ai-assistants-through-a-sign-in-wall)). Only Leantime's own sign-in protects those paths. That's one more reason to keep Leantime updated.
