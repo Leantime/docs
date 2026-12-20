@@ -224,6 +224,8 @@ UPDATE zp_user SET role = '50' WHERE username = 'owner@example.com';
 
 **Since: v2.1.9**
 
+For lldap or OpenLDAP step by step, including the changes OpenLDAP needs for roles from groups, see [Set up LDAP sign-in with lldap or OpenLDAP](/installation/ldap-sso/).
+
 Leantime supports LDAP integration with OpenLDAP and Active Directory for centralized user authentication. The PHP `ldap` extension must be installed.
 
 ### Quick Start
