@@ -1,9 +1,9 @@
 ---
 title: "Single sign-on for Leantime: choose a provider"
-description: "Which sign-in providers work with self-hosted Leantime, what each one needs, tested setup guides, and every SSO error message with its cause and fix."
+description: "Self-hosted SSO for Leantime: which OIDC and LDAP providers work, tested setup guides for each, and every sign-in error message with its cause and fix."
 head:
   - tag: title
-    content: "Leantime SSO: providers, setup guides and error messages"
+    content: "Self-hosted SSO for Leantime: providers and error fixes"
 edition: self-hosted
 checked: "3.18"
 ---
@@ -54,80 +54,68 @@ Leantime checks these on every sign-in. Each provider guide sets them up:
 - **A verified email,** or no `email_verified` claim at all. An address the provider marks as unverified is refused, unless you set `LEAN_OIDC_REQUIRE_VERIFIED_EMAIL = false`.
 - **The client secret in the request body** (`client_secret_post`).
 
-## What does this error message mean?
+## Sign-in error messages
 
 The messages Leantime shows on its login page, with their cause and fix.
 
-### "Unable to read email to log you in"
-
+### What does "Unable to read email to log you in" mean?
 Leantime found no email in what the provider sent. The provider keeps the email out of the ID token, or the person has no email address there.
-**Fix:** make the provider put the email in the ID token. See [Nextcloud](/installation/nextcloud-sso/#unable-to-read-email-to-log-you-in) and [Authelia](/installation/authelia-sso/#unable-to-read-email-to-log-you-in). For other providers, check that the `email` scope is allowed for the client.
+**Fix:** make the provider put the email in the ID token. See [Nextcloud](/installation/nextcloud-sso/#why-does-leantime-say-unable-to-read-email-to-log-you-in) and [Authelia](/installation/authelia-sso/#why-does-leantime-say-unable-to-read-email-to-log-you-in). For other providers, check that the `email` scope is allowed for the client.
 
-### "Your identity provider reports that the email address of your account is not verified."
-
+### What does "Your identity provider reports that the email address of your account is not verified." mean?
 The provider sent `email_verified: false`.
 **Fix:** verify the address at the provider, or make the provider send verified addresses. See [Keycloak](/installation/keycloak-sso/#step-3-make-sure-users-have-a-verified-email), [Authentik](/installation/authentik-sso/#step-2-send-verified-email-addresses), [Nextcloud](/installation/nextcloud-sso/#step-2-change-two-settings) and [Pocket ID](/installation/pocket-id-sso/#step-3-send-verified-email-addresses).
 
-### "Your identity provider signs tokens with an EC (elliptic-curve) key, which Leantime does not support yet."
-
+### What does "Your identity provider signs tokens with an EC (elliptic-curve) key, which Leantime does not support yet." mean?
 The provider signs with ES256 or a similar EC algorithm.
 **Fix:** sign with an RSA key (RS256). For Kanidm, see [step 2 of the Kanidm guide](/installation/kanidm-sso/#step-2-sign-leantimes-tokens-with-rs256).
 
-### "The used algorythm … is not yet supported"
-
+### What does "The used algorythm … is not yet supported" mean?
 The provider signs with an algorithm other than RS256, for example HS256.
 **Fix:** choose an RSA signing key (RS256) at the provider.
 
-### "The received provider … does not match the local setting …"
-
+### What does "The received provider … does not match the local setting …" mean?
 `LEAN_OIDC_PROVIDER_URL` isn't exactly the provider's issuer.
 **Fix:** copy `issuer` from the provider's `/.well-known/openid-configuration` and paste it as the setting. A trailing slash doesn't matter.
 
-### "Failed to retrieve tokens: … invalid_client …"
-
+### What does "Failed to retrieve tokens: … invalid_client …" mean?
 The provider didn't accept Leantime's client ID or secret, or how it sent them.
-**Fix:** check `LEAN_OIDC_CLIENT_ID` and `LEAN_OIDC_CLIENT_SECRET`. Leantime sends the secret in the request body (`client_secret_post`). Authelia needs that set on the client (see [Authelia](/installation/authelia-sso/#what-can-go-wrong)).
+**Fix:** check `LEAN_OIDC_CLIENT_ID` and `LEAN_OIDC_CLIENT_SECRET`. Leantime sends the secret in the request body (`client_secret_post`). Authelia needs that set on the client (see [Authelia](/installation/authelia-sso/#errors-and-how-to-fix-them)).
 
-### "Your identity provider refused the login (…)"
-
+### What does "Your identity provider refused the login (…)" mean?
 The provider sent an error back instead of a sign-in. The text in brackets is the provider's own reason, for example:
 
 - `access_denied`: the person clicked Deny, or isn't allowed to use the app at the provider.
 - `invalid_request` with "insecure protocol": the callback is on `http://`. Pocket ID only accepts `https://`.
 - A redirect URI error: the callback registered at the provider doesn't match. Leantime builds it from `LEAN_APP_URL`.
 
-### "User has not been created yet, please contact your workspace owner"
-
+### What does "User has not been created yet, please contact your workspace owner" mean?
 The person has no Leantime account with that email, and `LEAN_OIDC_CREATE_USER` isn't `true`.
 **Fix:** create the account in Leantime with the same email, or set `LEAN_OIDC_CREATE_USER = true`.
 
-### "Your Leantime account is not active. Please contact your workspace owner."
-
+### What does "Your Leantime account is not active. Please contact your workspace owner." mean?
 The account exists in Leantime but is deactivated.
 **Fix:** activate it in [User Management](/using-leantime/user-management/).
 
-### "Sign-in with OpenID Connect is not switched on for this workspace."
-
+### What does "Sign-in with OpenID Connect is not switched on for this workspace." mean?
 `LEAN_OIDC_ENABLE` isn't `true`.
 **Fix:** set it, then apply the settings (in Docker, recreate the container).
 
-### "The identity token from your provider is not valid for this application (…)"
-
+### What does "The identity token from your provider is not valid for this application (…)" mean?
 A check on the ID token failed. The text in brackets says which: for example `audience mismatch`, `token expired` or `nonce mismatch`.
 **Fix:** `audience mismatch` means the client ID doesn't match. `token expired` or `token issued in the future` usually means a server clock is wrong. Set both servers to sync their time. For `nonce mismatch`, start the sign-in again from Leantime's login page.
 
-### "The returned state was deemed invalid."
-
+### What does "The returned state was deemed invalid." mean?
 The sign-in started in one browser session and came back in another. The session cookie can also get lost.
 **Fix:** start again from Leantime's login page. If it keeps happening, check `LEAN_SESSION_SECURE` and `LEAN_APP_URL` (see [Correct password, but the login page just reloads](/installation/authentication-configuration/#correct-password-but-the-login-page-just-reloads)).
 
-### "Username or password incorrect!" with LDAP
+### What does "Username or password incorrect!" mean with LDAP?
 
-With lldap or OpenLDAP, people must type their **username**, not their email. Also check `LEAN_LDAP_DN`. See [LDAP sign-in](/installation/ldap-sso/#username-or-password-incorrect-with-the-right-password).
+With lldap or OpenLDAP, people must type their **username**, not their email. Also check `LEAN_LDAP_DN`. See [LDAP sign-in](/installation/ldap-sso/#why-does-leantime-say-username-or-password-incorrect-with-the-right-password).
 
-## Using an AI assistant for this
+## Can an AI assistant help with sign-in errors?
 
-Give your assistant the Markdown copy of this page, `https://docs.leantime.io/installation/sign-in-providers.md`, and the guide for your provider. Then paste the exact error message from Leantime's login page and ask what it means according to the guide. Don't paste client secrets, passwords or your `.env` file.
+Yes. Give your assistant the Markdown copy of this page, `https://docs.leantime.io/installation/sign-in-providers.md`, and the guide for your provider. Then paste the exact error message from Leantime's login page and ask what it means according to the guide. Don't paste client secrets, passwords or your `.env` file.
 
 ## Related
 
