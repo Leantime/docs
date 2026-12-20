@@ -1,9 +1,9 @@
 ---
 title: "Sign in to Leantime with Nextcloud (SSO)"
-description: "Let people sign in to self-hosted Leantime with their Nextcloud accounts: the OIDC Identity Provider app, the two settings it needs and the LEAN_OIDC variables."
+description: "Nextcloud SSO for self-hosted Leantime: use Nextcloud as the OIDC provider with the OIDC Identity Provider app, the two settings it needs and LEAN_OIDC."
 head:
   - tag: title
-    content: "Sign in to Leantime with your Nextcloud account (SSO)"
+    content: "Nextcloud SSO for Leantime: Nextcloud as OIDC provider"
 edition: self-hosted
 checked: "3.18"
 glance:
@@ -24,7 +24,7 @@ If your team already has Nextcloud accounts, they can use them to sign in to Lea
 With its default settings, the app doesn't send what Leantime needs. Step 2 changes two settings.
 
 :::note
-Checked with Leantime 3.18, Nextcloud 35 and OIDC Identity Provider 2.6.5. The errors you're most likely to see are in [What can go wrong?](#what-can-go-wrong)
+Checked with Leantime 3.18, Nextcloud 35 and OIDC Identity Provider 2.6.5. The errors you're most likely to see are in [Errors and how to fix them](#errors-and-how-to-fix-them)
 :::
 
 ## How does Nextcloud sign-in work?
@@ -86,27 +86,24 @@ Then apply the settings. With Docker Compose, run `docker compose up -d`. With `
 3. Nextcloud asks once: "Leantime is requesting access to your account." Click **Allow**. You land on the Leantime dashboard.
 4. As an administrator, open **Company → User Management** in Leantime. The new person is there with their first and last name and the default role. Change their role or add them to projects as usual.
 
-## What can go wrong?
+## Errors and how to fix them
 
-### "Unable to read email to log you in"
-
+### Why does Leantime say "Unable to read email to log you in"?
 **Always Include Scope Claims** is still on its default. Choose **Always include scope claims** (step 2). This also shows when the Nextcloud account has no email address.
 
-### "Your identity provider reports that the email address of your account is not verified."
-
+### Why does Leantime say "Your identity provider reports that the email address of your account is not verified."?
 Nextcloud marks the address as unverified. Change **Email Verified Flag** (step 2). Only if you fully trust every address can you skip the check in Leantime instead, with `LEAN_OIDC_REQUIRE_VERIFIED_EMAIL = false`.
 
-### "The received provider … does not match the local setting …"
-
+### Why does Leantime say "The received provider … does not match the local setting …"?
 `LEAN_OIDC_PROVIDER_URL` isn't exactly Nextcloud's issuer. Copy `issuer` from `https://cloud.example.com/.well-known/openid-configuration`. Is Nextcloud behind a reverse proxy? Then its own address settings must be right. Otherwise the issuer can start with `http://` (see Nextcloud's [reverse proxy guide](https://docs.nextcloud.com/server/latest/admin_manual/configuration_server/reverse_proxy_configuration.html)).
 
-### The OIDC Login button doesn't appear
+### Why doesn't the OIDC Login button appear?
 
 `LEAN_OIDC_ENABLE` isn't `true`, or the container wasn't recreated after you changed `.env`.
 
-## Using an AI assistant for this
+## Can an AI assistant set this up?
 
-An AI assistant that can run commands (Claude Code, Cursor, Codex or similar) can do most of this setup. A chat assistant (Claude, ChatGPT) can guide you step by step. Either way, give it the facts first, so it doesn't guess setting names.
+Yes. An AI assistant that can run commands (Claude Code, Cursor, Codex or similar) can do most of this setup. A chat assistant (Claude, ChatGPT) can guide you step by step. Either way, give it the facts first, so it doesn't guess setting names.
 
 **1. Give it this guide.** Give it the Markdown address `https://docs.leantime.io/installation/nextcloud-sso.md`, or open that address and paste the text into the chat.
 
