@@ -98,6 +98,10 @@ LEAN_OIDC_CLIENT_SECRET=your-client-secret
 
 **Authentik 2025.10 and later:** The default `email` scope mapping reports every email as unverified (`email_verified: false`). Leantime then refuses the login. Replace it on the provider with a custom mapping that returns `email_verified` (see Authentik's [verify email address](https://docs.goauthentik.io/add-secure-apps/providers/oauth2/verify-email-address/) guide), or set `LEAN_OIDC_REQUIRE_VERIFIED_EMAIL=false` if every Authentik address is trusted.
 
+#### Authelia
+
+Set `LEAN_OIDC_PROVIDER_URL` to Authelia's address. In the client in `configuration.yml`, set `token_endpoint_auth_method: 'client_secret_post'` and a claims policy that puts `email` in the ID token, or the login fails. For the full client block, see [Set up Authelia single sign-on](/installation/authelia-sso/).
+
 #### Google / Google Workspace
 
 ```env
