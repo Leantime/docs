@@ -4,9 +4,9 @@
  * (the WebSite's and each article's "about"). Google checks a full SoftwareApplication for
  * star ratings, which the docs don't have, so carrying it on every page flagged every page.
  */
-const SITE = 'https://docs.leantime.io';
+import { SITE } from './preview-image';
 
-export const softwareSchema = [
+export const softwareSchema: Array<Record<string, unknown>> = [
 	{
 		'@type': 'SoftwareApplication',
 		'@id': 'https://leantime.io/#software',

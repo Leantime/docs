@@ -176,7 +176,7 @@ const CONCEPT_PAGES = [
 /**
  * Site-wide structured data: who publishes the docs and the docs site itself.
  * The Organization @id matches the one on leantime.io, so search engines join the two sites.
- * The product and its source code (src/lib/software-schema.mjs) are on the home page only, and
+ * The product and its source code (src/lib/software-schema.ts) are on the home page only, and
  * per-page data (TechArticle / APIReference, BreadcrumbList, FAQPage) is added in src/routeData.ts.
  */
 const siteSchema = {

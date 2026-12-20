@@ -2,7 +2,7 @@ import { getCollection } from 'astro:content';
 import { defineRouteMiddleware } from '@astrojs/starlight/route-data';
 import { SITE, cardImage, pageImage } from './lib/preview-image';
 import { AI_RECIPES_LABEL, AI_RECIPES_PAGE, recipeGroupOf } from './lib/recipe-groups.mjs';
-import { softwareSchema } from './lib/software-schema.mjs';
+import { softwareSchema } from './lib/software-schema';
 
 /** Section names for breadcrumbs and articleSection, keyed by the first URL segment. They match the menu's group names. */
 const SECTIONS: Record<string, string> = {
@@ -101,7 +101,7 @@ function fixShareTags(head: HeadTag[], pageHead: HeadTag[] | undefined, isHome: 
 /**
  * Per-page structured data and the Markdown alternate link.
  * Site-wide Organization / WebSite data lives in astro.config.mjs. The product and its source code
- * (src/lib/software-schema.mjs) are added on the home page only.
+ * (src/lib/software-schema.ts) are added on the home page only.
  */
 /**
  * Menu groups start collapsed so the menu fits on one screen; Starlight opens whichever group holds
@@ -177,7 +177,8 @@ export const onRequest = defineRouteMiddleware(async (context) => {
 
 	const isApiReference = id === 'api' || id.startsWith('api/classes/');
 	const article: Record<string, unknown> = {
-		'@type': isApiReference ? 'APIReference' : 'TechArticle',
+		// Article as well: TechArticle and APIReference are kinds of Article, but some tools only look for the word.
+		'@type': [isApiReference ? 'APIReference' : 'TechArticle', 'Article'],
 		'@id': `${url}#article`,
 		headline: title,
 		url,
