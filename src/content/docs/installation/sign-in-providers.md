@@ -62,11 +62,11 @@ The messages Leantime shows on its login page, with their cause and fix.
 Leantime found no email in what the provider sent. The provider keeps the email out of the ID token, or the person has no email address there.
 **Fix:** make the provider put the email in the ID token. See [Nextcloud](/installation/nextcloud-sso/#why-does-leantime-say-unable-to-read-email-to-log-you-in) and [Authelia](/installation/authelia-sso/#why-does-leantime-say-unable-to-read-email-to-log-you-in). For other providers, check that the `email` scope is allowed for the client.
 
-### What does "Your identity provider reports that the email address of your account is not verified." mean?
+### What does "Your identity provider reports that the email address of your account is not verified" mean?
 The provider sent `email_verified: false`.
 **Fix:** verify the address at the provider, or make the provider send verified addresses. See [Keycloak](/installation/keycloak-sso/#step-3-make-sure-users-have-a-verified-email), [Authentik](/installation/authentik-sso/#step-2-send-verified-email-addresses), [Nextcloud](/installation/nextcloud-sso/#step-2-change-two-settings) and [Pocket ID](/installation/pocket-id-sso/#step-3-send-verified-email-addresses).
 
-### What does "Your identity provider signs tokens with an EC (elliptic-curve) key, which Leantime does not support yet." mean?
+### What does "Your identity provider signs tokens with an EC (elliptic-curve) key, which Leantime does not support yet" mean?
 The provider signs with ES256 or a similar EC algorithm.
 **Fix:** sign with an RSA key (RS256). For Kanidm, see [step 2 of the Kanidm guide](/installation/kanidm-sso/#step-2-sign-leantimes-tokens-with-rs256).
 
@@ -93,11 +93,11 @@ The provider sent an error back instead of a sign-in. The text in brackets is th
 The person has no Leantime account with that email, and `LEAN_OIDC_CREATE_USER` isn't `true`.
 **Fix:** create the account in Leantime with the same email, or set `LEAN_OIDC_CREATE_USER = true`.
 
-### What does "Your Leantime account is not active. Please contact your workspace owner." mean?
+### What does "Your Leantime account is not active. Please contact your workspace owner" mean?
 The account exists in Leantime but is deactivated.
 **Fix:** activate it in [User Management](/using-leantime/user-management/).
 
-### What does "Sign-in with OpenID Connect is not switched on for this workspace." mean?
+### What does "Sign-in with OpenID Connect is not switched on for this workspace" mean?
 `LEAN_OIDC_ENABLE` isn't `true`.
 **Fix:** set it, then apply the settings (in Docker, recreate the container).
 
@@ -105,7 +105,7 @@ The account exists in Leantime but is deactivated.
 A check on the ID token failed. The text in brackets says which: for example `audience mismatch`, `token expired` or `nonce mismatch`.
 **Fix:** `audience mismatch` means the client ID doesn't match. `token expired` or `token issued in the future` usually means a server clock is wrong. Set both servers to sync their time. For `nonce mismatch`, start the sign-in again from Leantime's login page.
 
-### What does "The returned state was deemed invalid." mean?
+### What does "The returned state was deemed invalid" mean?
 The sign-in started in one browser session and came back in another. The session cookie can also get lost.
 **Fix:** start again from Leantime's login page. If it keeps happening, check `LEAN_SESSION_SECURE` and `LEAN_APP_URL` (see [Correct password, but the login page just reloads](/installation/authentication-configuration/#correct-password-but-the-login-page-just-reloads)).
 
