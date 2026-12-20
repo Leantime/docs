@@ -1,6 +1,6 @@
 ---
 title: "Run Leantime on a VPN or private network"
-description: "Run self-hosted Leantime only inside a VPN like Tailscale: what still connects out, plugin licenses, the mobile app and phone notifications."
+description: "Run self-hosted Leantime inside a VPN like Tailscale or WireGuard: what still connects out, licenses, the mobile app, notifications and tunnels."
 head:
   - tag: title
     content: "Self-host Leantime on a VPN or private network, like Tailscale"
@@ -19,7 +19,7 @@ glance:
   result: "Leantime that only people on your VPN can open, with plugins, the mobile app and phone notifications still working."
 ---
 
-You can self-host Leantime on a server that nobody can reach from the internet. For example, it can run only inside your Tailscale network or your office VPN. People open it in their browser while they're on the VPN.
+You can self-host Leantime on a server that nobody can reach from the internet. For example, it can run only inside a VPN like Tailscale, WireGuard or OpenVPN. Or it can run only on your office network. People open it in their browser while they're on the VPN.
 
 Nothing has to come in from the internet. A few features need the server to connect out, and this page lists them. It also covers plugin licenses, the mobile app and phone notifications.
 
@@ -48,6 +48,8 @@ Yes, while the phone is connected to the VPN. Your server needs three things:
 - **A certificate from a public authority.** Phones don't accept self-signed certificates. Tailscale's HTTPS certificates for `ts.net` names come from Let's Encrypt, so they work.
 - **The full address, with the port if it has one.** Enter it in the app, like `https://leantime.your-tailnet.ts.net:8443`. Set `LEAN_APP_URL` to the same address. Company logins and the links in notifications use it.
 
+**On another VPN?** Use a domain you own and get a Let's Encrypt certificate with a DNS challenge. It works for a server the internet can't reach. Your DNS provider needs an API for it (see Let's Encrypt's [challenge types](https://letsencrypt.org/docs/challenge-types/#dns-01-challenge)). A certificate from your own authority only works on phones that have it installed.
+
 The rest of the setup is in [Set up the mobile app on a self-hosted server](/installation/mobile-app-setup/).
 
 ## Do phone notifications work on the VPN?
@@ -60,7 +62,7 @@ Want no to-do names or comments to leave your server? Choose **Nothing**. The ph
 
 ## Can Leantime connect to other servers on my VPN?
 
-Yes, once you allow them. Leantime doesn't connect to private addresses on its own. That includes Tailscale addresses (`100.64.0.0/10`). This affects connected calendars, the [CalDAV Calendar Sync](/plugins/caldav/) plugin and webhooks.
+Yes, once you allow them. Leantime doesn't connect to private addresses on its own. That includes Tailscale addresses (`100.64.0.0/10`) and the `10.` and `192.168.` addresses most other VPNs use. This affects connected calendars, the [CalDAV Calendar Sync](/plugins/caldav/) plugin and webhooks.
 
 To allow a server, list it in Leantime's `.env` file. Use host names, IP addresses or ranges, separated by commas:
 
@@ -73,6 +75,20 @@ This needs Leantime 3.17 or later. List only the servers Leantime needs, not you
 ## Can AI assistants reach Leantime on the VPN?
 
 Some can. Claude and ChatGPT connect from their own servers, not from your computer. So they can't reach a Leantime that's only on your VPN. Assistants that run on your computer connect from there, so they work while you're on the VPN. Examples are [Claude Code](/installation/leantime-mcp/#claude-code), Cursor and VS Code.
+
+## What about a tunnel, like Cloudflare Tunnel or Tailscale Funnel?
+
+A tunnel is the opposite of a VPN. It puts Leantime on the internet without opening ports on your server. Anyone with the address can reach your login page. So with a tunnel:
+
+- The mobile app and phone notifications work without a VPN.
+- Claude and ChatGPT can reach Leantime.
+- Leantime needs the same care as any public server. Go through [Secure your Leantime server](/installation/security-checklist/): your own `LEAN_SESSION_PASSWORD`, two-factor authentication, sign-in limits and updates.
+
+**To keep it private, put a sign-in wall like Cloudflare Access in front.** Without one, a tunnel only hides your server's address. The wall also stops the mobile app and AI assistants. Let their paths through (see [Let the mobile app and AI assistants through a sign-in wall](/installation/reverse-proxy/#let-the-mobile-app-and-ai-assistants-through-a-sign-in-wall)). Only Leantime's own sign-in protects those paths. That's one more reason to keep Leantime updated.
+
+**Know who handles your traffic.** With Cloudflare Tunnel, all traffic flows through Cloudflare's network. Its caching and firewall work on it there. With Tailscale Funnel, your own device decrypts the traffic. Tailscale's relay can't read it.
+
+**Pick an address that stays the same.** `LEAN_APP_URL` and the app's saved server both need it. To set up Cloudflare Tunnel, see [Use Cloudflare Tunnel instead](/installation/reverse-proxy/#use-cloudflare-tunnel-instead).
 
 ## Is there a desktop app?
 
