@@ -25,7 +25,7 @@ Nothing has to come in from the internet. A few features need the server to conn
 
 ## What still needs a connection to the internet?
 
-Only plugins and phone notifications. Your server connects out to these two addresses over HTTPS:
+Only Leantime's plugins and phone notifications. Your server connects out to these two addresses over HTTPS:
 
 | Address | What for | Without it |
 | --- | --- | --- |
@@ -40,9 +40,9 @@ No. Leantime knows your installation by a random ID in its database, not by its 
 
 Moving to a new server? Bring the database, the uploaded files, the `app/Plugins` folder and your `.env` file (see [Move Leantime to a new server](/installation/move-server/)). Your plugins and their keys come along. Each license key also works on up to 3 installations (see [Can I move a plugin license to another server?](/installation/plugin-licenses/#can-i-move-a-plugin-license-to-another-server)).
 
-## Does the mobile app work on the VPN?
+## Does the Leantime mobile app work on a VPN?
 
-Yes, while the phone is connected to the VPN. Your server needs three things:
+Yes. The Leantime app works while the phone is connected to the VPN. Your server needs three things:
 
 - **The [Advanced Authentication](/plugins/advanced-authentication/) plugin.** The app signs in through it.
 - **A certificate from a public authority.** Phones don't accept self-signed certificates. Tailscale's HTTPS certificates for `ts.net` names come from Let's Encrypt, so they work.
@@ -52,9 +52,9 @@ Yes, while the phone is connected to the VPN. Your server needs three things:
 
 The rest of the setup is in [Set up the mobile app on a self-hosted server](/installation/mobile-app-setup/).
 
-## Do phone notifications work on the VPN?
+## Do phone notifications work on a VPN?
 
-Yes. They even arrive when the phone is off the VPN. Your server sends each notification out to Leantime's relay at `accounts.leantime.io`. The relay passes it on to the phone. Opening the details needs the VPN, because the app loads them from your server.
+Yes. Leantime's phone notifications even arrive when the phone is off the VPN. Your server sends each notification out to Leantime's relay at `accounts.leantime.io`. The relay passes it on to the phone. Opening the details needs the VPN, because the app loads them from your server.
 
 To turn them on, open **Company → Company Settings** and turn on **Send push notifications through Leantime's relay**. Then choose **What phone notifications show**.
 
@@ -90,7 +90,7 @@ A tunnel is the opposite of a VPN. It puts Leantime on the internet without open
 
 **Pick an address that stays the same.** `LEAN_APP_URL` and the app's saved server both need it. To set up Cloudflare Tunnel, see [Use Cloudflare Tunnel instead](/installation/reverse-proxy/#use-cloudflare-tunnel-instead).
 
-## Is there a desktop app?
+## Is there a Leantime desktop app?
 
 No. On a computer, Leantime runs in the browser. Open it while you're on the VPN.
 
