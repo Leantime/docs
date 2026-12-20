@@ -426,6 +426,7 @@ export default defineConfig({
 								...menuEntries(['installation/reverse-proxy|Reverse proxy']), // appears once docs#102 is converted
 								...menuEntries(['installation/scheduled-jobs-and-redis|Scheduled jobs and Redis']),
 								{ label: 'Mobile app', slug: 'installation/mobile-app-setup' },
+								{ label: 'VPN or private network', slug: 'installation/private-network' },
 							],
 						},
 						{ label: 'Plugins', items: menuEntries(PLUGIN_PAGES) },

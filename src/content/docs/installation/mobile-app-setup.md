@@ -112,3 +112,4 @@ Turn off **Send push notifications through Leantime's relay** in [Company Settin
 - [Notifications](/using-leantime/notifications/)
 - [Advanced Authentication plugin](/plugins/advanced-authentication/)
 - [Authentication](/installation/authentication-configuration/)
+- [Run Leantime on a VPN or private network](/installation/private-network/)
