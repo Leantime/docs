@@ -61,7 +61,7 @@ No. Tags have no list or settings of their own: they live on each to-do, idea or
 
 ## Can I import tags?
 
-Yes. A **Tags** column in a CSV file fills in the to-dos' tags. See [Import from Jira, Trello, Asana or a spreadsheet](/using-leantime/import-csv/).
+Yes. A **Tags** column in a CSV file fills in the to-dos' tags. See [Import from Jira, Trello, Asana or a spreadsheet](/using-leantime/import-csv/). From Jira, labels and components both become tags (see [Move from Jira to Leantime](/using-leantime/move-from-jira/)).
 
 ## Related
 
