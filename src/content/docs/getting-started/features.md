@@ -23,13 +23,13 @@ To set this up for your team, see [How should I organize my work?](/getting-star
 
 ## Which edition is right for me?
 
-Leantime comes three ways: the free open source edition on your own server, the open source edition with plugins, and Leantime Cloud, hosted by us. [Compare Leantime editions and prices](/getting-started/compare-editions/) shows what each includes, what it costs and how to try the plugins in a Cloud trial.
+There are three ways to run Leantime: the free open source version on your own server, the open source version with plugins, and Leantime Cloud, hosted by us. [Ways to run Leantime and what they cost](/getting-started/ways-to-run-leantime/) shows what each includes, what it costs and how to try the plugins in a Cloud trial.
 
 Not sure yet? Install the open source edition with [Docker](/installation/docker/) in about 10 minutes, or start a [Cloud trial](https://accounts.leantime.io/accounts/register). You can move a self-hosted instance to Cloud later.
 
 ## Feature overview
 
-"Core" means it's included in the free open source edition. "Plugin" means you add it from the marketplace on a self-hosted instance. For prices and a side-by-side view of every edition, see [Compare Leantime editions and prices](/getting-started/compare-editions/).
+"Core" means it's included in the free open source edition. "Plugin" means you add it from the marketplace on a self-hosted instance. For prices and a side-by-side view of every edition, see [Ways to run Leantime and what they cost](/getting-started/ways-to-run-leantime/).
 
 Trying Leantime Cloud? The marketplace plugins are switched on there, so a Cloud workspace shows more than the open source edition has on its own. The exception is Advanced Authentication, which is for self-hosted servers. The **Open source** column below tells you which features are core and which come from a plugin.
 

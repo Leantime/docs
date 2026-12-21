@@ -58,7 +58,7 @@ const START_HERE = [
 	'getting-started/get-started',
 	DOWNLOAD_LABEL,
 	'getting-started/features',
-	'getting-started/compare-editions|Compare editions and prices',
+	'getting-started/ways-to-run-leantime|Ways to run Leantime',
 	'getting-started/organize-your-work',
 	WORK_TYPES_LABEL,
 	'getting-started/switch-from-jira|Switch from Jira',
