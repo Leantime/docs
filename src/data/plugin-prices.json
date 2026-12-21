@@ -1,21 +1,184 @@
 {
   "checked": "2026-12-21",
   "note": "Prices from the Leantime Marketplace product pages and leantime.io/pricing. Plugins and bundles: one payment for up to that many active users, with a year of updates. Leantime Cloud: per user.",
-  "sizes": [3, 10, 25, 50, 100, 250],
-  "cloud": { "monthlyPerUser": 10, "yearlyPerUserPerMonth": 8 },
-  "bundle": { "url": "https://marketplace.leantime.io/product-category/bundles/", "prices": { "3": 99, "10": 149, "25": 319, "50": 549, "100": 959 } },
+  "sizes": [
+    3,
+    10,
+    25,
+    50,
+    100,
+    250
+  ],
+  "cloud": {
+    "monthlyPerUser": 10,
+    "yearlyPerUserPerMonth": 8
+  },
+  "bundle": {
+    "url": "https://marketplace.leantime.io/product-category/bundles/",
+    "prices": {
+      "3": 99,
+      "10": 149,
+      "25": 319,
+      "50": 549,
+      "100": 959
+    }
+  },
   "plugins": [
-    { "name": "Weekly Planner", "url": "https://marketplace.leantime.io/product/weekly-planner/", "prices": [39, 79, 149, 249, 429, 729] },
-    { "name": "Strategy Pro", "url": "https://marketplace.leantime.io/product/leantime-strategies/", "prices": [39, 89, 199, 349, 599, 1290] },
-    { "name": "Programs", "url": "https://marketplace.leantime.io/product/leantime-program-plans/", "prices": [39, 89, 199, 349, 599, 1290] },
-    { "name": "Whiteboards", "url": "https://marketplace.leantime.io/product/leantime-whiteboards/", "prices": [39, 79, 149, 249, 429, 729] },
-    { "name": "Notes", "url": "https://marketplace.leantime.io/product/leantime-notes/", "prices": [29, 59, 129, 229, 409, 859] },
-    { "name": "Custom Fields", "url": "https://marketplace.leantime.io/product/leantime-customfields/", "prices": [39, 79, 149, 249, 429, 729] },
-    { "name": "Recurring Tasks", "url": "https://marketplace.leantime.io/product/recurring-tasks/", "prices": [39, 79, 149, 249, 429, 729] },
-    { "name": "Pomodoro Timer", "url": "https://marketplace.leantime.io/product/leantime-pomodoro/", "prices": [19, 39, 79, 149, 279, 549] },
-    { "name": "Custom Roles", "url": "https://marketplace.leantime.io/product/custom-roles/", "prices": [39, 89, 199, 349, 599, 1290] },
-    { "name": "MCP Server", "url": "https://marketplace.leantime.io/product/mcp-server/", "prices": [29, 59, 129, 229, 409, 859] },
-    { "name": "Advanced Authentication", "url": "https://marketplace.leantime.io/product/advanced-auth/", "prices": [39, 89, 199, 349, 599, 1290] },
-    { "name": "CalDAV Calendar Sync", "url": "https://marketplace.leantime.io/product/caldav-calendar-sync/", "prices": [0, 0, 0, 0, 0, 0] }
+    {
+      "name": "Weekly Planner",
+      "url": "https://marketplace.leantime.io/product/weekly-planner/",
+      "prices": [
+        39,
+        79,
+        149,
+        249,
+        429,
+        729
+      ],
+      "adds": "Plan the day you'll work on each to-do"
+    },
+    {
+      "name": "Strategy Pro",
+      "url": "https://marketplace.leantime.io/product/leantime-strategies/",
+      "prices": [
+        39,
+        89,
+        199,
+        349,
+        599,
+        1290
+      ],
+      "adds": "Strategies, focus areas and measurable goals above your projects"
+    },
+    {
+      "name": "Programs",
+      "url": "https://marketplace.leantime.io/product/leantime-program-plans/",
+      "prices": [
+        39,
+        89,
+        199,
+        349,
+        599,
+        1290
+      ],
+      "adds": "Group projects, with people's hours, budget and partners"
+    },
+    {
+      "name": "Whiteboards",
+      "url": "https://marketplace.leantime.io/product/leantime-whiteboards/",
+      "prices": [
+        39,
+        79,
+        149,
+        249,
+        429,
+        729
+      ],
+      "adds": "Draw flows, sketches and mind maps in a project"
+    },
+    {
+      "name": "Notes",
+      "url": "https://marketplace.leantime.io/product/leantime-notes/",
+      "prices": [
+        29,
+        59,
+        129,
+        229,
+        409,
+        859
+      ],
+      "adds": "Private notes for each person"
+    },
+    {
+      "name": "Custom Fields",
+      "url": "https://marketplace.leantime.io/product/leantime-customfields/",
+      "prices": [
+        39,
+        79,
+        149,
+        249,
+        429,
+        729
+      ],
+      "adds": "Your own fields on to-dos"
+    },
+    {
+      "name": "Recurring Tasks",
+      "url": "https://marketplace.leantime.io/product/recurring-tasks/",
+      "prices": [
+        39,
+        79,
+        149,
+        249,
+        429,
+        729
+      ],
+      "adds": "To-dos that repeat on a schedule"
+    },
+    {
+      "name": "Pomodoro Timer",
+      "url": "https://marketplace.leantime.io/product/leantime-pomodoro/",
+      "prices": [
+        19,
+        39,
+        79,
+        149,
+        279,
+        549
+      ],
+      "adds": "Focus sessions with breaks"
+    },
+    {
+      "name": "Custom Roles",
+      "url": "https://marketplace.leantime.io/product/custom-roles/",
+      "prices": [
+        39,
+        89,
+        199,
+        349,
+        599,
+        1290
+      ],
+      "adds": "Your own roles, with exactly what each can do"
+    },
+    {
+      "name": "MCP Server",
+      "url": "https://marketplace.leantime.io/product/mcp-server/",
+      "prices": [
+        29,
+        59,
+        129,
+        229,
+        409,
+        859
+      ],
+      "adds": "Connect Claude, ChatGPT and other AI assistants"
+    },
+    {
+      "name": "Advanced Authentication",
+      "url": "https://marketplace.leantime.io/product/advanced-auth/",
+      "prices": [
+        39,
+        89,
+        199,
+        349,
+        599,
+        1290
+      ],
+      "adds": "Sign-in with Google, Microsoft or SAML, and the mobile app"
+    },
+    {
+      "name": "CalDAV Calendar Sync",
+      "url": "https://marketplace.leantime.io/product/caldav-calendar-sync/",
+      "prices": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "adds": "Two-way calendar sync with Nextcloud, Apple Calendar and others"
+    }
   ]
 }

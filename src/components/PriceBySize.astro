@@ -1,11 +1,13 @@
 ---
 /**
- * "What would it cost for my team?": Leantime Cloud, the plugin bundle and each plugin, for one team size.
+ * "What would it cost for my team?": Leantime Cloud, open source, the plugin bundle and each plugin,
+ * for one team size.
  *
  * Prices come from src/data/plugin-prices.json (update them there, with the date they were checked).
- * Everything renders on the server as one table with a column per team size, so search engines,
- * AI tools and readers without JavaScript see every price. The script adds a team-size dropdown
- * and then shows only that size's column (?users=25 opens on 25).
+ * Every team size renders on the server as its own pair of small tables with a caption ("Prices for
+ * up to 10 users"), so search engines, AI tools and readers without JavaScript read every price in
+ * plain rows. The script adds a team-size dropdown and shows only that size (?users=25 opens on 25).
+ * The default is 10 users: the marketplace's most popular size.
  */
 import prices from '../data/plugin-prices.json';
 import '../styles/whats-new.css';
@@ -14,77 +16,164 @@ const sizes: number[] = prices.sizes;
 const DEFAULT = 10;
 const usd = (n: number) => '$' + n.toLocaleString('en-US');
 const checked = new Date(`${prices.checked}T12:00:00Z`).toLocaleDateString('en-US', { month: 'long', day: 'numeric', year: 'numeric', timeZone: 'UTC' });
-const allPlugins = (i: number) => prices.plugins.reduce((sum, p) => sum + p.prices[i], 0);
-const label = (n: number) => (n === 3 ? '1–3 users' : `Up to ${n} users`);
+const label = (n: number) => (n === 3 ? '1–3 users' : `up to ${n} users`);
+const bundlePrice = (n: number) => (prices.bundle.prices as Record<string, number>)[String(n)];
+const everyPlugin = (i: number) => prices.plugins.reduce((sum, p) => sum + p.prices[i], 0);
 ---
 
 <div class="lt-price" data-default={DEFAULT}>
 	<div class="lt-wn-pick not-content" hidden>
 		<label for="lt-price-size">Your team:</label>
 		<select id="lt-price-size">
-			{sizes.map((n) => <option value={n} selected={n === DEFAULT}>{label(n)}</option>)}
+			{sizes.map((n) => <option value={n} selected={n === DEFAULT}>{label(n)[0].toUpperCase() + label(n).slice(1)}</option>)}
 		</select>
 	</div>
 
-	<table class="lt-price-table">
-		<thead>
-			<tr>
-				<th scope="col">What you buy</th>
-				{sizes.map((n) => <th scope="col" data-size={n}>{label(n)}</th>)}
-			</tr>
-		</thead>
-		<tbody>
-			<tr>
-				<th scope="row">Leantime Cloud, billed yearly <span class="lt-price-hint">($8 per user per month)</span></th>
-				{sizes.map((n) => <td data-size={n}>{usd(prices.cloud.yearlyPerUserPerMonth * 12 * n)} a year for {n} users</td>)}
-			</tr>
-			<tr>
-				<th scope="row">Leantime Cloud, billed monthly <span class="lt-price-hint">($10 per user per month)</span></th>
-				{sizes.map((n) => <td data-size={n}>{usd(prices.cloud.monthlyPerUser * n)} a month for {n} users</td>)}
-			</tr>
-			<tr>
-				<th scope="row"><a href={prices.bundle.url}>Plugin bundle</a>: every plugin, for your own server <span class="lt-price-hint">(includes the first year of updates)</span></th>
-				{sizes.map((n) => {
-					const p = (prices.bundle.prices as Record<string, number>)[String(n)];
-					return <td data-size={n}>{p ? usd(p) : 'No bundle this size. Buy plugins one by one.'}</td>;
-				})}
-			</tr>
-			<tr class="lt-price-sum">
-				<th scope="row">Every plugin bought one by one</th>
-				{sizes.map((n, i) => <td data-size={n}>{usd(allPlugins(i))}</td>)}
-			</tr>
-			{prices.plugins.map((p) => (
-				<tr>
-					<th scope="row"><a href={p.url}>{p.name}</a></th>
-					{sizes.map((n, i) => <td data-size={n}>{p.prices[i] === 0 ? 'Free' : usd(p.prices[i])}</td>)}
-				</tr>
-			))}
-		</tbody>
-	</table>
-	<p class="lt-price-note">Plugin and bundle prices include the first year of updates. Prices checked on {checked}, in US dollars. For current prices, see the <a href="https://leantime.io/pricing/">pricing page</a> and the <a href="https://marketplace.leantime.io/">Leantime Marketplace</a>.</p>
+	{sizes.map((n, i) => (
+		<section class="lt-price-size" data-size={n} aria-label={`Prices for ${label(n)}`}>
+			<table>
+				<caption>Ways to run Leantime for {label(n)}</caption>
+				<thead>
+					<tr>
+						<th scope="col">Option</th>
+						<th scope="col">Price (USD)</th>
+						<th scope="col">How you pay</th>
+						<th scope="col">What you get</th>
+					</tr>
+				</thead>
+				<tbody>
+					<tr>
+						<th scope="row">Leantime Cloud, yearly</th>
+						<td data-label="Price (USD)">{usd(prices.cloud.yearlyPerUserPerMonth * 12 * n)}</td>
+						<td data-label="How you pay">Per year, for {n} users ($8 per user per month)</td>
+						<td data-label="What you get">Every plugin except Advanced Authentication. We host and update it.</td>
+					</tr>
+					<tr>
+						<th scope="row">Leantime Cloud, monthly</th>
+						<td data-label="Price (USD)">{usd(prices.cloud.monthlyPerUser * n)}</td>
+						<td data-label="How you pay">Per month, for {n} users ($10 per user per month)</td>
+						<td data-label="What you get">The same as yearly</td>
+					</tr>
+					<tr>
+						<th scope="row">Open source</th>
+						<td data-label="Price (USD)">$0</td>
+						<td data-label="How you pay">Free, AGPLv3 license</td>
+						<td data-label="What you get">All core features. You host it.</td>
+					</tr>
+					<tr>
+						<th scope="row">Open source + the plugin bundle</th>
+						<td data-label="Price (USD)">{bundlePrice(n) ? usd(bundlePrice(n)) : 'Not sold'}</td>
+						<td data-label="How you pay">{bundlePrice(n) ? 'Once, with the first year of updates' : 'The bundle goes up to 100 users. Buy plugins one by one.'}</td>
+						<td data-label="What you get">Every plugin, on your own server</td>
+					</tr>
+					<tr>
+						<th scope="row">Open source + every plugin bought one by one</th>
+						<td data-label="Price (USD)">{usd(everyPlugin(i))}</td>
+						<td data-label="How you pay">Once, with the first year of updates</td>
+						<td data-label="What you get">Every plugin, on your own server</td>
+					</tr>
+				</tbody>
+			</table>
+
+			<table>
+				<caption>Single plugins for {label(n)}, for your own server</caption>
+				<thead>
+					<tr>
+						<th scope="col">Plugin</th>
+						<th scope="col">Price (USD)</th>
+						<th scope="col">What it adds</th>
+					</tr>
+				</thead>
+				<tbody>
+					{prices.plugins.map((p) => (
+						<tr>
+							<th scope="row"><a href={p.url}>{p.name}</a></th>
+							<td data-label="Price (USD)">{p.prices[i] === 0 ? 'Free' : usd(p.prices[i])}</td>
+							<td data-label="What it adds">{p.adds}</td>
+						</tr>
+					))}
+				</tbody>
+			</table>
+		</section>
+	))}
+
+	<p class="lt-price-note">Plugin and bundle prices are paid once and include the first year of updates. Leantime Cloud is per user. Prices checked on {checked}. For current prices, see the <a href="https://leantime.io/pricing/">pricing page</a> and the <a href="https://marketplace.leantime.io/">Leantime Marketplace</a>.</p>
 </div>
 
 <style>
-	.lt-price-table {
+	.lt-price table {
 		width: 100%;
 	}
-	.lt-price-table th[scope='row'] {
+	.lt-price caption {
+		caption-side: top;
+		text-align: start;
+		font-weight: 600;
+		padding-block: 0.5rem;
+		color: var(--sl-color-white);
+	}
+	.lt-price th[scope='row'] {
 		font-weight: 600;
 	}
-	.lt-price-hint {
-		display: block;
-		font-weight: 400;
-		color: var(--sl-color-gray-2);
+	/* Price column: numbers line up, and the eye finds them first. */
+	.lt-price td:nth-of-type(1) {
+		font-variant-numeric: tabular-nums;
+		font-weight: 600;
+		white-space: nowrap;
 	}
-	.lt-price-sum td,
-	.lt-price-sum th {
-		color: var(--sl-color-gray-2);
+	.lt-price tbody tr:hover {
+		background: color-mix(in srgb, var(--sl-color-text-accent) 8%, transparent);
+	}
+	.lt-price-size + .lt-price-size {
+		margin-block-start: 2rem;
 	}
 	.lt-price-note {
 		color: var(--sl-color-gray-2);
 	}
+	/* Phones: each row becomes a small card, with its column names as labels. The markup stays a table. */
+	@media (max-width: 40rem) {
+		.lt-price table,
+		.lt-price tbody,
+		.lt-price tr,
+		.lt-price th[scope='row'],
+		.lt-price td {
+			display: block;
+			width: auto;
+		}
+		.lt-price thead {
+			position: absolute;
+			width: 1px;
+			height: 1px;
+			overflow: hidden;
+			clip: rect(0 0 0 0);
+		}
+		.lt-price tbody tr {
+			padding-block: 0.5rem;
+			border-block-end: 1px solid var(--sl-color-gray-5);
+		}
+		.lt-price th[scope='row'],
+		.lt-price td {
+			border: 0;
+			padding: 0.15rem 0;
+		}
+		.lt-price caption {
+			display: block;
+			width: 100%;
+		}
+		.lt-price th[scope='row'] + td,
+		.lt-price td + td {
+			margin-block-start: 0 !important;
+		}
+		.lt-price td::before {
+			content: attr(data-label) ': ';
+			font-weight: 600;
+			color: var(--sl-color-gray-2);
+		}
+		.lt-price td:nth-of-type(1) {
+			white-space: normal;
+		}
+	}
 	/* With the script: one team size at a time. */
-	.lt-price[data-picked] [data-size]:not([data-on]) {
+	.lt-price[data-picked] .lt-price-size:not([data-on]) {
 		display: none;
 	}
 </style>
@@ -94,7 +183,7 @@ const label = (n: number) => (n === 3 ? '1–3 users' : `Up to ${n} users`);
 	const select = root?.querySelector<HTMLSelectElement>('#lt-price-size');
 	if (root && select) {
 		const show = (size: string) => {
-			root.querySelectorAll<HTMLElement>('[data-size]').forEach((el) => el.toggleAttribute('data-on', el.dataset.size === size));
+			root.querySelectorAll<HTMLElement>('.lt-price-size').forEach((el) => el.toggleAttribute('data-on', el.dataset.size === size));
 			root.setAttribute('data-picked', size);
 		};
 		const fromUrl = new URLSearchParams(location.search).get('users');
