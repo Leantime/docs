@@ -1,0 +1,161 @@
+---
+title: "Compare Leantime editions and prices"
+description: "Leantime open source, open source with plugins, and Leantime Cloud compared: every feature, what each costs, and how to try the plugins in a Cloud trial."
+head:
+  - tag: title
+    content: "Leantime pricing and editions: open source, plugins or Cloud"
+---
+
+Leantime comes three ways. The open source edition is free, and you run it on your own server. Plugins add features to it, one at a time or all together in a bundle. Leantime Cloud is hosted by us and has the plugins already on.
+
+This page helps you choose. It compares every feature and lists what each option costs. It also shows where to find each plugin in a Cloud trial.
+
+## Which one fits you?
+
+Pick the option that matches how you want to run Leantime:
+
+| If you… | Choose | Why |
+| --- | --- | --- |
+| Want to run it yourself and pay nothing | **Open source** | All core features, on your own server. You install, update and back it up. |
+| Run it yourself and need a few extra features | **Open source + plugins** | Buy only the plugins you need, sized by your number of users. |
+| Run it yourself and want everything | **Open source + the plugin bundle** | Every plugin in one license, for less than buying them one by one. |
+| Don't want to run a server | **Leantime Cloud** | We host, update and back it up. Every plugin is on, except Advanced Authentication. |
+| Aren't sure yet | **A Cloud trial** | Try every feature for 14 days, then decide where to run it. |
+
+Your next step:
+
+- **Leantime Cloud:** [Start your free trial](https://accounts.leantime.io/accounts/register)
+- **Open source:** [Download Leantime](https://leantime.io/download-leantime/), then follow the [install guide](/installation/installation-types/)
+- **Plugins:** [Get plugins](https://marketplace.leantime.io/), or [get the bundle](https://marketplace.leantime.io/product-category/bundles/)
+- **Not sure:** [Try the plugins free in Cloud](https://accounts.leantime.io/accounts/register)
+
+You can move later. A self-hosted Leantime can move to Cloud. A Cloud workspace can move to your own server too (see [Export your data](/using-leantime/export-data/)).
+
+## What does each option cost?
+
+Open source is free. Plugins start at $19, the bundle at $99, and Leantime Cloud at $8 per user per month. Prices checked on December 21, 2026. For current prices, see the [pricing page](https://leantime.io/pricing/) and the [Leantime Marketplace](https://marketplace.leantime.io/).
+
+| Option | Price |
+| --- | --- |
+| **Open source** | Free, under the AGPLv3 license |
+| **One plugin** | From $19 to $39 for up to 3 users. The price grows with your number of users. |
+| **Plugin bundle** (every plugin) | $99 for up to 3 users, $149 for up to 10, $319 for up to 25, $549 for up to 50, $959 for up to 100 |
+| **Leantime Cloud** | $10 per user per month billed monthly, or $8 per user per month billed yearly |
+
+**Plugins and the bundle** are licenses you pay for once. Each one includes a year of updates. After that, the plugin keeps working. Renew to get newer versions (see [Do I have to pay every year?](/installation/buy-plugins/#do-i-have-to-pay-every-year)).
+
+**Leantime Cloud** starts with a 14-day trial, with no card needed. Add a card during the trial, and you get a full month. There are no limits on projects or to-dos (see [How does the free trial work?](/using-leantime/cloud-billing/#how-does-the-free-trial-work)).
+
+## How do the features compare?
+
+"Core" means the feature is in the free open source edition. "Plugin" means you add it to your own server from the marketplace. Every feature marked "Yes" under Cloud is in the Cloud trial too.
+
+### Projects and to-dos
+
+| Feature | Open source | Open source + plugins | Cloud |
+| --- | --- | --- | --- |
+| To-dos with Kanban, table and list views, subtasks and collaborators | Core | Yes | Yes |
+| Custom statuses and Kanban swimlanes | Core | Yes | Yes |
+| Milestones on a timeline (Gantt), with dependencies between milestones | Core | Yes | Yes |
+| Sprints, backlog and burndown | Core | Yes | Yes |
+| Ideas board, Retrospectives and Blueprints (Lean Canvas, SWOT and more) | Core | Yes | Yes |
+| Reports: project status, burndown and cumulative flow | Core | Yes | Yes |
+| CSV and Excel import, with Jira, Trello and other exports recognised | Core | Yes | Yes |
+| Comments, @mentions and reactions | Core | Yes | Yes |
+| [Recurring Tasks](/plugins/recurring-todos/): to-dos that repeat | No | Plugin | Yes |
+| [Custom Fields](/plugins/custom-fields/): your own fields on to-dos | No | Plugin | Yes |
+
+### Time and planning
+
+| Feature | Open source | Open source + plugins | Cloud |
+| --- | --- | --- | --- |
+| Timers, timesheets, billable hours and CSV export | Core | Yes | Yes |
+| My Work dashboard and My Calendar | Core | Yes | Yes |
+| Calendar feed for Google, Outlook or Apple Calendar | Core | Yes | Yes |
+| [Weekly Planner](/plugins/weekly-planner/): put to-dos on the day you'll work on them | No | Plugin | Yes |
+| [Pomodoro Timer](/plugins/pomodoro/): focus sessions with breaks | No | Plugin | Yes |
+| [CalDAV Calendar Sync](/plugins/caldav/): two-way sync with Nextcloud, Apple Calendar and other calendar apps | No | Free plugin | Ask us |
+| [Daily Intentions](/plugins/daily-intentions/): plan when you'll start a to-do and the first step | No | No | Yes |
+
+### Docs and notes
+
+| Feature | Open source | Open source + plugins | Cloud |
+| --- | --- | --- | --- |
+| Docs (project wiki), with templates | Core | Yes | Yes |
+| Files on to-dos and a file library per project | Core | Yes | Yes |
+| [Notes](/plugins/notes/): private notes for each person | No | Plugin | Yes |
+| [Whiteboards](/plugins/whiteboards/): sketches, flows and mind maps | No | Plugin | Yes |
+
+### Goals, strategy and programs
+
+| Feature | Open source | Open source + plugins | Cloud |
+| --- | --- | --- | --- |
+| Goals with a number to reach, linked to milestones | Core | Yes | Yes |
+| Logic Model blueprint | Core | Yes | Yes |
+| [Strategy Pro](/plugins/strategy-pro/): strategies with focus areas and goals above your projects, and a strategy report | No | Plugin | Yes |
+| [Programs](/plugins/programs/): groups of projects, with people's hours, budget and partners | No | Plugin | Yes |
+
+### Admin and security
+
+| Feature | Open source | Open source + plugins | Cloud |
+| --- | --- | --- | --- |
+| Six built-in roles, and a different role per project | Core | Yes | Yes |
+| Clients with access to their own projects | Core | Yes | Yes |
+| Two-factor authentication | Core | Yes | Yes |
+| Switch features on or off per project | Core | Yes | Yes |
+| Your logo and colors | Core | Yes | Yes |
+| [Custom Roles](/plugins/custom-roles/): your own roles, with exactly what each can do | No | Plugin | Yes |
+| Single sign-on with OpenID Connect, and LDAP | Core | Yes | No |
+| [Advanced Authentication](/plugins/advanced-authentication/): SAML, sign-in with Google, Microsoft and others, and the mobile app | No | Plugin | No. Cloud has its own sign-in. |
+| Your server, your backups and updates | You run it | You run it | We run it |
+
+### Integrations and AI
+
+| Feature | Open source | Open source + plugins | Cloud |
+| --- | --- | --- | --- |
+| Project updates to Slack, Discord, Mattermost, Telegram and Zulip | Core | Yes | Yes |
+| JSON-RPC API with API keys and personal access tokens | Core | Yes | Yes |
+| [MCP Server](/installation/leantime-mcp/): let Claude, ChatGPT and other AI assistants work in Leantime | No | Plugin | Yes |
+| Built-in AI assistant | No | No | Yes |
+| [Leantime Mobile](/using-leantime/mobile-app/) for iPhone and Android | Needs Advanced Authentication | Needs Advanced Authentication | Yes |
+
+AI is optional. Leantime works fully without it.
+
+### Support
+
+| | Open source | Open source + plugins | Cloud |
+| --- | --- | --- | --- |
+| Community help on [Discord](https://discord.gg/4zMzJtAq9z) and [GitHub](https://github.com/Leantime/leantime/issues) | Yes | Yes | Yes |
+| Email support | No | Priority email support while your plan is active | Yes |
+
+## Try the plugins for free
+
+Every plugin except Advanced Authentication is on in a Cloud trial. Start a trial and try each one with your own projects. Then decide how you want to run Leantime.
+
+- **[Weekly Planner](/using-leantime/weekly-planner/):** put to-dos on the day you'll work on them. Find it under **My Work → Weekly Planner**. [Try it in Cloud](https://accounts.leantime.io/accounts/register) · [Buy it for self-hosted](https://marketplace.leantime.io/product/weekly-planner/)
+- **[Strategy Pro](/using-leantime/strategies/):** set out what you're working toward, with focus areas and measurable goals. Open the project menu at the top. Click **Start something new**, then **Create a Strategy**. [Try it in Cloud](https://accounts.leantime.io/accounts/register) · [Buy it for self-hosted](https://marketplace.leantime.io/product/leantime-strategies/)
+- **[Programs](/using-leantime/programs/):** group projects that work toward the same result. Open the project menu at the top. Click **Start something new**, then **Create a Program**. [Try it in Cloud](https://accounts.leantime.io/accounts/register) · [Buy it for self-hosted](https://marketplace.leantime.io/product/leantime-program-plans/)
+- **[Whiteboards](/using-leantime/whiteboards/):** draw flows, sketches and mind maps. Open a project. Click **Whiteboards** in the left menu, under **Make**. [Try it in Cloud](https://accounts.leantime.io/accounts/register) · [Buy it for self-hosted](https://marketplace.leantime.io/product/leantime-whiteboards/)
+- **[Notes](/using-leantime/notes/):** keep private notes. Click **My Work** at the top, then **Notes** in the left menu. [Try it in Cloud](https://accounts.leantime.io/accounts/register) · [Buy it for self-hosted](https://marketplace.leantime.io/product/leantime-notes/)
+- **[Custom Fields](/using-leantime/custom-fields/):** add your own fields to to-dos. Click **Company** at the top, then **Custom Fields** in the left menu. [Try it in Cloud](https://accounts.leantime.io/accounts/register) · [Buy it for self-hosted](https://marketplace.leantime.io/product/leantime-customfields/)
+- **[Recurring Tasks](/using-leantime/task-management/#how-do-i-make-a-to-do-repeat):** make a to-do repeat. Open a to-do and click **Recurring** (↻), next to **Due Date**. [Try it in Cloud](https://accounts.leantime.io/accounts/register) · [Buy it for self-hosted](https://marketplace.leantime.io/product/recurring-tasks/)
+- **[Pomodoro Timer](/using-leantime/my-work-dashboard/#how-do-i-use-the-pomodoro-timer):** work in focused blocks with breaks. Find the **Pomodoro Timer** box on **My Work**. [Try it in Cloud](https://accounts.leantime.io/accounts/register) · [Buy it for self-hosted](https://marketplace.leantime.io/product/leantime-pomodoro/)
+- **[Custom Roles](/using-leantime/custom-roles/):** make your own roles and choose what each can do. Open **Company → Roles & Permissions**. [Try it in Cloud](https://accounts.leantime.io/accounts/register) · [Buy it for self-hosted](https://marketplace.leantime.io/product/custom-roles/)
+- **[MCP Server](/installation/leantime-mcp/):** connect Claude, ChatGPT or another AI assistant to your workspace. See [Connect your AI assistant](/installation/leantime-mcp/#step-3-connect-your-ai-assistant). [Try it in Cloud](https://accounts.leantime.io/accounts/register) · [Buy it for self-hosted](https://marketplace.leantime.io/product/mcp-server/)
+
+Want them all on your own server? [Get the bundle](https://marketplace.leantime.io/product-category/bundles/). It costs less than buying the plugins one by one.
+
+## Related
+
+- [What can Leantime do?](/getting-started/features/)
+- [Buy a plugin from the Leantime Marketplace](/installation/buy-plugins/)
+- [Plugins: every plugin and what it adds](/installation/using-plugins/)
+- [Leantime Cloud billing and the free trial](/using-leantime/cloud-billing/)
+- [Choose how to install Leantime](/installation/installation-types/)
+
+## Get started
+
+- **Leantime Cloud:** [Start your free trial](https://accounts.leantime.io/accounts/register)
+- **Open source:** [Download Leantime](https://leantime.io/download-leantime/) and follow the [install guide](/installation/installation-types/)
+- **Plugins:** [Get plugins](https://marketplace.leantime.io/), or [get the bundle](https://marketplace.leantime.io/product-category/bundles/)
+- **Not sure:** [Try the plugins free in Cloud](https://accounts.leantime.io/accounts/register)
