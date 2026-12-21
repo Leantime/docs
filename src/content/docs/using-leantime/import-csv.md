@@ -179,7 +179,7 @@ Export one project at a time if you can. A Jira project that isn't in Leantime y
 
 **A large project?** Jira Cloud exports up to 10,000 work items at once. For more, split the search into smaller parts and import each file. For example, split by year with `created >= 2025-01-01`. If two files overlap, Leantime recognises the rows it imported before. The **Check** step asks whether to update them or import them as new. See Atlassian's [Export search results](https://support.atlassian.com/jira-software-cloud/docs/export-search-results/) and [Export over 10,000 work items](https://support.atlassian.com/jira/kb/export-over-10-000-work-items-in-jira-cloud/).
 
-**Current fields instead of all fields?** Leantime may not recognise the file as a Jira export. It still imports, but you match more columns yourself. The parent links may be missing too.
+**Current fields instead of all fields?** Leantime usually still recognises the file as a Jira export. But only the columns you had showing come along. Without Parent and Sprint, epics, sub-tasks and sprints can't be put back together. If you hid most columns, Leantime may not recognise the file at all.
 
 ### What happens when I import from Jira?
 
@@ -213,7 +213,7 @@ A to-do has one sprint in Leantime. A Jira issue that was in several sprints goe
 
 #### Which Jira columns can't be imported yet?
 
-Reporter, Creator, Updated, Resolved, Time Spent, Comment, Watchers, Attachment, Fix versions and Rank. They're marked **Leantime can't import this yet**. Set them to **Keep in the description** to keep their text with each to-do.
+Reporter, Creator, Updated, Resolved, Time Spent, Comment, Watchers, Attachment, Fix versions, Rank and Parent summary. They're marked **Leantime can't import this yet**. Set them to **Keep in the description** to keep their text with each to-do.
 
 Next to Parent, Parent id and Epic Link, the page says **Used to put epics, stories and sub-tasks together on the next step**. Issue key and Issue id are **Kept for links and re-imports**.
 
