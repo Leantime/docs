@@ -36,7 +36,7 @@ const everyPlugin = (i: number) => prices.plugins.reduce((sum, p) => sum + p.pri
 				<thead>
 					<tr>
 						<th scope="col">Option</th>
-						<th scope="col">First year</th>
+						<th scope="col">First-year price</th>
 						<th scope="col">How you pay</th>
 						<th scope="col">What you get</th>
 					</tr>
@@ -44,31 +44,31 @@ const everyPlugin = (i: number) => prices.plugins.reduce((sum, p) => sum + p.pri
 				<tbody>
 					<tr>
 						<th scope="row">Leantime Cloud, yearly</th>
-						<td data-label="First year">{usd(prices.cloud.yearlyPerUserPerMonth * 12 * n)}</td>
+						<td data-label="First-year price">{usd(prices.cloud.yearlyPerUserPerMonth * 12 * n)}</td>
 						<td data-label="How you pay">Billed yearly: $8 per user per month, for {n} users</td>
 						<td data-label="What you get">Every plugin except Advanced Authentication. We host and update it.</td>
 					</tr>
 					<tr>
 						<th scope="row">Leantime Cloud, monthly</th>
-						<td data-label="First year">{usd(prices.cloud.monthlyPerUser * 12 * n)}</td>
+						<td data-label="First-year price">{usd(prices.cloud.monthlyPerUser * 12 * n)}</td>
 						<td data-label="How you pay">Billed monthly: {usd(prices.cloud.monthlyPerUser * n)} a month ($10 per user), for {n} users</td>
 						<td data-label="What you get">The same as yearly</td>
 					</tr>
 					<tr>
 						<th scope="row">Open source</th>
-						<td data-label="First year">$0</td>
-						<td data-label="How you pay">Free (AGPLv3), plus your own server</td>
+						<td data-label="First-year price">$0</td>
+						<td data-label="How you pay">Free (AGPLv3)</td>
 						<td data-label="What you get">All core features. You host it.</td>
 					</tr>
 					<tr>
 						<th scope="row">Open source + the plugin bundle</th>
-						<td data-label="First year">{bundlePrice(n) ? usd(bundlePrice(n)) : 'Not sold'}</td>
+						<td data-label="First-year price">{bundlePrice(n) ? usd(bundlePrice(n)) : 'Not sold'}</td>
 						<td data-label="How you pay">{bundlePrice(n) ? 'One-time, includes the first year of updates' : 'The bundle goes up to 100 users. Buy plugins one by one.'}</td>
 						<td data-label="What you get">Every plugin, on your own server</td>
 					</tr>
 					<tr>
 						<th scope="row">Open source + every plugin bought one by one</th>
-						<td data-label="First year">{usd(everyPlugin(i))}</td>
+						<td data-label="First-year price">{usd(everyPlugin(i))}</td>
 						<td data-label="How you pay">One-time, includes the first year of updates</td>
 						<td data-label="What you get">Every plugin, on your own server</td>
 					</tr>
@@ -97,7 +97,7 @@ const everyPlugin = (i: number) => prices.plugins.reduce((sum, p) => sum + p.pri
 		</section>
 	))}
 
-	<p class="lt-price-note">"First year" puts every option on the same footing. Plugins and the bundle are paid once and include the first year of updates. Their updates plan then renews each year until you cancel it. Leantime Cloud is per user, every month or every year. Prices checked on {checked}. For current prices, see the <a href="https://leantime.io/pricing/">pricing page</a> and the <a href="https://marketplace.leantime.io/">Leantime Marketplace</a>.</p>
+	<p class="lt-price-note">The first-year price puts every option on the same footing. Plugins and the bundle are paid once and include the first year of updates. Their updates plan then renews each year until you cancel it. Leantime Cloud is per user, every month or every year. Prices checked on {checked}. For current prices, see the <a href="https://leantime.io/pricing/">pricing page</a> and the <a href="https://marketplace.leantime.io/">Leantime Marketplace</a>.</p>
 </div>
 
 <style>
