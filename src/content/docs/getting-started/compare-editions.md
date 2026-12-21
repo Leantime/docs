@@ -33,7 +33,7 @@ You can move later. A self-hosted Leantime can move to Cloud. A Cloud workspace 
 
 ## What does each option cost?
 
-Open source is free. Plugins start at $19, the bundle at $99, and Leantime Cloud at $8 per user per month. Prices checked on December 21, 2026. For current prices, see the [pricing page](https://leantime.io/pricing/) and the [Leantime Marketplace](https://marketplace.leantime.io/).
+Open source is free. Plugins start at $19 and the bundle at $99. Leantime Cloud starts at $8 per user per month. Prices checked on December 21, 2026. For current prices, see the [pricing page](https://leantime.io/pricing/) and the [Leantime Marketplace](https://marketplace.leantime.io/).
 
 | Option | Price |
 | --- | --- |
@@ -74,7 +74,7 @@ Open source is free. Plugins start at $19, the bundle at $99, and Leantime Cloud
 | Calendar feed for Google, Outlook or Apple Calendar | Core | Yes | Yes |
 | [Weekly Planner](/plugins/weekly-planner/): put to-dos on the day you'll work on them | No | Plugin | Yes |
 | [Pomodoro Timer](/plugins/pomodoro/): focus sessions with breaks | No | Plugin | Yes |
-| [CalDAV Calendar Sync](/plugins/caldav/): two-way sync with Nextcloud, Apple Calendar and other calendar apps | No | Free plugin | Ask us |
+| [CalDAV Calendar Sync](/plugins/caldav/): two-way sync with Nextcloud, Apple Calendar and other calendar apps | No | Free plugin | Yes |
 | [Daily Intentions](/plugins/daily-intentions/): plan when you'll start a to-do and the first step | No | No | Yes |
 
 ### Docs and notes
@@ -132,16 +132,105 @@ AI is optional. Leantime works fully without it.
 
 Every plugin except Advanced Authentication is on in a Cloud trial. Start a trial and try each one with your own projects. Then decide how you want to run Leantime.
 
-- **[Weekly Planner](/using-leantime/weekly-planner/):** put to-dos on the day you'll work on them. Find it under **My Work → Weekly Planner**. [Try it in Cloud](https://accounts.leantime.io/accounts/register) · [Buy it for self-hosted](https://marketplace.leantime.io/product/weekly-planner/)
-- **[Strategy Pro](/using-leantime/strategies/):** set out what you're working toward, with focus areas and measurable goals. Open the project menu at the top. Click **Start something new**, then **Create a Strategy**. [Try it in Cloud](https://accounts.leantime.io/accounts/register) · [Buy it for self-hosted](https://marketplace.leantime.io/product/leantime-strategies/)
-- **[Programs](/using-leantime/programs/):** group projects that work toward the same result. Open the project menu at the top. Click **Start something new**, then **Create a Program**. [Try it in Cloud](https://accounts.leantime.io/accounts/register) · [Buy it for self-hosted](https://marketplace.leantime.io/product/leantime-program-plans/)
-- **[Whiteboards](/using-leantime/whiteboards/):** draw flows, sketches and mind maps. Open a project. Click **Whiteboards** in the left menu, under **Make**. [Try it in Cloud](https://accounts.leantime.io/accounts/register) · [Buy it for self-hosted](https://marketplace.leantime.io/product/leantime-whiteboards/)
-- **[Notes](/using-leantime/notes/):** keep private notes. Click **My Work** at the top, then **Notes** in the left menu. [Try it in Cloud](https://accounts.leantime.io/accounts/register) · [Buy it for self-hosted](https://marketplace.leantime.io/product/leantime-notes/)
-- **[Custom Fields](/using-leantime/custom-fields/):** add your own fields to to-dos. Click **Company** at the top, then **Custom Fields** in the left menu. [Try it in Cloud](https://accounts.leantime.io/accounts/register) · [Buy it for self-hosted](https://marketplace.leantime.io/product/leantime-customfields/)
-- **[Recurring Tasks](/using-leantime/task-management/#how-do-i-make-a-to-do-repeat):** make a to-do repeat. Open a to-do and click **Recurring** (↻), next to **Due Date**. [Try it in Cloud](https://accounts.leantime.io/accounts/register) · [Buy it for self-hosted](https://marketplace.leantime.io/product/recurring-tasks/)
-- **[Pomodoro Timer](/using-leantime/my-work-dashboard/#how-do-i-use-the-pomodoro-timer):** work in focused blocks with breaks. Find the **Pomodoro Timer** box on **My Work**. [Try it in Cloud](https://accounts.leantime.io/accounts/register) · [Buy it for self-hosted](https://marketplace.leantime.io/product/leantime-pomodoro/)
-- **[Custom Roles](/using-leantime/custom-roles/):** make your own roles and choose what each can do. Open **Company → Roles & Permissions**. [Try it in Cloud](https://accounts.leantime.io/accounts/register) · [Buy it for self-hosted](https://marketplace.leantime.io/product/custom-roles/)
-- **[MCP Server](/installation/leantime-mcp/):** connect Claude, ChatGPT or another AI assistant to your workspace. See [Connect your AI assistant](/installation/leantime-mcp/#step-3-connect-your-ai-assistant). [Try it in Cloud](https://accounts.leantime.io/accounts/register) · [Buy it for self-hosted](https://marketplace.leantime.io/product/mcp-server/)
+This is where you find each plugin once you're signed in. The outlined item in each picture is where you click.
+
+### Weekly Planner
+
+Put to-dos on the day you'll work on them. Due dates stay as they are. See [how to use Weekly Planner](/using-leantime/weekly-planner/).
+
+**Where:** Click **My Work** at the top, then **Weekly Planner** in the left menu.
+
+![My Work with Weekly Planner outlined in the left menu: ideas for this week on the left, and a column for each day](/_images/getting-started/leantime-find-weekly-planner.webp)
+
+[Try it in Cloud](https://accounts.leantime.io/accounts/register) · [Buy it for self-hosted](https://marketplace.leantime.io/product/weekly-planner/)
+
+### Strategy Pro
+
+Set out what you're working toward, with focus areas and goals you can measure. See [how to use Strategy Pro](/using-leantime/strategies/).
+
+**Where:** Open the project menu at the top left and pick your strategy. To make one, click **Start something new** and then **Create a Strategy**. A strategy opens on its **Strategy Overview**.
+
+![A strategy's overview: the project menu at the top left (outlined) shows the strategy, with Goals & Outcomes, Logic Model and Report in the left menu](/_images/getting-started/leantime-find-strategy.webp)
+
+[Try it in Cloud](https://accounts.leantime.io/accounts/register) · [Buy it for self-hosted](https://marketplace.leantime.io/product/leantime-strategies/)
+
+### Programs
+
+Group projects that work toward the same result. See their to-dos, timeline and people's time in one place. See [how to use Programs](/using-leantime/programs/).
+
+**Where:** Open the project menu at the top left and pick your program. To make one, click **Start something new** and then **Create a Program**. Some screens call a program a **Plan**.
+
+![A program's dashboard: the project menu at the top left (outlined) shows the program, with Projects, Tasks, Timeline and Resources in the left menu](/_images/getting-started/leantime-find-programs.webp)
+
+[Try it in Cloud](https://accounts.leantime.io/accounts/register) · [Buy it for self-hosted](https://marketplace.leantime.io/product/leantime-program-plans/)
+
+### Whiteboards
+
+Draw floor plans, flows and mind maps inside a project. See [how to use Whiteboards](/using-leantime/whiteboards/).
+
+**Where:** Open a project. In the left menu, open **Make** and click **Whiteboards**.
+
+![A project's Whiteboards page, with Whiteboards outlined in the left menu under Make](/_images/getting-started/leantime-find-whiteboards.webp)
+
+[Try it in Cloud](https://accounts.leantime.io/accounts/register) · [Buy it for self-hosted](https://marketplace.leantime.io/product/leantime-whiteboards/)
+
+### Notes
+
+Keep private notes that don't belong in a project yet. See [how to use Notes](/using-leantime/notes/).
+
+**Where:** Click **My Work** at the top, then **Notes** in the left menu.
+
+![My Work with Notes outlined in the left menu, and the new note editor](/_images/getting-started/leantime-find-notes.webp)
+
+[Try it in Cloud](https://accounts.leantime.io/accounts/register) · [Buy it for self-hosted](https://marketplace.leantime.io/product/leantime-notes/)
+
+### Custom Fields
+
+Add your own fields to to-dos, like a budget code or a stage. See [how to use Custom Fields](/using-leantime/custom-fields/).
+
+**Where:** Click **Company** at the top. Then click **Custom Fields** under **Administration** in the left menu. Then fill in the fields on each to-do's **Custom Fields** tab.
+
+![Company with Custom Fields outlined in the left menu under Administration, and the New field form](/_images/getting-started/leantime-find-custom-fields.webp)
+
+[Try it in Cloud](https://accounts.leantime.io/accounts/register) · [Buy it for self-hosted](https://marketplace.leantime.io/product/leantime-customfields/)
+
+### Recurring Tasks
+
+Make a to-do come back on a schedule, like every Monday. See [how to use Recurring Tasks](/using-leantime/task-management/#how-do-i-make-a-to-do-repeat).
+
+**Where:** Open any to-do. Click **Recurring**, under **Due Date**.
+
+![An open to-do with the Recurring link outlined under the due date](/_images/getting-started/leantime-find-recurring-tasks.webp)
+
+[Try it in Cloud](https://accounts.leantime.io/accounts/register) · [Buy it for self-hosted](https://marketplace.leantime.io/product/recurring-tasks/)
+
+### Pomodoro Timer
+
+Work in focused blocks with short breaks. See [how to use Pomodoro Timer](/using-leantime/my-work-dashboard/#how-do-i-use-the-pomodoro-timer).
+
+**Where:** Click **My Work** at the top. Find the **Pomodoro Timer** box on your dashboard. If it isn't there, switch it on in the Widget Manager.
+
+![The Pomodoro Timer box on My Work](/_images/plugins/leantime-pomodoro-timer-widget.webp)
+
+[Try it in Cloud](https://accounts.leantime.io/accounts/register) · [Buy it for self-hosted](https://marketplace.leantime.io/product/leantime-pomodoro/)
+
+### Custom Roles
+
+Make your own roles and choose exactly what each one can do. See [how to use Custom Roles](/using-leantime/custom-roles/).
+
+**Where:** Click **Company** at the top. Then click **Roles & Permissions** under **Administration** in the left menu.
+
+![Company with Roles & Permissions outlined in the left menu, and the list of roles](/_images/getting-started/leantime-find-custom-roles.webp)
+
+[Try it in Cloud](https://accounts.leantime.io/accounts/register) · [Buy it for self-hosted](https://marketplace.leantime.io/product/custom-roles/)
+
+### MCP Server
+
+Connect Claude, ChatGPT or another AI assistant to your workspace. It can then read and update your projects.
+
+**Where:** in your AI assistant, not in Leantime. Add `https://yourteam.leantime.io/mcp` as a custom connector and sign in. Use your own workspace name in place of yourteam. See [Connect your AI assistant](/installation/leantime-mcp/#step-3-connect-your-ai-assistant).
+
+[Try it in Cloud](https://accounts.leantime.io/accounts/register) · [Buy it for self-hosted](https://marketplace.leantime.io/product/mcp-server/)
 
 Want them all on your own server? [Get the bundle](https://marketplace.leantime.io/product-category/bundles/). It costs less than buying the plugins one by one.
 
