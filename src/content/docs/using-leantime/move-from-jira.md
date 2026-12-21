@@ -40,20 +40,20 @@ Most Jira ideas have the same or a similar name in Leantime. These four tables c
 | --- | --- | --- |
 | Issue | **To-do** | The unit of work. Each to-do has a status, priority, effort, assignee, due date and tags (see [What's on a to-do?](/using-leantime/task-management/#whats-on-a-to-do)). |
 | Issue types (Story, Bug, Task) | **Type**: Task, Story or Bug | Under **Organization** on the to-do. Filter and group the board by type. |
-| Epic | Usually a **milestone** | A milestone has dates, an owner and a progress bar, and shows on the timeline. The import asks if epics become milestones or to-dos. |
+| Epic | Usually a **milestone** | A milestone has dates, an owner and a progress bar, and shows on the timeline. The import asks if epics become milestones or to-dos. As milestones, the work in each epic goes into it. |
 | Sub-task | **Subtask** | A to-do of its own, with its own assignee and status, under its parent (see [How do I break a to-do into subtasks?](/using-leantime/task-management/#how-do-i-break-a-to-do-into-subtasks)). |
-| Story points | **Effort** | Sizes from < 2min to XXL. The import turns story points into sizes: 1 is XS, 2 is S, 3 is M, 5 is L, 8 is XL and 13 is XXL. |
+| Story points | **Effort** | Sizes from < 2min to XXL. The import turns story points into sizes: 1 is XS, 2 is S, 3 is M, 5 is L, 8 is XL and 13 is XXL. Any other number is flagged on the **Check** step, to pick a size. |
 | Original and remaining estimate | **Planned Hours** and **Hours Left** | The import brings both over, in hours. |
 | Priority (Highest to Lowest) | **Priority**: Critical, High, Medium, Low, Lowest | Jira's Highest is Leantime's Critical. |
 | Labels | **Tags** | Your own labels, to find related to-dos. |
 | Components | **Tags**, or a milestone | Leantime has no components. The import adds each component as a tag. |
-| Watchers | **Collaborators** | Collaborators hear about every change to the to-do (see [Can a to-do have more than one person?](/using-leantime/task-management/#can-a-to-do-have-more-than-one-person)). |
+| Watchers | **Collaborators** | Collaborators hear about every change to the to-do (see [Can a to-do have more than one person?](/using-leantime/task-management/#can-a-to-do-have-more-than-one-person)). The import doesn't add them. |
 | Reporter | **Created by** | At the top of the to-do. The import sets it to the person who imports. |
 | Issue links (blocks, is blocked by) | **Blocked** status, or milestone **Depends On** | To-dos don't link to each other, except as subtasks. Milestones can depend on each other (see [Can one to-do depend on another?](/using-leantime/task-management/#can-one-to-do-depend-on-another)). |
 | Comments and @mentions | **Discussion** | On every to-do, with @mentions and reactions (see [Comments](/using-leantime/comments/)). |
 | Attachments | **Files** | A tab on every to-do, and a library per project (see [Files](/using-leantime/files/)). |
 | Work log | **Time tracking** | Log time on a to-do, or run a timer (see [Time tracking](/using-leantime/timesheets/)). |
-| Custom fields | The [Custom Fields](/using-leantime/custom-fields/) plugin | Several common Jira custom fields have their own place in Leantime: story points (**Effort**), start date (**Work Start**), sprint (**Sprint**) and epic link (**Milestone**). |
+| Custom fields | The [Custom Fields](/using-leantime/custom-fields/) plugin | Several common Jira custom fields have their own place in Leantime: story points (**Effort**), start date (**Work Start**), sprint (**Sprint**) and epic link (**Milestone**, when epics become milestones). |
 
 ### Planning
 
@@ -90,18 +90,18 @@ Most Jira ideas have the same or a similar name in Leantime. These four tables c
 
 Set up the team first, then let the import do the rest. It takes a few minutes, and the import lands in the right places.
 
-1. **Add the team.** Invite everyone who has issues assigned in Jira (see [How do I add someone to Leantime?](/using-leantime/user-management/#how-do-i-add-someone-to-leantime)). The import finds people by name or email.
+1. **Add the team.** Invite everyone who has issues assigned in Jira (see [How do I add someone to Leantime?](/using-leantime/user-management/#how-do-i-add-someone-to-leantime)). The import finds people by email, or by full name. Jira exports display names, so each person's first and last name in Leantime must match their Jira name. Two people with the same name aren't matched. The import flags them.
 2. **Create the project** with the same name as in Jira. Add the team to it. Or let the import create the project for you. It offers to when a Jira project isn't in Leantime yet.
 3. **Check the statuses.** Every project starts with New, Blocked, In Progress, Waiting for Approval and Done. Rename or add statuses if your team needs them, but keep the list short.
-4. **Leave epics and sprints to the import.** It can turn epics into milestones and create the sprints your issues were in.
+4. **Leave epics and sprints to the import.** It can turn epics into milestones and create the sprints your issues were in. Jira's export has no sprint dates, so each new sprint takes its dates from its issues. Check them after the import.
 
 ## How do I bring my Jira issues over?
 
 Export your issues from Jira as a CSV file with all fields, then import it into Leantime. Leantime recognises a Jira export and asks only what it can't work out:
 
-- **Epics** become milestones or to-dos, as you choose. Stories go into their epic.
-- **Sub-tasks** go under their parent.
-- **Sprints** come along. Sprints that aren't in Leantime yet are created, if you say so.
+- **Epics** become milestones or to-dos, as you choose. As milestones, the work in each epic goes into it. As to-dos, its stories come in on their own.
+- **Sub-tasks** go under their parent, if the parent is in the file too. Otherwise they come in as to-dos, and the **Check** step says how many.
+- **Sprints** come along. Sprints that aren't in Leantime yet are created, if you say so. They take their dates from their issues, or start today if those have none.
 - **Statuses, priorities and types** are translated. You can undo each one.
 - **Story points and estimates** go into **Effort**, **Planned Hours** and **Hours Left**.
 
@@ -115,17 +115,19 @@ Most of an issue comes over. These parts don't, or need a step from you:
 
 | Not imported | What to do |
 | --- | --- |
-| **Comments and attachments** | Set the Comment columns to **Keep in the description** when you match the columns. Upload files that are still needed to the to-do's **Files**. |
-| **The reporter** | Each to-do shows the person who imported it under **Created by**. The created date comes over. |
+| **Comments and attachments** | Set the Comment columns to **Keep in the description** when you match the columns. Their text lands at the end of the description, as Jira wrote it in the export. Attachment columns only hold links into Jira, so upload files that are still needed to the to-do's **Files**. |
+| **The reporter and creator** | Each to-do shows the person who imported it under **Created by**. A new to-do keeps Jira's created date. An update keeps the to-do's own. |
 | **Issue links** | Use the **Blocked** status, or milestone dependencies, for work that waits on other work. |
 | **Fix versions** | Create a milestone for each release and move its to-dos in. |
-| **Work logs** | Time logged in Jira stays there. Log new time in Leantime. |
+| **Watchers** | Add the people who need to follow a to-do as **Collaborators**. |
+| **Work logs and time spent** | Time logged in Jira stays there. Log new time in Leantime. |
+| **Updated and resolved dates, and rank** | These stay in Jira. Leantime sets its own as people work. |
 | **Other custom fields** | For fields like Team, choose **Keep in the description**. To keep them as fields, set them up with the [Custom Fields](/using-leantime/custom-fields/) plugin first. |
 
 ## Tips for switching
 
 - **Move one project first.** Run it in Leantime for a week or two, then move the rest.
-- **Only bring what's open.** Filter the Jira export to unresolved issues. Done work can stay in Jira, or in the export file.
+- **Only bring what's open, plus its epics.** Filter the Jira export with `resolution = Unresolved OR issuetype = Epic`. Leave out a finished epic or parent, and its open work comes in without it. Done work can stay in Jira, or in the export file.
 - **Start with the default statuses.** Add more once the team knows which ones it needs.
 - **Show the team My Work:** their to-dos from every project, in one place.
 
