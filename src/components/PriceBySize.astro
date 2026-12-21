@@ -45,13 +45,13 @@ const everyPlugin = (i: number) => prices.plugins.reduce((sum, p) => sum + p.pri
 					<tr>
 						<th scope="row">Leantime Cloud, yearly</th>
 						<td data-label="First-year price">{usd(prices.cloud.yearlyPerUserPerMonth * 12 * n)}</td>
-						<td data-label="How you pay">Billed yearly: $8 per user per month, for {n} users</td>
+						<td data-label="How you pay">Billed yearly: {usd(prices.cloud.yearlyPerUserPerMonth)} per user per month, for {n} users</td>
 						<td data-label="What you get">Every plugin except Advanced Authentication. We host and update it.</td>
 					</tr>
 					<tr>
 						<th scope="row">Leantime Cloud, monthly</th>
 						<td data-label="First-year price">{usd(prices.cloud.monthlyPerUser * 12 * n)}</td>
-						<td data-label="How you pay">Billed monthly: {usd(prices.cloud.monthlyPerUser * n)} a month ($10 per user), for {n} users</td>
+						<td data-label="How you pay">Billed monthly: {usd(prices.cloud.monthlyPerUser * n)} a month ({usd(prices.cloud.monthlyPerUser)} per user), for {n} users</td>
 						<td data-label="What you get">The same as yearly</td>
 					</tr>
 					<tr>

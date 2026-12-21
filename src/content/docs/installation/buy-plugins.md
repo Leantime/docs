@@ -82,7 +82,7 @@ This is what each plugin adds to Leantime on your own server:
 | [MCP Server](/installation/leantime-mcp/) | Connects Claude, ChatGPT and other AI assistants to Leantime | Yes |
 | [Advanced Authentication](/plugins/advanced-authentication/) | Sign-in with Google, Microsoft, SAML and more, and the mobile app on your own server | No. Cloud has its own sign-in. |
 
-Everything else is in the free open source version. For where to find each plugin in a Cloud trial, and every feature side by side, see [Compare Leantime: open source, plugins or Cloud](/getting-started/compare-open-source-and-cloud/#try-the-plugins-for-free).
+Everything else is in the free open source version. For where to find each plugin in a Cloud trial, and every feature side by side, see [Compare Leantime: self-hosted, with plugins, or Cloud](/getting-started/compare-open-source-and-cloud/#try-the-plugins-for-free).
 
 ## What license are the plugins under?
 
