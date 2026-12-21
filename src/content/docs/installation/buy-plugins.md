@@ -23,7 +23,7 @@ On Leantime Cloud, there's nothing to buy. The marketplace plugins are already i
 ## Which do I need: a plugin or a bundle?
 
 - **A plugin** comes in sizes from **up to 3 users** to **up to 250 users**. Choose the size for everyone with an active account in your Leantime. That's not only the people who use the plugin. See [What does "up to 3 users" mean?](/installation/plugin-licenses/#what-does-up-to-3-users-mean) and [Which size do I need?](/installation/plugin-licenses/#which-size-do-i-need)
-- **A bundle** has all the plugins for one team size, in one purchase. The biggest bundle is for up to 50 users. With 4 or more plugins, a bundle often costs less (see [Should I buy a bundle?](/installation/plugin-licenses/#i-use-4-or-more-plugins-should-i-buy-a-bundle)).
+- **A bundle** has all the plugins for one team size, in one purchase. The biggest bundle is for up to 100 users. With 4 or more plugins, a bundle often costs less (see [Should I buy a bundle?](/installation/plugin-licenses/#i-use-4-or-more-plugins-should-i-buy-a-bundle)).
 
 ## How do I buy a plugin?
 

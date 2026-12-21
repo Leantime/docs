@@ -1,0 +1,111 @@
+---
+/**
+ * "What would it cost for my team?": Leantime Cloud, the plugin bundle and each plugin, for one team size.
+ *
+ * Prices come from src/data/plugin-prices.json (update them there, with the date they were checked).
+ * Everything renders on the server as one table with a column per team size, so search engines,
+ * AI tools and readers without JavaScript see every price. The script adds a team-size dropdown
+ * and then shows only that size's column (?users=25 opens on 25).
+ */
+import prices from '../data/plugin-prices.json';
+import '../styles/whats-new.css';
+
+const sizes: number[] = prices.sizes;
+const DEFAULT = 10;
+const usd = (n: number) => '$' + n.toLocaleString('en-US');
+const checked = new Date(`${prices.checked}T12:00:00Z`).toLocaleDateString('en-US', { month: 'long', day: 'numeric', year: 'numeric', timeZone: 'UTC' });
+const allPlugins = (i: number) => prices.plugins.reduce((sum, p) => sum + p.prices[i], 0);
+const label = (n: number) => (n === 3 ? '1–3 users' : `Up to ${n} users`);
+---
+
+<div class="lt-price" data-default={DEFAULT}>
+	<div class="lt-wn-pick not-content" hidden>
+		<label for="lt-price-size">Your team:</label>
+		<select id="lt-price-size">
+			{sizes.map((n) => <option value={n} selected={n === DEFAULT}>{label(n)}</option>)}
+		</select>
+	</div>
+
+	<table class="lt-price-table">
+		<thead>
+			<tr>
+				<th scope="col">What you buy</th>
+				{sizes.map((n) => <th scope="col" data-size={n}>{label(n)}</th>)}
+			</tr>
+		</thead>
+		<tbody>
+			<tr>
+				<th scope="row">Leantime Cloud, billed yearly <span class="lt-price-hint">($8 per user per month)</span></th>
+				{sizes.map((n) => <td data-size={n}>{usd(prices.cloud.yearlyPerUserPerMonth * 12 * n)} a year for {n} users</td>)}
+			</tr>
+			<tr>
+				<th scope="row">Leantime Cloud, billed monthly <span class="lt-price-hint">($10 per user per month)</span></th>
+				{sizes.map((n) => <td data-size={n}>{usd(prices.cloud.monthlyPerUser * n)} a month for {n} users</td>)}
+			</tr>
+			<tr>
+				<th scope="row"><a href={prices.bundle.url}>Plugin bundle</a>: every plugin, for your own server <span class="lt-price-hint">(includes the first year of updates)</span></th>
+				{sizes.map((n) => {
+					const p = (prices.bundle.prices as Record<string, number>)[String(n)];
+					return <td data-size={n}>{p ? usd(p) : 'No bundle this size. Buy plugins one by one.'}</td>;
+				})}
+			</tr>
+			<tr class="lt-price-sum">
+				<th scope="row">Every plugin bought one by one</th>
+				{sizes.map((n, i) => <td data-size={n}>{usd(allPlugins(i))}</td>)}
+			</tr>
+			{prices.plugins.map((p) => (
+				<tr>
+					<th scope="row"><a href={p.url}>{p.name}</a></th>
+					{sizes.map((n, i) => <td data-size={n}>{p.prices[i] === 0 ? 'Free' : usd(p.prices[i])}</td>)}
+				</tr>
+			))}
+		</tbody>
+	</table>
+	<p class="lt-price-note">Plugin and bundle prices include the first year of updates. Prices checked on {checked}, in US dollars. For current prices, see the <a href="https://leantime.io/pricing/">pricing page</a> and the <a href="https://marketplace.leantime.io/">Leantime Marketplace</a>.</p>
+</div>
+
+<style>
+	.lt-price-table {
+		width: 100%;
+	}
+	.lt-price-table th[scope='row'] {
+		font-weight: 600;
+	}
+	.lt-price-hint {
+		display: block;
+		font-weight: 400;
+		color: var(--sl-color-gray-2);
+	}
+	.lt-price-sum td,
+	.lt-price-sum th {
+		color: var(--sl-color-gray-2);
+	}
+	.lt-price-note {
+		color: var(--sl-color-gray-2);
+	}
+	/* With the script: one team size at a time. */
+	.lt-price[data-picked] [data-size]:not([data-on]) {
+		display: none;
+	}
+</style>
+
+<script>
+	const root = document.querySelector<HTMLElement>('.lt-price');
+	const select = root?.querySelector<HTMLSelectElement>('#lt-price-size');
+	if (root && select) {
+		const show = (size: string) => {
+			root.querySelectorAll<HTMLElement>('[data-size]').forEach((el) => el.toggleAttribute('data-on', el.dataset.size === size));
+			root.setAttribute('data-picked', size);
+		};
+		const fromUrl = new URLSearchParams(location.search).get('users');
+		if (fromUrl && [...select.options].some((o) => o.value === fromUrl)) select.value = fromUrl;
+		select.closest<HTMLElement>('.lt-wn-pick')!.hidden = false;
+		select.addEventListener('change', () => {
+			show(select.value);
+			const url = new URL(location.href);
+			url.searchParams.set('users', select.value);
+			history.replaceState(null, '', url);
+		});
+		show(select.value);
+	}
+</script>
