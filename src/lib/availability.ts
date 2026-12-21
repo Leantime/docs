@@ -20,7 +20,7 @@ export interface Availability {
 }
 
 export const EDITION_LABELS: Record<Edition, string> = {
-	both: 'Cloud and self-hosted',
+	both: 'For Cloud and self-hosted',
 	'self-hosted': 'Self-hosted only',
 	cloud: 'Leantime Cloud only',
 };

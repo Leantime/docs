@@ -13,7 +13,7 @@ import { EDITION_LABELS, MARKETPLACE_URL, availabilityOf } from '../lib/availabi
 import { needLines } from '../lib/recipe-needs';
 import { isRecipe, mcpServerUrl } from '../lib/recipes';
 
-const { entry, id } = Astro.locals.starlightRoute;
+const { entry, id, sidebar } = Astro.locals.starlightRoute;
 const { title, glance, section: sectionOverride } = entry.data;
 /** "You need": the page's own lines, then what the recipe also needs (alsoNeeds), one item each. */
 const needItems: string[][] = [
@@ -23,6 +23,23 @@ const needItems: string[][] = [
 const availability = id ? availabilityOf(id, entry.data) : undefined;
 const hasLabels = availability && (availability.showFeature || availability.edition || availability.checked);
 const section = sectionOf(id, sectionOverride);
+/**
+ * Where the page sits in the menu: the groups that hold the current link, top group first
+ * ("Self-host Leantime", "Configuration"). The line above the title shows the first two, so it
+ * always says the same as the menu. Pages that aren't in the menu fall back to the section name.
+ */
+type MenuEntry = { type: 'link' | 'group'; label: string; isCurrent?: boolean; entries?: MenuEntry[] };
+const menuTrail = (entries: MenuEntry[], trail: string[] = []): string[] | undefined => {
+	for (const e of entries) {
+		if (e.type === 'link' && e.isCurrent) return trail;
+		if (e.type === 'group' && e.entries) {
+			const found = menuTrail(e.entries, [...trail, e.label]);
+			if (found) return found;
+		}
+	}
+	return undefined;
+};
+const trail = (menuTrail(sidebar as MenuEntry[]) ?? (section ? [SECTION_NAMES[section]] : [])).slice(0, 2);
 // On a recipe, the plugin label's link is tagged like the "Set it up" link (src/lib/recipes.ts).
 const pluginHref = id && isRecipe(id, entry.data) ? mcpServerUrl(id) : (availability?.plugin?.url ?? MARKETPLACE_URL);
 /** Front matter text with `code`, **bold** and [links](/path/) written as Markdown. */
@@ -38,10 +55,16 @@ const levelRank = { Beginner: 1, 'Some experience': 2, Advanced: 3 };
 ---
 
 {
-	section && (
+	trail.length > 0 && (
 		<p class="lt-eyebrow" data-section={section}>
 			<span class="lt-dot" aria-hidden="true" />
-			{SECTION_NAMES[section]}
+			<span class="sr-only">In the menu: </span>
+			{trail.map((label, i) => (
+				<>
+					{i > 0 && <span class="lt-eyebrow-sep" aria-hidden="true">›</span>}
+					<span>{label}</span>
+				</>
+			))}
 		</p>
 	)
 }
@@ -143,8 +166,12 @@ const levelRank = { Beginner: 1, 'Some experience': 2, Advanced: 3 };
 		font-weight: 600;
 		color: var(--sl-color-white);
 	}
+	.lt-eyebrow-sep {
+		opacity: 0.6;
+	}
 	.lt-eyebrow {
 		display: inline-flex;
+		flex-wrap: wrap;
 		align-items: center;
 		gap: 0.45rem;
 		margin-top: 1rem;
