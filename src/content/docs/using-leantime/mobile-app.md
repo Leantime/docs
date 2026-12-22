@@ -44,7 +44,7 @@ Everything in the app works on Leantime Cloud, with no plugins or setup.
 
 ## How do I connect the app to my self-hosted Leantime?
 
-Your Leantime administrator sets up the server first: it needs Leantime 3.10.2 or later, the [Advanced Authentication](https://marketplace.leantime.io/product/advanced-auth/) plugin and an HTTPS certificate from a public authority. The details for administrators are in [Set up the mobile app on a self-hosted server](/installation/mobile-app-setup/).
+Your Leantime administrator sets up the server first: it needs Leantime 3.10.2 or later, the [Advanced Authentication](https://marketplace.leantime.io/product/advanced-auth/) plugin and an HTTPS certificate from a public authority. The details for administrators are in [Set up the mobile app on a self-hosted server](/installation/mobile-app-setup/). Some app features need a newer Leantime. See [Mobile app features by Leantime version](/installation/mobile-app-versions/).
 
 Then, in the app:
 

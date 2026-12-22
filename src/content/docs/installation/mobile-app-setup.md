@@ -37,12 +37,12 @@ Still not working? Find the app's message in [What does the app's error message 
 | You need | For | Why |
 | --- | --- | --- |
 | **Leantime 3.10.2 or later** | Everything in the app | Advanced Authentication needs it. |
-| **Leantime 3.16.0 or later** | Phone notifications | Earlier versions push every change in a project to everyone on it. |
+| **Leantime 3.16.0 or later** | Phone notifications | They start in 3.13.0, but 3.13 to 3.15 send every change in a project to everyone on it. |
 | **The [Advanced Authentication](/plugins/advanced-authentication/) plugin, enabled, with a valid license** | Everything in the app | It signs the app in with its own token, so the app never stores anyone's password. Access can be revoked without changing the password. The relay for phone notifications checks the same license. See [installing a plugin](/installation/plugin-installation/). |
 | **HTTPS with a certificate from a public authority,** such as Let's Encrypt, at an address phones can reach | Signing in | Phones don't accept self-signed certificates. A certificate from your own authority works only once it's installed and trusted on each phone. |
 | **Outgoing HTTPS to `accounts.leantime.io`** | Phone notifications | Your server sends notifications through Leantime's relay (see below). |
 
-To check your version, click the **?** (help) icon at the top right of Leantime. The version is at the bottom, under **System**.
+To check your version, click the **?** (help) icon at the top right of Leantime. The version is at the bottom, under **System**. To see which app features work on your version, see [Mobile app features by Leantime version](/installation/mobile-app-versions/).
 
 ## How does my team sign in?
 
@@ -63,7 +63,7 @@ There's nothing extra to register with your login provider: the app uses the sam
 
 The app can tell people on their phones when someone assigns them a to-do, mentions them, or comments on their work. On a self-hosted server it's off until you turn it on.
 
-> **Update to Leantime 3.16.0 first.** The switch below is already in 3.15, but 3.15 sends every change in a project to everyone on it, not only what involves them.
+> **Update to Leantime 3.16.0 first.** The switch below is already in 3.13. But 3.13 to 3.15 send every change in a project to everyone on it, not only what involves them.
 
 1. **Sign in as an administrator.**
 2. **Open Company → Company Settings.** The **Mobile push notifications** section is on the **Details** tab.
