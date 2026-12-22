@@ -74,7 +74,7 @@ An install that stops partway leaves some of Leantime's tables behind. The insta
 - Leantime shows "A new version has been installed. To use Leantime you will need to update your database." Then the update ends with "There was a problem updating your database." The install made the tables but not your account.
 
 :::danger[Only for a brand new install with nothing in it]
-The steps below delete everything in the database. Do them only if this Leantime has never been used. If anyone has signed in, made a project or added a to-do, stop here. The cause is something else, usually wrong database settings. [Back up the database](/installation/backup-restore/) and ask for help (see [Still stuck?](#still-stuck)).
+The steps below delete everything in the database. Do them only if this Leantime has never been used. If anyone has signed in, made a project or added a to-do, stop here. The cause is something else, usually wrong database settings. See [Leantime shows the install page, but it was already set up](#install-has-data).
 :::
 
 1. **Check that it's the right database.** Look at `LEAN_DB_DATABASE` in `config/.env` (in Docker, in the `.env` file). Make sure no other app uses the same database.
@@ -92,6 +92,18 @@ The steps below delete everything in the database. Do them only if this Leantime
 4. **Open `/install` again** and fill in the form.
 
 Same error again? Find the first error in the log. That's usually why the first try stopped. A common cause is a database user that can't create tables (see [The installer can't connect to the database](#install-database-connection)).
+
+<span id="install-has-data"></span>
+
+### Leantime shows the install page, but it was already set up
+
+Leantime shows the install page when it can't read its table of user accounts, `zp_user`. On a Leantime that people use, it's usually looking at the wrong database. Sometimes that table is gone. Don't install again. A new install can't bring the old data back.
+
+1. **Check the database settings.** Look at `LEAN_DB_HOST`, `LEAN_DB_DATABASE` and `LEAN_DB_USER` in `config/.env` (in Docker, in the `.env` file). A wrong or missing line makes Leantime open another database, or none. Fix it, then apply the change. On Docker, run `docker compose up -d`.
+2. **On Docker, check the database volume.** Your data lives in the volume of the database container. Docker names volumes after the folder with `docker-compose.yml`. If you renamed or moved that folder, Docker made a new, empty volume. Run `docker volume ls` to find the old one.
+3. **Check the tables.** Open the database in phpMyAdmin or the MySQL command line. Leantime's tables start with `zp_`. If they're there but `zp_user` is missing, restore the database from your last backup (see [Restore Database](/installation/backup-restore/#restore-database)).
+
+Still stuck? Don't change anything else. [Back up the database](/installation/backup-restore/) and ask for help (see [Still stuck?](#still-stuck)).
 
 ### 500 Internal Server Error right after installing
 

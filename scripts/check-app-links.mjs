@@ -21,6 +21,7 @@ const LINKS = {
 	errors: [
 		'/installation/common-issues/#install-database-connection',
 		'/installation/common-issues/#install-incomplete',
+		'/installation/common-issues/#install-has-data',
 		'/installation/backup-restore/#backup-before-update-failed',
 		'/installation/upgrade-guide/#database-update-failed',
 		'/installation/email-configuration/#email-not-sent',
