@@ -28,6 +28,8 @@ const LINKS = {
 		'/installation/plugin-installation/#plugin-wont-enable',
 		'/installation/plugin-installation/#plugin-not-supported-on-server',
 		'/installation/scheduled-jobs-and-redis/#jobs-not-running',
+		// "Plugin could not be turned on" when its files are missing.
+		'/installation/plugin-installation/#plugin-disappears-after-container-restart',
 	],
 	// marketplace.leantime.io: help links for each reason a license is refused.
 	marketplace: [
