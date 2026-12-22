@@ -4,32 +4,36 @@
  * for one team size.
  *
  * Prices come from src/data/plugin-prices.json (update them there, with the date they were checked).
+ * The rows come from src/lib/prices.ts, which also writes the page's Markdown copy, so both match.
  * Every team size renders on the server as its own pair of small tables with a caption ("Prices for
  * up to 10 users"), so search engines, AI tools and readers without JavaScript read every price in
  * plain rows. The script adds a team-size dropdown and shows only that size (?users=25 opens on 25).
  * The dropdown opens on 10 users.
  */
-import prices from '../data/plugin-prices.json';
+import {
+	sizes,
+	DEFAULT_SIZE,
+	sizeLabel as label,
+	checkedDate,
+	optionRows,
+	pluginRows,
+	PLUGIN_CAPTION_TAIL,
+	NOTE_TEXT,
+	PRICING_URL,
+	MARKETPLACE_URL,
+} from '../lib/prices';
 import '../styles/whats-new.css';
-
-const sizes: number[] = prices.sizes;
-const DEFAULT = 10;
-const usd = (n: number) => '$' + n.toLocaleString('en-US');
-const checked = new Date(`${prices.checked}T12:00:00Z`).toLocaleDateString('en-US', { month: 'long', day: 'numeric', year: 'numeric', timeZone: 'UTC' });
-const label = (n: number) => `up to ${n} users`;
-const bundlePrice = (n: number) => (prices.bundle.prices as Record<string, number>)[String(n)];
-const everyPlugin = (i: number) => prices.plugins.reduce((sum, p) => sum + p.prices[i], 0);
 ---
 
-<div class="lt-price" data-default={DEFAULT}>
+<div class="lt-price" data-default={DEFAULT_SIZE}>
 	<div class="lt-wn-pick not-content" hidden>
 		<label for="lt-price-size">Your team:</label>
 		<select id="lt-price-size">
-			{sizes.map((n) => <option value={n} selected={n === DEFAULT}>{label(n)[0].toUpperCase() + label(n).slice(1)}</option>)}
+			{sizes.map((n) => <option value={n} selected={n === DEFAULT_SIZE}>{label(n)[0].toUpperCase() + label(n).slice(1)}</option>)}
 		</select>
 	</div>
 
-	{sizes.map((n, i) => (
+	{sizes.map((n) => (
 		<section class="lt-price-size" data-size={n} aria-label={`Prices for ${label(n)}`}>
 			<table>
 				<caption>Your options for {label(n)}</caption>
@@ -42,41 +46,19 @@ const everyPlugin = (i: number) => prices.plugins.reduce((sum, p) => sum + p.pri
 					</tr>
 				</thead>
 				<tbody>
-					<tr>
-						<th scope="row">Leantime Cloud, yearly</th>
-						<td data-label="First-year price">{usd(prices.cloud.yearlyPerUserPerMonth * 12 * n)}</td>
-						<td data-label="How you pay">Billed yearly: {usd(prices.cloud.yearlyPerUserPerMonth)} per user per month, for {n} users</td>
-						<td data-label="What you get">Every plugin except Advanced Authentication. We host and update it.</td>
-					</tr>
-					<tr>
-						<th scope="row">Leantime Cloud, monthly</th>
-						<td data-label="First-year price">{usd(prices.cloud.monthlyPerUser * 12 * n)}</td>
-						<td data-label="How you pay">Billed monthly: {usd(prices.cloud.monthlyPerUser * n)} a month ({usd(prices.cloud.monthlyPerUser)} per user), for {n} users</td>
-						<td data-label="What you get">The same as yearly</td>
-					</tr>
-					<tr>
-						<th scope="row">Open source</th>
-						<td data-label="First-year price">$0</td>
-						<td data-label="How you pay">Free (AGPLv3)</td>
-						<td data-label="What you get">All core features. You host it.</td>
-					</tr>
-					<tr>
-						<th scope="row">Open source + the plugin bundle</th>
-						<td data-label="First-year price">{bundlePrice(n) ? usd(bundlePrice(n)) : 'Not sold'}</td>
-						<td data-label="How you pay">{bundlePrice(n) ? 'One-time, includes the first year of updates' : 'The bundle goes up to 100 users. Buy plugins one by one.'}</td>
-						<td data-label="What you get">Every plugin, on your own server</td>
-					</tr>
-					<tr>
-						<th scope="row">Open source + every plugin bought one by one</th>
-						<td data-label="First-year price">{usd(everyPlugin(i))}</td>
-						<td data-label="How you pay">One-time, includes the first year of updates</td>
-						<td data-label="What you get">Every plugin, on your own server</td>
-					</tr>
+					{optionRows(n).map((r) => (
+						<tr>
+							<th scope="row">{r.option}</th>
+							<td data-label="First-year price">{r.firstYear}</td>
+							<td data-label="How you pay">{r.howYouPay}</td>
+							<td data-label="What you get">{r.whatYouGet}</td>
+						</tr>
+					))}
 				</tbody>
 			</table>
 
 			<table>
-				<caption>Single plugins for {label(n)}, for your own server. Each price includes the first year of updates.</caption>
+				<caption>Single plugins for {label(n)}, {PLUGIN_CAPTION_TAIL}</caption>
 				<thead>
 					<tr>
 						<th scope="col">Plugin</th>
@@ -85,10 +67,10 @@ const everyPlugin = (i: number) => prices.plugins.reduce((sum, p) => sum + p.pri
 					</tr>
 				</thead>
 				<tbody>
-					{prices.plugins.map((p) => (
+					{pluginRows(n).map((p) => (
 						<tr>
 							<th scope="row"><a href={p.url}>{p.name}</a></th>
-							<td data-label="One-time price">{p.prices[i] === 0 ? 'Free' : usd(p.prices[i])}</td>
+							<td data-label="One-time price">{p.price}</td>
 							<td data-label="What it adds">{p.adds}</td>
 						</tr>
 					))}
@@ -97,7 +79,7 @@ const everyPlugin = (i: number) => prices.plugins.reduce((sum, p) => sum + p.pri
 		</section>
 	))}
 
-	<p class="lt-price-note">The first-year price puts every option on the same footing. Plugins and the bundle are paid once and include the first year of updates. Their updates plan then renews each year until you cancel it. Leantime Cloud is per user, every month or every year. Prices checked on {checked}. For current prices, see the <a href="https://leantime.io/pricing/">pricing page</a> and the <a href="https://marketplace.leantime.io/">Leantime Marketplace</a>.</p>
+	<p class="lt-price-note">{NOTE_TEXT} Prices checked on {checkedDate}. For current prices, see the <a href={PRICING_URL}>pricing page</a> and the <a href={MARKETPLACE_URL}>Leantime Marketplace</a>.</p>
 </div>
 
 <style>
