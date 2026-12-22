@@ -80,11 +80,11 @@ The steps below delete everything in the database. Do them only if this Leantime
 1. **Check that it's the right database.** Look at `LEAN_DB_DATABASE` in `config/.env` (in Docker, in the `.env` file). Make sure no other app uses the same database.
 2. **Empty the database.**
    - **Docker with the official `docker-compose.yml`:** in the folder with `docker-compose.yml`, run `docker compose down -v`. Then run `docker compose up -d`. `-v` deletes the database volume and the other volumes of this Leantime, so it starts completely fresh.
-   - **Your own server:** delete the database and create it again with the same name. The user keeps its rights. In the MySQL command line:
+   - **Your own server:** delete the database and create it again with the same name. The user keeps its rights. In the commands below, replace `your_database` with the name in `LEAN_DB_DATABASE` from step 1. Check it twice: this deletes that database. In the MySQL command line:
 
      ```sql
-     DROP DATABASE leantime;
-     CREATE DATABASE leantime;
+     DROP DATABASE your_database;
+     CREATE DATABASE your_database;
      ```
 
    - **Shared hosting:** open **phpMyAdmin** and select the database. Select **Check all** under the table list, then choose **Drop**.

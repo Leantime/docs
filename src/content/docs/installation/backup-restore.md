@@ -275,16 +275,21 @@ The command line updater (`php bin/leantime system:update`) makes a backup with 
 - `db:backup` doesn't work with PostgreSQL.
 
 1. **Make a backup by hand** with the steps for your setup: [your own server](#mysqlmariadb), [Docker](#docker), [PostgreSQL](#postgresql) or [shared hosting](#shared-hosting-cpanel). Also back up `config/.env` and your files (see [File Backup](#file-backup)).
-2. **Check that the backup isn't empty.** A good MySQL or MariaDB backup is at least a few hundred KB. Its last line looks like `-- Dump completed on 2026-12-22 10:15:01`.
+2. **Check that the backup is complete.** A file of 0 bytes is not a backup. Then check its end. What you look for depends on how you made it:
+   - **`mysqldump`, a `.sql` file:** the last line looks like `-- Dump completed on 2026-12-22 10:15:01`.
 
-   ```bash
-   ls -lh leantime_backup_20261222.sql
-   tail -n 1 leantime_backup_20261222.sql
-   ```
+     ```bash
+     ls -lh leantime_backup_20261222.sql
+     tail -n 1 leantime_backup_20261222.sql
+     ```
 
-   A file of 0 bytes, or one without that last line, isn't a full backup. Look at the error the backup command printed and fix it first. "Access denied" has its own [fix below](#access-denied-during-backup).
+   - **`mysqldump`, a `.sql.gz` file:** run `gunzip -c leantime_backup_20261222.sql.gz | tail -n 1`. You should see the same line.
+   - **`pg_dump`:** run `tail -n 5` on the file. One of the lines says `-- PostgreSQL database dump complete`.
+   - **phpMyAdmin:** its export has no fixed last line. Open the file in a text editor and search for `zp_user`.
+
+   The surest check is to restore the backup into a spare, empty database. If the check fails, look at the error the backup command printed and fix it first. "Access denied" has its own [fix below](#access-denied-during-backup).
 3. **Keep a copy somewhere else,** not only on the server you're updating.
-4. **Then update.** If the update goes wrong, [restore the database](#restore-database) from this file. Then go back to the old version (see [How do I go back to the old version?](/installation/upgrade-guide/#how-do-i-go-back-to-the-old-version)).
+4. **Then update.** If the update goes wrong, follow [How do I go back to the old version?](/installation/upgrade-guide/#how-do-i-go-back-to-the-old-version) in its order. Stop Leantime and put the old version back first. Then restore the database from this file. If the new version is still running, it may update the restored database again.
 
 ## Best Practices
 

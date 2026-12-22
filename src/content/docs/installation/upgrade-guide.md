@@ -313,7 +313,7 @@ In the browser, the Update Database page shows "There was a problem updating you
    - **The email queue table (`zp_queue`).** From 3.10.1, Leantime rebuilds this table as InnoDB with `ROW_FORMAT=DYNAMIC` when it uses another engine (such as MyISAM) or an older InnoDB row format (`COMPACT` or `REDUNDANT`). The error starts with `Migration 30527`. Make sure your MySQL or MariaDB server can create InnoDB tables with `ROW_FORMAT=DYNAMIC`.
    - **In Docker**, see also [The update gets stuck on "Update Database"](/installation/docker-troubleshooting/#the-update-gets-stuck-on-update-database).
 3. **Try again** with `php bin/leantime db:migrate` or **Update Now!** in the browser. It continues at the step that failed.
-4. **Still failing? Go back to your backup.** Restore the database backup you made before the update. Then run the old version (see [How do I go back to the old version?](#how-do-i-go-back-to-the-old-version)). Don't keep using a database that stopped halfway with the old version.
+4. **Still failing? Go back to the old version.** Follow [How do I go back to the old version?](#how-do-i-go-back-to-the-old-version) in its order. Stop Leantime and put the old version back first. Then restore the database backup you made before the update. If the new version is still running, it may run the failed update again. Don't keep using a database that stopped halfway with the old version.
 
 **Asking for help?** Include:
 
