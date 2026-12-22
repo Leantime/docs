@@ -45,7 +45,7 @@ Planning a to-do for a day without changing its due date needs 3.17. On older ve
 | Your one thing keeps its due date | 3.17 | – | See the row above. | App update |
 | Your one thing on your other phones too | 3.17 | – | It stays on the phone you chose it on. | App update |
 | Your one thing on the web | 3.17 | Weekly Planner 1.0.0 or newer | It doesn't show on the web. | App update |
-| Plan Tomorrow keeps due dates | 3.17 | – | It works. On 3.16 and older the to-dos you pick **become due tomorrow**. | App 1.1.0. Keeping due dates came with an app update |
+| Plan Tomorrow keeps due dates | 3.17 | – | It works. On 3.16 and older the to-dos you pick **become due tomorrow**. The app says so first: "Pick a few tasks to work on tomorrow. Their due date will change to tomorrow." | App 1.1.0. Keeping due dates came with an app update |
 | Plan a to-do for a day (**Planned** on the to-do) | 3.17 | Weekly Planner, to see the day there too | The row is there, but nothing is saved: "Planning needs a newer Leantime version on your server." | App update |
 | **See everything coming up** | 3.17 | – | The link is hidden. | App update |
 | **Done Today** counts only your own work, on your own day | 3.18 | – | It can also list to-dos a teammate finished when you were a collaborator. Work you finish late in your day can land on another day. The same goes for **This week** and **This month** in Progress. | App 1.1.0 |
@@ -78,7 +78,7 @@ Notes needs the Notes plugin. Everything else here works from 3.10.2, with small
 | Notes and notebooks | 3.10.2 | Notes. See [the plugin versions](#which-plugin-versions-do-i-need). | Without the plugin: "The Notes plugin isn't installed" and "Notes will be available with the Leantime Notes plugin. To find out if you'll have it, check with your workspace administrator." | App 1.1.0 |
 | **Your Projects** loads in one step | 3.15.1 | – | The same screen, but it loads each project on its own, so it can be slower. | App 1.1.0 |
 | Docs made from a template show in the list | 3.15.2 | – | Those pages are missing from the list. Other docs work. | App update |
-| A clear message when time tracking is off for a project | 3.13.0 added the switch | – | The server refuses the time. The app says: "The server said your role can't log time. We saved the entry and will retry — if it keeps failing, ask your workspace admin about time-tracking access." Ask an administrator to turn time tracking on for that project. | App update, for this message |
+| A clear message when time tracking is off for a project | 3.13.0 added the switch | – | Before 3.13 there's no switch, so time tracking is always on. From 3.13 the app says: "Time tracking is off for this project. An admin can turn it on. Your time is saved on this phone and will be sent after that." | App update, for this message |
 
 ## What works the same from 3.10.2 up?
 
