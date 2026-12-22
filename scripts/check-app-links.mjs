@@ -26,6 +26,7 @@ const LINKS = {
 		'/installation/email-configuration/#email-not-sent',
 		'/installation/plugin-installation/#marketplace-unreachable',
 		'/installation/plugin-installation/#plugin-wont-enable',
+		'/installation/plugin-installation/#plugin-not-supported-on-server',
 		'/installation/scheduled-jobs-and-redis/#jobs-not-running',
 	],
 	// marketplace.leantime.io: help links for each reason a license is refused.

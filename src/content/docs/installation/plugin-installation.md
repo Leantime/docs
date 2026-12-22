@@ -417,10 +417,55 @@ You see this in **My Apps** when Leantime can't switch the plugin on. For a mark
 - **A wrong or missing key.** See [Where do I find my license key?](/installation/plugin-licenses/#where-do-i-find-my-license-key) and [License Key Not Recognized](#license-key-not-recognized).
 - **The license is used on too many installations.** See [What are installations?](/installation/plugin-licenses/#what-are-installations) and [Can I move a plugin license to another server?](/installation/plugin-licenses/#can-i-move-a-plugin-license-to-another-server)
 - **Your server can't reach the marketplace.** See [Leantime can't reach the plugin store](#marketplace-unreachable).
+- **Your server or database lacks something the plugin needs,** such as MySQL or a PHP extension. See [A plugin doesn't work on this server](#plugin-not-supported-on-server).
 
 If the plugin doesn't support your Leantime version, the message says so instead (see [What happens to plugins when I update Leantime?](/installation/plugin-licenses/#what-happens-to-plugins-when-i-update-leantime)).
 
 "There was a problem installing the plugin" in **My Apps** means Leantime couldn't install a plugin you uploaded yourself. Check its folder (see [Plugin Not Appearing After Upload](#plugin-not-appearing-after-upload)) and the log file.
+
+<span id="plugin-not-supported-on-server"></span>
+
+### A plugin doesn't work on this server
+
+Some plugins need things that not every server has. Leantime 3.18 and older don't check for them before an install. Find the message you see, or your setup, below.
+
+#### Your database is PostgreSQL
+
+Most plugins need MySQL or MariaDB. On PostgreSQL, these plugins don't work: Custom Fields, CalDAV Calendar Sync, Recurring Tasks, Notes, Custom Roles, Program Plans and Strategies. Pomodoro works.
+
+- On Leantime 3.18.0, no plugin can be added on PostgreSQL. The install ends with `SQLSTATE[22008]: Datetime field overflow`. The next release fixes this.
+- A plugin that fails on every page is switched off by Leantime after 5 errors (see [Plugin Was Disabled On Its Own](#plugin-was-disabled-on-its-own)). To switch it off sooner, see [How do I switch a plugin off when Leantime won't load?](/installation/plugin-licenses/#how-do-i-switch-a-plugin-off-when-leantime-wont-load)
+
+#### "mkdir(): Permission denied"
+
+The user your web server runs as can't write to `app/Plugins/`. This is common on a NAS, where folders often belong to another user. Make that user (often `www-data`) the owner of `app/Plugins/`, then install the plugin again.
+
+#### "Unable to find the wrapper "phar"", or every page shows error 500 after an install
+
+PHP's `phar` extension is off. Marketplace plugins come as `.phar` files, so Leantime can't load them. A failed install can then take the whole site down.
+
+1. Delete the plugin's folder from `app/Plugins/`. Leantime opens again.
+2. Turn on the `phar` extension for the PHP version your web server runs. On shared hosting, it's in the PHP settings of your control panel.
+3. Install the plugin again.
+
+#### "open_basedir restriction in effect"
+
+Your host doesn't let PHP use the server's temp folder, where Leantime saves the plugin download. Every install fails the same way. Ask your host to allow the temp folder, or turn off `open_basedir` in your control panel's PHP settings.
+
+The message `Class "ZipArchive" not found` has its own fix: see [Class "ZipArchive" not found](#class-ziparchive-not-found).
+
+#### "The Process class relies on proc_open"
+
+Installing works, but every update is undone. The full message starts with "The update of" and the plugin name, then "was rolled back to the previous version". Leantime tests a new version in a separate PHP process before it keeps it. Many shared hosts block that (`proc_open`).
+
+- Ask your host to allow `proc_open`. Then updates work as usual.
+- Or update by hand: delete the plugin's folder from `app/Plugins/`, then install the new version from **Leantime Apps** with your license key. The plugin's data stays in the database.
+
+#### "Failed to install the … plugin DB"
+
+Custom Fields, CalDAV Calendar Sync and Recurring Tasks make their own tables when they're turned on. If the database user isn't allowed to, every page shows an error until Leantime switches the plugin off. The notification then says it "was disabled because it kept causing errors".
+
+Give Leantime's database user the rights to create, change and drop tables (`CREATE`, `ALTER`, `DROP`) on its database. Then turn the plugin on again in **My Apps**.
 
 ### Plugin Was Disabled On Its Own
 
