@@ -78,6 +78,26 @@ LEAN_POOR_MANS_CRON = false
 
 No. Leantime keeps its queue (notification emails and webhooks) in its own database. The scheduled jobs send what's in it. From Leantime 3.18, they also run the job queue for the summaries themselves (`queue:work` above). You don't need a separate `queue:work` process, Supervisor workers for the queue, or Redis for the queue. A separate `queue:work` process can still share the work.
 
+<span id="jobs-not-running"></span>
+
+## What if the background jobs aren't running?
+
+Set up the jobs for your hosting, then check that they run.
+
+Leantime keeps working, but everything in the table above stops or waits. You notice it as:
+
+- Notification emails and webhooks arrive late, or only while someone has Leantime open.
+- Morning and weekly summaries don't arrive. On Leantime 3.17 and later, the reminder settings say "Reminders aren't going out".
+- Reports and the sprint burndown have gaps, because the daily snapshots were skipped.
+- Plugin licenses aren't checked and plugin updates aren't found.
+
+1. **Set up the jobs for your hosting:**
+   - **Docker:** the official image runs them. If they stop, check that the container is running and healthy with `docker compose ps`.
+   - **Your own server:** add the cron line from [How do I run the scheduled jobs?](#how-do-i-run-the-scheduled-jobs) for the web server's user, with the right Leantime folder.
+   - **Shared hosting:** add a cron job in your control panel. If your plan has none, have an uptime monitor open `/cron/run` every minute.
+2. **Check that they run,** as described below.
+3. **Look for errors** in the log. A job that fails every time writes its error there.
+
 ## How do I check that the jobs run?
 
 - **List them:** `php bin/leantime schedule:list` shows every job and when it runs next. In Docker, run it inside the container: `docker compose exec leantime php bin/leantime schedule:list`.

@@ -262,6 +262,35 @@ To move Leantime to another server, follow [Move Leantime to a new server](/inst
 
 Back up the database, `config/.env` and your files before every upgrade. [Upgrade Leantime](/installation/upgrade-guide/) lists what to check first, and how to go back to the old version if something goes wrong.
 
+<span id="backup-before-update-failed"></span>
+
+## What if the backup before an update failed?
+
+Don't update until you have a backup that works. Some database changes in an update can't be undone, and a backup is the only way back.
+
+The command line updater (`php bin/leantime system:update`) makes a backup with `php bin/leantime db:backup` first. That backup can fail:
+
+- On Leantime 3.18 and older, the updater carries on without a backup when this step fails.
+- `db:backup` needs MySQL's `mysqldump`. The official Docker image has MariaDB's version. With that one, it can stop without a message. It then leaves an empty file.
+- `db:backup` doesn't work with PostgreSQL.
+
+1. **Make a backup by hand** with the steps for your setup: [your own server](#mysqlmariadb), [Docker](#docker), [PostgreSQL](#postgresql) or [shared hosting](#shared-hosting-cpanel). Also back up `config/.env` and your files (see [File Backup](#file-backup)).
+2. **Check that the backup is complete.** A file of 0 bytes is not a backup. Then check its end. What you look for depends on how you made it:
+   - **`mysqldump`, a `.sql` file:** the last line looks like `-- Dump completed on 2026-12-22 10:15:01`.
+
+     ```bash
+     ls -lh leantime_backup_20261222.sql
+     tail -n 1 leantime_backup_20261222.sql
+     ```
+
+   - **`mysqldump`, a `.sql.gz` file:** run `gunzip -c leantime_backup_20261222.sql.gz | tail -n 1`. You should see the same line.
+   - **`pg_dump`:** run `tail -n 5` on the file. One of the lines says `-- PostgreSQL database dump complete`.
+   - **phpMyAdmin:** its export has no fixed last line. Open the file in a text editor and search for `zp_user`.
+
+   The surest check is to restore the backup into a spare, empty database. If the check fails, look at the error the backup command printed and fix it first. "Access denied" has its own [fix below](#access-denied-during-backup).
+3. **Keep a copy somewhere else,** not only on the server you're updating.
+4. **Then update.** If the update goes wrong, follow [How do I go back to the old version?](/installation/upgrade-guide/#how-do-i-go-back-to-the-old-version) in its order. Stop Leantime and put the old version back first. Then restore the database from this file. If the new version is still running, it may update the restored database again.
+
 ## Best Practices
 
 - **3-2-1 Rule**: Keep 3 copies of your data, on 2 different media types, with 1 stored offsite

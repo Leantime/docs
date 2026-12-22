@@ -71,7 +71,14 @@ Not yet. A plugin is on for everyone in your Leantime. [Custom Roles](/plugins/c
 
 ### Where do I find my license key?
 
-In the email with your order receipt from [marketplace.leantime.io](https://marketplace.leantime.io/). If you can't find it, enter the email address you bought with on the [Lost License](https://marketplace.leantime.io/lost-license/) page. The marketplace sends the key and receipt again.
+In two places:
+
+- **In your email.** After you buy, the marketplace sends an email with the subject "Your plugin is ready. Your key is inside." A separate "We got your order" email arrives at the same time.
+- **In your marketplace account.** Sign in at [marketplace.leantime.io](https://marketplace.leantime.io/) and open **My Account** → **License keys**. Each key has a copy button.
+
+A bundle order lists the bundle key first, then one key for each plugin in it.
+
+Can't sign in, or can't find the email? Enter the email address you bought with on the [Lost License](https://marketplace.leantime.io/lost-license/) page. The marketplace sends the key and receipt again.
 
 ### I bought a bundle. Is there one key for all the plugins?
 

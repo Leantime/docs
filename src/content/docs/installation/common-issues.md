@@ -37,13 +37,75 @@ Never empty the database of a Leantime that's already in use. An existing instal
 
 **Note:** A log line like `Table 'leantime.zp_user' doesn't exist` before you've run the installer is expected. It means Leantime hasn't been installed yet.
 
+<span id="install-database-connection"></span>
+
+### Why can't the installer connect to the database?
+
+Leantime can't reach your database with the settings it has. On Leantime 3.18 and older the installer only says "There was an error installing the database, please check the error log for more details". The log (see [Where do I find the error?](#where-do-i-find-the-error)) then shows a connection error, for example:
+
+- `SQLSTATE[HY000] [2002] Connection refused` or `getaddrinfo failed`: the host or port is wrong, or the database server isn't running.
+- `SQLSTATE[HY000] [1045] Access denied for user`: the user name or password is wrong.
+- `SQLSTATE[HY000] [1049] Unknown database`: the database doesn't exist yet.
+
+From Leantime 3.10.3 you can check the connection in a browser. Open your Leantime address with `/health` at the end, for example `https://projects.example.com/health`. It shows `{"status":"ok"}` when Leantime can reach the database, and `{"status":"error"}` when it can't.
+
+1. **Check the database settings.** They're in `config/.env` in the Leantime folder: `LEAN_DB_HOST`, `LEAN_DB_DATABASE`, `LEAN_DB_USER` and `LEAN_DB_PASSWORD`. Put the port in `LEAN_DB_PORT`, not in the host. In Docker, they're in the `.env` file next to `docker-compose.yml`. With `docker run`, they're the `-e` options.
+2. **Create the database first.** The installer creates tables, not the database. Create an empty database and a user with full rights on it (see [Get the files and the database ready](/installation/package-installation/#get-the-files-and-the-database-ready)).
+3. **In Docker, use the database container's name as the host.** Inside a container, `localhost` is the Leantime container itself. With the official `docker-compose.yml`, the host is `leantime_db`. With `docker run`, use the name of your database container (for example `mysql_leantime`). The password in `LEAN_DB_PASSWORD` must match `MYSQL_PASSWORD`. Changed it after the first start? See [The database won't accept the password](/installation/docker-troubleshooting/#the-database-wont-accept-the-password-or-the-install-fails-with-a-database-error).
+4. **On your own server, try `127.0.0.1` instead of `localhost`** (or the other way round). MySQL treats them as different hosts with different permissions.
+5. **Apply the change.** In Docker, run `docker compose up -d`. It recreates the container with the new settings. Then open `/install` again.
+
 ### "There was an error installing the database"
 
 The installer shows this when it can't create Leantime's tables. The real error is in the log (see [Where do I find the error?](#where-do-i-find-the-error)). It's usually one of these:
 
-- **Tables from an earlier try are still there.** The installer creates every table from scratch, so leftover `zp_` tables make it fail. On a new install with no data, empty the database or create a new one. Then open `/install` again. Not sure the tables are only from a failed try? [Back up the database](/installation/backup-restore/) first, or use a new database.
+- **Leantime can't connect to the database.** See [Why can't the installer connect to the database?](#install-database-connection).
+- **Tables from an earlier try are still there.** The installer creates every table from scratch, so leftover `zp_` tables make it fail. See [What if the install stopped halfway and every new try fails?](#install-incomplete).
 - **The database user can't create tables,** or the database in `LEAN_DB_DATABASE` doesn't exist. Create the database, and give the user full rights on it (see [Get the files and the database ready](/installation/package-installation/#get-the-files-and-the-database-ready)).
 - **The database server is too old.** Leantime needs MySQL 8.0+, MariaDB 10.6+ or PostgreSQL (see [System requirements](/installation/system-requirements/)).
+
+<span id="install-incomplete"></span>
+
+### What if the install stopped halfway and every new try fails?
+
+If nobody has used this Leantime yet, empty the database and run the installer again.
+
+An install that stops partway leaves some of Leantime's tables behind. The installer creates every table from scratch, so each new try then fails on the tables that are already there. You can tell by one of these, on a Leantime nobody has signed in to yet:
+
+- Every try shows "There was an error installing the database". The log says a table already exists (`SQLSTATE[42S01]: Base table or view already exists`).
+- Leantime shows "A new version has been installed. To use Leantime you will need to update your database." Then the update ends with "There was a problem updating your database." The install made the tables but not your account.
+
+:::danger[Only for a brand new install with nothing in it]
+The steps below delete everything in the database. Do them only if this Leantime has never been used. If anyone has signed in, made a project or added a to-do, stop here. The cause is something else, usually wrong database settings. See [Why does Leantime show the install page when it was already set up?](#install-has-data).
+:::
+
+1. **Check that it's the right database.** Look at `LEAN_DB_DATABASE` in `config/.env` (in Docker, in the `.env` file). Make sure no other app uses the same database.
+2. **Empty the database.**
+   - **Docker with the official `docker-compose.yml`:** in the folder with `docker-compose.yml`, run `docker compose down -v`. Then run `docker compose up -d`. `-v` deletes the database volume and the other volumes of this Leantime, so it starts completely fresh.
+   - **Your own server:** delete the database and create it again with the same name. The user keeps its rights. In the commands below, replace `your_database` with the name in `LEAN_DB_DATABASE` from step 1. Check it twice: this deletes that database. In the MySQL command line:
+
+     ```sql
+     DROP DATABASE your_database;
+     CREATE DATABASE your_database;
+     ```
+
+   - **Shared hosting:** open **phpMyAdmin** and select the database. Select **Check all** under the table list, then choose **Drop**.
+3. **Clear Leantime's cache.** On your own server or shared hosting, empty `storage/framework/cache/` in the Leantime folder. Docker starts with an empty cache.
+4. **Open `/install` again** and fill in the form.
+
+Same error again? Find the first error in the log. That's usually why the first try stopped. A common cause is a database user that can't create tables (see [Why can't the installer connect to the database?](#install-database-connection)).
+
+<span id="install-has-data"></span>
+
+### Why does Leantime show the install page when it was already set up?
+
+Leantime shows the install page when it can't read its table of user accounts, `zp_user`. On a Leantime that people use, it's usually looking at the wrong database. Sometimes that table is gone. Don't install again. A new install can't bring the old data back.
+
+1. **Check the database settings.** Look at `LEAN_DB_HOST`, `LEAN_DB_DATABASE` and `LEAN_DB_USER` in `config/.env` (in Docker, in the `.env` file). A wrong or missing line makes Leantime open another database, or none. Fix it, then apply the change. On Docker, run `docker compose up -d`.
+2. **On Docker, check the database volume.** Your data lives in the volume of the database container. Docker names volumes after the folder with `docker-compose.yml`. Renamed or moved that folder? Then Docker made a new volume, and it's empty. Run `docker volume ls` to find the old one.
+3. **Check the tables.** Open the database in phpMyAdmin or the MySQL command line. Leantime's tables start with `zp_`. If they're there but `zp_user` is missing, restore the database from your last backup (see [Restore Database](/installation/backup-restore/#restore-database)).
+
+Still stuck? Don't change anything else. [Back up the database](/installation/backup-restore/) and ask for help (see [Still stuck?](#still-stuck)).
 
 ### 500 Internal Server Error right after installing
 
@@ -139,6 +201,8 @@ Your Apache or IIS configuration only allows GET and POST. Leantime uses all HTT
 Leantime refused a form submission because it seemed to come from another site. This happens when the address in the browser doesn't match `LEAN_APP_URL`, for example `http://` versus `https://`, a different port, or a proxy that changes the host name. Fix `LEAN_APP_URL` (and the proxy's `Host` header).
 
 ## Still stuck?
+
+Search for your error message, then ask the community.
 
 - Search [GitHub issues](https://github.com/Leantime/leantime/issues?q=is%3Aissue) for your error message.
 - Ask in the [community chat](https://discord.gg/4zMzJtAq9z). Include your Leantime version, how you installed it, and the log lines.

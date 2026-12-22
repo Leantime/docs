@@ -173,6 +173,27 @@ sudo -u www-data php ./bin/leantime email:testemail --address="test@example.com"
 
 ## Troubleshooting
 
+<span id="email-not-sent"></span>
+
+### Why couldn't Leantime send an email?
+
+Usually the email settings are wrong, or the change didn't take effect. Check them, apply them and send a test email.
+
+Leantime 3.18 and older often don't tell you when an email fails. A password reset still says the email was sent, and notification emails only write the error to the log. Inviting someone is the exception: it says "The user was created, but the invitation email could not be sent."
+
+1. **Check the settings** in `config/.env` (in Docker, the `.env` file next to `docker-compose.yml`):
+   - `LEAN_EMAIL_USE_SMTP = true`. With `false`, Leantime uses the server's own mail program. Many servers and Docker containers don't have one.
+   - `LEAN_EMAIL_SMTP_HOSTS`, `LEAN_EMAIL_SMTP_USERNAME` and `LEAN_EMAIL_SMTP_PASSWORD` from your email provider.
+   - A port and security setting that belong together: 587 with `tls`, or 465 with `ssl`. See [Port & Security Settings](#port--security-settings).
+   - `LEAN_EMAIL_RETURN`: an address your provider lets you send from.
+
+   Your provider's values are under [Quick Start: Common Provider Configurations](#quick-start-common-provider-configurations).
+2. **Apply the change.** In Docker, run `docker compose up -d`. On your own server, see [Configuration Changes Not Taking Effect](#configuration-changes-not-taking-effect).
+3. **Send a test email** with `email:testemail` (see [Method 1: CLI Test Email](#method-1-cli-test-email)). It prints the conversation with your mail server. The last lines show the error, such as a wrong password or a blocked port. The command ends the same way whether the email went out or not. So read the output, and check the inbox.
+4. **Look up the error** under [Common Issues and Solutions](#common-issues-and-solutions) below.
+
+Emails arrive, but late? Notification emails go out with the scheduled jobs (see [Why do notification emails arrive late?](#why-do-notification-emails-arrive-late)).
+
 ### Enable Debug Mode
 
 Add this to your `.env` file to see detailed email logs:
