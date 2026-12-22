@@ -82,6 +82,8 @@ No. Leantime keeps its queue (notification emails and webhooks) in its own datab
 
 ## What if the background jobs aren't running?
 
+Set up the jobs for your hosting, then check that they run.
+
 Leantime keeps working, but everything in the table above stops or waits. You notice it as:
 
 - Notification emails and webhooks arrive late, or only while someone has Leantime open.

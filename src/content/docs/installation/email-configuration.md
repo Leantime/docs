@@ -175,14 +175,16 @@ sudo -u www-data php ./bin/leantime email:testemail --address="test@example.com"
 
 <span id="email-not-sent"></span>
 
-### Leantime couldn't send an email
+### Why couldn't Leantime send an email?
+
+Usually the email settings are wrong, or the change didn't take effect. Check them, apply them and send a test email.
 
 Leantime 3.18 and older often don't tell you when an email fails. A password reset still says the email was sent, and notification emails only write the error to the log. Inviting someone is the exception: it says "The user was created, but the invitation email could not be sent."
 
 1. **Check the settings** in `config/.env` (in Docker, the `.env` file next to `docker-compose.yml`):
    - `LEAN_EMAIL_USE_SMTP = true`. With `false`, Leantime uses the server's own mail program. Many servers and Docker containers don't have one.
    - `LEAN_EMAIL_SMTP_HOSTS`, `LEAN_EMAIL_SMTP_USERNAME` and `LEAN_EMAIL_SMTP_PASSWORD` from your email provider.
-   - A port and security setting that belong together: 587 with `tls`, or 465 with `ssl` (see [Port & Security Settings](#port--security-settings)).
+   - A port and security setting that belong together: 587 with `tls`, or 465 with `ssl`. See [Port & Security Settings](#port--security-settings).
    - `LEAN_EMAIL_RETURN`: an address your provider lets you send from.
 
    Your provider's values are under [Quick Start: Common Provider Configurations](#quick-start-common-provider-configurations).

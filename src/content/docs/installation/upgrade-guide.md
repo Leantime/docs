@@ -296,6 +296,8 @@ Only use `db:migrate` for database updates. The `migrate:` commands that Leantim
 
 ## What if a database update step fails?
 
+Find the error, fix the cause and run the update again.
+
 The database update runs in steps, one for each version with database changes. When a step fails, the update stops there. The steps before it stay done, so the next try starts at the step that failed.
 
 In the browser, the Update Database page shows "There was a problem updating your database. Please check your error logs to verify your database is up to date." It doesn't say which step failed. The log and the terminal do.
@@ -306,11 +308,11 @@ In the browser, the Update Database page shows "There was a problem updating you
    php bin/leantime db:migrate
    ```
 
-   In Docker: `docker compose exec leantime php bin/leantime db:migrate`. A failed step shows "Migration Failed" and the error under it. The log in `storage/logs/` has the same error, often with more detail (in Docker, also `docker compose logs leantime`).
+   In Docker: `docker compose exec leantime php bin/leantime db:migrate`. A failed step shows "Migration Failed" and the error under it. The log in `storage/logs/` has the same error, often with more detail. In Docker, also look at `docker compose logs leantime`.
 2. **Fix the cause.** Common ones:
    - **The database user isn't allowed to change tables.** It needs the rights to create, change and drop tables and indexes in Leantime's database.
    - **The disk or the database server is full.** Free up space.
-   - **The email queue table (`zp_queue`).** From 3.10.1, Leantime rebuilds this table as InnoDB with `ROW_FORMAT=DYNAMIC` when it uses another engine (such as MyISAM) or an older InnoDB row format (`COMPACT` or `REDUNDANT`). The error starts with `Migration 30527`. Make sure your MySQL or MariaDB server can create InnoDB tables with `ROW_FORMAT=DYNAMIC`.
+   - **The email queue table (`zp_queue`).** From 3.10.1, Leantime rebuilds this table as InnoDB with `ROW_FORMAT=DYNAMIC`. It does this when the table uses another engine (such as MyISAM) or an older InnoDB row format (`COMPACT` or `REDUNDANT`). The error starts with `Migration 30527`. Make sure your MySQL or MariaDB server can create InnoDB tables with `ROW_FORMAT=DYNAMIC`.
    - **In Docker**, see also [The update gets stuck on "Update Database"](/installation/docker-troubleshooting/#the-update-gets-stuck-on-update-database).
 3. **Try again** with `php bin/leantime db:migrate` or **Update Now!** in the browser. It continues at the step that failed.
 4. **Still failing? Go back to the old version.** Follow [How do I go back to the old version?](#how-do-i-go-back-to-the-old-version) in its order. Stop Leantime and put the old version back first. Then restore the database backup you made before the update. If the new version is still running, it may run the failed update again. Don't keep using a database that stopped halfway with the old version.

@@ -356,7 +356,9 @@ This indicates the Plugins folder is not properly mounted as a volume. Without a
 
 <span id="marketplace-unreachable"></span>
 
-### Leantime can't reach the plugin store
+### What if Leantime can't reach the plugin store?
+
+The marketplace may be down. Or a firewall or DNS problem blocks your server from reaching it. Your installed plugins keep working.
 
 Leantime gets plugins, licenses and updates from `marketplace.leantime.io`. When your server can't reach it, you see one of these on Leantime 3.18 and older:
 
@@ -364,7 +366,7 @@ Leantime gets plugins, licenses and updates from `marketplace.leantime.io`. When
 - **Learn More** or **Install** ends in an error, such as `cURL error 6: Could not resolve host: marketplace.leantime.io` or `Connection timed out`.
 
 1. **Check that the marketplace is up.** Open [marketplace.leantime.io](https://marketplace.leantime.io/) in your own browser. If it doesn't load there either, try again later.
-2. **Test from the server itself.** On the server (in Docker, after `docker compose exec leantime sh`), run:
+2. **Test from the server itself.** Run this on the server. In Docker, run `docker compose exec leantime sh` first.
 
    ```bash
    php -r "var_dump((bool) @file_get_contents('https://marketplace.leantime.io/'));"
@@ -416,8 +418,8 @@ You see this in **My Apps** when Leantime can't switch the plugin on. For a mark
 - **More active users than the license allows.** See [What happens when we have more users than the license allows?](/installation/plugin-licenses/#what-happens-when-we-have-more-users-than-the-license-allows)
 - **A wrong or missing key.** See [Where do I find my license key?](/installation/plugin-licenses/#where-do-i-find-my-license-key) and [License Key Not Recognized](#license-key-not-recognized).
 - **The license is used on too many installations.** See [What are installations?](/installation/plugin-licenses/#what-are-installations) and [Can I move a plugin license to another server?](/installation/plugin-licenses/#can-i-move-a-plugin-license-to-another-server)
-- **Your server can't reach the marketplace.** See [Leantime can't reach the plugin store](#marketplace-unreachable).
-- **Your server or database lacks something the plugin needs,** such as MySQL or a PHP extension. See [A plugin doesn't work on this server](#plugin-not-supported-on-server).
+- **Your server can't reach the marketplace.** See [What if Leantime can't reach the plugin store?](#marketplace-unreachable).
+- **Your server or database lacks something the plugin needs,** such as MySQL or a PHP extension. See [Why doesn't a plugin work on this server?](#plugin-not-supported-on-server).
 
 If the plugin doesn't support your Leantime version, the message says so instead (see [What happens to plugins when I update Leantime?](/installation/plugin-licenses/#what-happens-to-plugins-when-i-update-leantime)).
 
@@ -425,16 +427,16 @@ If the plugin doesn't support your Leantime version, the message says so instead
 
 <span id="plugin-not-supported-on-server"></span>
 
-### A plugin doesn't work on this server
+### Why doesn't a plugin work on this server?
 
-Some plugins need things that not every server has. Leantime 3.18 and older don't check for them before an install. Find the message you see, or your setup, below.
+Some plugins need things that not every server has. Leantime 3.18 and older don't check for them before an install. Find your message or your setup below.
 
 #### Your database is PostgreSQL
 
 Most plugins need MySQL or MariaDB. On PostgreSQL, these plugins don't work: Custom Fields, CalDAV Calendar Sync, Recurring Tasks, Notes, Custom Roles, Program Plans and Strategies. Pomodoro works.
 
 - On Leantime 3.18.0, no plugin can be added on PostgreSQL. The install ends with `SQLSTATE[22008]: Datetime field overflow`. The next release fixes this.
-- A plugin that fails on every page is switched off by Leantime after 5 errors (see [Plugin Was Disabled On Its Own](#plugin-was-disabled-on-its-own)). To switch it off sooner, see [How do I switch a plugin off when Leantime won't load?](/installation/plugin-licenses/#how-do-i-switch-a-plugin-off-when-leantime-wont-load)
+- Leantime switches off a plugin that fails on every page after 5 errors. See [Plugin Was Disabled On Its Own](#plugin-was-disabled-on-its-own). To switch it off sooner, see [How do I switch a plugin off when Leantime won't load?](/installation/plugin-licenses/#how-do-i-switch-a-plugin-off-when-leantime-wont-load)
 
 #### "mkdir(): Permission denied"
 
@@ -459,13 +461,13 @@ The message `Class "ZipArchive" not found` has its own fix: see [Class "ZipArchi
 Installing works, but every update is undone. The full message starts with "The update of" and the plugin name, then "was rolled back to the previous version". Leantime tests a new version in a separate PHP process before it keeps it. Many shared hosts block that (`proc_open`).
 
 - Ask your host to allow `proc_open`. Then updates work as usual.
-- Or update by hand: delete the plugin's folder from `app/Plugins/`, then install the new version from **Leantime Apps** with your license key. The plugin's data stays in the database.
+- Or update by hand. Delete the plugin's folder from `app/Plugins/`. Then install the new version from **Leantime Apps** with your license key. The plugin's data stays in the database.
 
 #### "Failed to install the … plugin DB"
 
 Custom Fields, CalDAV Calendar Sync and Recurring Tasks make their own tables when they're turned on. If the database user isn't allowed to, every page shows an error until Leantime switches the plugin off. The notification then says it "was disabled because it kept causing errors".
 
-Give Leantime's database user the rights to create, change and drop tables (`CREATE`, `ALTER`, `DROP`) on its database. Then turn the plugin on again in **My Apps**.
+Give Leantime's database user the `CREATE`, `ALTER` and `DROP` rights on its database. Then turn the plugin on again in **My Apps**.
 
 ### Plugin Was Disabled On Its Own
 
