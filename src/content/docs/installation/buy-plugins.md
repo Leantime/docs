@@ -23,7 +23,7 @@ On Leantime Cloud, there's nothing to buy. The marketplace plugins are already i
 ## Which do I need: a plugin or a bundle?
 
 - **A plugin** comes in sizes from **up to 3 users** to **up to 250 users**. Choose the size for everyone with an active account in your Leantime. That's not only the people who use the plugin. See [What does "up to 3 users" mean?](/installation/plugin-licenses/#what-does-up-to-3-users-mean) and [Which size do I need?](/installation/plugin-licenses/#which-size-do-i-need)
-- **A bundle** has all the plugins for one team size, in one purchase. The biggest bundle is for up to 50 users. With 4 or more plugins, a bundle often costs less (see [Should I buy a bundle?](/installation/plugin-licenses/#i-use-4-or-more-plugins-should-i-buy-a-bundle)).
+- **A bundle** has all the plugins for one team size, in one purchase. The biggest bundle is for up to 100 users. To see every plugin and bundle price for your team size, see [What Leantime costs for your team](/getting-started/prices/). With 4 or more plugins, a bundle often costs less (see [Should I buy a bundle?](/installation/plugin-licenses/#i-use-4-or-more-plugins-should-i-buy-a-bundle)).
 
 ## How do I buy a plugin?
 
@@ -82,7 +82,7 @@ This is what each plugin adds to Leantime on your own server:
 | [MCP Server](/installation/leantime-mcp/) | Connects Claude, ChatGPT and other AI assistants to Leantime | Yes |
 | [Advanced Authentication](/plugins/advanced-authentication/) | Sign-in with Google, Microsoft, SAML and more, and the mobile app on your own server | No. Cloud has its own sign-in. |
 
-Everything else is in the free open source edition (see [Which edition is right for me?](/getting-started/features/#which-edition-is-right-for-me)).
+Everything else is in the free open source version. For where to find each plugin in a Cloud trial, and every feature side by side, see [Compare Leantime: self-hosted, with plugins, or Cloud](/getting-started/compare-open-source-and-cloud/#try-the-plugins-for-free).
 
 ## What license are the plugins under?
 

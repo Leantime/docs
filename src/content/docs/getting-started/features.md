@@ -23,19 +23,13 @@ To set this up for your team, see [How should I organize my work?](/getting-star
 
 ## Which edition is right for me?
 
-| Detail | Open source | Open source + plugins | Leantime Cloud |
-|---|---|---|---|
-| **What it is** | Leantime on your own server, free under the AGPLv3 license | The same, plus the plugins you choose | Leantime hosted by us |
-| **You pay** | Nothing | Once per plugin license, sized by number of users. Includes one year of updates. | A monthly or yearly subscription per user |
-| **Who runs it** | You | You | Leantime |
-| **Features** | All core features below | Core features plus the plugins you buy | Everything, including AI features |
-| **Support** | Community ([Discord](https://discord.gg/4zMzJtAq9z), [GitHub](https://github.com/Leantime/leantime/issues)) | Community, with [priority support plans](https://marketplace.leantime.io/) available | Yes |
+There are three ways to run Leantime: the free open source version on your own server, the open source version with plugins, and Leantime Cloud, hosted by us. [Compare Leantime: self-hosted, with plugins, or Cloud](/getting-started/compare-open-source-and-cloud/) shows what each includes, what it costs and how to try the plugins in a Cloud trial.
 
-Not sure yet? Install the open source edition with [Docker](/installation/docker/) in about 10 minutes, or start a [Cloud trial](https://leantime.io/pricing/). You can move a self-hosted instance to Cloud later.
+Not sure yet? Install the open source edition with [Docker](/installation/docker/) in about 10 minutes, or start a [Cloud trial](https://accounts.leantime.io/accounts/register). You can move a self-hosted instance to Cloud later.
 
 ## Feature overview
 
-"Core" means it's included in the free open source edition. "Plugin" means you add it from the marketplace on a self-hosted instance.
+"Core" means it's included in the free open source edition. "Plugin" means you add it from the marketplace on a self-hosted instance. For prices and a side-by-side view of every edition, see [Compare Leantime: self-hosted, with plugins, or Cloud](/getting-started/compare-open-source-and-cloud/).
 
 Trying Leantime Cloud? The marketplace plugins are switched on there, so a Cloud workspace shows more than the open source edition has on its own. The exception is Advanced Authentication, which is for self-hosted servers. The **Open source** column below tells you which features are core and which come from a plugin.
 
@@ -121,7 +115,7 @@ The app is the personal side of your workspace:
 | Docker image for amd64 and ARM | Core | Managed for you |
 | S3-compatible file storage and Redis | Core | Managed for you |
 | 44 languages, light and dark mode, color schemes, Atkinson Hyperlegible font | Core | Yes |
-| Company logo and colors (white labeling) | Core | Yes |
+| Your logo and colors | Core | Yes |
 
 ## Can Leantime…?
 

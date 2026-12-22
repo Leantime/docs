@@ -58,6 +58,8 @@ const START_HERE = [
 	'getting-started/get-started',
 	DOWNLOAD_LABEL,
 	'getting-started/features',
+	'getting-started/compare-open-source-and-cloud|Compare self-hosted and Cloud',
+	'getting-started/prices|What Leantime costs',
 	'getting-started/organize-your-work',
 	WORK_TYPES_LABEL,
 	'getting-started/switch-from-jira|Switch from Jira',

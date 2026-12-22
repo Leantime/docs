@@ -2,6 +2,7 @@ import type { APIRoute, GetStaticPaths } from 'astro';
 import { getCollection, type CollectionEntry } from 'astro:content';
 import { whatsNewMarkdown } from '../lib/whats-new-markdown';
 import { pluginUpdatesMarkdown } from '../lib/plugin-updates';
+import { pricesMarkdown } from '../lib/prices';
 import { needLines } from '../lib/recipe-needs';
 import { isRecipe, mcpServerUrl, MCP_INSTALL_PATH, WORKS_WITH } from '../lib/recipes';
 
@@ -11,7 +12,8 @@ const SITE = 'https://docs.leantime.io';
  * A plain Markdown copy of every page at /path/to/page.md, for AI assistants, agents and
  * tools that read Markdown better than HTML. Pages link to it with <link rel="alternate">.
  * The MDX homepage is skipped because its body is components, not text. What's new and Plugin
- * updates are one component each too, so their Markdown is written from the pages' data.
+ * updates are one component each too, so their Markdown is written from the pages' data. The
+ * prices page's <PriceBySize /> becomes Markdown tables written from the same price data.
  */
 export const getStaticPaths: GetStaticPaths = async () => {
 	// The home page's id is '' (and 'index' in some Starlight versions); skip both.
@@ -21,11 +23,13 @@ export const getStaticPaths: GetStaticPaths = async () => {
 
 /**
  * MDX pages use components (Steps, Tabs, Cards); keep their text and drop the markup.
- * A tab becomes a bold label line so the alternatives stay apart.
+ * A tab becomes a bold label line so the alternatives stay apart. Page <style> blocks are dropped.
  */
 function plainMarkdown(body: string): string {
 	return body
 		.replace(/^import .*$/gm, '')
+		.replace(/^<style>[\s\S]*?<\/style>[ \t]*$/gm, '')
+		.replace(/^[ \t]*<PriceBySize[ \t]*\/>[ \t]*$/gm, () => pricesMarkdown())
 		.replace(/^\s*<TabItem[^>]*label=["']([^"']+)["'][^>]*>\s*$/gm, '**$1:**')
 		.replace(/^\s*<\/?(Steps|Tabs|TabItem|CardGrid)\b[^>]*>\s*$/gm, '')
 		.replace(/^\s*<(Card|LinkCard)\b[^>]*title=["']([^"']+)["'][^>]*href=["']([^"']+)["'][^>]*\/>\s*$/gm, '- [$2]($3)')
