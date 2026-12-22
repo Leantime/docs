@@ -132,7 +132,7 @@ If you use the [Leantime mobile app](/using-leantime/mobile-app/), the one thing
 - **It shows even if it isn't planned for today.**
 - **It stays at the top.** You can't drag it. To change it, pick another one at the top of **Today** in the app (see [How do I choose my one thing for today?](/using-leantime/mobile-app-how-to/#how-do-i-choose-my-one-thing-for-today)).
 - **Today's column shows with it,** even when today isn't one of your days.
-- **It needs Leantime 3.18 or later** and the latest app.
+- **It needs Leantime 3.17 or later** and the latest app.
 
 Choosing your one thing in the app plans it for today. Its due date stays the same. The Weekly Planner itself never changes due dates.
 
