@@ -107,7 +107,7 @@ To move to a bigger size, see [How do I add users or move to a bigger size?](#ho
 
 ## Where do I find my license key later?
 
-In the email with your order receipt. If you can't find it, enter the email address you bought with on the [Lost License](https://marketplace.leantime.io/lost-license/) page. The marketplace sends your license and receipt again. If your email address has changed, [contact the marketplace](https://marketplace.leantime.io/contact/).
+In the email "Your plugin is ready. Your key is inside.", and in your marketplace account under **My Account** → **License keys** (see [Where do I find my license key?](/installation/plugin-licenses/#where-do-i-find-my-license-key)). If you can't find either, enter the email address you bought with on the [Lost License](https://marketplace.leantime.io/lost-license/) page. The marketplace sends your license and receipt again. If your email address has changed, [contact the marketplace](https://marketplace.leantime.io/contact/).
 
 Inside Leantime, the key is stored with the plugin, so updates don't ask for it again.
 

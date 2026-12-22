@@ -127,7 +127,7 @@ The updater doesn't update the database. When it's done, open Leantime and selec
 sudo -u www-data php bin/leantime db:migrate
 ```
 
-The updater needs the PHP `zip` extension. If the backup step shows an error, the updater continues without a backup. Make your own backup first.
+The updater needs the PHP `zip` extension. If its backup fails, the updater continues without one. The backup can also fail without a message (see [What if the backup before an update failed?](/installation/backup-restore/#backup-before-update-failed)). Make your own backup first and check that it isn't empty.
 
 ## How do I upgrade by hand?
 
@@ -272,9 +272,7 @@ The notes below are the changes that affect an upgrade. Changes for plugin devel
 
 **First, look at the log.** It's in `storage/logs/` in the Leantime folder. In Docker, the `logs` volume holds it. You can also run `docker compose logs leantime`.
 
-**The Update Database page shows "There was a problem updating your database".** Run `php bin/leantime db:migrate` in the Leantime folder (in Docker: `docker compose exec leantime php bin/leantime db:migrate`). It shows the step that failed. In Docker, see also [The update gets stuck on "Update Database"](/installation/docker-troubleshooting/#the-update-gets-stuck-on-update-database).
-
-**The database update stops at the email queue (`zp_queue`).** From 3.10.1, Leantime rebuilds this table as InnoDB with `ROW_FORMAT=DYNAMIC` when it uses another engine (such as MyISAM) or an older InnoDB row format (`COMPACT` or `REDUNDANT`). If the rebuild fails, the update stops and your database stays on the old version. The log shows the error, starting with `Migration 30527`. Make sure your MySQL or MariaDB server can create InnoDB tables with `ROW_FORMAT=DYNAMIC`, then run `php bin/leantime db:migrate` again.
+**The Update Database page shows "There was a problem updating your database".** See [What if a database update step fails?](#database-update-failed)
 
 **A plugin shows Not compatible.** Update it in **My Apps**. Leantime skipped it, so it doesn't stop the rest of Leantime.
 
@@ -293,6 +291,38 @@ On package installs, also check that the server runs PHP 8.2 or later.
 :::caution[Warning]
 Only use `db:migrate` for database updates. The `migrate:` commands that Leantime's command line also lists come from Laravel. `migrate:fresh` deletes every table.
 :::
+
+<span id="database-update-failed"></span>
+
+## What if a database update step fails?
+
+The database update runs in steps, one for each version with database changes. When a step fails, the update stops there. The steps before it stay done, so the next try starts at the step that failed.
+
+In the browser, the Update Database page shows "There was a problem updating your database. Please check your error logs to verify your database is up to date." It doesn't say which step failed. The log and the terminal do.
+
+1. **Find the error.** Run the update in the terminal, in the Leantime folder:
+
+   ```bash
+   php bin/leantime db:migrate
+   ```
+
+   In Docker: `docker compose exec leantime php bin/leantime db:migrate`. A failed step shows "Migration Failed" and the error under it. The log in `storage/logs/` has the same error, often with more detail (in Docker, also `docker compose logs leantime`).
+2. **Fix the cause.** Common ones:
+   - **The database user isn't allowed to change tables.** It needs the rights to create, change and drop tables and indexes in Leantime's database.
+   - **The disk or the database server is full.** Free up space.
+   - **The email queue table (`zp_queue`).** From 3.10.1, Leantime rebuilds this table as InnoDB with `ROW_FORMAT=DYNAMIC` when it uses another engine (such as MyISAM) or an older InnoDB row format (`COMPACT` or `REDUNDANT`). The error starts with `Migration 30527`. Make sure your MySQL or MariaDB server can create InnoDB tables with `ROW_FORMAT=DYNAMIC`.
+   - **In Docker**, see also [The update gets stuck on "Update Database"](/installation/docker-troubleshooting/#the-update-gets-stuck-on-update-database).
+3. **Try again** with `php bin/leantime db:migrate` or **Update Now!** in the browser. It continues at the step that failed.
+4. **Still failing? Go back to your backup.** Restore the database backup you made before the update. Then run the old version (see [How do I go back to the old version?](#how-do-i-go-back-to-the-old-version)). Don't keep using a database that stopped halfway with the old version.
+
+**Asking for help?** Include:
+
+- the version you came from and the version you're updating to
+- how you run Leantime: Docker, your own server or shared hosting
+- your database and its version, for example MySQL 8.4 or MariaDB 10.11
+- the full output of `php bin/leantime db:migrate` and the error lines from the log
+
+Remove passwords, keys and email addresses first. Then ask the [Leantime community on Discord](https://discord.gg/4zMzJtAq9z), or [report a bug on GitHub](https://github.com/Leantime/leantime/issues).
 
 ## How do I go back to the old version?
 

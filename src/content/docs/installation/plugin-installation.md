@@ -354,6 +354,28 @@ This indicates the Plugins folder is not properly mounted as a volume. Without a
 2. Update `docker-compose.yml` to mount the Plugins volume
 3. Reinstall plugins after restarting
 
+<span id="marketplace-unreachable"></span>
+
+### Leantime can't reach the plugin store
+
+Leantime gets plugins, licenses and updates from `marketplace.leantime.io`. When your server can't reach it, you see one of these on Leantime 3.18 and older:
+
+- **Leantime Apps** shows grey placeholder cards that never fill in, or says "Due to a global bit shortage our plugins are currently out of stock."
+- **Learn More** or **Install** ends in an error, such as `cURL error 6: Could not resolve host: marketplace.leantime.io` or `Connection timed out`.
+
+1. **Check that the marketplace is up.** Open [marketplace.leantime.io](https://marketplace.leantime.io/) in your own browser. If it doesn't load there either, try again later.
+2. **Test from the server itself.** On the server (in Docker, after `docker compose exec leantime sh`), run:
+
+   ```bash
+   php -r "var_dump((bool) @file_get_contents('https://marketplace.leantime.io/'));"
+   ```
+
+   `bool(true)` means the server can reach it. `bool(false)` means something on the way blocks it. Some hosts turn off `allow_url_fopen`, which makes this show `bool(false)` anyway. There, try `curl -I https://marketplace.leantime.io/` instead.
+3. **Allow outgoing HTTPS to `marketplace.leantime.io`** in your firewall. Leantime has no setting for an outgoing proxy. If your network only reaches the internet through a proxy, let this one address through directly.
+4. **Check the server's DNS** if the error says "Could not resolve host". Docker uses the DNS of the machine it runs on.
+
+**What keeps working without the marketplace:** all of Leantime, and the plugins you already installed. The daily license check is skipped, and your plugins stay on. You can't install or update plugins until the server can reach it again. See [What still needs a connection to the internet?](/installation/private-network/#what-still-needs-a-connection-to-the-internet)
+
 ### License Key Not Recognized
 
 - Enter the key exactly as received, with no spaces before or after it.
@@ -385,9 +407,16 @@ Same error? Your web server's PHP still doesn't have `zip`. `php -m` only checks
 
 The official Docker image already has the extension.
 
+<span id="plugin-wont-enable"></span>
+
 ### "There was a problem enabling the plugin"
 
-You see this in **My Apps** when Leantime can't switch the plugin on. For a marketplace plugin, it usually means Leantime couldn't confirm the license with the marketplace. The key may be wrong, you may have more active users than the license allows, or your server can't reach the marketplace. Check the same things as for [License Key Not Recognized](#license-key-not-recognized).
+You see this in **My Apps** when Leantime can't switch the plugin on. For a marketplace plugin, it usually means Leantime couldn't confirm the license with the marketplace. You may also get a notification that the plugin "has been disabled due to license validation failure." Check these, in order:
+
+- **More active users than the license allows.** See [What happens when we have more users than the license allows?](/installation/plugin-licenses/#what-happens-when-we-have-more-users-than-the-license-allows)
+- **A wrong or missing key.** See [Where do I find my license key?](/installation/plugin-licenses/#where-do-i-find-my-license-key) and [License Key Not Recognized](#license-key-not-recognized).
+- **The license is used on too many installations.** See [What are installations?](/installation/plugin-licenses/#what-are-installations) and [Can I move a plugin license to another server?](/installation/plugin-licenses/#can-i-move-a-plugin-license-to-another-server)
+- **Your server can't reach the marketplace.** See [Leantime can't reach the plugin store](#marketplace-unreachable).
 
 If the plugin doesn't support your Leantime version, the message says so instead (see [What happens to plugins when I update Leantime?](/installation/plugin-licenses/#what-happens-to-plugins-when-i-update-leantime)).
 
