@@ -319,6 +319,19 @@ export default defineConfig({
 		// Everyday workflows became the AI guides page; its two workflows have their own pages now.
 		'/ai/everyday-workflows': '/ai/guides/',
 		'/ai/recipes': '/ai/guides/',
+		// Addresses people tried that never existed here (typed, or from other sites and search results).
+		'/docs/goals': '/using-leantime/goals/',
+		'/apps/calendar': '/using-leantime/calendars/',
+		'/features/notifications': '/using-leantime/notifications/',
+		'/configuration/language': '/installation/configuration/#site-name-language--timezone',
+		'/user-guide/locked-out': '/installation/common-issues/#signing-in',
+		'/using-leantime/my-work': '/using-leantime/my-work-dashboard/',
+		'/time-tracking': '/using-leantime/timesheets/',
+		'/installation/updating': '/installation/upgrade-guide/',
+		'/installation/docker-installation': '/installation/docker/',
+		'/installation/oidc': '/installation/authentication-configuration/#openid-connect-oidc',
+		'/usage/artificial-intelligence': '/ai/',
+		'/api/methods': '/api/',
 	},
 	integrations: [
 		// Starlight adds this itself unless it's listed here. It's listed to leave out the search page
