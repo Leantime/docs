@@ -81,7 +81,7 @@ The timer always logs **General, billable**. Change the type afterwards in **Lis
 
 Further along each row are three columns: **Invoiced**, **MGR Approval** and **Paid**. Tick the checkbox of each entry you've dealt with. Or use **Select all** under the column at the bottom of the table. Then click **Save**. Once saved, the checkbox is replaced by the date it was marked.
 
-To turn the billable time into an invoice with an AI assistant first, see [Turn timesheets into an invoice](/ai/invoice-from-timesheets/).
+Before you approve, an AI assistant can check each person's week for gaps (see [Check your week's time before it's approved or billed](/ai/check-your-weeks-time/)). To turn the billable time into an invoice with an AI assistant first, see [Turn timesheets into an invoice](/ai/invoice-from-timesheets/).
 
 ## Who can log and see time?
 

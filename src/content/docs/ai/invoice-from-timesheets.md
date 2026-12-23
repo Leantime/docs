@@ -104,7 +104,7 @@ with the day, the person and the hours. Point out any day over
 
 To fix one, say so: "Change Ben's entry on 18 November to 3.5 hours." Then ask for the new total. Each person can fix their own entries. To fix anyone's, you need the Company Manager role or higher.
 
-Missing hours? Ask the person to log them first. See [Check your time](/ai/use-leantime-from-your-ai-assistant/#routines-worth-keeping).
+Missing hours? Ask the person to log them first. For a full check of each person's week, see [Check your week's time before it's approved or billed](/ai/check-your-weeks-time/).
 
 ## Step 3: Make the invoice
 
@@ -169,7 +169,7 @@ See [How do I mark time as invoiced, approved or paid?](/using-leantime/timeshee
 
 - **Rates aren't in Leantime.** Put them in the request, per person or one for everyone.
 - **Billable means the type.** Time logged as **General, billable** counts. If your team bills other types too, like **Development**, name them in the request.
-- **Approved isn't invoiced.** A manager's **Approved** mark on the timesheet is a separate column. The assistant only looks at **Invoiced** and **Paid**.
+- **Approved isn't invoiced.** A manager's mark in the **MGR Approval** column is separate. The assistant only looks at **Invoiced** and **Paid**.
 - **Use the same dates** in the draft and when you mark the hours. Better still, ask to mark "the entries on this invoice".
 
 ## What if something goes wrong?
@@ -185,5 +185,6 @@ Most problems come from the request's dates or from your rights:
 - [AI guides for Leantime](/ai/guides/): more guides
 - [Time tracking](/using-leantime/timesheets/)
 - [Run your assistant on a schedule](/ai/assistant-on-a-schedule/)
+- [Check your week's time before it's approved or billed](/ai/check-your-weeks-time/)
 - [Use AI assistants safely](/ai/use-ai-safely/)
 - [Use Leantime from your AI assistant](/ai/use-leantime-from-your-ai-assistant/)
