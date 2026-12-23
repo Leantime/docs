@@ -116,4 +116,5 @@ Open the project's to-dos and look at **Waiting for Approval**, or ask your assi
 
 - [AI guides for Leantime](/ai/guides/): more guides
 - [To-dos](/using-leantime/task-management/)
+- [Keep your to-do list clear when AI agents work for you](/ai/keep-your-list-clear/)
 - [MCP server: connect your own assistant](/installation/leantime-mcp/)

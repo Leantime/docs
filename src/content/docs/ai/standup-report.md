@@ -128,5 +128,6 @@ If a to-do appears that wasn't finished recently, ask the assistant to leave it 
 - [Turn your notes into to-dos](/ai/meeting-notes-to-todos/)
 - [Get a weekly project summary](/ai/weekly-summary/): the same idea, once a week, for the team, your manager or a client
 - [Set goals and check in on them every week](/ai/goals-check-in/)
+- [Keep your to-do list clear when AI agents work for you](/ai/keep-your-list-clear/)
 - [Use Leantime from your AI assistant: routines worth keeping](/ai/use-leantime-from-your-ai-assistant/#routines-worth-keeping)
 - [Projects: what's on the project overview](/using-leantime/managing-projects/#whats-on-the-project-overview)

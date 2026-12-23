@@ -25,13 +25,13 @@ These tips work with any assistant connected to Leantime's MCP server, such as C
 
 ## Who should own the to-dos an assistant adds?
 
-Assign a to-do to the person who has to do something next, or who runs the assistant doing it. Every open to-do assigned to you shows in **My ToDos** on your [My Work dashboard](/using-leantime/my-work-dashboard/). Work your assistant does stays assigned to you, so it counts as your work when it's done. Its tag shows which assistant does it.
+Assign a to-do to the person who has to do something next. Every open to-do assigned to you shows in **My ToDos** on your [My Work dashboard](/using-leantime/my-work-dashboard/). For work the assistant does itself, you choose. Assigned to you, it shows in your list and counts as your work when it's done. Unassigned, your list shows only what you do yourself. Either way, its tag shows which assistant does it.
 
 | The to-do is | Assign it to |
 | --- | --- |
 | Work you have to do | You |
 | Work a teammate has to do | That teammate |
-| Work the assistant does itself | You, the person who runs it. Add the assistant's tag too. |
+| Work the assistant does itself | You, or nobody. Either way, add the assistant's tag. |
 | A record of work that's already finished | You, and add it as **Done** |
 
 ## Who decides a to-do is done?
@@ -55,7 +55,8 @@ Put these rules in your assistant's standing instructions, like a Claude project
 ## Keeping my Leantime to-dos tidy
 
 - Assign a to-do to the person who has to do something next.
-  Work you do yourself stays assigned to me, with your tag.
+  Assign work you do yourself to me, with your tag.
+  (To keep it off my list, write: leave it unassigned.)
 - When you finish the work on a to-do, set it to "Waiting for
   Approval" and put the result in a comment. I set it to "Done".
 - When I tell you about work I already finished, add it as "Done".
