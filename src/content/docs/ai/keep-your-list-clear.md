@@ -8,6 +8,13 @@ plugin:
   name: "MCP Server"
   url: "https://marketplace.leantime.io/product/mcp-server/"
 checked: "3.18"
+alsoNeeds:
+  - need: recurring-tasks
+    for: "for a clean-up to-do that repeats"
+    without: "add the clean-up to-do again each time"
+  - need: schedule
+    for: "for a clean-up list sent on a schedule"
+    without: "ask for the clean-up list yourself"
 glance:
   minutes: 10
   level: "Beginner"
@@ -68,13 +75,13 @@ It finds the to-dos that no longer show real work, and you decide what happens t
 For each group, you answer once:
 
 - **Keep it with a new date:** the work still matters. It gets a due date you can keep.
-- **Hand it to an agent:** the agent's tag goes on it, and its status goes back to **New**. Agents skip to-dos that are **Blocked** or **Waiting for Approval**, so answer the question or review the work first.
+- **Hand it to an agent:** the agent's tag goes on it, in place of another agent's tag if it has one. Its status goes back to **New**. Agents skip to-dos that are **Blocked** or **Waiting for Approval**, so answer the question or review the work first.
 - **Archive it:** nobody needs it anymore. It leaves your lists and the board, but nothing is lost. Its comments, files and time stay. To bring it back, set it to any other status (see [How do I archive a to-do?](/using-leantime/task-management/#how-do-i-archive-a-to-do)).
 
 Nothing changes until you answer. The assistant never deletes a to-do.
 
 :::caution[Archived counts as Done]
-By default, Reports and milestone progress count **Archived** to-dos as finished. Archive work nobody did, and your progress looks better than it is. To keep it out, open **Project Settings → To-Do Status Settings**. Set **Report As** for **Archived** to **Not counted** (see [How do I change the statuses?](/using-leantime/task-management/#how-do-i-change-the-statuses)).
+Reports and milestone progress count **Archived** to-dos as finished. Archive a lot of work nobody did, and your progress looks better than it is. Changing **Report As** for **Archived** doesn't help: archived to-dos then show in **My ToDos** and the **Not Done** filter again. So archive what's finished or truly not needed. Keep the rest with a new date.
 :::
 
 ## How do I ask for a clean-up?
@@ -115,7 +122,7 @@ Want a clean-up only when the list gets long? Add this to a daily schedule: "If 
 Yes. Open the project's **To-Dos** and switch to the **Table** view. Click **Filter**. Choose your name under **User** and **Not Done** under **Status**, then click **Search**. Check each to-do's due date to see what's overdue. Then work down the list:
 
 - To keep a to-do, give it a new due date.
-- To hand it to an agent, add the agent's tag. If it's **Blocked** or **Waiting for Approval**, set it back to **New**.
+- To hand it to an agent, add the agent's tag and remove another agent's tag. If it's **Blocked** or **Waiting for Approval**, set it back to **New**.
 - To clear it, set its status to **Archived**.
 
 To carry over a sprint, see [What happens when a sprint ends?](/using-leantime/sprints/#what-happens-when-a-sprint-ends) To see one milestone's to-dos, use **Filter → Milestone** (see [How do I add to-dos to a milestone?](/using-leantime/roadmap-planning/#how-do-i-add-to-dos-to-a-milestone)).
