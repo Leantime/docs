@@ -325,6 +325,13 @@ export default defineConfig({
 		'/features/notifications': '/using-leantime/notifications/',
 		'/configuration/language': '/installation/configuration/#site-name-language--timezone',
 		'/user-guide/locked-out': '/installation/common-issues/#signing-in',
+		'/using-leantime/my-work': '/using-leantime/my-work-dashboard/',
+		'/time-tracking': '/using-leantime/timesheets/',
+		'/installation/updating': '/installation/upgrade-guide/',
+		'/installation/docker-installation': '/installation/docker/',
+		'/installation/oidc': '/installation/authentication-configuration/#openid-connect-oidc',
+		'/usage/artificial-intelligence': '/ai/',
+		'/api/methods': '/api/',
 	},
 	integrations: [
 		// Starlight adds this itself unless it's listed here. It's listed to leave out the search page
