@@ -50,6 +50,7 @@ The agent only knows what's in the to-do. Write it the way you would for a new c
 - **The title says what to do:** "Write the text for the 404 page", not "404".
 - **The description says when it's done,** and holds what the agent needs, like notes, links or examples.
 - **Add the agent's tag** in the to-do's **Tags** field. Set the priority and due date you want it to follow.
+- **Keep it assigned to you.** The tag says which agent does the work. You stay the owner, so it shows in **My ToDos** and counts as your work when it's done.
 
 ![A to-do's fields in Leantime: Status New, Priority High, assigned to Ada, and the agent-docs tag](/_images/ai/leantime-ai-agent-todo-tags.webp)
 
@@ -181,6 +182,7 @@ Open the project's to-dos and look at **Waiting for Approval** and **Blocked**, 
 - [Keep a decision log your AI assistant can read](/ai/decision-log/): agents read and write the why
 - [Hand to-dos to a coding agent](/ai/coding-agent/)
 - [Keep your projects healthy when AI assistants work with you](/ai/healthy-projects-with-assistants/): who owns what agents add, and a weekly tidy-up
+- [Keep your to-do list clear when AI agents work for you](/ai/keep-your-list-clear/): close work when it's done, and clean up on your own rhythm
 - [AI guides for Leantime](/ai/guides/): more guides
 - [Use Leantime from your AI assistant](/ai/use-leantime-from-your-ai-assistant/)
 - [MCP server: connect your own assistant](/installation/leantime-mcp/)

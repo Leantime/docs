@@ -25,14 +25,14 @@ These tips work with any assistant connected to Leantime's MCP server, such as C
 
 ## Who should own the to-dos an assistant adds?
 
-Assign a to-do to the person who has to do something next. Every open to-do assigned to you shows in **My ToDos** on your [My Work dashboard](/using-leantime/my-work-dashboard/). If the assistant assigns everything to you, its notes and records fill your list too.
+Assign a to-do to the person who has to do something next, or who runs the assistant doing it. Every open to-do assigned to you shows in **My ToDos** on your [My Work dashboard](/using-leantime/my-work-dashboard/). Work your assistant does stays assigned to you, so it counts as your work when it's done. Its tag shows which assistant does it.
 
 | The to-do is | Assign it to |
 | --- | --- |
 | Work you have to do | You |
 | Work a teammate has to do | That teammate |
-| Work the assistant does itself | Nobody. Tag it for the assistant instead. |
-| A record of work that's already finished | Nobody, and add it as **Done** |
+| Work the assistant does itself | You, the person who runs it. Add the assistant's tag too. |
+| A record of work that's already finished | You, and add it as **Done** |
 
 ## Who decides a to-do is done?
 
@@ -54,8 +54,8 @@ Put these rules in your assistant's standing instructions, like a Claude project
 ```
 ## Keeping my Leantime to-dos tidy
 
-- Assign a to-do only to the person who has to do something next.
-  Leave work you do yourself unassigned.
+- Assign a to-do to the person who has to do something next.
+  Work you do yourself stays assigned to me, with your tag.
 - When you finish the work on a to-do, set it to "Waiting for
   Approval" and put the result in a comment. I set it to "Done".
 - When I tell you about work I already finished, add it as "Done".
@@ -67,6 +67,8 @@ Put these rules in your assistant's standing instructions, like a Claude project
 ```
 
 ## How do I tidy up my to-dos each week?
+
+Once a week is a good start. For a clean-up at the end of each milestone, sprint or month, with stale, overdue and duplicate to-dos in one list, see [Keep your to-do list clear when AI agents work for you](/ai/keep-your-list-clear/).
 
 Ask your assistant to list your open to-dos that haven't changed in a while. It suggests what to do with each one, and you decide. It doesn't change anything until you answer:
 
@@ -117,6 +119,7 @@ Most problems come from a to-do archived by mistake or a rule the assistant didn
 
 ## Related
 
+- [Keep your to-do list clear when AI agents work for you](/ai/keep-your-list-clear/): a clean-up on your own rhythm
 - [Give each AI agent its own to-do list](/ai/agent-todo-lists/): one tag per agent
 - [Log your time and the work you already did](/ai/log-finished-work/): records added as Done
 - [Run a team of AI agents that hand work to each other](/ai/agents-hand-off/)
