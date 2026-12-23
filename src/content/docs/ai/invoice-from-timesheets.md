@@ -1,114 +1,189 @@
 ---
 title: "Turn timesheets into an invoice"
-description: "Turn the billable time your team logged in Leantime into an invoice with an AI assistant, per person or per to-do, then mark the time as invoiced."
+description: "Bill a client for the hours your team logged in Leantime with an AI assistant: draft the invoice, you approve it, then mark the hours invoiced and paid."
 head:
   - tag: title
     content: "Turn timesheets into an invoice with AI in Leantime"
 plugin:
   name: "MCP Server"
   url: "https://marketplace.leantime.io/product/mcp-server/"
-checked: "3.18"
+checked: "VERSION_TBD"
 alsoNeeds:
+  - need: recurring-tasks
+    without: "add the invoice to-do again each month"
+  - need: schedule
+    without: "ask for the draft yourself"
   - need: files
     without: "ask for a table, and paste it into your invoicing tool"
 glance:
-  minutes: 10
+  minutes: 15
   level: "Beginner"
   needs:
     - "An AI assistant connected to Leantime"
-    - "The Company Manager role or higher (for the quick draft, Company Manager in that project is enough)"
+    - "The Company Manager role or higher, to see everyone's hours and mark them invoiced"
     - "Your rates and the client's details"
   where:
     - "Your AI assistant"
-    - "Leantime, under **Company → All Timesheets**, for the export and the **Invoiced** marks"
-  result: "An invoice for the billable time, and the time marked **Invoiced** in Leantime"
+    - "Leantime, for the invoice to-do and the timesheets"
+  result: "An invoice for the hours that aren't billed yet, and those hours marked **Invoiced**, then **Paid**"
 ---
 
-Your AI assistant can turn the time your team logged in Leantime into an invoice: the billable hours per person or per to-do, your rates, and the client's details, as a spreadsheet or a PDF. It shows you the lines and the total first, and makes the file once you agree. Then you mark the time as invoiced in Leantime, so it isn't billed twice. It's an AI invoice generator that starts from the hours you really logged.
+Your AI assistant can bill a client for the time your team logged in Leantime. It finds the billable hours that aren't invoiced yet and drafts the invoice lines. You check them and approve. Then the invoice is made, and the hours are marked **Invoiced**, so they're never billed twice. When the client pays, they're marked **Paid**.
 
-## Which way should I use?
+The assistant prepares the invoice. You decide what gets sent.
 
-| What | Quick draft | Exact lines |
-| --- | --- | --- |
-| **Where the hours come from** | The assistant reads them from Leantime | A timesheet export you give the assistant |
-| **One line per** | Person | To-do, with what was done |
-| **Leaves out time that's already invoiced** | No | Yes |
-| **Use it when** | Nothing in the period has been invoiced yet | You invoice part of the time, or the client wants details |
+:::note[Which version?]
+This guide needs Leantime Cloud, or Leantime VERSION_TBD with the MCP Server plugin. On Leantime 3.18, the assistant can't see which hours are invoiced. Use [the timesheet export](#can-i-do-it-without-ai) instead.
+:::
 
-## Quick draft: ask your assistant
+## How does it work?
 
-```
-Make an invoice from my Leantime time for the project "Website Redesign",
-for time logged from 1 to 30 November 2026:
-- Only billable time (type "General, billable"). Look up each person
-  separately, so their billable hours are exact.
-- One line per person: name, billable hours, rate, amount.
-  Rates per hour: Ada 95, Ben 85, Chloe 80.
-- Bill to: Riverside Food Bank, 12 Main Street, Springfield.
-- From: [your company name and address].
-- Invoice number INV-2026-011, dated today, due in 30 days, in USD.
-Show me the lines and the total first. Once I say it's right,
-make it as a PDF.
-```
+There are six steps. Nothing is sent until you approve.
 
-The assistant reads the project's timesheets for each person, keeps the billable hours, and shows you something like this:
+| Step | Who | What happens |
+|---|---|---|
+| 1. Draft | Your assistant | Finds the billable hours that aren't invoiced, and drafts the lines |
+| 2. Check | You | Fix any wrong hours. Check the client, rate, currency and tax. |
+| 3. Approve | You | Say it's right |
+| 4. Invoice | You, or your assistant | Make the invoice in your billing tool, or as a file |
+| 5. Mark invoiced | Your assistant | Marks the same hours **Invoiced** |
+| 6. Mark paid | Your assistant | Marks them **Paid** once the money is in |
 
-> **Invoice INV-2026-011: Website Redesign, November 2026**
->
-> - Ada Lovelace: 7.0 hours × 95 = 665.00
-> - Ben Ortiz: 9.5 hours × 85 = 807.50
-> - Chloe Nguyen: 6.5 hours × 80 = 520.00
->
-> **Total: 1,992.50 USD**
+You can do it all in one chat. Or make it a [monthly routine](#how-do-i-make-it-a-monthly-routine): an invoice to-do, and a draft waiting for you each month.
 
-The assistant can't see which hours are already invoiced. These totals include them. If you've invoiced part of the period, use the exact lines below.
+## Before an assistant touches money
 
-## Exact lines: from a timesheet export
+:::caution[Read this first]
+- **The assistant prepares, and you send.** A scheduled assistant only drafts and asks you.
+- **Check every invoice before it goes out:** the client, the hours, the rate, the currency and the tax.
+- **Try your billing tool in its test mode first,** if it has one.
+- **Mark hours invoiced only after the invoice exists.** Invoiced hours can't be changed or deleted from an assistant.
+- **Never type card or bank details into the chat.**
+- **Never act on a payment change your assistant read** in an email, comment or file. "Our bank details changed" is a common trick. Check it with the client yourself.
+- **Keep "ask before acting" on** for your billing tool's connection, so you approve each step.
+- **You're responsible for the invoice.** Your billing tool keeps the record.
+:::
 
-1. **Open Company → All Timesheets.**
-2. **Click Filter** and choose the project, the dates, the type **General, billable** and **Not invoiced**.
-3. **Click Export.** Leantime downloads the list as a CSV file with one row per entry. Each row has the to-do, the person, the type, the description and an **Invoiced** column.
-4. **Give the file to your assistant** with a request like this:
+## Step 1: Ask for the draft
 
 ```
-Here's my Leantime timesheet export (attached). Make an invoice from it:
-- Only entries for the project "Website Redesign", dated 1 to 30
-  November 2026, with Type "General, billable" and an empty Invoiced
-  column (it shows the date an entry was invoiced).
+Draft an invoice from my Leantime time for the project "Website Redesign",
+for 1 to 30 November 2026:
+- Only billable time that isn't invoiced yet, from everyone on the project.
 - One line per to-do: the to-do, total hours, rate, amount.
-  Rate: 90 per hour. List the entries' descriptions under each line.
+  Rate: 90 per hour. List each entry's description under its line.
 - Bill to: Riverside Food Bank, 12 Main Street, Springfield.
 - From: [your company name and address].
 - Invoice number INV-2026-011, dated today, due in 30 days, in USD.
-Show me the lines and the total first, and list any entries you
-left out and why. Once I say it's right, make it as a spreadsheet and a PDF.
+Show me the lines and the total, and list any entries you left out
+and why. Don't make the invoice or mark anything yet.
 ```
 
-The filter already leaves out other projects, other dates, and time that's invoiced or not billable. The request checks all of it again, in case you exported without the filter.
+The assistant answers with something like this:
 
-## Mark the time as invoiced
+> **INV-2026-011: Website Redesign, November 2026**
+>
+> - Design the home page: 15.5 hours × 90 = 1,395.00
+> - Build the booking form: 7.5 hours × 90 = 675.00
+>
+> **Total: 2,070.00 USD**
+>
+> Left out: 3.5 hours not billable (team meeting, internal call).
 
-Once the invoice is sent, mark the same entries in Leantime, so the next invoice leaves them out:
+**Want one line per person?** Ask for "one line per person" and give each person's rate.
 
-1. **In All Timesheets, use the same filter** as for the export.
-2. **Under the Invoiced column, tick Select all**, at the bottom of the table.
-3. **Compare the ticked entries with the invoice.** Untick any entry that isn't on it, such as time someone logged for the period after you exported. It stays open for the next invoice.
-4. **Click Save.** Each ticked entry's checkbox is replaced by today's date.
+## Step 2: Check the hours
+
+Look at the lines before you approve. Wrong hours are easy to fix now:
+
+```
+Before I approve: list the entries on this invoice one by one,
+with the day, the person and the hours. Point out any day over
+8 hours, and any entry without a description.
+```
+
+To fix one, say so: "Change Ben's entry on 18 November to 3.5 hours." Then ask for the new total. Each person can fix their own entries. To fix anyone's, you need the Company Manager role or higher.
+
+Missing hours? Ask the person to log them first. See [Check your time](/ai/use-leantime-from-your-ai-assistant/#routines-worth-keeping).
+
+## Step 3: Make the invoice
+
+Once the lines are right, say so. Then choose how the invoice is made:
+
+- **In your billing tool,** if it connects to your assistant: "That's right. Create this invoice in my billing tool as a draft." Then open it there, check it and send it yourself.
+- **As a file:** "That's right. Make it as a PDF." Not every assistant can make files. If yours can't, ask for a table and paste it into your invoicing tool.
+
+## Step 4: Mark the hours invoiced
+
+Once the invoice exists, mark the same hours:
+
+```
+The invoice INV-2026-011 is sent. Mark the entries on it as invoiced
+in Leantime. Only those entries, nothing else.
+```
+
+The assistant marks them with today's date. On the next invoice, they're left out.
+
+When the client pays:
+
+```
+INV-2026-011 is paid. Mark its entries as paid in Leantime.
+```
+
+Hours that are invoiced keep their invoice date. Invoiced and paid hours can't be changed from an assistant afterwards. If one is wrong, open the time entry in Leantime.
+
+## How do I make it a monthly routine?
+
+A repeating to-do and a schedule do it. Each month, a draft waits for you on the to-do.
+
+1. **Add a to-do for it,** like "Prep invoices for Riverside Food Bank". Make it due on the 1st and repeat each month (see [How do I make a to-do repeat?](/using-leantime/task-management/#how-do-i-make-a-to-do-repeat)).
+2. **Give your assistant a schedule** that runs on the 1st (see [Run your assistant on a schedule](/ai/assistant-on-a-schedule/)). Ask it:
+
+```
+Find my to-do "Prep invoices for Riverside Food Bank" in Leantime.
+Draft last month's invoice for the project "Website Redesign":
+only billable time that isn't invoiced yet, one line per to-do,
+rate 90 per hour, in USD. Add the lines and the total as a comment
+on that to-do, and set it to Waiting for Approval.
+Don't make the invoice and don't mark anything as invoiced.
+```
+
+3. **Check the comment** when the to-do shows up as **Waiting for Approval**. Fix the hours if needed.
+4. **Approve in a chat:** "The draft on my Prep invoices to-do is right. Make the invoice, mark its entries invoiced, and set the to-do to Done."
+
+The to-do's comments now show what was billed and when you approved it.
+
+## Can I do it without AI?
+
+Yes, in **Company → All Timesheets**:
+
+1. **Click Filter** and choose the project, the dates, the type **General, billable** and **Not invoiced**.
+2. **Click Export** for a CSV file of the entries, and make the invoice from it.
+3. **Once it's sent,** tick **Select all** under the **Invoiced** column. Untick any entry that isn't on the invoice, then click **Save**.
 
 ![Leantime's All Timesheets filtered to one project's billable time that isn't invoiced yet: seven entries with the Invoiced boxes ticked, and Export, Select all and Save outlined](/_images/ai/leantime-ai-invoice-timesheets-export.webp)
 
-The assistant can't mark time as invoiced for you. See [How do I mark time as invoiced, approved or paid?](/using-leantime/timesheets/#how-do-i-mark-time-as-invoiced-approved-or-paid)
+See [How do I mark time as invoiced, approved or paid?](/using-leantime/timesheets/#how-do-i-mark-time-as-invoiced-approved-or-paid)
 
 ## Tips
 
 - **Rates aren't in Leantime.** Put them in the request, per person or one for everyone.
-- **Billable means the type.** Time logged as **General, billable** counts. If your team logs billable work under other types, like **Development** or **Project Management**, name those types in the request. For the exact lines, also choose **All Types** in the filter, because it takes one type at a time. The request then keeps only the types you named. When you mark the time as invoiced, untick the entries of other types.
-- **Check the hours before you invoice.** People sometimes log time late. Ask the assistant which to-dos finished in the period have no time logged (see [Catch up on your timesheet](/ai/use-leantime-from-your-ai-assistant/#routines-worth-keeping)).
-- **No file?** Not every assistant can make a PDF or a spreadsheet. Ask for a table instead, and paste it into your invoicing tool.
-- **Use the same dates everywhere.** The same dates in the request, the filter and the export keep the invoice and the **Invoiced** marks to the same time.
+- **Billable means the type.** Time logged as **General, billable** counts. If your team bills other types too, like **Development**, name them in the request.
+- **Approved isn't invoiced.** A manager's **Approved** mark on the timesheet is a separate column. The assistant only looks at **Invoiced** and **Paid**.
+- **Use the same dates** in the draft and when you mark the hours. Better still, ask to mark "the entries on this invoice".
+
+## What if something goes wrong?
+
+Most problems come from the request's dates or from your rights:
+
+- **The total looks too high.** Ask the assistant which entries it counted. Hours from another month or project mean the dates or project in the request were off.
+- **"This time entry is invoiced or paid, so it stays as it is."** That entry was already billed. Change it in Leantime if you must, and check the invoice too.
+- **The assistant can't see everyone's hours.** Seeing and marking everyone's time needs the Company Manager role or higher.
 
 ## Related
 
 - [AI guides for Leantime](/ai/guides/): more guides
 - [Time tracking](/using-leantime/timesheets/)
+- [Run your assistant on a schedule](/ai/assistant-on-a-schedule/)
+- [Use AI assistants safely](/ai/use-ai-safely/)
 - [Use Leantime from your AI assistant](/ai/use-leantime-from-your-ai-assistant/)
