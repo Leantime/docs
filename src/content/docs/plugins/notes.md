@@ -49,6 +49,7 @@ Notes is there for people with the Editor role or higher. Each person sees only 
 
 ## Related
 
+- [Save handwritten notes and a work log to your private Notes](/ai/notes-and-work-log/)
 - [Notes](/using-leantime/notes/)
 - [My Work Dashboard](/using-leantime/my-work-dashboard/)
 - [Installing plugins](/installation/plugin-installation/)

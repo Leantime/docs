@@ -11,7 +11,7 @@
  * (src/content/docs/ai/guides.md) shows its tag in the "Also needs" column.
  * scripts/check-recipe-needs.mjs fails the build when the two disagree.
  */
-export type NeedKey = 'photos' | 'schedule' | 'files' | 'gmail' | 'coding-agent' | 'recurring-tasks' | 'caldav' | 'strategy-pro' | 'programs';
+export type NeedKey = 'photos' | 'schedule' | 'files' | 'gmail' | 'coding-agent' | 'recurring-tasks' | 'caldav' | 'strategy-pro' | 'programs' | 'notes';
 
 export interface Need {
 	/** The word in the recipes table's "Also needs" column. */
@@ -42,6 +42,11 @@ export const NEEDS: Record<NeedKey, Need> = {
 		tag: 'Programs',
 		line: '**Programs plugin** (Program Plans on the marketplace)',
 		plugin: { name: 'Programs', url: 'https://marketplace.leantime.io/product/leantime-program-plans/' },
+	},
+	notes: {
+		tag: 'Notes',
+		line: '**Notes plugin**',
+		plugin: { name: 'Notes', url: 'https://marketplace.leantime.io/product/leantime-notes/' },
 	},
 	caldav: {
 		tag: 'CalDAV',
