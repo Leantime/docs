@@ -365,11 +365,11 @@ You don't call these tools yourself. The assistant picks them from what you ask.
 
 **Type** says what a tool does to your data. **Reads** only looks. **Adds** creates something new. **Changes** edits something that exists. **Deletes** removes it.
 
-Leantime has 114 tools. Six plugins add 30 more, 144 in all. Tools marked **(3.18)** need Leantime Cloud, or Leantime 3.18 or later with MCP Server plugin 2.2.0 or later. Tools marked **(VERSION_TBD)** need Leantime Cloud, or Leantime VERSION_TBD or later with MCP Server plugin MCP_VERSION_TBD or later. Plugin tools also need the latest version of their plugin.
+Leantime has 114 tools. Six plugins add 30 more, 144 in all. Tools marked **(3.18)** need Leantime Cloud, or Leantime 3.18 or later with MCP Server plugin 2.2.0 or later. Tools marked **(3.19)** need Leantime Cloud, or Leantime 3.19 or later with MCP Server plugin 2.3.0 or later. Plugin tools also need the latest version of their plugin.
 
 A tool can only do what your role allows in that project. For example, a Read Only user can use the "Reads" tools but can't change to-dos.
 
-Using an assistant at all needs the **Use AI assistants (MCP)** permission. Every role has it by default. An administrator can switch it off for a role (VERSION_TBD, see [Choose who can use assistants](/ai/use-ai-safely/#choose-who-can-use-assistants)). The assistant can then still connect, but Leantime refuses everything it asks and says why.
+Using an assistant at all needs the **Use AI assistants (MCP)** permission. Every role has it by default. An administrator can switch it off for a role (3.19, see [Choose who can use assistants](/ai/use-ai-safely/#choose-who-can-use-assistants)). The assistant can then still connect, but Leantime refuses everything it asks and says why.
 
 A few tools need more than a role in the project. By default:
 
@@ -378,7 +378,7 @@ A few tools need more than a role in the project. By default:
 - **Adding, renaming, hiding or moving statuses** needs the Company Manager role or higher.
 - **Listing or adding clients** needs the Administrator role or higher.
 - **Creating custom fields** needs the Administrator role or higher.
-- **Reading, changing or deleting other people's time** needs a role that can manage timesheets: Company Manager or higher, or a custom role with that permission. Your own time needs no extra role. Before VERSION_TBD, a manager role in the project could also read the project's time.
+- **Reading, changing or deleting other people's time** needs a role that can manage timesheets: Company Manager or higher, or a custom role with that permission. Your own time needs no extra role. Before 3.19, a manager role in the project could also read the project's time.
 
 ### Leantime
 
@@ -400,13 +400,13 @@ A few tools need more than a role in the project. By default:
 | `bulkScheduleTasks` | Sets when several to-dos are planned | Changes |
 | `changeTaskTags` | Adds or removes a to-do's tags (3.18) | Changes |
 | `addStatus`, `renameStatus` | Adds or renames a project status (3.18) | Adds, Changes |
-| `editStatus` | Shows or hides a status on the board, or moves it (VERSION_TBD) | Changes |
+| `editStatus` | Shows or hides a status on the board, or moves it (3.19) | Changes |
 | `attachFile` | Attaches a file to a to-do or project (3.18) | Adds |
-| `getFiles` | Lists the files on a to-do or project (VERSION_TBD) | Reads |
-| `getFile` | Reads a text file, up to 200 KB (VERSION_TBD) | Reads |
+| `getFiles` | Lists the files on a to-do or project (3.19) | Reads |
+| `getFile` | Reads a text file, up to 200 KB (3.19) | Reads |
 | `archiveTask` | Archives a to-do (3.18) | Changes |
-| `deleteTask` | Archives a to-do. Before VERSION_TBD, deletes it after you confirm (3.18) | Changes |
-| `restoreTask` | Brings back an archived to-do (VERSION_TBD) | Changes |
+| `deleteTask` | Archives a to-do. Before 3.19, deletes it after you confirm (3.18) | Changes |
+| `restoreTask` | Brings back an archived to-do (3.19) | Changes |
 
 #### Milestones
 
@@ -429,7 +429,7 @@ A few tools need more than a role in the project. By default:
 | `getProjectsAssignedToUser` | Lists the projects you're on | Reads |
 | `getUsersAssignedToProject` | Lists a project's team | Reads |
 | `getClients` | Lists your clients (3.18) | Reads |
-| `createClient` | Adds a client (VERSION_TBD) | Adds |
+| `createClient` | Adds a client (3.19) | Adds |
 | `addProject` | Creates a project | Adds |
 | `editProject`, `patchProject` | Changes a project | Changes |
 | `addUserToProject` | Adds someone to a project's team | Changes |
@@ -469,17 +469,17 @@ There are also two ready-made prompts: **standup** and **weekly-summary** (3.18)
 | `getDocs`, `getDoc` | Lists a project's docs, or reads one (3.18) | Reads |
 | `createDoc` | Creates a doc (3.18) | Adds |
 | `appendToDoc` | Adds to the end of a doc (3.18) | Changes |
-| `editDoc` | Changes a doc (VERSION_TBD) | Changes |
-| `deleteDoc` | Deletes a doc, after you confirm (VERSION_TBD) | **Deletes** |
+| `editDoc` | Changes a doc (3.19) | Changes |
+| `deleteDoc` | Deletes a doc, after you confirm (3.19) | **Deletes** |
 
 #### Sprints
 
 | Tool | What it does | Type |
 |---|---|---|
-| `getSprints`, `getSprint` | Lists a project's sprints, or shows how one is going (VERSION_TBD) | Reads |
-| `createSprint` | Creates a sprint (VERSION_TBD) | Adds |
-| `editSprint` | Renames a sprint or moves its dates (VERSION_TBD) | Changes |
-| `deleteSprint` | Deletes a sprint, after you confirm. Its to-dos stay (VERSION_TBD) | **Deletes** |
+| `getSprints`, `getSprint` | Lists a project's sprints, or shows how one is going (3.19) | Reads |
+| `createSprint` | Creates a sprint (3.19) | Adds |
+| `editSprint` | Renames a sprint or moves its dates (3.19) | Changes |
+| `deleteSprint` | Deletes a sprint, after you confirm. Its to-dos stay (3.19) | **Deletes** |
 
 #### Blueprints
 
@@ -487,12 +487,12 @@ Boards like a SWOT analysis, a Lean Canvas or a retrospective (see [Blueprints](
 
 | Tool | What it does | Type |
 |---|---|---|
-| `getBlueprintTypes` | Lists the board types and their boxes (VERSION_TBD) | Reads |
-| `getBlueprints`, `getBlueprint` | Lists a project's boards, or shows one (VERSION_TBD) | Reads |
-| `createBlueprint` | Creates a board (VERSION_TBD) | Adds |
-| `addBlueprintItems` | Adds items to a board (VERSION_TBD) | Adds |
-| `editBlueprintItem` | Changes an item (VERSION_TBD) | Changes |
-| `deleteBlueprintItem` | Deletes an item, after you confirm (VERSION_TBD) | **Deletes** |
+| `getBlueprintTypes` | Lists the board types and their boxes (3.19) | Reads |
+| `getBlueprints`, `getBlueprint` | Lists a project's boards, or shows one (3.19) | Reads |
+| `createBlueprint` | Creates a board (3.19) | Adds |
+| `addBlueprintItems` | Adds items to a board (3.19) | Adds |
+| `editBlueprintItem` | Changes an item (3.19) | Changes |
+| `deleteBlueprintItem` | Deletes an item, after you confirm (3.19) | **Deletes** |
 
 #### Calendar and planning
 
@@ -543,10 +543,10 @@ These work on **your own** summaries and reminders. They need Leantime Cloud, or
 | `getWeeklyTimesheets` | Shows a week of time entries | Reads |
 | `getTimesheetSummary` | Totals hours | Reads |
 | `getProjectTimesheets` | Shows a project's time entries | Reads |
-| `getTimeEntries` | Lists time entries one by one, with what's not invoiced yet (VERSION_TBD) | Reads |
-| `editTimeEntry` | Changes a time entry (VERSION_TBD) | Changes |
-| `deleteTimeEntry` | Deletes a time entry, after you confirm (VERSION_TBD) | **Deletes** |
-| `markTimeInvoiced` | Marks time entries as invoiced or paid (VERSION_TBD) | Changes |
+| `getTimeEntries` | Lists time entries one by one, with what's not invoiced yet (3.19) | Reads |
+| `editTimeEntry` | Changes a time entry (3.19) | Changes |
+| `deleteTimeEntry` | Deletes a time entry, after you confirm (3.19) | **Deletes** |
+| `markTimeInvoiced` | Marks time entries as invoiced or paid (3.19) | Changes |
 
 #### Imports
 
@@ -588,7 +588,7 @@ For questions about Leantime itself, point your assistant to these docs. [`docs.
 | `linkLogicModelItem` | Links a Logic Model item to work in Leantime | Changes |
 | `rateLogicModelLink` | Rates a link between stages | Changes |
 | `getStrategyReport` | Gets the strategy report | Reads |
-| `createLogicModel` | Creates a strategy's Logic Model board (Strategy Pro SP_VERSION_TBD) | Adds |
+| `createLogicModel` | Creates a strategy's Logic Model board (Strategy Pro 1.8.0) | Adds |
 
 ### Whiteboards plugin
 
@@ -600,7 +600,7 @@ For questions about Leantime itself, point your assistant to these docs. [`docs.
 
 ### Custom Fields plugin
 
-Custom Fields CF_VERSION_TBD or later (see [Custom fields](/using-leantime/custom-fields/)).
+Custom Fields 1.8.0 or later (see [Custom fields](/using-leantime/custom-fields/)).
 
 | Tool | What it does | Type |
 |---|---|---|
@@ -610,7 +610,7 @@ Custom Fields CF_VERSION_TBD or later (see [Custom fields](/using-leantime/custo
 
 ### Notes plugin
 
-Notes NOTES_VERSION_TBD or later. These work on **your own** notes, which only you can see (see [Notes](/using-leantime/notes/)).
+Notes 1.6.0 or later. These work on **your own** notes, which only you can see (see [Notes](/using-leantime/notes/)).
 
 | Tool | What it does | Type |
 |---|---|---|
@@ -717,7 +717,7 @@ The steps for everyday use are on [Use AI assistants and agents safely](/ai/use-
 - **Same permissions as the app.** Every request runs as the user who signed in or owns the token, with that user's role and project access. Tools are built to return only the projects, tasks and entries that user can access. If you find a tool returning something the user can't open in Leantime, please [report it](https://github.com/Leantime/leantime/security/policy) privately.
 - **Tokens are full-access keys.** A token can do everything its user can. There are no read-only tokens yet. Treat tokens like passwords. Never paste them into a chat or commit them to a repository. Use a separate, limited user (see above) for agents.
 - **Apps you sign in to act as you.** When Claude or ChatGPT connects, Leantime shows the app's name and asks you to allow access. Only allow it if you just started connecting from that app. Its access renews itself every hour. It ends when you click **Disconnect**, change your password, or your account is deactivated.
-- **Keep approvals on.** Most assistants ask before running a tool that changes data. Leantime marks each tool as reading, adding or changing data. That's how your assistant tells them apart. From VERSION_TBD, `deleteTask` archives instead of deleting, and every tool that deletes asks the assistant to check with you first: `deleteEvent`, `deleteDoc`, `deleteSprint`, `deleteTimeEntry`, `deleteBlueprintItem` and `removeResourceItem`. An assistant can skip that check, so keep approvals on.
+- **Keep approvals on.** Most assistants ask before running a tool that changes data. Leantime marks each tool as reading, adding or changing data. That's how your assistant tells them apart. From 3.19, `deleteTask` archives instead of deleting, and every tool that deletes asks the assistant to check with you first: `deleteEvent`, `deleteDoc`, `deleteSprint`, `deleteTimeEntry`, `deleteBlueprintItem` and `removeResourceItem`. An assistant can skip that check, so keep approvals on.
 - **Watch for prompt injection.** Text the assistant reads can contain instructions written to steer it. That includes to-do descriptions, comments, emails and web pages. Anyone who can comment in your projects can add such text. Keep approvals on for changes and deletes. Give an agent that reads emails or web pages its own limited user.
 - **Data goes to your AI provider.** The results of every tool call (task titles, descriptions, comments, time entries) become part of the conversation with the AI provider you use.
 - **Use HTTPS.** The token is sent with every request.
@@ -777,7 +777,7 @@ Also make sure the proxy doesn't buffer or time out short requests to `/mcp`. Re
 - The project has that feature (for example Goals or Time tracking) switched off in **Project Settings → Modules**, or your role can't do that action in the app either.
 
 **"Your role can't use AI assistants in Leantime"**
-- An administrator switched off **Use AI assistants (MCP)** for your role (VERSION_TBD). The assistant stays connected but can't read or change anything. Ask an administrator, or see [Choose who can use assistants](/ai/use-ai-safely/#choose-who-can-use-assistants).
+- An administrator switched off **Use AI assistants (MCP)** for your role (3.19). The assistant stays connected but can't read or change anything. Ask an administrator, or see [Choose who can use assistants](/ai/use-ai-safely/#choose-who-can-use-assistants).
 
 **Dates or times are off by some hours**
 - Times are interpreted in your Leantime timezone (**My Profile → Settings**). Tell the assistant the timezone if it guesses wrong, for example "tomorrow 9:00 Berlin time".
@@ -825,7 +825,7 @@ Not with a token setting yet. Use your assistant's tool approval settings to all
 
 Projects no. To-dos only on 3.18.
 
-- **From Leantime VERSION_TBD,** `deleteTask` archives the to-do instead. It leaves boards and lists but keeps its time and comments. `restoreTask` brings it back, so you can say "undo that". To delete a to-do for good, do it in Leantime yourself.
+- **From Leantime 3.19,** `deleteTask` archives the to-do instead. It leaves boards and lists but keeps its time and comments. `restoreTask` brings it back, so you can say "undo that". To delete a to-do for good, do it in Leantime yourself.
 - **On Leantime 3.18,** `deleteTask` deletes a to-do for good, after you confirm. It can't delete a to-do with logged time. `archiveTask` is the safer choice there.
 
 Other tools delete for good, after you confirm: calendar events, docs, sprints, time entries, Blueprints items and a program's resources. The assistant can also change a to-do's status, owner or dates. So keep approvals on for changes.

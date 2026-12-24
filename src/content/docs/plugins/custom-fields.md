@@ -22,7 +22,7 @@ On your own server? [Get Custom Fields in the Leantime Marketplace](https://mark
 - **Fields for every project or only some:** show a field in one project, all but one, or on one to-do. See [How do I show a field only on some to-dos?](/using-leantime/custom-fields/#how-do-i-show-a-field-only-on-some-to-dos)
 - **A Custom Fields tab** on each to-do, where people fill them in. See [How do I fill in custom fields on a to-do?](/using-leantime/custom-fields/#how-do-i-fill-in-custom-fields-on-a-to-do)
 - **Custom fields in the import,** from Leantime 3.18 and Custom Fields 1.7.0. Fill them from a column, or make a new field from one. See [Can I import custom field values?](/using-leantime/custom-fields/#can-i-import-custom-field-values)
-- **Custom fields from your AI assistant,** from Custom Fields CF_VERSION_TBD with the MCP Server plugin. It can read and fill in a to-do's fields, and administrators can have it create fields. See [Mark which grant pays for each to-do](/ai/grant-fields-on-todos/).
+- **Custom fields from your AI assistant,** from Custom Fields 1.8.0 with the MCP Server plugin. It can read and fill in a to-do's fields, and administrators can have it create fields. See [Mark which grant pays for each to-do](/ai/grant-fields-on-todos/).
 
 ## Do I have it on Leantime Cloud?
 

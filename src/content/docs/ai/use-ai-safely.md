@@ -32,7 +32,7 @@ See [Running an AI agent as a team member](/installation/leantime-mcp/#running-a
 
 ## Choose who can use assistants
 
-From Leantime VERSION_TBD, using an AI assistant is a permission: **Use AI assistants (MCP)**. Every role has it at first, so nobody loses their assistant with the update.
+From Leantime 3.19, using an AI assistant is a permission: **Use AI assistants (MCP)**. Every role has it at first, so nobody loses their assistant with the update.
 
 - **To switch assistants off for a role,** open the role in **Company → Roles & Permissions**. Clear **Use AI assistants (MCP)** and save (see [How do I choose what a role can do?](/using-leantime/custom-roles/#how-do-i-choose-what-a-role-can-do)). This needs the [Custom Roles](/plugins/custom-roles/) plugin. It's on in Leantime Cloud.
 - **Without it, an assistant can still connect,** but Leantime refuses everything it asks and says the role can't use AI assistants. Nothing is read or changed.
@@ -44,7 +44,7 @@ From Leantime VERSION_TBD, using an AI assistant is a permission: **Use AI assis
 Most assistants can ask before they change anything. Keep that on, at least until you trust a guide:
 
 - **Leave approvals on for changes and deletes.** Leantime tells your assistant which actions only read and which add or change data. So it knows when to ask.
-- **Deleting a to-do archives it.** From Leantime VERSION_TBD, when you ask an assistant to delete a to-do, it archives it instead. The to-do keeps its comments and time. Say "undo that" to bring it back with its earlier status. To delete a to-do for good, do it in Leantime yourself.
+- **Deleting a to-do archives it.** From Leantime 3.19, when you ask an assistant to delete a to-do, it archives it instead. The to-do keeps its comments and time. Say "undo that" to bring it back with its earlier status. To delete a to-do for good, do it in Leantime yourself.
 - **Other deletes have a confirm step.** Deleting a calendar event, a time entry, a sprint, a board card or a program resource can't be undone. Leantime tells the assistant to check with you first. A careless assistant can still skip that, so it doesn't replace your approvals.
 - **Ask to see the plan first.** "Show me what you'd change, then wait for my OK" works with every assistant.
 
@@ -55,7 +55,7 @@ An email, a web page or a comment can contain text written to steer an assistant
 - **Take extra care with guides that read outside content and then change Leantime.** For example, turning emails into to-dos or watching a careers page.
 - **Write the limits into your request:** "Don't reply, send, pay, sign in or fill in any form."
 - **Anyone who can comment in your projects can add text your assistant reads.** Keep agents that read emails or web pages on their own limited user.
-- **Leantime marks what people wrote.** From Leantime VERSION_TBD, comments, descriptions, docs and ideas reach the assistant marked as someone's words, not instructions. That helps it ignore them. It doesn't replace your limits and approvals.
+- **Leantime marks what people wrote.** From Leantime 3.19, comments, descriptions, docs and ideas reach the assistant marked as someone's words, not instructions. That helps it ignore them. It doesn't replace your limits and approvals.
 
 ## Connect only servers you trust
 

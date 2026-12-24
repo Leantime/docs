@@ -74,7 +74,7 @@ The assistant picks a to-do and says why. Then it adds a time box for it on your
 - **The assistant can't create the project:** creating projects needs the Company Manager role or higher. Ask an administrator to create the project, then ask the assistant to fill it.
 - **The milestone dates are off by a day:** the assistant reads milestone dates in UTC, also on 3.18. Ask it to show them in your time zone before it moves any. Check them in Leantime too.
 - **It put a to-do under the wrong milestone:** tell it which to-do goes where, or drag it in Leantime.
-- **You want to start over:** ask the assistant to delete the to-dos it made. From Leantime VERSION_TBD it archives them, so you can bring them back. On 3.18 it asks you to confirm, then deletes them. Or delete the project in Leantime (see [Should I close or delete a finished project?](/using-leantime/managing-projects/#should-i-close-or-delete-a-finished-project)) and start again. Deleting to-dos from chat needs Leantime Cloud, or Leantime 3.18 with MCP Server 2.2.0 or later.
+- **You want to start over:** ask the assistant to delete the to-dos it made. From Leantime 3.19 it archives them, so you can bring them back. On 3.18 it asks you to confirm, then deletes them. Or delete the project in Leantime (see [Should I close or delete a finished project?](/using-leantime/managing-projects/#should-i-close-or-delete-a-finished-project)) and start again. Deleting to-dos from chat needs Leantime Cloud, or Leantime 3.18 with MCP Server 2.2.0 or later.
 
 ## Related
 
