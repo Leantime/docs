@@ -47,7 +47,7 @@ People don't get one email per row. Each person gets one summary per project. Fo
 
 | Tool | Where to find the export |
 |---|---|
-| Jira | Filters → **Export** → **Export Excel CSV (all fields)** |
+| Jira | Search for the work items, then **Export** → a CSV with **all fields** (see [From Jira](#from-jira)) |
 | Trello | Board menu → **Print, export and share** → **Export as CSV** (not on every Trello plan) |
 | Asana | Project menu → **Export/Print** → **CSV** |
 | Excel | Use the file as it is (`.xlsx`), or **Save as** → **CSV UTF-8** |
@@ -162,7 +162,26 @@ Did you skip questions? Then **To finish** lists the to-dos to fill in. Each sho
 
 ![Done: 7 to-dos imported into Website, also 1 milestone and 2 new sprints, Open Website and Import another file, and To finish with one to-do marked Person to check](/_images/using-leantime/leantime-import-done.webp)
 
-## What happens when I import from Jira?
+## From Jira
+
+Leantime recognises a Jira export. It puts your epics, stories and sub-tasks back together, and brings the sprints along. Export with all fields, so Leantime has every column it needs.
+
+### How do I export my issues from Jira?
+
+Export them from Jira's search, as a CSV file with all fields. Here's how:
+
+1. **Search for the work you want to move.** In Jira, open the search for work items (issues). Narrow it to what you want. For example, all of one project: `project = WEB`.
+2. **Open the export menu.** In Jira Cloud, it's **•••** (More actions) → **Export**. In Jira Data Center, it's **Export** above the results.
+3. **Choose all fields.** In Jira Cloud, choose **Export Excel CSV (all fields)** or **Export CSV (all fields)**. In Jira Data Center, choose **CSV (All fields)**.
+4. **Upload the file to Leantime** as it is. Don't open and save it in a spreadsheet first. That can change the dates.
+
+Export one project at a time if you can. A Jira project that isn't in Leantime yet can be created during the import.
+
+**A large project?** Jira Cloud exports up to 10,000 work items at once. For more, split the search into smaller parts and import each file. For example, split by year with `created >= 2025-01-01`. If two files overlap, Leantime recognises the rows it imported before. The **Check** step asks whether to update them or import them as new. See Atlassian's [Export search results](https://support.atlassian.com/jira-software-cloud/docs/export-search-results/) and [Export over 10,000 work items](https://support.atlassian.com/jira/kb/export-over-10-000-work-items-in-jira-cloud/).
+
+**Current fields instead of all fields?** Leantime usually still recognises the file as a Jira export. But only the columns you had showing come along. Without Parent and Sprint, epics, sub-tasks and sprints can't be put back together. If you hid most columns, Leantime may not recognise the file at all.
+
+### What happens when I import from Jira?
 
 Leantime knows how Jira names its columns and values. It translates them for you, and you can undo each one on the **Check** step.
 
@@ -192,9 +211,9 @@ High, Medium and Low priorities stay as they are. So they aren't in the list of 
 
 A to-do has one sprint in Leantime. A Jira issue that was in several sprints goes into its last one.
 
-### Which Jira columns can't be imported yet?
+#### Which Jira columns can't be imported yet?
 
-Reporter, Creator, Updated, Resolved, Time Spent, Comment, Watchers, Attachment, Fix versions and Rank. They're marked **Leantime can't import this yet**. Set them to **Keep in the description** to keep their text with each to-do.
+Reporter, Creator, Updated, Resolved, Time Spent, Comment, Watchers, Attachment, Fix versions, Rank and Parent summary. They're marked **Leantime can't import this yet**. Set them to **Keep in the description** to keep their text with each to-do.
 
 Next to Parent, Parent id and Epic Link, the page says **Used to put epics, stories and sub-tasks together on the next step**. Issue key and Issue id are **Kept for links and re-imports**.
 
