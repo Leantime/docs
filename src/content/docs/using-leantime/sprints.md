@@ -50,7 +50,7 @@ To see the sprint on the board in other ways:
 
 ## How do I follow a sprint's progress?
 
-Open **Reports** (under **Data Room** in the left menu) and click **Delivery Metrics**. **Sprint Burndown** shows how much work is left in the sprint each day, next to a straight line to zero at the end of the sprint. Pick the sprint above the chart, and switch between **Number of To-Dos**, **Effort** and **Hours**.
+Open **Reports** (under **Data Room** in the left menu) and click **Delivery Metrics**. **Sprint Burndown** shows how much work is left in the sprint each day, next to a straight line to zero at the end of the sprint. New to burndown charts? See [how to read one](/knowledge-base/burndown-chart/#how-do-i-read-a-burndown-chart). Pick the sprint above the chart, and switch between **Number of To-Dos**, **Effort** and **Hours**.
 
 - The chart grows one point a day. Leantime takes a snapshot of each project once a day. A new sprint's chart stays empty until the first snapshot.
 - The starting point is the first day's snapshot. Put the to-dos in the sprint before it starts, so the chart starts from the full amount.
