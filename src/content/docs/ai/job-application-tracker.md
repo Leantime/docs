@@ -46,6 +46,8 @@ Then fill in the two docs in Leantime:
 
 This guide needs Leantime Cloud, or Leantime 3.18 with MCP Server 2.2.0. On older versions, the assistant can't add statuses or read and write docs. You can still add the statuses in Leantime (see [How do I change the to-do statuses?](/using-leantime/managing-projects/#how-do-i-change-the-to-do-statuses)) and track your to-dos with the assistant.
 
+A new project also comes with Leantime's own statuses. From Leantime VERSION_TBD, the assistant can hide the ones you won't use from the board, or put the statuses in order. Ask: "Hide the statuses I don't need on the Job search board. Put Applied, Interview and Offer first, in that order." Nothing is deleted. You can show them again any time.
+
 ### Set your search focus
 
 A goal keeps you going. Milestones show where you're looking. Ask:
