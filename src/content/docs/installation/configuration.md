@@ -75,7 +75,7 @@ Leantime supports single sign-on via OpenID Connect and enterprise directory int
 
 **→ See the [Authentication Configuration Guide](/installation/authentication-configuration/)** for complete setup including:
 - OIDC provider examples (Keycloak, Authentik, Google, GitHub, Azure AD)
-- LDAP/Active Directory configuration
+- LDAP/Active Directory configuration, with a step-by-step [guide for lldap and OpenLDAP](/installation/ldap-sso/)
 - Field mapping and group role assignment
 - Troubleshooting common issues
 
