@@ -19,7 +19,7 @@ Click your profile picture (or your initials) at the top right, then **My Profil
 | --- | --- |
 | **Profile information** | Your name, email, phone and photo |
 | **Security** | Your password and two-factor authentication |
-| **Settings** | Language, date format, time format and time zone |
+| **Settings** | Language, date format, time format, time zone and work hours |
 | **Notifications** | Which notifications you get, by email and on your phone (see [Notifications](/using-leantime/notifications/)) |
 | **Webhooks** | Sending your notifications to a web address of your own (see [Can I get notifications in Slack, Discord or another chat tool?](/using-leantime/notifications/#can-i-get-notifications-in-slack-discord-or-another-chat-tool)) |
 | **Theme** | Light or dark mode, the font and the colors |

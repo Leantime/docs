@@ -44,7 +44,7 @@ From Leantime 3.19, you pick how Leantime looks and reads before you start. Ther
 4. **Text:** **Standard**, **Easier to read** or **Handwritten**.
 5. **Background:** the color behind your work.
 
-Click **Continue** after each one. **Skip to My Work** finishes right away and keeps the defaults for the rest. Only you see these choices. Change them any time under **Theme** in your account settings. Work hours are set there too (see [How do I set my work hours?](/using-leantime/account-settings/#how-do-i-set-my-work-hours)). People you invite see the same screens when they accept.
+Click **Continue** after each one. **Skip to My Work** finishes right away and keeps the defaults for the rest. Only you see these choices. Change them any time under **Theme** in your account settings. Your work hours are on the **Settings** tab there (see [How do I set my work hours?](/using-leantime/account-settings/#how-do-i-set-my-work-hours)). People you invite see the same screens when they accept.
 
 Leantime also makes an empty project called **My Project**, so you can put your own work in it right away. Rename it, add your first to-dos or make more projects. Before Leantime 3.19, it came with sample work: a milestone, to-dos and a goal.
 

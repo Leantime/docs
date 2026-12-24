@@ -28,7 +28,7 @@ Yes. Whiteboards is already on in every Leantime Cloud workspace. To start, see 
 
 ## How do I install it on my own server?
 
-- **Leantime version:** 3.13 or later. To check yours, click the **?** (help) icon at the top right. The version is under **System**.
+- **Leantime version:** 3.13 or later. Whiteboards 1.7.0 and later need Leantime 3.19 or later. To check yours, click the **?** (help) icon at the top right. The version is under **System**.
 - **Get a license:** on the Leantime Marketplace it's called [Whiteboards](https://marketplace.leantime.io/product/leantime-whiteboards/). The license is sized by the number of users in your Leantime (see [What counts as a user?](/installation/plugin-licenses/#what-does-up-to-3-users-mean)).
 - **Install it** from **Company → Leantime Apps** with the license key (see [Installing from the Marketplace](/installation/plugin-installation/#installing-from-the-marketplace)), or upload it by hand (see [Manual plugin installation](/installation/plugin-installation/#manual-plugin-installation)).
 - **Nothing to set up on the server:** Whiteboards has no settings in `.env` and no scheduled jobs.
