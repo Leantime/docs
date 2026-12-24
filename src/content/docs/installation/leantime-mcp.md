@@ -101,11 +101,11 @@ And an AI assistant that can connect to a remote MCP server:
 Skip this step on Leantime Cloud.
 
 1. In Leantime, open **Company** and choose **Plugins** under **Administration** (you need to be an Owner or Administrator).
-2. On the **Store** tab, click **Learn More** on **MCP Server**, then **Get it in the store** to buy a license.
+2. On the **Store** tab, click **Learn More** on **MCP Server**. Click **Get it in the store** to buy a license.
 3. On the **Manage** tab, paste the license key next to MCP Server and click **Install**.
 4. When it asks "Installed. Turn it on now?", click **Turn on**.
 
-On Leantime 3.18 or older, the page is **Leantime Apps**: install from **Explore Apps**, then click **Enable** on **My Apps** (see [Install and configure plugins](/installation/plugin-installation/#on-leantime-318-or-older)).
+On Leantime 3.18 or older, the page is **Leantime Apps**. Install from **Explore Apps**, then click **Enable** on **My Apps** (see [Install and configure plugins](/installation/plugin-installation/#on-leantime-318-or-older)).
 
 The server is now live at `https://your-leantime-url/mcp`. If Leantime is installed in a subfolder, include it: `https://example.com/leantime/mcp`.
 

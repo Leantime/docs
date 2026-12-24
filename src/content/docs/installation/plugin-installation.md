@@ -73,12 +73,12 @@ Using File Manager:
 
 ## Installing from the Marketplace
 
-From Leantime 3.19, one page does it all: **Plugins**. The **Store** tab shows what you can get. The **Manage** tab installs plugins with your key, and turns them on, off and up to date. On Leantime 3.18 or older, the page is called **Leantime Apps** (see [On Leantime 3.18 or older](#on-leantime-318-or-older)).
+From Leantime 3.19, one page does it all: **Plugins**. The **Store** tab shows what you can get. The **Manage** tab installs plugins with your key. It also turns them on and off and keeps them up to date. On Leantime 3.18 or older, the page is called **Leantime Apps** (see [On Leantime 3.18 or older](#on-leantime-318-or-older)).
 
 ### Step 1: Find a plugin in the Store
 
 1. Sign in to Leantime as an Owner or Administrator.
-2. Open **Company** in the top menu. In the left menu, under **Administration**, click **Plugins**. The **Store** tab lists the plugins and bundles.
+2. Open **Company** in the top menu. In the left menu, click **Plugins** under **Administration**. The **Store** tab lists the plugins and bundles.
 3. Click **Learn More** on a plugin. A window shows what it does, its price and the team size it covers.
 
 ![The Store tab of the Plugins page in Leantime, with plugins grouped by what they help with](/_images/installation/leantime-plugins-store-tab.webp)
@@ -91,7 +91,7 @@ From Leantime 3.19, one page does it all: **Plugins**. The **Store** tab shows w
 2. Choose the number of users and complete the purchase.
 3. Your license key arrives by email with your order receipt. It's also in your marketplace account under **License keys**. Lost it? The [Lost License](https://marketplace.leantime.io/lost-license/) page sends it again.
 
-Free plugins, like CalDAV Calendar Sync, need a key too. The **Manage** tab links to the store page where you get it.
+Free plugins like CalDAV Calendar Sync need a key too. The **Manage** tab links to the store page where you get it.
 
 To choose between a plugin and a bundle, see [Buy a plugin from the Leantime Marketplace](/installation/buy-plugins/).
 
@@ -105,7 +105,7 @@ To choose between a plugin and a bundle, see [Buy a plugin from the Leantime Mar
 
 ![A plugin just installed, asking Installed. Turn it on now? with Turn on and Not now](/_images/installation/leantime-plugins-installed-turn-on.webp)
 
-Some plugins say what turning them on changes. MCP Server, for example, says that anyone with an account can then connect an AI assistant. If the key isn't accepted, the row says why (see [License Key Not Recognized](#license-key-not-recognized)).
+Some plugins say what turning them on changes. For example, MCP Server says that anyone with an account can then connect an AI assistant. If the key isn't accepted, the row says why (see [License Key Not Recognized](#license-key-not-recognized)).
 
 Some plugins need more setup, for example variables in your `config/.env` file. See [Plugin Configuration](#plugin-configuration).
 
@@ -466,7 +466,7 @@ The official Docker image already has the extension.
 
 ### "There was a problem enabling the plugin"
 
-From Leantime 3.19, the **Manage** tab says the plugin "could not be turned on", with the reason and a **Read more about this** link. On 3.18 or older, **My Apps** says "There was a problem enabling the plugin". Either way, Leantime can't switch the plugin on. For a marketplace plugin, it usually means Leantime couldn't confirm the license with the marketplace. You may also get a notification that the plugin "has been disabled due to license validation failure." Check these, in order:
+From Leantime 3.19, the **Manage** tab says the plugin "could not be turned on". It gives the reason and a **Read more about this** link. On 3.18 or older, **My Apps** says "There was a problem enabling the plugin". Either way, Leantime can't switch the plugin on. For a marketplace plugin, it usually means Leantime couldn't confirm the license with the marketplace. You may also get a notification that the plugin "has been disabled due to license validation failure." Check these, in order:
 
 - **More active users than the license allows.** See [What happens when we have more users than the license allows?](/installation/plugin-licenses/#what-happens-when-we-have-more-users-than-the-license-allows)
 - **A wrong or missing key.** See [Where do I find my license key?](/installation/plugin-licenses/#where-do-i-find-my-license-key) and [License Key Not Recognized](#license-key-not-recognized).

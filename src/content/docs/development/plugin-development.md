@@ -54,7 +54,7 @@ Three rules make this work:
 ```
 
 - **`name`, `description`, `version`, `homepage` and `authors` are all needed.** Leantime reads them to list the plugin. If one is missing, the plugin doesn't appear under **Downloaded Plugins**. `storage/logs/` then shows "Can't create plugin from composer".
-- **`extra.leantime.requires`** lists the Leantime versions the plugin supports, as a [Composer version constraint](https://getcomposer.org/doc/articles/versions.md). On any other version, Leantime doesn't load the plugin, shows it as **Not compatible** on the **Manage** tab of the **Plugins** page, and won't turn it on. A plugin that leaves it out counts as `>=3.0 <4.0`.
+- **`extra.leantime.requires`** lists the Leantime versions the plugin supports, as a [Composer version constraint](https://getcomposer.org/doc/articles/versions.md). On any other version, Leantime doesn't load the plugin and won't turn it on. The **Manage** tab of the **Plugins** page shows it as **Not compatible**. A plugin that leaves it out counts as `>=3.0 <4.0`.
 - **`name`** is also the name the command-line tools use, for example `php bin/leantime plugin:enable "acme/helloworld"`.
 
 ## Step 2: Add the service class
