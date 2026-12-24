@@ -77,7 +77,7 @@ Leantime links to-dos in one way: a subtask belongs to its parent (**Related To*
 
 ## What do planned and time-boxed mean?
 
-**Planned date** and **Planned until**, under **Schedule**, say when you plan to work on a to-do. Each has a date and an optional time. Before Leantime VERSION_TBD, they were called **Work Start** and **Work End**. The time decides what kind of plan it is:
+**Planned date** and **Planned until**, under **Schedule**, say when you plan to work on a to-do. Each has a date and an optional time. Before Leantime 3.19, they were called **Work Start** and **Work End**. The time decides what kind of plan it is:
 
 | Kind | What you set | How it shows on your calendar |
 | --- | --- | --- |
@@ -140,7 +140,7 @@ Switch between them at the top left of the To-Dos page. Leantime opens the one y
 - **Table:** one row per to-do, with columns you can sort and hide (**Columns**), and **Export** to a CSV file.
 - **List:** to-dos on the left. Click one to edit it on the right.
 
-On a phone, the table has too many columns to read. From Leantime VERSION_TBD, phones show Kanban and List only. A link to the table opens the List view instead, with the same filters. Tap a to-do in the list to open it.
+On a phone, the table has too many columns to read. From Leantime 3.19, phones show Kanban and List only. A link to the table opens the List view instead, with the same filters. Tap a to-do in the list to open it.
 
 The timeline isn't here. It's under **Milestones** in the project menu. There, **Show Tasks** adds to-dos to it.
 
@@ -174,7 +174,7 @@ The **⋮** menu on a Kanban column has the same options for that column: **Edit
 
 Open the to-do's **⋮** menu and choose **Move To-Do**, then pick the project. Its sprint, milestone and parent are cleared, because they belong to the old project. You need edit rights in both projects.
 
-From Leantime VERSION_TBD, its subtasks move with it, subtasks of subtasks too. They also lose the old project's sprint and milestone. Before, the subtasks stayed in the old project.
+From Leantime 3.19, its subtasks move with it, so nothing is left behind in the old project. That includes subtasks of subtasks. They also lose the old project's sprint and milestone. Before, the subtasks stayed in the old project.
 
 ## How do I archive a to-do?
 

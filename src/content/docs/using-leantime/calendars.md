@@ -28,9 +28,9 @@ Two other places show a calendar:
 | **Planned work** | "Planned time:" across the to-do's **Planned date** and **Planned until** times. When neither has a time, it shows as an all-day "Planned:" item instead (Leantime 3.17 and later) |
 | **Connected calendars** | Each in the color you chose for it |
 
-To-dos show when you're assigned to them or a collaborator on them. They show from every project, done ones included. Their border has the color of their status. Click a to-do to open it. From Leantime VERSION_TBD, hold the pointer over a to-do to see its project.
+To-dos show when you're assigned to them or a collaborator on them. They show from every project, done ones included. Their border has the color of their status. Click a to-do to open it. From Leantime 3.19, hold the pointer over a to-do to see its project.
 
-Before Leantime VERSION_TBD, **Planned date** and **Planned until** were called **Work Start** and **Work End**, and "Planned time:" was "Planned Edit:".
+Before Leantime 3.19, **Planned date** and **Planned until** were called **Work Start** and **Work End**, and "Planned time:" was "Planned Edit:".
 
 ## Why do some to-dos show as "Planned:"?
 

@@ -38,13 +38,13 @@ Pick a tool from the toolbar at the top: shapes, arrows, lines, a pen for freeha
 
 Each tool's number is its keyboard shortcut: **2** for a rectangle, **5** for an arrow, **8** for text, and so on.
 
-There's no save button. Your changes are saved a moment after you make them. From Whiteboards WB_VERSION_TBD, a change made just before you leave the page is saved too. If a save doesn't go through, "Not saved" shows above the board, and the last good version stays.
+There's no save button. Your changes are saved a moment after you make them. From Whiteboards 1.7.0, a change made just before you leave the page is saved too. If a save doesn't go through, "Not saved" shows above the board, and the last good version stays.
 
-From Whiteboards WB_VERSION_TBD, the editor also has elbow arrows, flowcharts, search, image cropping, links between shapes and more fonts. It uses your Leantime language.
+From Whiteboards 1.7.0, the editor also has elbow arrows, flowcharts, search, image cropping, links between shapes and more fonts. It uses your Leantime language.
 
 ## Can I turn a diagram written as text into shapes?
 
-Yes, from Whiteboards WB_VERSION_TBD. **Text to diagram** turns a Mermaid flowchart, sequence, class, ER or state diagram into shapes you can move and edit. Your AI assistant can write that text for you.
+Yes, from Whiteboards 1.7.0. **Text to diagram** turns a Mermaid flowchart, sequence, class, ER or state diagram into shapes you can move and edit. Your AI assistant can write that text for you.
 
 ## What's in the Library?
 

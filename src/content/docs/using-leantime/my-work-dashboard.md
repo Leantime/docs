@@ -20,7 +20,7 @@ My Work is your personal start page: your to-dos from every project, your calend
 
 ## Where do I see all my to-dos in Leantime?
 
-My ToDos lists the to-dos assigned to you, from every project.
+My ToDos lists the to-dos assigned to you, from every project. From Leantime 3.19, it opens quickly even when the list is long. More to-dos load as you scroll down.
 
 - **Group them** with the group button at the top of the widget: by **Due Dates**, **Project** or **Priority**.
 - **Show one project** with the filter button next to it.
@@ -35,7 +35,7 @@ AI assistants filling your list? See [Keep your projects healthy when AI assista
 
 ## How do I plan my day with the Calendar widget?
 
-Drag a to-do from My ToDos onto a time in the Calendar widget. This blocks time for it ([time boxing](/knowledge-base/timeboxing/)). It also counts toward **Time boxed tasks completed**. Switch between **Month**, **Week**, **Day** and **List** with the calendar button at the top of the widget. To see which project a to-do belongs to, hold the pointer over it (Leantime VERSION_TBD and later).
+Drag a to-do from My ToDos onto a time in the Calendar widget. This blocks time for it ([time boxing](/knowledge-base/timeboxing/)). It also counts toward **Time boxed tasks completed**. Switch between **Month**, **Week**, **Day** and **List** with the calendar button at the top of the widget. To see which project a to-do belongs to, hold the pointer over it (Leantime 3.19 and later).
 
 For more on calendars, see [Calendars](/using-leantime/calendars/).
 

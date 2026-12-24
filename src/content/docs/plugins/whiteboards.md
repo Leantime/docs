@@ -32,7 +32,7 @@ Yes. Whiteboards is already on in every Leantime Cloud workspace. To start, see 
 - **Get a license:** on the Leantime Marketplace it's called [Whiteboards](https://marketplace.leantime.io/product/leantime-whiteboards/). The license is sized by the number of users in your Leantime (see [What counts as a user?](/installation/plugin-licenses/#what-does-up-to-3-users-mean)).
 - **Install it** from **Company → Leantime Apps** with the license key (see [Installing from the Marketplace](/installation/plugin-installation/#installing-from-the-marketplace)), or upload it by hand (see [Manual plugin installation](/installation/plugin-installation/#manual-plugin-installation)).
 - **Nothing to set up on the server:** Whiteboards has no settings in `.env` and no scheduled jobs.
-- **Before Whiteboards WB_VERSION_TBD, people's browsers need to reach `unpkg.com`.** The whiteboard loads its drawing tools (Excalidraw) from there when it opens. A firewall, proxy or content filter on your network must allow it. From WB_VERSION_TBD, the drawing tools come with the plugin, so nothing outside your server is needed.
+- **Before Whiteboards 1.7.0, people's browsers need to reach `unpkg.com`.** The whiteboard loads its drawing tools (Excalidraw) from there when it opens. A firewall, proxy or content filter on your network must allow it. From 1.7.0, the drawing tools come with the plugin. Nothing outside your server is needed.
 
 After it's on, **Whiteboards** shows in each project's menu, under **Make**. Each project can switch it off under **Project Settings → Modules** (see [How do I switch features on or off for a project?](/using-leantime/managing-projects/#how-do-i-switch-features-on-or-off-for-a-project)).
 

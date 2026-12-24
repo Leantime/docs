@@ -88,15 +88,15 @@ Open the **Settings** tab, choose them and click **Save**:
 
 ## How do I set my work hours?
 
-Open the **Settings** tab. Under **Timezone**, choose when your work day starts and ends, then click **Save**:
+Your work hours tell Leantime when your day starts and ends. The [Leantime phone app](/using-leantime/mobile-app/) starts your daily reminders at these times.
+
+To set them, open the **Settings** tab. Under **Timezone**, choose your hours and click **Save**:
 
 - **Work day starts:** the hour you usually start, in your time zone.
 - **Work day ends:** the hour you usually stop. It can be after midnight, like 10 PM to 6 AM for a night shift. It can't be the same as the start.
 
-The [Leantime phone app](/using-leantime/mobile-app/) starts your daily reminders at these times.
-
 :::note[Which version?]
-You can set your work hours here on Leantime Cloud and Leantime VERSION_TBD. On Leantime 3.18 or older, you set them once, when you accept your invite. From VERSION_TBD, the sign-up screens no longer ask (see [What happens when I first sign in?](/getting-started/get-started/#what-happens-when-i-first-sign-in)).
+You can set your work hours here on Leantime Cloud and Leantime 3.19. On Leantime 3.18 or older, you set them once when you accept your invite. From 3.19, the sign-up screens no longer ask (see [What happens when I first sign in?](/getting-started/get-started/#what-happens-when-i-first-sign-in)).
 :::
 
 ## How do I change how Leantime looks?

@@ -36,7 +36,7 @@ Would you rather not install it yourself? Leantime can install it for you, or in
 
 ## What happens when I first sign in?
 
-From Leantime VERSION_TBD, you set up your account in five short screens, one question each. A small preview of My Work changes as you choose:
+From Leantime 3.19, you pick how Leantime looks and reads before you start. There are five short screens with one question each. A small preview of My Work shows each choice:
 
 1. **Account:** your name, your role and a password.
 2. **Light or dark.**
@@ -46,7 +46,7 @@ From Leantime VERSION_TBD, you set up your account in five short screens, one qu
 
 Click **Continue** after each one. **Skip to My Work** finishes right away and keeps the defaults for the rest. Only you see these choices. Change them any time under **Theme** in your account settings. Work hours are set there too (see [How do I set my work hours?](/using-leantime/account-settings/#how-do-i-set-my-work-hours)). People you invite see the same screens when they accept.
 
-Leantime also makes an empty project for you, **My Project**. Rename it, add your first to-dos or make more projects. Before Leantime VERSION_TBD, it came with a sample milestone, to-dos and a goal.
+Leantime also makes an empty project called **My Project**, so you can put your own work in it right away. Rename it, add your first to-dos or make more projects. Before Leantime 3.19, it came with sample work: a milestone, to-dos and a goal.
 
 ## What should I do first in Leantime?
 
