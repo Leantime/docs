@@ -162,5 +162,6 @@ I'll put it into .env myself.
 ## Related
 
 - [Authentication: OIDC, LDAP and single sign-on](/installation/authentication-configuration/): every OIDC setting
+- [Set up Authelia single sign-on](/installation/authelia-sso/)
 - [Advanced Authentication plugin](/plugins/advanced-authentication/): ready-made Keycloak, Google, Microsoft and GitHub sign-in, SAML, and mobile app sign-in
 - [Working with AI assistants](/ai/working-with-ai/)
