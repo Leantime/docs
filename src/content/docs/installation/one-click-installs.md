@@ -98,6 +98,13 @@ The community [Proxmox VE Helper-Scripts](https://community-scripts.org/scripts/
 - **Set the address and email.** `LEAN_APP_URL` and the email settings are empty. Set them in `/opt/leantime/config/.env`.
 - **Use HTTPS.** Leantime runs on plain `http://`. Put a reverse proxy in front (see [Run Leantime behind a reverse proxy](/installation/reverse-proxy/)).
 
+## What do I change on a Simafri managed VPS?
+
+Simafri has a [step-by-step guide](https://www.simafri.com/en/guides/self-host-leantime/) for Leantime on its managed VPS. It follows [Install Leantime with Docker](/installation/docker/), with MySQL and Caddy for HTTPS. It sets random passwords and its own `LEAN_SESSION_PASSWORD`, sets `LEAN_SESSION_EXPIRATION` to `480`, and keeps the volumes for files and plugins. The installer runs before the site is public, then `LEAN_APP_URL` gets the `https://` address, with `LEAN_SESSION_SECURE = true`. Change two things:
+
+- **Email:** add your mail server's settings to `.env` (see [Email configuration](/installation/email-configuration/)), so Leantime can send invitations and password resets.
+- **The version:** the guide sets `LEAN_VERSION` to `3.17.0`. To update, change it, pull the image and run the database update (see [Upgrade Leantime](/installation/upgrade-guide/)).
+
 ## What about Unraid and Portainer?
 
 Both have their own pages, with the settings to change, updates and backups:
