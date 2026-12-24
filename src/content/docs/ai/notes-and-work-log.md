@@ -127,6 +127,7 @@ Yes. Only you can see your notes in Leantime. Nobody else can open them, and the
 
 ## Related
 
+- [Start and close your workday with your AI assistant](/ai/start-and-close-your-day/)
 - [Notes](/using-leantime/notes/)
 - [Turn a photo of your whiteboard or notebook into to-dos](/ai/photo-to-todos/)
 - [Log your time and the work you already did](/ai/log-finished-work/)
