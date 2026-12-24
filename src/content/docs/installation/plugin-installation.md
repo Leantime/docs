@@ -460,7 +460,7 @@ The message `Class "ZipArchive" not found` has its own fix: see [Class "ZipArchi
 
 Leantime tests a new version in a separate PHP process before it keeps it. Many shared hosts block that (`proc_open`).
 
-- **From Leantime 3.19,** Leantime checks this before it downloads anything. The update stops with "The plugin was not updated. Leantime tests an update before it keeps it, and this server doesn't let it start PHP for that." Automatic updates wait, and **My Apps** still shows that an update is there. With `open_basedir` set, updates now work as long as PHP may start the `php` command.
+- **From Leantime 3.19,** Leantime checks this before it downloads anything. The update stops with "The plugin was not updated. Leantime tests an update before it keeps it, and this server doesn't let it start PHP for that." Automatic updates wait, and the **Manage** tab of the **Plugins** page still shows that an update is there. With `open_basedir` set, updates now work as long as PHP may start the `php` command.
 - **On 3.18 and older,** installing works but every update is undone. The message starts with "The update of" and the plugin name, then "was rolled back to the previous version". Servers with `open_basedir` set had the same problem.
 
 To fix it:
