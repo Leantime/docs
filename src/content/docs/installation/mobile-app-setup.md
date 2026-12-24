@@ -22,6 +22,8 @@ The [Leantime mobile app](/using-leantime/mobile-app/) works with a self-hosted 
 
 On Leantime Cloud there's nothing to set up: the app and its notifications work out of the box.
 
+**In the EU with an iPhone?** The app isn't in the App Store there yet. For now, people on your team can get it through TestFlight, Apple's app for early versions: install TestFlight from the App Store, then open the [Leantime Mobile beta](https://testflight.apple.com/join/nHF3AGwx) on the iPhone. The app connects to your server the same way.
+
 ## Mobile sign-in isn't set up?
 
 When the app says **Mobile sign-in isn't set up on** your server, it reached your server, but the server isn't ready for phones yet. If you're the administrator:
