@@ -63,6 +63,7 @@ The role's page lists every permission in one table. They're grouped by area, li
 - **Applies in** says where a permission counts. **Projects** means in the projects a person is on. **Whole company** means across Leantime.
 - **Compared to** shows how the role differs from its base role: **Added** or **Removed**.
 - **Reset to … permissions** gives the role its base role's permissions again.
+- **Use AI assistants (MCP)**, under **Whole company**, decides whether people with the role can connect an AI assistant. Every role has it at first. Leantime VERSION_TBD and later (see [Choose who can use assistants](/ai/use-ai-safely/#choose-who-can-use-assistants)).
 
 ### What does "based on" mean?
 

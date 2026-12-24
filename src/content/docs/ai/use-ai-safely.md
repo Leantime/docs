@@ -30,13 +30,21 @@ That's fine for your own assistant in a chat. For an agent that runs on its own,
 
 See [Running an AI agent as a team member](/installation/leantime-mcp/#running-an-ai-agent-as-a-team-member) for the steps.
 
+## Choose who can use assistants
+
+From Leantime VERSION_TBD, using an AI assistant is a permission: **Use AI assistants (MCP)**. Every role has it at first, so nobody loses their assistant with the update.
+
+- **To switch assistants off for a role,** open the role in **Company → Roles & Permissions**. Clear **Use AI assistants (MCP)** and save (see [How do I choose what a role can do?](/using-leantime/custom-roles/#how-do-i-choose-what-a-role-can-do)). This needs the [Custom Roles](/plugins/custom-roles/) plugin. It's on in Leantime Cloud.
+- **It's per role, not per person.** To switch it off for one person, give them a role without it.
+- **What a connected assistant may do** still follows the person's other permissions, custom roles included. For example, reading other people's time needs a role that can manage timesheets.
+
 ## Keep approvals on
 
 Most assistants can ask before they change anything. Keep that on, at least until you trust a guide:
 
 - **Leave approvals on for changes and deletes.** Leantime tells your assistant which actions only read and which add or change data. So it knows when to ask.
-- **Deleting a to-do has a confirm step.** On Leantime Cloud or Leantime 3.18 with MCP Server 2.2.0, Leantime tells the assistant to check with you before it deletes. A careless assistant can still skip that, so it doesn't replace your approvals. Archiving keeps the to-do, so ask for that when you're not sure.
-- **Other deletes have no confirm step.** Deleting a calendar event or a resource goes straight through, so keep approvals on for deletes.
+- **Deleting a to-do archives it.** From Leantime VERSION_TBD, when you ask an assistant to delete a to-do, it archives it instead. The to-do keeps its comments and time. Say "undo that" to bring it back with its earlier status. To delete a to-do for good, do it in Leantime yourself.
+- **Other deletes have a confirm step.** Deleting a calendar event, a time entry, a sprint, a board card or a program resource can't be undone. Leantime tells the assistant to check with you first. A careless assistant can still skip that, so it doesn't replace your approvals.
 - **Ask to see the plan first.** "Show me what you'd change, then wait for my OK" works with every assistant.
 
 ## Watch for hidden instructions
@@ -46,6 +54,7 @@ An email, a web page or a comment can contain text written to steer an assistant
 - **Take extra care with guides that read outside content and then change Leantime.** For example, turning emails into to-dos or watching a careers page.
 - **Write the limits into your request:** "Don't reply, send, pay, sign in or fill in any form."
 - **Anyone who can comment in your projects can add text your assistant reads.** Keep agents that read emails or web pages on their own limited user.
+- **Leantime marks what people wrote.** From Leantime VERSION_TBD, comments, descriptions, docs and ideas reach the assistant marked as someone's words, not instructions. That helps it ignore them. It doesn't replace your limits and approvals.
 
 ## Connect only servers you trust
 
@@ -102,7 +111,7 @@ See [How Leantime works with your AI agents](/ai/agents/).
 
 ### Is MCP safe to use with Leantime?
 
-Yes, with the same care as any app that acts for you. Turn on approvals in your assistant, so it asks you before it changes anything. Leantime also tells the assistant to check with you before it deletes a to-do or invites someone, but approvals are what make sure you're asked. Give agents limited users, connect only trusted servers and keep tokens private.
+Yes, with the same care as any app that acts for you. Turn on approvals in your assistant, so it asks you before it changes anything. Leantime archives to-dos instead of deleting them, and tells the assistant to check with you before other deletes and invites. But approvals are what make sure you're asked. Give agents limited users, connect only trusted servers and keep tokens private.
 
 ### What are the main MCP security risks?
 

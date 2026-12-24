@@ -131,7 +131,7 @@ The assistant counts to-dos marked done in each week. It's a rough count: Leanti
 
 - **The assistant can't find the to-do:** name the project, or give the to-do's number (#123).
 - **The steps come out too big:** ask for steps it would size XS, or "small enough to start in five minutes".
-- **You want to delete a step:** ask the assistant to delete that subtask. It asks you to confirm first. (Leantime Cloud, or Leantime 3.18 with MCP Server 2.2.0 or later. On older versions, delete it in Leantime.)
+- **You want to delete a step:** ask the assistant to delete that subtask. From Leantime VERSION_TBD it archives it, so you can bring it back. On 3.18 with MCP Server 2.2.0 it asks you to confirm, then deletes it. On older versions, delete it in Leantime.
 - **Tags you had are gone:** before Leantime 3.18, adding tags through the assistant replaces a to-do's tags. Ask it to add them back.
 
 ## Related

@@ -191,7 +191,7 @@ Leantime isn't only for work. At home, the same assistant can be your personal a
 Ask in plain words. The assistant works out the rest. You can ask it to:
 
 - **Find and plan your work:** find to-dos by person, status, tag or date, and pick what to do next.
-- **Add and change to-dos:** one or many at once, with subtasks, tags, dates and owners. Attach a photo, archive a to-do, or delete one after you confirm.
+- **Add and change to-dos:** one or many at once, with subtasks, tags, dates and owners. Attach a photo, or archive a to-do and bring it back.
 - **Run projects and milestones:** find projects and their teams, add milestones, and set up new projects.
 - **Report:** get a project's standup, a weekly summary or your week ahead.
 - **Track goals:** add goals, update their numbers, and link them to milestones.
@@ -294,7 +294,7 @@ A few, and they apply to every guide:
 - **Self-hosted Leantime needs the MCP Server plugin.** For Claude on the web and scheduled tasks, it also has to be reachable from the internet.
 - **What you share goes to your AI provider.** The notes, emails and to-dos the assistant reads are part of your conversation with it. Check that this is allowed for your team.
 - **Text it reads can hide instructions.** An email, a web page or a comment can contain lines written to steer an assistant. This is called prompt injection. Assistants try to ignore them, but they can miss some. Keep approvals on for changes, especially in guides that read emails or web pages.
-- **It asks before it deletes.** From Leantime 3.18, the assistant can delete a to-do, but only after you confirm. Archiving keeps the to-do, so ask for that when you're not sure.
+- **It archives instead of deleting.** From Leantime VERSION_TBD, asking the assistant to delete a to-do archives it, and "undo that" brings it back. Deleting for good is done in Leantime. On 3.18, it deletes after you confirm.
 - **Check its work at first.** Until you trust a guide, ask the assistant to show you its changes first.
 
 For every safety step in one place, see [Use AI assistants and agents safely](/ai/use-ai-safely/).
