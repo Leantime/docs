@@ -74,6 +74,8 @@ A program has its own **Goals**, like a project does (see [Goals](/using-leantim
    - **Actual (this wk):** the time logged this week on the program's to-dos.
    - **Projects:** planned against logged hours for each project.
 
+A new grant? An AI assistant connected to Leantime can set up the program's people, budget and partners from your award letter. See [Set up a new grant after the award](/ai/set-up-a-new-grant/).
+
 ### Where do each person's hours come from?
 
 - **From their user:** the **Weekly hours** an administrator sets on their profile under **Company → User Management** (see [How do I set how many hours someone works?](/using-leantime/user-management/#how-do-i-set-how-many-hours-someone-works)). Set them once there, and every program's Resources uses them. Resources shows the number as plain text. To change it, change it on their user.
