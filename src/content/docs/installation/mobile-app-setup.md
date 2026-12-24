@@ -114,4 +114,5 @@ Turn off **Send push notifications through Leantime's relay** in [Company Settin
 - [Notifications](/using-leantime/notifications/)
 - [Advanced Authentication plugin](/plugins/advanced-authentication/)
 - [Authentication](/installation/authentication-configuration/)
+- [Set up Kanidm single sign-on](/installation/kanidm-sso/)
 - [Run Leantime on a VPN or private network](/installation/private-network/)
