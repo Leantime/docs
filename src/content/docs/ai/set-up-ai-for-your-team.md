@@ -7,7 +7,7 @@ head:
 plugin:
   name: "MCP Server"
   url: "https://marketplace.leantime.io/product/mcp-server/"
-checked: "VERSION_TBD"
+checked: "3.19"
 glance:
   minutes: 20
   level: "Some experience"
@@ -27,7 +27,7 @@ You run Leantime for your team, and people want to connect their AI assistants. 
 Every step happens in Leantime. None of them needs an assistant. AI is optional: you can also switch it off for everyone.
 
 :::note[Which version?]
-Step 1 needs Leantime Cloud, or Leantime VERSION_TBD with the [Custom Roles](/plugins/custom-roles/) plugin. The other steps work on Leantime Cloud. On your own server, they need 3.13 or later with the MCP Server plugin.
+Step 1 needs Leantime Cloud, or Leantime 3.19 with the [Custom Roles](/plugins/custom-roles/) plugin. The other steps work on Leantime Cloud. On your own server, they need 3.13 or later with the MCP Server plugin.
 :::
 
 ## How does it work?
@@ -44,7 +44,7 @@ An assistant always works as the person who connected it. It has their role and 
 
 ## Step 1: Choose which roles can use assistants
 
-From Leantime VERSION_TBD, using an AI assistant is a permission: **Use AI assistants (MCP)**. Every role has it at first, so nobody loses their assistant with the update.
+From Leantime 3.19, using an AI assistant is a permission: **Use AI assistants (MCP)**. Every role has it at first, so nobody loses their assistant with the update.
 
 The built-in roles can't be changed. To switch assistants off for some people, make a role without the permission and give it to them:
 
@@ -56,7 +56,7 @@ The built-in roles can't be changed. To switch assistants off for some people, m
 Who might not need it:
 
 - **Clients and guests** who only follow along.
-- **People who work with private data,** like health records or a client's files, if it shouldn't go to an AI provider.
+- **People who work with private data** that shouldn't go to an AI provider, like health records or a client's files.
 
 Without the permission, an assistant can still connect. But Leantime refuses everything it asks and says the role can't use AI assistants. Nothing is read or changed.
 

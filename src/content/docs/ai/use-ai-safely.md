@@ -35,7 +35,7 @@ See [Running an AI agent as a team member](/installation/leantime-mcp/#running-a
 From Leantime 3.19, using an AI assistant is a permission: **Use AI assistants (MCP)**. Every role has it at first, so nobody loses their assistant with the update.
 
 - **To switch assistants off for some people,** make a role without **Use AI assistants (MCP)** under **Company → Roles & Permissions**, and give it to them. Built-in roles can't be changed, so start the new role from one (see [Step 1: Choose which roles can use assistants](/ai/set-up-ai-for-your-team/#step-1-choose-which-roles-can-use-assistants)). This needs the [Custom Roles](/plugins/custom-roles/) plugin. It's on in Leantime Cloud.
-- **Without it, an assistant can still connect,** but Leantime refuses everything it asks and says the role can't use AI assistants. Nothing is read or changed.
+- **Without it, an assistant can connect but can't do anything.** Leantime refuses everything it asks and says the role can't use AI assistants. Nothing is read or changed.
 - **It's per role, not per person.** To switch it off for one person, give them a role without it.
 - **What a connected assistant may do** still follows the person's other permissions, custom roles included. For example, reading other people's time needs a role that can manage timesheets.
 
@@ -44,7 +44,7 @@ From Leantime 3.19, using an AI assistant is a permission: **Use AI assistants (
 Most assistants can ask before they change anything. Keep that on, at least until you trust a guide:
 
 - **Leave approvals on for changes and deletes.** Leantime tells your assistant which actions only read and which add or change data. So it knows when to ask.
-- **Deleting a to-do archives it.** From Leantime 3.19, when you ask an assistant to delete a to-do, it archives it instead. The to-do keeps its comments and time. Say "undo that" to bring it back with its earlier status. To delete a to-do for good, do it in Leantime yourself.
+- **Deleting a to-do archives it.** From Leantime 3.19, an assistant archives a to-do when you ask it to delete one. The to-do keeps its comments and time. Say "undo that" to bring it back with its earlier status. To delete a to-do for good, do it in Leantime yourself.
 - **Other deletes have a confirm step.** Deleting a calendar event, a time entry, a sprint, a board card or a program resource can't be undone. Leantime tells the assistant to check with you first. A careless assistant can still skip that, so it doesn't replace your approvals.
 - **Ask to see the plan first.** "Show me what you'd change, then wait for my OK" works with every assistant.
 

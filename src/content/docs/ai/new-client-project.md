@@ -7,7 +7,7 @@ head:
 plugin:
   name: "MCP Server"
   url: "https://marketplace.leantime.io/product/mcp-server/"
-checked: "VERSION_TBD"
+checked: "3.19"
 glance:
   minutes: 10
   level: "Beginner"
@@ -23,7 +23,7 @@ glance:
 You can set up a new client with an AI assistant like Claude in Leantime. You just signed the work. Now the client needs a place in Leantime: the client, a project, the stages you agreed on and the first to-dos. Tell the assistant what you agreed, in your own words. It sets it all up and shows you what it made.
 
 :::note[Which version?]
-This guide needs Leantime Cloud, or Leantime VERSION_TBD with the MCP Server plugin. On older versions, the assistant can't add a client. Add the client [by hand](/using-leantime/managing-clients/#how-do-i-add-a-client-in-leantime), then ask it for the rest.
+This guide needs Leantime Cloud, or Leantime 3.19 with the MCP Server plugin. On older versions, the assistant can't add a client. Add the client [by hand](/using-leantime/managing-clients/#how-do-i-add-a-client-in-leantime), then ask it for the rest.
 :::
 
 ## How does it work?
@@ -90,7 +90,7 @@ Never choose **Everyone in this organization** for client work. Every client's p
 
 ### Can the assistant add a client in Leantime?
 
-Yes, from Leantime VERSION_TBD. It adds the client's name, and the email, phone and website if you give them. It needs your role to be Administrator or higher. It won't add a second client with the same name.
+Yes, from Leantime 3.19. It adds the client's name. It also adds the email, phone and website if you give them. It needs your role to be Administrator or higher. It won't add a second client with the same name.
 
 ### Can the assistant decide who sees the project?
 

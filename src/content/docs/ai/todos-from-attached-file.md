@@ -7,7 +7,7 @@ head:
 plugin:
   name: "MCP Server"
   url: "https://marketplace.leantime.io/product/mcp-server/"
-checked: "VERSION_TBD"
+checked: "3.19"
 glance:
   minutes: 5
   level: "Beginner"
@@ -23,7 +23,7 @@ glance:
 You can turn a file attached in Leantime into to-dos with an AI assistant like Claude. A client sent a brief. A teammate attached a list. It sits on a to-do, and someone has to turn it into work. Ask the assistant to read it. It finds the file in Leantime, reads it and suggests to-dos. You don't download or copy anything.
 
 :::note[Which version?]
-This guide needs Leantime Cloud, or Leantime VERSION_TBD with the MCP Server plugin. On older versions, the assistant can't read files in Leantime. Paste the text into the chat instead (see [Turn your notes into to-dos](/ai/meeting-notes-to-todos/)).
+This guide needs Leantime Cloud, or Leantime 3.19 with the MCP Server plugin. On older versions, the assistant can't read files in Leantime. Paste the text into the chat instead (see [Turn your notes into to-dos](/ai/meeting-notes-to-todos/)).
 :::
 
 ## Which files can the assistant read?
@@ -66,7 +66,7 @@ The assistant lists the to-dos. Change anything in plain words ("merge the photo
 
 ### Can my AI assistant read files in Leantime?
 
-Yes, from Leantime VERSION_TBD. It can list the files on a to-do or project and read text files up to 200 KB. It can't read PDFs, Word files or images in Leantime.
+Yes, from Leantime 3.19. It can list the files on a to-do or project and read text files up to 200 KB. It can't read PDFs, Word files or images in Leantime.
 
 ### Can the assistant attach files too?
 
