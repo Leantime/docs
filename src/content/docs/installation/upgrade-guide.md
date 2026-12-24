@@ -116,7 +116,7 @@ The updater:
 
 1. Checks GitHub for the latest version. It always installs the latest release. You can't choose a version.
 2. Lists your enabled plugins that don't support the new version, and asks if you want to continue.
-3. Backs up the database with `mysqldump` to the folder in `LEAN_DB_BACKUP_PATH` (`backupdb/` in the sample configuration).
+3. Backs up the database with `db:backup` to the folder in `LEAN_DB_BACKUP_PATH` (`backupdb/` in the sample configuration). From Leantime VERSION_TBD, it stops if the backup fails, and nothing is updated.
 4. Downloads the release, turns your plugins off and copies the new files over the old ones.
 5. Clears the caches and signs everyone out.
 6. Turns your plugins back on. A plugin that doesn't support the new version stays off until you update it.
@@ -127,7 +127,7 @@ The updater doesn't update the database. When it's done, open Leantime and selec
 sudo -u www-data php bin/leantime db:migrate
 ```
 
-The updater needs the PHP `zip` extension. If its backup fails, the updater continues without one. The backup can also fail without a message (see [What if the backup before an update failed?](/installation/backup-restore/#backup-before-update-failed)). Make your own backup first and check that it isn't empty.
+The updater needs the PHP `zip` extension. From Leantime VERSION_TBD, a failed backup stops the update with "The update stopped, because the database backup failed. Nothing was updated." Fix the reason it shows, then run `system:update` again. Or make a backup yourself and run `php bin/leantime system:update --skipDbBackup`. On 3.18 and older, the updater carried on without a backup (see [What if the backup before an update failed?](/installation/backup-restore/#backup-before-update-failed)). Make your own backup first either way.
 
 ## How do I upgrade by hand?
 

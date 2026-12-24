@@ -74,7 +74,11 @@ LEAN_DB_PORT = '5432'
 # Optional
 LEAN_DB_SCHEMA = 'public'
 LEAN_DB_SSLMODE = 'prefer'
+LEAN_DB_DISABLE_PREPARES = false
 ```
+
+- **`LEAN_DB_SCHEMA`** is the schema Leantime keeps its tables in. Create the schema before you install. To change it later, move the tables to the new schema first. Before Leantime VERSION_TBD, the installer put the tables in `public` whatever this said, and the site then sent you back to the installer.
+- **`LEAN_DB_DISABLE_PREPARES = true`** is for a connection pooler such as PgBouncer. Without it, queries can fail with `prepared statement "pdo_stmt_..." does not exist`. Queries stay just as safe. MySQL ignores it. Leantime VERSION_TBD and later.
 
 MySQL and MariaDB get the most testing. If something doesn't work on PostgreSQL, please [open an issue](https://github.com/Leantime/leantime/issues).
 

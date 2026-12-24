@@ -117,6 +117,7 @@ The chart passes these groups of settings to Leantime. The chart's [README](http
 | `app.s3.*` | Storing files in S3 (see [Configuration](/installation/configuration/#s3-file-storage)) |
 | `app.ldap.*` | Signing in with LDAP (see [Authentication](/installation/authentication-configuration/)) |
 | `persistence.size` | The size of each file volume (default 5 GB) |
+| `persistence.plugins.enabled`, `persistence.plugins.size` | Keeps the plugins you install on their own volume. On by default, 1 GB. Chart 0.2.0 (Leantime VERSION_TBD) and later |
 | `mariadb.auth.*` | The database passwords |
 
 Other settings, like OpenID Connect, Redis or the sign-in limits, can't be set through the chart in 3.16.
@@ -124,7 +125,6 @@ Other settings, like OpenID Connect, Redis or the sign-in limits, can't be set t
 ## What can't the chart do yet?
 
 - **Run more than one pod.** Keep `replicaCount: 1` and leave `autoscaling` off. Sign-ins are kept inside each pod. The file volumes can only be attached to one node (`ReadWriteOnce`). Every pod runs Leantime's scheduled jobs.
-- **Keep plugins.** The plugins folder isn't on a volume, so plugins you install in **My Apps** are gone when the pod restarts. Their data in the database stays.
 - **Use your own database.** The chart always runs its own MariaDB 10.6 from Bitnami's archived `bitnamilegacy` images. Leantime always connects to it.
 - **Use LDAP without a small fix.** `app.ldap.baseDN` and `app.ldap.userDomain` don't reach Leantime. And with `app.ldap.keys` or `app.ldap.groupAssignment` set, the install fails with `expected string`. To fix that, open `leantime/helm/templates/deployment.yaml` and add `| quote` to those two lines, so they read:
 
@@ -136,6 +136,29 @@ Other settings, like OpenID Connect, Redis or the sign-in limits, can't be set t
   Do the same for `app.ldap.defaultRoleKey` if you set it: `value: {{ .Values.app.ldap.defaultRoleKey | quote }}`. Kubernetes only accepts text for these values, not numbers.
 
 Each restart or update of the Leantime pod also signs everyone out, because sign-ins are kept inside the pod.
+
+## Do plugins stay when the pod restarts?
+
+From chart 0.2.0, in Leantime VERSION_TBD, yes. Plugins you install in Leantime go on their own volume, like uploaded files. Before that, they were gone each time the pod was replaced. Their data in the database stayed.
+
+**Updating from chart 0.1.0 with plugins installed?** The update replaces the pod, so copy the plugin files out first and back after:
+
+```sh
+POD=$(kubectl get pod -l app.kubernetes.io/name=leantime,app.kubernetes.io/instance=leantime -o jsonpath='{.items[0].metadata.name}')
+kubectl cp "$POD":/var/www/html/app/Plugins ./leantime-plugins
+
+helm upgrade leantime -f values.yaml ./leantime/helm --wait
+kubectl wait --for=delete pod/"$POD" --timeout=120s
+
+POD=$(kubectl get pod -l app.kubernetes.io/name=leantime,app.kubernetes.io/instance=leantime -o jsonpath='{.items[0].metadata.name}')
+kubectl cp ./leantime-plugins/. "$POD":/var/www/html/app/Plugins
+kubectl exec "$POD" -- php bin/leantime cache:clearAll
+```
+
+- **No plugins installed?** `helm upgrade` makes the volume. Nothing else to do.
+- **Plugins built into your own image** keep working. They're copied onto the volume each time the pod starts, and the image's version wins.
+- **Your storage has to give one more volume.** If it can't, the update stops and the running pod stays. To update without it, set `persistence.plugins.enabled: false`. Switching it off later deletes the volume with the plugins on it.
+- **Volumes only root can write to:** set `podSecurityContext.fsGroup: 1000`. Uploads and plugin installs both need it.
 
 ## How do I update Leantime?
 
@@ -162,12 +185,15 @@ Read what changed first in [Upgrade Leantime](/installation/upgrade-guide/).
 kubectl exec leantime-mariadb-0 -- sh -c 'mysqldump -u root -p"$MARIADB_ROOT_PASSWORD" --single-transaction leantime' > leantime-backup.sql
 ```
 
-**The files.** Find the Leantime pod's name with `kubectl get pods`, then copy both folders out:
+**The files.** Find the Leantime pod's name with `kubectl get pods`, then copy the folders out:
 
 ```sh
 kubectl cp <leantime-pod>:/var/www/html/userfiles ./userfiles
 kubectl cp <leantime-pod>:/var/www/html/public/userfiles ./public-userfiles
+kubectl cp <leantime-pod>:/var/www/html/app/Plugins ./leantime-plugins
 ```
+
+The last line copies your plugins (chart 0.2.0 and later). You can also install them again from the marketplace.
 
 Keep `values.yaml` with the backups: it holds the secret key. See [Backup and restore](/installation/backup-restore/) for what to keep and how to restore.
 
