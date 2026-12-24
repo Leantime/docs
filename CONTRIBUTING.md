@@ -178,6 +178,10 @@ Every page except the home page and drafts is also published as plain Markdown (
 - **Say what the page is about in its first paragraph,** in one sentence an AI answer could quote: "Leantime is open source project management for non-project managers. Its MCP Server lets AI assistants…". Use the words from the search title there.
 - **Write questions as headings,** not bold text: `### Can I export my data?`. A page with three or more question headings gets FAQ data that search engines and AI assistants read, and each answer gets its own link.
 
+## License
+
+The docs are licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) (see [LICENSE](LICENSE)). By opening a pull request, you agree that your contribution is licensed the same way. There's no separate agreement to sign.
+
 ## Before you open a pull request
 
 ```bash
