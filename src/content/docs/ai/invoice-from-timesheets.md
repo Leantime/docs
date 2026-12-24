@@ -7,7 +7,7 @@ head:
 plugin:
   name: "MCP Server"
   url: "https://marketplace.leantime.io/product/mcp-server/"
-checked: "VERSION_TBD"
+checked: "3.19"
 alsoNeeds:
   - need: recurring-tasks
     without: "add the invoice to-do again each month"
@@ -28,12 +28,12 @@ glance:
   result: "An invoice for the hours that aren't billed yet, and those hours marked **Invoiced**, then **Paid**"
 ---
 
-Your AI assistant can bill a client for the time your team logged in Leantime. It finds the billable hours that aren't invoiced yet and drafts the invoice lines. You check them and approve. Then the invoice is made, and the hours are marked **Invoiced**, so they're never billed twice. When the client pays, they're marked **Paid**.
+Your AI assistant can bill a client for the time your team logged in Leantime. It finds the billable hours that aren't invoiced yet and drafts the invoice lines. You check them and approve. Then the invoice is made and the hours are marked **Invoiced**. That way they're never billed twice. When the client pays, they're marked **Paid**.
 
 The assistant prepares the invoice. You decide what gets sent.
 
 :::note[Which version?]
-This guide needs Leantime Cloud, or Leantime VERSION_TBD with the MCP Server plugin. On Leantime 3.18, the assistant can't see which hours are invoiced. Use [the timesheet export](#can-i-do-it-without-ai) instead.
+This guide needs Leantime Cloud, or Leantime 3.19 with the MCP Server plugin. On Leantime 3.18, the assistant can't see which hours are invoiced. Use [the timesheet export](#can-i-do-it-without-ai) instead.
 :::
 
 ## How does it work?
@@ -168,7 +168,7 @@ See [How do I mark time as invoiced, approved or paid?](/using-leantime/timeshee
 ## Tips
 
 - **Rates aren't in Leantime.** Put them in the request, per person or one for everyone.
-- **Billable means the type.** Time logged as **General, billable** counts. If your team bills other types too, like **Development**, name them in the request.
+- **Billable means the type.** Time logged as **General, billable** counts. If your team also bills other types like **Development**, name them in the request.
 - **Approved isn't invoiced.** A manager's mark in the **MGR Approval** column is separate. The assistant only looks at **Invoiced** and **Paid**.
 - **Use the same dates** in the draft and when you mark the hours. Better still, ask to mark "the entries on this invoice".
 

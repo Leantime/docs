@@ -7,7 +7,7 @@ head:
 plugin:
   name: "MCP Server"
   url: "https://marketplace.leantime.io/product/mcp-server/"
-checked: "VERSION_TBD"
+checked: "3.19"
 alsoNeeds:
   - need: custom-fields
     for: "for the Grant and Budget line fields"
@@ -25,10 +25,10 @@ glance:
   result: "Each to-do marked with the grant and budget line that pay for it, and the hours on each grant"
 ---
 
-When two grants pay for one program, you need to know which grant each piece of work belongs to. In Leantime you can add a **Grant** field and a **Budget line** field to your to-dos. An AI assistant can add the fields, fill them in and total the hours by grant. Each step is one request.
+When two grants pay for one program, you need to know which funding each piece of work belongs to. In Leantime you can add a **Grant** field and a **Budget line** field to your to-dos. An AI assistant can add the fields, fill them in and total the hours by grant. Each step is one request.
 
 :::note[Which version?]
-This guide needs Leantime Cloud, or Leantime VERSION_TBD with the MCP Server and Custom Fields plugins. Custom Fields needs CF_VERSION_TBD or later. On older versions, add and fill in the fields [by hand](#can-i-do-it-without-ai).
+This guide needs Leantime Cloud, or Leantime 3.19 with the MCP Server and Custom Fields plugins. Custom Fields needs 1.8.0 or later. On older versions, add and fill in the fields [by hand](#can-i-do-it-without-ai).
 :::
 
 ## How does it work?
@@ -81,7 +81,7 @@ The assistant fills in each to-do and lists what it chose:
 | Run the mid-term reading check | Library Foundation | Materials |
 | Score end-of-term assessments | City Youth Grant | Training |
 
-The values must be one of the field's choices. If the assistant tries another, such as "Snacks", nothing is saved. It tells you the choices it can use instead.
+The values must be one of the field's choices. If the assistant tries another one like "Snacks", nothing is saved. It tells you the choices it can use instead.
 
 ## Step 3: Total the hours by grant
 

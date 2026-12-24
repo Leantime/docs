@@ -7,7 +7,7 @@ head:
 plugin:
   name: "MCP Server"
   url: "https://marketplace.leantime.io/product/mcp-server/"
-checked: "VERSION_TBD"
+checked: "3.19"
 alsoNeeds:
   - need: recurring-tasks
     without: "add the Friday check to-do again each week"
@@ -28,7 +28,7 @@ glance:
 Once a week, ask your AI assistant to check the time you logged in Leantime. It finds days with no time and days that are too long. It also finds entries without a description, and finished work with no hours. Then you fix it in the same chat. A five-minute check on Friday saves a long hunt when the invoice or the report is due.
 
 :::note[Which version?]
-This guide needs Leantime Cloud, or Leantime VERSION_TBD with the MCP Server plugin. On Leantime 3.18, the assistant can log time but can't change or delete entries. Fix them [by hand](#can-i-check-without-ai) instead.
+This guide needs Leantime Cloud, or Leantime 3.19 with the MCP Server plugin. On Leantime 3.18, the assistant can log time but can't change or delete entries. Fix them [by hand](#can-i-check-without-ai) instead.
 :::
 
 ## When should I check?
@@ -90,7 +90,7 @@ Don't change anything.
 
 Then ask each person to fix their own entries. Or fix one yourself, the same way: "Change Ben's entry #11 to 4 hours."
 
-When it's right, approve it in **Company → All Timesheets**, in the **MGR Approval** column (see [How do I mark time as invoiced, approved or paid?](/using-leantime/timesheets/#how-do-i-mark-time-as-invoiced-approved-or-paid)).
+When it's right, approve it in the **MGR Approval** column of **Company → All Timesheets** (see [How do I mark time as invoiced, approved or paid?](/using-leantime/timesheets/#how-do-i-mark-time-as-invoiced-approved-or-paid)).
 
 ## Make it a Friday habit
 
