@@ -27,6 +27,8 @@ Starting out with a few customers and a small team? One project per customer is 
 
 Never set a customer project or your internal projects to **Everyone in this organization**. That setting includes your customers' accounts.
 
+Using an AI assistant? It can add the client, the project, the milestones and the first to-dos from what you agreed (see [Set up a new client and their first project](/ai/new-client-project/)).
+
 ## How do I show customers how their work is going?
 
 - **Write each project's purpose** in its description, in the customer's words: what will be better for them when it's done.

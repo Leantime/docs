@@ -63,4 +63,5 @@ Leantime won't delete a client while its projects still have to-dos ("Client has
 ## Related
 
 - [Organize client work: MSPs, agencies and consultancies](/getting-started/client-work/)
+- [Set up a new client and their first project](/ai/new-client-project/): with your AI assistant
 - [Who can see a project?](/using-leantime/user-management/#who-can-see-a-project)

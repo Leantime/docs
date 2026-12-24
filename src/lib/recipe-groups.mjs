@@ -25,6 +25,7 @@ export const AI_RECIPE_GROUPS = [
 			'ai/assistant-on-a-schedule|On a schedule',
 			'ai/log-finished-work|Log your time',
 			'ai/emails-to-tasks|Emails to tasks',
+			'ai/new-client-project|Set up a new client',
 			'ai/project-for-someone-else|A project for a teammate',
 			'ai/invoice-from-timesheets|An invoice from timesheets',
 			'ai/goals-check-in|Goals and a weekly check-in',

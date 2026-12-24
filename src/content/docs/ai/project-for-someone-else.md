@@ -44,5 +44,6 @@ On older versions, add people on the project's **Team** tab (see [Projects](/usi
 
 - [AI guides for Leantime](/ai/guides/): more guides
 - [Use Leantime from your AI assistant: start a new project in one message](/ai/use-leantime-from-your-ai-assistant/#start-a-new-project-in-one-message)
+- [Set up a new client and their first project](/ai/new-client-project/)
 - [Projects](/using-leantime/managing-projects/)
 - [Notifications](/using-leantime/notifications/)
