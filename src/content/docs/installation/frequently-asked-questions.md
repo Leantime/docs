@@ -320,8 +320,9 @@ Plugins are located in `/var/www/html/app/Plugins/` (or the corresponding Docker
 
 ### How do I install a plugin?
 
-- **From the marketplace:** go to **Company → Leantime Apps**, open the plugin, enter its license key and click **Install**. Then open **My Apps** and click **Enable**.
-- **By hand:** put the plugin folder in `app/Plugins/`. Then go to **Company → Leantime Apps → My Apps**. Click **Activate** next to it under **Downloaded Plugins**, and then **Enable**.
+- **From the marketplace:** go to **Company → Plugins** and open the **Manage** tab. Paste the plugin's license key next to it and click **Install**. Then click **Turn on**.
+- **By hand:** put the plugin folder in `app/Plugins/`. Then go to **Company → Plugins → Manage**. Click **Install** next to it, and then **Turn on**.
+- **On Leantime 3.18 or older,** the page is **Company → Leantime Apps** (see [On Leantime 3.18 or older](/installation/plugin-installation/#on-leantime-318-or-older)).
 
 See [Plugin Installation](/installation/plugin-installation/), which also covers Docker.
 

@@ -28,14 +28,14 @@ Repeating events work both ways. Changing or deleting one occurrence changes jus
 
 - **Leantime version:** 3.13.3 or later. Two things need **Leantime 3.17** or later: servers on your own network, and finding Leantime from its address alone (`/.well-known/caldav`). To check your version, click the **?** (help) icon at the top right. The version is under **System**.
 - **Get it:** it's free on the Leantime Marketplace, as [CalDAV Calendar Sync](https://marketplace.leantime.io/product/caldav-calendar-sync/). Choose the size for your number of active users and check out (see [What does "up to 3 users" mean?](/installation/plugin-licenses/#what-does-up-to-3-users-mean)). You get a license key by email, the same way as for paid plugins.
-- **Install it** from **Company → Leantime Apps** with the license key (see [Installing from the Marketplace](/installation/plugin-installation/#installing-from-the-marketplace)).
+- **Install it** from **Company → Plugins** with the license key (see [Installing from the Marketplace](/installation/plugin-installation/#installing-from-the-marketplace)).
 - **Set up Leantime's cron job.** Background sync runs every 15 minutes through Leantime's scheduler. Without a [cron job](/installation/scheduled-jobs-and-redis/#how-do-i-run-the-scheduled-jobs), it only runs while someone is using Leantime.
 - **Use HTTPS.** Calendar apps connect to Leantime over the internet. Leantime needs to be reachable at an `https://` address (see [Run Leantime behind a reverse proxy](/installation/reverse-proxy/)).
 - **A calendar server on your own network?** From Leantime 3.17, allow it in `config/.env` (or your Docker settings). List host names, IP addresses or ranges, separated by commas, for example `LEAN_OUTBOUND_ALLOWED_HOSTS = 'nextcloud.lan,192.168.1.0/24'`. Without it, Leantime only connects to public addresses. This protects your network. The same setting also lets Leantime reach external calendars and webhooks on your network.
 
 ## How do I keep it up to date?
 
-Leantime checks the marketplace for plugin updates every day and tells administrators. To have minor updates installed for you, turn on **Update plugins automatically** in **My Apps** (see [How do plugin updates work?](/installation/plugin-licenses/#how-do-plugin-updates-work)).
+Leantime checks the marketplace for plugin updates every day and tells administrators. To have minor updates installed for you, turn on **Update plugins automatically** under **Plugin settings** on the **Plugins** page (see [How do plugin updates work?](/installation/plugin-licenses/#how-do-plugin-updates-work)).
 
 Version 1.1.0 fixed sync in both directions, added app passwords, and made the server work behind the official Docker image's web server. If you installed 1.0.0, update.
 

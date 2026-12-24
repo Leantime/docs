@@ -155,7 +155,7 @@ You can create a new Owner account from the command line, or set a new password 
 
 ### The login works but stops after an update
 
-If a plugin isn't compatible with the new version, Leantime shows it as **Not compatible** in **My Apps**. It also turns the plugin off, so it can't block logins. On versions before 3.12, disable plugins before a major upgrade. If you're already locked out, move the plugin folders out of `app/Plugins/`, log in, then reinstall the plugins from **My Apps**.
+If a plugin isn't compatible with the new version, Leantime shows it as **Not compatible** on the **Manage** tab of the **Plugins** page (**My Apps** on 3.18 or older). It also turns the plugin off, so it can't block logins. On versions before 3.12, disable plugins before a major upgrade. If you're already locked out, move the plugin folders out of `app/Plugins/`, log in, then reinstall the plugins from **My Apps**.
 
 ### mkdir(): No such file or directory after an update
 

@@ -61,7 +61,7 @@ Give Leantime and Nextcloud each their own subdomain, like `projects.example.com
 The free [CalDAV Calendar Sync](/plugins/caldav/) plugin syncs your Leantime events both ways with a Nextcloud calendar. The short version:
 
 1. **Check your Leantime version.** You need 3.13.3 or later. Click the **?** (help) icon at the top right. The version is under **System**.
-2. **Get the plugin** from the Leantime Marketplace, as [CalDAV Calendar Sync](https://marketplace.leantime.io/product/caldav-calendar-sync/). Install it under **Company → Leantime Apps** with the license key you get by email. Then open **My Apps** and click **Enable** next to it.
+2. **Get the plugin** from the Leantime Marketplace, as [CalDAV Calendar Sync](https://marketplace.leantime.io/product/caldav-calendar-sync/). Install it under **Company → Plugins** with the license key you get by email. Then click **Turn on** when it asks.
 3. **Connect your Nextcloud calendar.** Open **My Calendar → Calendar Settings → CalDAV Accounts** and click **Add CalDAV Account**. Enter your Nextcloud address, the calendar's address and your Nextcloud username. If you use two-factor authentication in Nextcloud, use an app password from Nextcloud.
 
 Every field is explained in [How do I sync with Nextcloud or another calendar server?](/using-leantime/calendars/#how-do-i-sync-with-nextcloud-or-another-calendar-server)

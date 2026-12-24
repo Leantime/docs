@@ -12,7 +12,7 @@ glance:
     - "A license for the [Advanced Authentication](/plugins/advanced-authentication/) plugin"
     - "HTTPS with a certificate from a public authority"
   where:
-    - "Leantime, under **Company → Leantime Apps**, to install the plugin"
+    - "Leantime, under **Company → Plugins**, to install the plugin"
     - "Leantime, under **Company → Company Settings**, to turn on phone notifications"
     - "The app, under **You → Settings → Notification settings**"
   result: "Your team signs in to Leantime on their phones and gets notifications there."
