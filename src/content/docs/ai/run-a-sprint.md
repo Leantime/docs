@@ -94,7 +94,7 @@ once I say yes.
 
 Nothing moves on its own when a sprint ends. Open to-dos stay in the old sprint until you, or the assistant, move them.
 
-Then look back with your team. See [Retrospectives](/using-leantime/retrospectives/).
+Then look back with your team. See [Turn retro notes into a board and to-dos](/ai/retro-from-notes/).
 
 ## Can I change or delete a sprint?
 
@@ -143,6 +143,7 @@ They stay in the old sprint. Move them to the next sprint, or back to the backlo
 - [Sprints](/using-leantime/sprints/)
 - [Scrum](/knowledge-base/scrum/)
 - [Retrospectives](/using-leantime/retrospectives/)
+- [Turn retro notes into a board and to-dos](/ai/retro-from-notes/)
 - [Plan a new feature with your AI assistant](/ai/plan-a-feature/)
 - [Run your assistant on a schedule](/ai/assistant-on-a-schedule/)
 - [AI guides for Leantime](/ai/guides/)
