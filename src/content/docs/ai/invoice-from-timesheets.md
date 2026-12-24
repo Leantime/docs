@@ -33,7 +33,7 @@ Your AI assistant can bill a client for the time your team logged in Leantime. I
 The assistant prepares the invoice. You decide what gets sent.
 
 :::note[Which version?]
-This guide needs Leantime Cloud, or Leantime 3.19 with the MCP Server plugin. On Leantime 3.18, the assistant can't see which hours are invoiced. Use [the timesheet export](#can-i-do-it-without-ai) instead.
+This guide needs Leantime Cloud, or Leantime 3.19 with MCP Server plugin 2.3.0 or later. On Leantime 3.18, the assistant can't see which hours are invoiced. Use [the timesheet export](#can-i-do-it-without-ai) instead.
 :::
 
 ## How does it work?
@@ -143,13 +143,14 @@ A repeating to-do and a schedule do it. Each month, a draft waits for you on the
 Find my to-do "Prep invoices for Riverside Food Bank" in Leantime.
 Draft last month's invoice for the project "Website Redesign":
 only billable time that isn't invoiced yet, one line per to-do,
-rate 90 per hour, in USD. Add the lines and the total as a comment
+rate 90 per hour, in USD. Under each line, list its time entries
+with their IDs and hours. Add the lines and the total as a comment
 on that to-do, and set it to Waiting for Approval.
 Don't make the invoice and don't mark anything as invoiced.
 ```
 
 3. **Check the comment** when the to-do shows up as **Waiting for Approval**. Fix the hours if needed.
-4. **Approve in a chat:** "The draft on my Prep invoices to-do is right. Make the invoice, mark its entries invoiced, and set the to-do to Done."
+4. **Approve in a chat:** "The draft on my Prep invoices to-do is right. Check that its time entries are unchanged, make the invoice, mark only those entries invoiced, and set the to-do to Done." If someone added or changed time since the draft, the assistant tells you before it bills anything.
 
 The to-do's comments now show what was billed and when you approved it.
 

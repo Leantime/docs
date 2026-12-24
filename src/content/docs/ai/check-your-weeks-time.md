@@ -28,7 +28,7 @@ glance:
 Once a week, ask your AI assistant to check the time you logged in Leantime. It finds days with no time and days that are too long. It also finds entries without a description, and finished work with no hours. Then you fix it in the same chat. A five-minute check on Friday saves a long hunt when the invoice or the report is due.
 
 :::note[Which version?]
-This guide needs Leantime Cloud, or Leantime 3.19 with the MCP Server plugin. On Leantime 3.18, the assistant can log time but can't change or delete entries. Fix them [by hand](#can-i-check-without-ai) instead.
+This guide needs Leantime Cloud, or Leantime 3.19 with MCP Server plugin 2.3.0 or later. On Leantime 3.18, the assistant can log time but can't change or delete entries. Fix them [by hand](#can-i-check-without-ai) instead.
 :::
 
 ## When should I check?
@@ -73,7 +73,7 @@ Say what to change, in your own words. The assistant changes it and tells you th
 | No description | "Add 'Reset for the new hire' to #17." |
 | Logged twice | "Delete #19. It's a duplicate." |
 
-**Deleting asks first.** The assistant checks with you before it deletes, and a deleted entry can't be brought back.
+**Keep approvals on for deleting.** The assistant is told to check with you before it deletes. A deleted entry can't be brought back, so approve each delete yourself (see [Keep approvals on](/ai/use-ai-safely/#keep-approvals-on)).
 
 **Some entries can't be changed.** Time that's marked invoiced or paid stays as it is. If one is wrong, ask your manager.
 

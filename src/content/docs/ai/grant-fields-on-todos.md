@@ -28,7 +28,7 @@ glance:
 When two grants pay for one program, you need to know which funding each piece of work belongs to. In Leantime you can add a **Grant** field and a **Budget line** field to your to-dos. An AI assistant can add the fields, fill them in and total the hours by grant. Each step is one request.
 
 :::note[Which version?]
-This guide needs Leantime Cloud, or Leantime 3.19 with the MCP Server and Custom Fields plugins. Custom Fields needs 1.8.0 or later. On older versions, add and fill in the fields [by hand](#can-i-do-it-without-ai).
+This guide needs Leantime Cloud, or Leantime 3.19 with the MCP Server and Custom Fields plugins. MCP Server needs 2.3.0 or later and Custom Fields 1.8.0 or later. On older versions, add and fill in the fields [by hand](#can-i-do-it-without-ai).
 :::
 
 ## How does it work?
