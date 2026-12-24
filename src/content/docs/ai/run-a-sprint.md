@@ -7,7 +7,7 @@ head:
 plugin:
   name: "MCP Server"
   url: "https://marketplace.leantime.io/product/mcp-server/"
-checked: "VERSION_TBD"
+checked: "3.19"
 alsoNeeds:
   - need: schedule
     for: "for a check every Monday"
@@ -27,7 +27,7 @@ glance:
 You can plan sprints with an AI assistant like Claude in Leantime. A sprint is a fixed stretch of time with the to-dos your team plans to finish. It's often two weeks long. The assistant sets it up and tells you mid-way if it's on track. At the end, it moves what's left to the next sprint. You decide what goes in.
 
 :::note[Which version?]
-This guide needs Leantime Cloud, or Leantime VERSION_TBD with the MCP Server plugin. On older versions, plan sprints [by hand](/using-leantime/sprints/).
+This guide needs Leantime Cloud, or Leantime 3.19 with the MCP Server plugin. On older versions, plan sprints [by hand](/using-leantime/sprints/).
 :::
 
 ## How does it work?
@@ -92,7 +92,7 @@ then list the open to-dos from Sprint 1. Move them into Sprint 2
 once I say yes.
 ```
 
-Nothing moves on its own when a sprint ends. Open to-dos stay in the old sprint until you, or the assistant, move them.
+Nothing moves on its own when a sprint ends. Open to-dos stay in the old sprint until you or the assistant move them.
 
 Then look back with your team. See [Turn retro notes into a board and to-dos](/ai/retro-from-notes/).
 
@@ -136,7 +136,7 @@ Yes, with your say. An assistant connected to Leantime creates the sprint and su
 
 ### What happens to open to-dos when a sprint ends?
 
-They stay in the old sprint. Move them to the next sprint, or back to the backlog, as in step 3.
+They stay in the old sprint. Move them to the next sprint or back to the backlog, as in step 3.
 
 ## Related
 

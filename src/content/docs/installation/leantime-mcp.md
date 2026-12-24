@@ -436,7 +436,7 @@ A few tools need more than a role in the project. By default:
 | `getProjectUpdates` | Lists the project updates from a period (3.18) | Reads |
 | `getWeekAhead` | Shows your week ahead (3.18) | Reads |
 
-There are also ready-made prompts: **standup** and **weekly-summary** (3.18), and **start-work**, **close-day** and **notes-to-todos** (MCP Server MCP_VERSION_TBD). In Claude Code, type `/mcp__leantime__` and the name, like `/mcp__leantime__standup`. Other assistants show them in their prompt or attachment menu. For start-work and close-day, see [Start and close your workday with your AI assistant](/ai/start-and-close-your-day/).
+There are also ready-made prompts: **standup** and **weekly-summary** (3.18), and **start-work**, **close-day** and **notes-to-todos** (MCP Server 2.3.0). In Claude Code, type `/mcp__leantime__` and the name, like `/mcp__leantime__standup`. Other assistants show them in their prompt or attachment menu. For start-work and close-day, see [Start and close your workday with your AI assistant](/ai/start-and-close-your-day/).
 
 #### Goals
 

@@ -7,7 +7,7 @@ head:
 plugin:
   name: "MCP Server"
   url: "https://marketplace.leantime.io/product/mcp-server/"
-checked: "VERSION_TBD"
+checked: "3.19"
 alsoNeeds:
   - need: notes
     for: "for your private notes"
@@ -31,7 +31,7 @@ You can save notes to Leantime with an AI assistant like Claude. Send a photo of
 Not everything you write down is a to-do. Notes keep the thinking. To-dos come later, and only if you ask.
 
 :::note[Which version?]
-This guide needs Leantime Cloud, or Leantime VERSION_TBD with the MCP Server and Notes plugins. Notes needs NOTES_VERSION_TBD or later.
+This guide needs Leantime Cloud, or Leantime 3.19 with the MCP Server and Notes plugins. Notes needs 1.6.0 or later.
 :::
 
 ## Save handwritten notes from a photo
@@ -94,7 +94,7 @@ For writing your team should see, ask for a doc in the project instead. See [Doc
 ## Tips
 
 - **Tag as you go.** One or two tags, like "work log" or "suppliers", make notes easy to find.
-- **Name the notebook** if you have more than one: "Save it in my Ideas notebook." Without one, the note goes into the notebook open in Notes, or else your first one.
+- **Name the notebook** if you have more than one: "Save it in my Ideas notebook." Without one, the note goes into the notebook open in Notes. If none is open, it goes into your first one.
 - **Keep to-dos separate.** Save the note first. Then make to-dos only for the steps you'll really take.
 - **Don't save secrets.** Passwords and card numbers don't belong in notes, or in a chat.
 
@@ -115,11 +115,11 @@ Most problems come down to one of these:
 
 ### Can AI turn handwritten notes into text?
 
-Yes. Send a photo to an AI assistant that reads images. Connected to Leantime, it saves the text as a note you can search, and asks about words it can't read.
+Yes. Send a photo to an AI assistant that reads images. Connected to Leantime, it saves the text as a note you can search. It asks about words it can't read.
 
 ### What's a work log?
 
-A short daily list of what you did, what's waiting and what's next. Keep it as one note a day, tagged "work log", and read it back for standups and reviews.
+A short daily list of what you did, what's waiting and what's next. Keep one note a day tagged "work log". Read it back for standups and reviews.
 
 ### Are my notes private?
 

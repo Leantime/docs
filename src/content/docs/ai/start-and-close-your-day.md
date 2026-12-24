@@ -7,13 +7,13 @@ head:
 plugin:
   name: "MCP Server"
   url: "https://marketplace.leantime.io/product/mcp-server/"
-checked: "VERSION_TBD"
+checked: "3.19"
 glance:
   minutes: 5
   level: "Beginner"
   needs:
     - "An AI assistant connected to Leantime"
-    - "Leantime Cloud, or 3.18 with MCP Server MCP_VERSION_TBD"
+    - "Leantime Cloud, or 3.19 with MCP Server 2.3.0"
   where:
     - "Your AI assistant"
   result: "A clear first task each morning, and to-dos that match your day each evening"
@@ -108,7 +108,7 @@ Yes. Your [My Work dashboard](/using-leantime/my-work-dashboard/) shows your to-
 
 Most problems come down to one of these:
 
-- **The ready-made requests aren't there:** they need Leantime 3.18 with MCP Server MCP_VERSION_TBD, or Leantime Cloud. Reconnect the assistant after an update. Or [type them yourself](#can-i-type-it-myself).
+- **The ready-made requests aren't there:** they need Leantime 3.19 with MCP Server 2.3.0, or Leantime Cloud. Reconnect the assistant after an update. Or [type them yourself](#can-i-type-it-myself).
 - **The list has to-dos you didn't work on:** drop them by number, like "drop 2 and 4".
 - **It says it showed only part of the list:** more than 100 of your to-dos changed today. Name a project to narrow it.
 - **It asks which project:** more than one project matches the name. Pick one, or give the project the next time.
@@ -117,7 +117,7 @@ Most problems come down to one of these:
 
 ### What's a good end-of-day routine?
 
-Write down what you finished, what's still open and what's next. Then update your to-dos to match. In Leantime, an AI assistant does this with one request, and you check the list before it writes.
+Write down what you finished, what's still open and what's next. Then update your to-dos to match. In Leantime, an AI assistant does this with one request. You check the list before it writes.
 
 ### How do I decide what to work on next?
 
