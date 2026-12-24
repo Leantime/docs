@@ -24,7 +24,7 @@ glance:
 You can turn retrospective notes into a board with an AI assistant like Claude in Leantime. Paste the notes from your sprint or project look-back. The assistant sorts them into **Continue**, **Stop** and **Start** on a new Retrospective board. Then it makes a to-do for each change, so the changes happen.
 
 :::note[Which version?]
-This guide needs Leantime Cloud, or Leantime 3.19 with the MCP Server plugin. On older versions, add the cards [by hand](/using-leantime/retrospectives/#how-do-i-hold-a-retrospective-in-leantime). The to-dos in step 2 work on 3.18 too.
+This guide needs Leantime Cloud, or Leantime 3.19 with MCP Server plugin 2.3.0 or later. On older versions, add the cards [by hand](/using-leantime/retrospectives/#how-do-i-hold-a-retrospective-in-leantime). The to-dos in step 2 work on 3.18 too.
 :::
 
 ## Step 1: Fill the board from your notes

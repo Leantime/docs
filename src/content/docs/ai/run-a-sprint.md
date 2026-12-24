@@ -27,7 +27,7 @@ glance:
 You can plan sprints with an AI assistant like Claude in Leantime. A sprint is a fixed stretch of time with the to-dos your team plans to finish. It's often two weeks long. The assistant sets it up and tells you mid-way if it's on track. At the end, it moves what's left to the next sprint. You decide what goes in.
 
 :::note[Which version?]
-This guide needs Leantime Cloud, or Leantime 3.19 with the MCP Server plugin. On older versions, plan sprints [by hand](/using-leantime/sprints/).
+This guide needs Leantime Cloud, or Leantime 3.19 with MCP Server plugin 2.3.0 or later. On older versions, plan sprints [by hand](/using-leantime/sprints/).
 :::
 
 ## How does it work?

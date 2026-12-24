@@ -18,7 +18,7 @@ glance:
   minutes: 5
   level: "Beginner"
   needs:
-    - "An AI assistant connected to Leantime"
+    - "An AI assistant connected to Leantime as you"
     - "The Editor role or higher"
   where:
     - "Your AI assistant"
@@ -31,7 +31,9 @@ You can save notes to Leantime with an AI assistant like Claude. Send a photo of
 Not everything you write down is a to-do. Notes keep the thinking. To-dos come later, and only if you ask.
 
 :::note[Which version?]
-This guide needs Leantime Cloud, or Leantime 3.19 with the MCP Server and Notes plugins. Notes needs 1.6.0 or later.
+This guide needs Leantime Cloud, or Leantime 3.19 with the MCP Server and Notes plugins. MCP Server needs 2.3.0 or later and Notes 1.6.0 or later.
+
+Connect your assistant as yourself: sign in, or use your own [Personal Access Token](/installation/leantime-mcp/#personal-access-token-recommended). A shared API key saves the notes for the key, not for you.
 :::
 
 ## Save handwritten notes from a photo
