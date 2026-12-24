@@ -109,6 +109,13 @@ Both have their own pages, with the settings to change, updates and backups:
 
 Hostinger offers Leantime on its VPS plans. Railway has several Leantime templates made by its community. Their templates can change, so go through [What should I check after a one-click install?](#what-should-i-check-after-a-one-click-install) after you install. Ask the platform's support if a setting isn't there.
 
+## What do I change on Weeny Cloud?
+
+[Weeny Cloud's Leantime template](https://weeny.cloud/deploy/leantime) sets up Leantime and MySQL, a session secret, persistent storage and a private HTTPS address. After deployment, open the HTTPS address and create your administrator account. Check two things:
+
+- **The version:** compare the installed Leantime version with the latest release before using it with your team.
+- **Email:** set up [email](/installation/email-configuration/) to send invitations and password resets.
+
 ## Where do I get help?
 
 For the template, the platform's own settings and its servers, ask the platform's support. For Leantime itself, see [Common issues](/installation/common-issues/) and [Docker troubleshooting](/installation/docker-troubleshooting/), or ask in the [community chat](https://discord.gg/4zMzJtAq9z). Say which platform you installed from.
