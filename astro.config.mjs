@@ -469,6 +469,7 @@ export default defineConfig({
 					items: [
 						{ label: 'Development / Local', slug: 'installation/development' },
 						{ label: 'Use the API', slug: 'api/usage' },
+						{ label: 'Link commits to to-dos', slug: 'api/link-commits' },
 						{ label: 'Using the Leantime CLI', slug: 'development/commandline' },
 						{ label: 'Plugin Development', slug: 'development/plugin-development' },
 						{ label: 'Contributing', slug: 'development/contributing' },
