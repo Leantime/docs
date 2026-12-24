@@ -96,7 +96,7 @@ Open the **Settings** tab. Under **Timezone**, choose when your work day starts 
 The [Leantime phone app](/using-leantime/mobile-app/) starts your daily reminders at these times.
 
 :::note[Which version?]
-You can set your work hours here on Leantime Cloud and Leantime VERSION_TBD. On Leantime 3.18 or older, you set them once, when you accept your invite.
+You can set your work hours here on Leantime Cloud and Leantime VERSION_TBD. On Leantime 3.18 or older, you set them once, when you accept your invite. From VERSION_TBD, the sign-up screens no longer ask (see [What happens when I first sign in?](/getting-started/get-started/#what-happens-when-i-first-sign-in)).
 :::
 
 ## How do I change how Leantime looks?
