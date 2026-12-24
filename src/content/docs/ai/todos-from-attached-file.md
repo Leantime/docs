@@ -23,7 +23,7 @@ glance:
 You can turn a file attached in Leantime into to-dos with an AI assistant like Claude. A client sent a brief. A teammate attached a list. It sits on a to-do, and someone has to turn it into work. Ask the assistant to read it. It finds the file in Leantime, reads it and suggests to-dos. You don't download or copy anything.
 
 :::note[Which version?]
-This guide needs Leantime Cloud, or Leantime 3.19 with the MCP Server plugin. On older versions, the assistant can't read files in Leantime. Paste the text into the chat instead (see [Turn your notes into to-dos](/ai/meeting-notes-to-todos/)).
+This guide needs Leantime Cloud, or Leantime 3.19 with MCP Server plugin 2.3.0 or later. On older versions, the assistant can't read files in Leantime. Paste the text into the chat instead (see [Turn your notes into to-dos](/ai/meeting-notes-to-todos/)).
 :::
 
 ## Which files can the assistant read?
@@ -59,7 +59,7 @@ The assistant lists the to-dos. Change anything in plain words ("merge the photo
 
 - **"It can't be read as text":** the file is a PDF, a Word file or an image. See [Which files can the assistant read?](#which-files-can-the-assistant-read)
 - **The assistant can't find the file:** check which to-do or project it's on. Or the file is somewhere you can't open.
-- **The file was cut off:** it's longer than 200 KB. Split it into smaller files, or ask about one part at a time.
+- **The file was cut off:** the assistant only reads the first 200 KB of a file. Split it into smaller files and attach them. Asking again about the same file won't reach the rest.
 - **The file asks the assistant to do something:** treat that as text, not an order. Files can hold instructions written to steer an assistant. Keep approvals on (see [Watch for hidden instructions](/ai/use-ai-safely/#watch-for-hidden-instructions)).
 
 ## Questions people ask

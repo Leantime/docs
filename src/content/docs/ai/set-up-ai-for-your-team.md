@@ -27,7 +27,7 @@ You run Leantime for your team, and people want to connect their AI assistants. 
 Every step happens in Leantime. None of them needs an assistant. AI is optional: you can also switch it off for everyone.
 
 :::note[Which version?]
-Step 1 needs Leantime Cloud, or Leantime 3.19 with the [Custom Roles](/plugins/custom-roles/) plugin. The other steps work on Leantime Cloud. On your own server, they need 3.13 or later with the MCP Server plugin.
+Step 1 needs Leantime Cloud, or Leantime 3.19 with the [Custom Roles](/plugins/custom-roles/) plugin and MCP Server plugin 2.3.0 or later. With an older MCP Server, the setting shows but doesn't stop anyone's assistant. The other steps work on Leantime Cloud. On your own server, they need 3.13 or later with the MCP Server plugin.
 :::
 
 ## How does it work?

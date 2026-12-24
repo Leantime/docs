@@ -23,7 +23,7 @@ glance:
 You can set up a new client with an AI assistant like Claude in Leantime. You just signed the work. Now the client needs a place in Leantime: the client, a project, the stages you agreed on and the first to-dos. Tell the assistant what you agreed, in your own words. It sets it all up and shows you what it made.
 
 :::note[Which version?]
-This guide needs Leantime Cloud, or Leantime 3.19 with the MCP Server plugin. On older versions, the assistant can't add a client. Add the client [by hand](/using-leantime/managing-clients/#how-do-i-add-a-client-in-leantime), then ask it for the rest.
+This guide needs Leantime Cloud, or Leantime 3.19 with MCP Server plugin 2.3.0 or later. On older versions, the assistant can't add a client. Add the client [by hand](/using-leantime/managing-clients/#how-do-i-add-a-client-in-leantime), then ask it for the rest.
 :::
 
 ## How does it work?
