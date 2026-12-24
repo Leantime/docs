@@ -298,7 +298,7 @@ Each person can subscribe to their Leantime calendar from Google Calendar, Outlo
 ### What appears on the calendar?
 
 - To-dos with due dates
-- To-dos you've planned to work on: their **Work Start** and **Work End**, as an all-day "Planned:" item or a "Planned Edit:" block
+- To-dos you've planned to work on: their **Planned date** and **Planned until**, as an all-day "Planned:" item or a "Planned time:" block
 - Milestones with dates
 - Calendar events created in Leantime
 
@@ -308,7 +308,7 @@ The iCal export is one-way: Leantime → your calendar app (see [Calendars](/usi
 
 ### Can I schedule to-dos on my calendar?
 
-Yes. Open the to-do. Under **Schedule**, set **Work Start** and **Work End**. A date alone plans the day. A time blocks out the hours (time-boxing). This is when you plan to work on it, separate from the due date. See [What do planned and time-boxed mean?](/using-leantime/task-management/#what-do-planned-and-time-boxed-mean)
+Yes. Open the to-do. Under **Schedule**, set **Planned date** and **Planned until**. A date alone plans the day. A time blocks out the hours (time-boxing). This is when you plan to work on it, separate from the due date. See [What do planned and time-boxed mean?](/using-leantime/task-management/#what-do-planned-and-time-boxed-mean)
 
 ---
 

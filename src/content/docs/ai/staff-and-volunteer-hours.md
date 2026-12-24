@@ -84,7 +84,7 @@ Most problems come down to one of these:
 
 - **The assistant only sees your own hours:** reading your team's hours needs the Company Manager role or higher.
 - **Someone is missing:** they're not on the program's team. Add them to the team first.
-- **Sam asks where his week is:** his planned to-dos are on his **My Calendar**. Planned days show as "Planned:" items, and planned times as "Planned Edit:". No "Planned:" items? He may have turned off **Show planned days** in his calendar settings (see [Why do some to-dos show as "Planned:"?](/using-leantime/calendars/#why-do-some-to-dos-show-as-planned)).
+- **Sam asks where his week is:** his planned to-dos are on his **My Calendar**. Planned days show as "Planned:" items, and planned times as "Planned time:". No "Planned:" items? He may have turned off **Show planned days** in his calendar settings (see [Why do some to-dos show as "Planned:"?](/using-leantime/calendars/#why-do-some-to-dos-show-as-planned)).
 
 ## Questions people ask
 

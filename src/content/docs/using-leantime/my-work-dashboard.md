@@ -13,7 +13,7 @@ My Work is your personal start page: your to-dos from every project, your calend
 
 ## What do the numbers at the top mean?
 
-- **Time boxed tasks completed:** how many of today's to-dos with a set time are done. A set time is a **Work Start** or **Work End** time. To-dos planned for today without a time don't count (see [What do planned and time-boxed mean?](/using-leantime/task-management/#what-do-planned-and-time-boxed-mean)).
+- **Time boxed tasks completed:** how many of today's to-dos with a set time are done. A set time is a **Planned date** or **Planned until** time. To-dos planned for today without a time don't count (see [What do planned and time-boxed mean?](/using-leantime/task-management/#what-do-planned-and-time-boxed-mean)).
 - **Tasks completed (last 7 days):** to-dos you finished this week.
 - **Total tasks left:** your open to-dos across all projects.
 - **Goals you are contributing to:** goals that your to-dos help reach.
@@ -35,7 +35,7 @@ AI assistants filling your list? See [Keep your projects healthy when AI assista
 
 ## How do I plan my day with the Calendar widget?
 
-Drag a to-do from My ToDos onto a time in the Calendar widget. This blocks time for it ([time boxing](/knowledge-base/timeboxing/)). It also counts toward **Time boxed tasks completed**. Switch between **Month**, **Week**, **Day** and **List** with the calendar button at the top of the widget.
+Drag a to-do from My ToDos onto a time in the Calendar widget. This blocks time for it ([time boxing](/knowledge-base/timeboxing/)). It also counts toward **Time boxed tasks completed**. Switch between **Month**, **Week**, **Day** and **List** with the calendar button at the top of the widget. To see which project a to-do belongs to, hold the pointer over it (Leantime VERSION_TBD and later).
 
 For more on calendars, see [Calendars](/using-leantime/calendars/).
 

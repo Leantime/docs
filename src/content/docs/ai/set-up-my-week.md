@@ -41,7 +41,7 @@ The assistant looks at your to-dos, your calendar and what's coming up, the same
 >
 > Nothing on Wednesday: you have meetings from 10 to 4.
 
-Say what to change, then "Go ahead." The assistant adds each block as a [time box](/knowledge-base/timeboxing/) in Leantime. The time box is the to-do's **Work Start** and **Work End**, so it shows on your calendar. With the [Weekly Planner](/using-leantime/weekly-planner/), it also shows on its day there. Due dates stay as they are. They say when something has to be done. The plan says when you'll do it.
+Say what to change, then "Go ahead." The assistant adds each block as a [time box](/knowledge-base/timeboxing/) in Leantime. The time box is the to-do's **Planned date** and **Planned until**, so it shows on your calendar. With the [Weekly Planner](/using-leantime/weekly-planner/), it also shows on its day there. Due dates stay as they are. They say when something has to be done. The plan says when you'll do it.
 
 Good to know:
 

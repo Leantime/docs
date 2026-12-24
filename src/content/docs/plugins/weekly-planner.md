@@ -35,7 +35,7 @@ A planning page for each person, and a Plan menu on to-dos:
 - **A Plan menu on to-dos.** Plan a to-do right from **My ToDos**: today, tomorrow, a day you pick or this week. See [How do I plan a to-do from My ToDos?](/using-leantime/weekly-planner/#how-do-i-plan-a-to-do-from-my-todos)
 - **This week and next week.** Plan ahead on a Sunday, or look back on Friday.
 
-Planning a day sets the to-do's **Work Start** date. The due date stays as it is (see [What does putting a to-do on a day change?](/using-leantime/weekly-planner/#what-does-putting-a-to-do-on-a-day-change)).
+Planning a day sets the to-do's **Planned date**. The due date stays as it is (see [What does putting a to-do on a day change?](/using-leantime/weekly-planner/#what-does-putting-a-to-do-on-a-day-change)).
 
 ## Do I have it on Leantime Cloud?
 
