@@ -64,7 +64,7 @@ Nothing changes on its own. To-dos that aren't done stay in the old sprint. To c
 1. [Create the next sprint](#how-do-i-create-a-sprint).
 2. Open the old sprint and click **Table**. Move each open to-do to the new sprint, or back to the backlog.
 
-Then look back with the team: what worked, and what to change next time. See [Retrospectives](/using-leantime/retrospectives/).
+An AI assistant can also do this for you (see [Plan a sprint and check it's on track](/ai/run-a-sprint/)). Then look back with the team: what worked, and what to change next time. See [Retrospectives](/using-leantime/retrospectives/).
 
 ## How do I change or delete a sprint?
 
@@ -86,6 +86,7 @@ See [User Management](/using-leantime/user-management/) for what each role does.
 
 ## Related
 
+- [Plan a sprint and check it's on track](/ai/run-a-sprint/)
 - [To-Dos](/using-leantime/task-management/)
 - [Scrum](/knowledge-base/scrum/)
 - [Reports](/using-leantime/reports/)
