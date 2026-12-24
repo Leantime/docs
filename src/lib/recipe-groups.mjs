@@ -18,6 +18,7 @@ export const AI_RECIPE_GROUPS = [
 		items: [
 			'ai/meeting-notes-to-todos|Notes to to-dos',
 			'ai/photo-to-todos|A photo of your list to to-dos',
+			'ai/todos-from-attached-file|An attached file to to-dos',
 			'ai/plan-to-milestone|A plan to a milestone',
 			'ai/plan-a-feature|Plan a new feature',
 			'ai/standup-report|A standup report every morning',
