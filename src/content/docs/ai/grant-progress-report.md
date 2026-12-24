@@ -59,12 +59,15 @@ With the Programs plugin, the assistant can also check the grant's budget lines.
 ```
 Check the budget of the program "Community Food Access grant 2027".
 Which lines are 90% spent or more, and which are behind? We're halfway
-through the grant year. Write it as three sentences for the report.
+through the grant year. Classes start in March. Write it as three
+sentences for the report.
 ```
 
 The assistant reads each line, what's budgeted and what's spent. It writes something like:
 
-> We have spent $28,500 of $40,000 (71%). The pantry coordinator salary is 93% spent with six months to go. We will ask to move funds from evaluation. Class supplies are 15% spent because the classes start in March.
+> We have spent $28,500 of $40,000 (71%). The pantry coordinator salary is 93% spent with six months to go. Class supplies are 15% spent because the classes start in March.
+
+The assistant only writes what Leantime and your prompt tell it. Decisions, like moving funds between lines, are yours to add.
 
 A line is **at-risk** once 90% or more of it is spent. That's the same as on the program's **Budget** tab. See [How do I track the program's budget?](/using-leantime/programs/#how-do-i-track-the-programs-budget)
 
