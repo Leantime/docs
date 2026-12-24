@@ -20,7 +20,7 @@ glance:
   result: "Your new teammate invited, on their projects, with a first week of to-dos waiting for them"
 ---
 
-You can welcome a new teammate with an AI assistant like Claude or ChatGPT. Someone starts on Monday. They need a Leantime account, a place on the right projects and a few first things to do. Ask once. The assistant invites them, adds them to the projects and writes their first week. They see it all when they sign in.
+You can welcome and onboard a new teammate with an AI assistant like Claude or ChatGPT. Someone starts on Monday. They need a Leantime account, a place on the right projects and a few first things to do. Ask once. The assistant invites them, adds them to the projects and writes their first week. They see it all when they sign in.
 
 You need an AI assistant connected to Leantime (see [Connect your assistant](/ai/guides/#connect-your-assistant)). It needs Leantime Cloud, or Leantime 3.18 with MCP Server 2.2.0. To invite people and add them to projects, you also need the **Company Manager** role or higher.
 
