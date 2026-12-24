@@ -75,6 +75,7 @@ export const AI_RECIPE_GROUPS = [
 			'ai/grant-progress-report|A grant progress report',
 			'ai/grant-tracking|Track every grant',
 			'ai/time-and-effort-reporting|Time and effort reporting',
+			'ai/set-up-a-new-grant|A new grant after the award',
 			'ai/projects-under-one-grant|Several projects, one grant',
 		],
 	},

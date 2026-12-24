@@ -98,6 +98,7 @@ Yes, with Leantime. Leantime works with Claude, ChatGPT or any AI assistant that
 
 ## Related
 
+- [Set up a new grant after the award](/ai/set-up-a-new-grant/)
 - [Fill your grant budget template from logged hours](/ai/grant-budget-from-hours/)
 - [Write a grant progress report from your program](/ai/grant-progress-report/)
 - [Prepare a quarterly board report](/ai/board-report/)
