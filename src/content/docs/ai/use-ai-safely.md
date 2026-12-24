@@ -35,6 +35,7 @@ See [Running an AI agent as a team member](/installation/leantime-mcp/#running-a
 From Leantime VERSION_TBD, using an AI assistant is a permission: **Use AI assistants (MCP)**. Every role has it at first, so nobody loses their assistant with the update.
 
 - **To switch assistants off for a role,** open the role in **Company → Roles & Permissions**. Clear **Use AI assistants (MCP)** and save (see [How do I choose what a role can do?](/using-leantime/custom-roles/#how-do-i-choose-what-a-role-can-do)). This needs the [Custom Roles](/plugins/custom-roles/) plugin. It's on in Leantime Cloud.
+- **Without it, an assistant can still connect,** but Leantime refuses everything it asks and says the role can't use AI assistants. Nothing is read or changed.
 - **It's per role, not per person.** To switch it off for one person, give them a role without it.
 - **What a connected assistant may do** still follows the person's other permissions, custom roles included. For example, reading other people's time needs a role that can manage timesheets.
 
