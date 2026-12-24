@@ -16,7 +16,7 @@ You stay in the loop. With approvals on, your assistant asks before it changes t
 
 AI is optional. Leantime works fully without it, and you can remove an assistant's access any time (see [Remove access you don't use](#remove-access-you-dont-use)).
 
-This page is about assistants you connect. For the assistant built into Leantime Cloud, see [L.E.O. in Leantime Cloud](/ai/leantime-cloud-ai/).
+This page is about assistants you connect. For the assistant built into Leantime Cloud, see [L.E.O. in Leantime Cloud](/ai/leantime-cloud-ai/). Setting Leantime up for your team as an admin? See [Set up AI assistants safely for your team](/ai/set-up-ai-for-your-team/).
 
 ## Your assistant works as you
 
@@ -34,7 +34,7 @@ See [Running an AI agent as a team member](/installation/leantime-mcp/#running-a
 
 From Leantime 3.19, using an AI assistant is a permission: **Use AI assistants (MCP)**. Every role has it at first, so nobody loses their assistant with the update.
 
-- **To switch assistants off for a role,** open the role in **Company → Roles & Permissions**. Clear **Use AI assistants (MCP)** and save (see [How do I choose what a role can do?](/using-leantime/custom-roles/#how-do-i-choose-what-a-role-can-do)). This needs the [Custom Roles](/plugins/custom-roles/) plugin. It's on in Leantime Cloud.
+- **To switch assistants off for some people,** make a role without **Use AI assistants (MCP)** under **Company → Roles & Permissions**, and give it to them. Built-in roles can't be changed, so start the new role from one (see [Step 1: Choose which roles can use assistants](/ai/set-up-ai-for-your-team/#step-1-choose-which-roles-can-use-assistants)). This needs the [Custom Roles](/plugins/custom-roles/) plugin. It's on in Leantime Cloud.
 - **Without it, an assistant can still connect,** but Leantime refuses everything it asks and says the role can't use AI assistants. Nothing is read or changed.
 - **It's per role, not per person.** To switch it off for one person, give them a role without it.
 - **What a connected assistant may do** still follows the person's other permissions, custom roles included. For example, reading other people's time needs a role that can manage timesheets.
@@ -124,6 +124,7 @@ Only if its user can. An agent that signs in as you sees what you see. Give it i
 
 ## Related
 
+- [Set up AI assistants safely for your team](/ai/set-up-ai-for-your-team/): the admin steps
 - [How Leantime works with your AI agents](/ai/agents/)
 - [Security and privacy on the MCP page](/installation/leantime-mcp/#security-and-privacy)
 - [What are the limits?](/ai/guides/#what-are-the-limits): limits that apply to every guide

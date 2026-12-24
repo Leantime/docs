@@ -712,7 +712,7 @@ Leantime doesn't run the agent on a schedule. The agent runs when you (or your a
 
 ## Security and privacy
 
-The steps for everyday use are on [Use AI assistants and agents safely](/ai/use-ai-safely/). The details:
+The steps for everyday use are on [Use AI assistants and agents safely](/ai/use-ai-safely/). Admins setting it up for a team can follow [Set up AI assistants safely for your team](/ai/set-up-ai-for-your-team/). The details:
 
 - **Same permissions as the app.** Every request runs as the user who signed in or owns the token, with that user's role and project access. Tools are built to return only the projects, tasks and entries that user can access. If you find a tool returning something the user can't open in Leantime, please [report it](https://github.com/Leantime/leantime/security/policy) privately.
 - **Tokens are full-access keys.** A token can do everything its user can. There are no read-only tokens yet. Treat tokens like passwords. Never paste them into a chat or commit them to a repository. Use a separate, limited user (see above) for agents.

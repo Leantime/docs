@@ -104,6 +104,7 @@ For when AI agents do some of the work alongside you. They work from your plan i
 
 | You want | Guide | Also needs |
 | --- | --- | --- |
+| Assistants set up for your team as an admin: who can use them, a user for each agent, project access and removing old access | [Set up AI assistants safely for your team](/ai/set-up-ai-for-your-team/) <span class="lt-pills"><span class="lt-pill lt-pill-time">About 20 min</span></span> | — |
 | A coding agent to pick up to-dos you tag for it, and hand them back for review | [Hand to-dos to a coding agent](/ai/coding-agent/) <span class="lt-pills"><span class="lt-pill lt-pill-time">About 15 min</span></span> | <span class="lt-pill">Coding agent</span> |
 | Several AI agents, each working through the to-dos tagged for it, in the order you set | [Give each AI agent its own to-do list](/ai/agent-todo-lists/) <span class="lt-pills"><span class="lt-pill lt-pill-time">About 15 min</span></span> | — |
 | Several AI chats or assistants that leave to-dos for each other, write down what they finished and wait for you on approvals | [Run a team of AI agents that hand work to each other](/ai/agents-hand-off/) <span class="lt-pills"><span class="lt-pill lt-pill-time">About 15 min</span></span> | — |

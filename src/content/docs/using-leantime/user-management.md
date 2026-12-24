@@ -106,3 +106,4 @@ The **Two-Factor Authentication** column shows who has it on. Each person turns 
 - [Clients](/using-leantime/managing-clients/)
 - [Projects](/using-leantime/managing-projects/)
 - [Authentication](/installation/authentication-configuration/): signing in with OIDC or LDAP
+- [Set up AI assistants safely for your team](/ai/set-up-ai-for-your-team/)

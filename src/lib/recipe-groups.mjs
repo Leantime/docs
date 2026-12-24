@@ -36,6 +36,7 @@ export const AI_RECIPE_GROUPS = [
 		label: 'AI agent orchestration',
 		anchor: 'ai-agent-orchestration',
 		items: [
+			'ai/set-up-ai-for-your-team|Set up AI for your team',
 			'ai/coding-agent|To-dos for a coding agent',
 			'ai/agent-todo-lists|A to-do list for each agent',
 			'ai/agents-hand-off|Agents that hand off work',
