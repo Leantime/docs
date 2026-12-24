@@ -66,7 +66,7 @@ Then the jobs only run from people's browsers. While someone is signed in with L
 
 - Nothing runs while nobody is signed in. Emails wait until someone opens Leantime.
 - The every-minute jobs only run every 5 minutes.
-- **From Leantime 3.19, no job is skipped.** Leantime remembers when each job last ran. A browser request also runs the jobs that came due since then. So the daily jobs run once a day, as soon as someone has Leantime open. They may run hours late.
+- **From Leantime 3.19, a missed job still runs.** Leantime remembers when each job last ran. A browser request also runs the jobs that came due since then, once each. So the daily jobs still run once a day, at the next browser request after midnight UTC. They may run hours late. After several days with nobody signed in, they run once, not once per day. Leantime starts keeping track at the first browser request after the update.
 - **Before Leantime 3.19,** the daily jobs only ran if a request landed in the first minute after midnight UTC. Most days none did. Daily report snapshots, plugin license checks and plugin updates were then skipped.
 
 Once a cron job (or `schedule:work`) runs the jobs, you can turn the browser requests off:

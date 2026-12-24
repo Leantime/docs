@@ -141,14 +141,25 @@ Each restart or update of the Leantime pod also signs everyone out, because sign
 
 From chart 0.2.0, in Leantime 3.19, yes. Plugins you install in Leantime go on their own volume, like uploaded files. Before that, they were gone each time the pod was replaced. Their data in the database stayed.
 
-**Updating from chart 0.1.0 with plugins installed?** The update replaces the pod, so copy the plugin files out first and back after:
+**Updating from chart 0.1.0?** Chart 0.2.0 comes with Leantime 3.19. Get it first. Your `values.yaml` stays as it is. In the folder where you cloned Leantime:
+
+```sh
+git -C leantime fetch --depth 1 origin tag v3.19.0
+git -C leantime checkout v3.19.0
+helm dependency build ./leantime/helm
+```
+
+Changed files in the chart, like the LDAP fix above? Git won't switch while they're changed. Undo them with `git -C leantime checkout -- helm`, switch, then make the same change again.
+
+**Plugins installed?** The update replaces the pod, so copy the plugin files out first and back after. As in [How do I update Leantime?](#how-do-i-update-leantime), stop the old pod before `helm upgrade`. Leantime is offline until the new pod starts.
 
 ```sh
 POD=$(kubectl get pod -l app.kubernetes.io/name=leantime,app.kubernetes.io/instance=leantime -o jsonpath='{.items[0].metadata.name}')
 kubectl cp "$POD":/var/www/html/app/Plugins ./leantime-plugins
 
-helm upgrade leantime -f values.yaml ./leantime/helm --wait
+kubectl scale deployment/leantime --replicas=0
 kubectl wait --for=delete pod/"$POD" --timeout=120s
+helm upgrade leantime -f values.yaml ./leantime/helm --wait
 
 POD=$(kubectl get pod -l app.kubernetes.io/name=leantime,app.kubernetes.io/instance=leantime -o jsonpath='{.items[0].metadata.name}')
 kubectl cp ./leantime-plugins/. "$POD":/var/www/html/app/Plugins
@@ -157,7 +168,7 @@ kubectl exec "$POD" -- php bin/leantime cache:clearAll
 
 - **No plugins installed?** `helm upgrade` makes the volume. Nothing else to do.
 - **Plugins built into your own image** keep working. They're copied onto the volume each time the pod starts, and the image's version wins.
-- **Your storage has to give one more volume.** If it can't, the update stops and the running pod stays. To update without it, set `persistence.plugins.enabled: false`. Switching it off later deletes the volume with the plugins on it.
+- **Your storage has to give one more volume.** If it can't, the new pod can't start and `helm upgrade --wait` stops after its timeout. Leantime stays offline. To update without the volume, set `persistence.plugins.enabled: false` and run `helm upgrade` again. Switching it off later deletes the volume with the plugins on it.
 - **Volumes only root can write to:** set `podSecurityContext.fsGroup: 1000`. Uploads and plugin installs both need it.
 
 ## How do I update Leantime?
