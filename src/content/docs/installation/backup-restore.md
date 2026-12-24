@@ -270,7 +270,7 @@ Don't update until you have a backup that works. Some database changes in an upd
 
 The command line updater (`php bin/leantime system:update`) makes a backup with `php bin/leantime db:backup` first. That backup can fail:
 
-- **From Leantime VERSION_TBD,** the updater stops when the backup fails, and nothing is updated. It shows the backup tool's error. `db:backup` works with MySQL's and MariaDB's `mysqldump`, and deletes an empty or cut-off file instead of keeping it.
+- **From Leantime 3.19,** the updater stops when the backup fails. Nothing is updated. It shows the backup tool's error. `db:backup` works with MySQL's and MariaDB's `mysqldump`, and deletes an empty or cut-off file instead of keeping it.
 - **On Leantime 3.18 and older,** the updater carries on without a backup when this step fails. `db:backup` needs MySQL's `mysqldump`. The official Docker image has MariaDB's version. With that one, it can stop without a message and leave an empty file.
 - **`db:backup` doesn't back up PostgreSQL.** Use `pg_dump`, then run `php bin/leantime system:update --skipDbBackup`.
 

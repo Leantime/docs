@@ -117,7 +117,7 @@ The chart passes these groups of settings to Leantime. The chart's [README](http
 | `app.s3.*` | Storing files in S3 (see [Configuration](/installation/configuration/#s3-file-storage)) |
 | `app.ldap.*` | Signing in with LDAP (see [Authentication](/installation/authentication-configuration/)) |
 | `persistence.size` | The size of each file volume (default 5 GB) |
-| `persistence.plugins.enabled`, `persistence.plugins.size` | Keeps the plugins you install on their own volume. On by default, 1 GB. Chart 0.2.0 (Leantime VERSION_TBD) and later |
+| `persistence.plugins.enabled`, `persistence.plugins.size` | Keeps the plugins you install on their own volume. On by default, 1 GB. Chart 0.2.0 (Leantime 3.19) and later |
 | `mariadb.auth.*` | The database passwords |
 
 Other settings, like OpenID Connect, Redis or the sign-in limits, can't be set through the chart in 3.16.
@@ -139,7 +139,7 @@ Each restart or update of the Leantime pod also signs everyone out, because sign
 
 ## Do plugins stay when the pod restarts?
 
-From chart 0.2.0, in Leantime VERSION_TBD, yes. Plugins you install in Leantime go on their own volume, like uploaded files. Before that, they were gone each time the pod was replaced. Their data in the database stayed.
+From chart 0.2.0, in Leantime 3.19, yes. Plugins you install in Leantime go on their own volume, like uploaded files. Before that, they were gone each time the pod was replaced. Their data in the database stayed.
 
 **Updating from chart 0.1.0 with plugins installed?** The update replaces the pod, so copy the plugin files out first and back after:
 

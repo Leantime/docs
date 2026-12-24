@@ -87,7 +87,7 @@ It doesn't update the database itself. Run `db:migrate` afterwards. Make your ow
 
 `php bin/leantime db:backup` saves the database to a `.sql` file in the folder set in `LEAN_DB_BACKUP_PATH`. It needs `mysqldump` on the server. Uploaded files aren't part of it.
 
-- **From Leantime VERSION_TBD,** it works with MySQL's and MariaDB's `mysqldump`, including the one in the official Docker image. A backup only counts when it's complete. An empty or cut-off file is deleted, and the command says "The database backup failed. No backup file was made." with the tool's error.
+- **From Leantime 3.19,** it works with MySQL's and MariaDB's `mysqldump`, including the one in the official Docker image. A backup only counts when it's complete. An empty or cut-off file is deleted, and the command says "The database backup failed. No backup file was made." with the tool's error.
 - **On 3.18 and older,** MariaDB's `mysqldump` (in the official Docker image) leaves an empty file. Check that the file isn't empty, or back up with `mysqldump` directly (see [Backup and restore](/installation/backup-restore/)).
 - **PostgreSQL:** `db:backup` only backs up MySQL and MariaDB. Use `pg_dump`.
 
