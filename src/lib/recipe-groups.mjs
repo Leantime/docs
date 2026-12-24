@@ -20,6 +20,7 @@ export const AI_RECIPE_GROUPS = [
 			'ai/photo-to-todos|A photo of your list to to-dos',
 			'ai/plan-to-milestone|A plan to a milestone',
 			'ai/plan-a-feature|Plan a new feature',
+			'ai/sort-your-ideas|Sort your ideas',
 			'ai/standup-report|A standup report every morning',
 			'ai/weekly-summary|A weekly project summary',
 			'ai/assistant-on-a-schedule|On a schedule',

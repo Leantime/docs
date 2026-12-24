@@ -37,6 +37,8 @@ Open the idea. Once it's saved, **Linked Milestone** lets you **create and link 
 
 Use the **Discussion** at the bottom of the idea to talk it over with the team.
 
+Got a long list of ideas? An AI assistant connected to Leantime can put them on a board and help you sort them. See [Sort your ideas and pick what to do next](/ai/sort-your-ideas/).
+
 ## Wall or Kanban?
 
 Switch views at the top of the page:
@@ -56,3 +58,4 @@ Yes. A board called **Board** is made for you the first time you open Ideas. To 
 - [Milestones](/using-leantime/roadmap-planning/)
 - [Blueprints](/using-leantime/blueprints/): boards for thinking through a problem
 - [Plan a party or a wedding](/ai/plan-a-party/): an Ideas board as a Pinterest-style board of pictures
+- [Sort your ideas and pick what to do next](/ai/sort-your-ideas/): an AI assistant sorts your ideas with you
