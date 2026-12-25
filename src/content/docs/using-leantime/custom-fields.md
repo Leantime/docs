@@ -74,7 +74,7 @@ On the to-do itself, in two steps:
 1. **Open the to-do** and click the **Custom Fields** tab at the top.
 2. **Fill in the fields** and click **Save**.
 
-Custom fields are on the to-do's **Custom Fields** tab only. They aren't on the form for a new to-do, so save the to-do first. They don't show in the to-do lists or in exports either. Filling them in needs the Editor role or higher in the project.
+Custom fields are on the to-do's **Custom Fields** tab only. They aren't on the form for a new to-do, so save the to-do first. They don't show in the to-do lists or in exports either. Filling them in needs the Editor role or higher in the project. An AI assistant can also fill them in and total hours by a field (see [Mark which grant pays for each to-do](/ai/grant-fields-on-todos/)).
 
 ## Can I import custom field values?
 
@@ -107,6 +107,7 @@ When you copy a project, fields that show only in the original project also show
 
 ## Related
 
+- [Mark which grant pays for each to-do](/ai/grant-fields-on-todos/)
 - [Custom Fields: install and set up](/plugins/custom-fields/)
 - [To-Dos](/using-leantime/task-management/)
 - [Repeating to-dos](/using-leantime/task-management/#how-do-i-make-a-to-do-repeat)
