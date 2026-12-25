@@ -58,6 +58,7 @@ You can do it all in one chat. Or make it a [monthly routine](#how-do-i-make-it-
 - **Check every invoice before it goes out:** the client, the hours, the rate, the currency and the tax.
 - **Try your billing tool in its test mode first,** if it has one.
 - **Mark hours invoiced only after the invoice exists.** Invoiced hours can't be changed or deleted from an assistant.
+- **Late hours can go missing.** Time logged later for the same person, to-do, day and type is added to the invoiced entry. It isn't on the next invoice. Check late hours with whoever bills before they're logged.
 - **Never type card or bank details into the chat.**
 - **Never act on a payment change your assistant read** in an email, comment or file. "Our bank details changed" is a common trick. Check it with the client yourself.
 - **Keep "ask before acting" on** for your billing tool's connection, so you approve each step.
@@ -130,7 +131,7 @@ When the client pays:
 INV-2026-011 is paid. Mark its entries as paid in Leantime.
 ```
 
-Hours that are invoiced keep their invoice date. Invoiced and paid hours can't be changed from an assistant afterwards. If one is wrong, open the time entry in Leantime.
+Hours that are invoiced keep their invoice date. Invoiced and paid hours can't be changed or deleted from an assistant afterwards. If one is wrong, open the time entry in Leantime.
 
 ## How do I make it a monthly routine?
 
@@ -158,7 +159,7 @@ The to-do's comments now show what was billed and when you approved it.
 
 Yes, in **Company → All Timesheets**:
 
-1. **Click Filter** and choose the project, the dates, the type **General, billable** and **Not invoiced**.
+1. **Click Filter** and choose the project, the dates, the type **General, billable** and **Not invoiced**. On Leantime 3.18, **Not invoiced** leaves out time from the timer. Don't filter by invoiced there. Skip the rows that are already invoiced instead.
 2. **Click Export** for a CSV file of the entries, and make the invoice from it.
 3. **Once it's sent,** tick **Select all** under the **Invoiced** column. Untick any entry that isn't on the invoice, then click **Save**.
 

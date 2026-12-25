@@ -75,7 +75,7 @@ Say what to change, in your own words. The assistant changes it and tells you th
 
 **Keep approvals on for deleting.** The assistant is told to check with you before it deletes. A deleted entry can't be brought back, so approve each delete yourself (see [Keep approvals on](/ai/use-ai-safely/#keep-approvals-on)).
 
-**Some entries can't be changed.** Time that's marked invoiced or paid stays as it is. If one is wrong, ask your manager.
+**Some entries can't be changed.** Time that's marked invoiced or paid can't be changed or deleted from an assistant. If one is wrong, ask your manager. Ask before you log late hours for an invoiced day too. They're added to the invoiced entry and aren't billed.
 
 ## Check your team's week
 
