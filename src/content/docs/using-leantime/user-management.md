@@ -23,6 +23,8 @@ Leantime emails them an invitation. They set their own password when they accept
 
 User Management needs the Administrator role or higher. A Company Manager can invite people from a project's **Team** tab instead (see below).
 
+You can also ask an AI assistant connected to Leantime to invite someone and give them their first to-dos. See [Welcome a new teammate with your AI assistant](/ai/welcome-a-new-teammate/).
+
 ## How do I add someone to a project?
 
 1. **Open the project**, click **Project Settings** at the bottom of the menu, and open the **Team** tab.
@@ -103,6 +105,7 @@ The **Two-Factor Authentication** column shows who has it on. Each person turns 
 
 ## Related
 
+- [Welcome a new teammate with your AI assistant](/ai/welcome-a-new-teammate/)
 - [Clients](/using-leantime/managing-clients/)
 - [Projects](/using-leantime/managing-projects/)
 - [Authentication](/installation/authentication-configuration/): signing in with OIDC or LDAP

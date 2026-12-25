@@ -40,9 +40,12 @@ Changing a team needs the **Company Manager** role or higher, the same as on the
 
 On older versions, add people on the project's **Team** tab (see [Projects](/using-leantime/managing-projects/)), then ask the assistant to assign the to-dos.
 
+Someone who isn't in Leantime yet? The assistant can invite them too. See [Welcome a new teammate with your AI assistant](/ai/welcome-a-new-teammate/).
+
 ## Related
 
 - [AI guides for Leantime](/ai/guides/): more guides
 - [Use Leantime from your AI assistant: start a new project in one message](/ai/use-leantime-from-your-ai-assistant/#start-a-new-project-in-one-message)
 - [Projects](/using-leantime/managing-projects/)
 - [Notifications](/using-leantime/notifications/)
+- [Welcome a new teammate with your AI assistant](/ai/welcome-a-new-teammate/)
