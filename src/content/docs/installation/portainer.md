@@ -115,7 +115,7 @@ A restore needs the same secret key. Otherwise everyone's calendar (iCal) links 
 
 ## How do I install plugins?
 
-Install them on the **Plugins** page in Leantime as usual. They're saved in the plugins volume, so they stay after updates (see [Install and configure plugins](/installation/plugin-installation/)).
+Install them on the **Plugins** page in Leantime as usual (**Leantime Apps** on 3.18 or older). They're saved in the plugins volume, so they stay after updates (see [Install and configure plugins](/installation/plugin-installation/)).
 
 ## Can my phone or an AI assistant connect?
 

@@ -403,7 +403,7 @@ This indicates the Plugins folder is not properly mounted as a volume. Without a
 
 1. Stop the container
 2. Update `docker-compose.yml` to mount the Plugins volume
-3. After restarting, open the **Manage** tab of the **Plugins** page. Click **Install again** next to each plugin. It uses the key Leantime has saved. On 3.18 or older, install each plugin again with its license key.
+3. After restarting, open the **Manage** tab of the **Plugins** page. Click **Install again** next to each marketplace plugin. It uses the key Leantime has saved. Plugins you added by hand have no **Install again**: copy their folders back into `app/Plugins/`. On 3.18 or older, install each plugin again with its license key.
 
 <span id="marketplace-unreachable"></span>
 

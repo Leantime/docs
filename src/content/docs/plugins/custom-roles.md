@@ -47,13 +47,13 @@ Get a license on the Leantime Marketplace, then install it with the key:
 
 - **Leantime version:** 3.17.0 or later. To check your version, click the **?** (help) icon at the top right. The version is under **System**.
 - **Get a license:** on the Leantime Marketplace it's called [Custom Roles](https://marketplace.leantime.io/product/custom-roles/). The license is sized by the number of users in your Leantime (see [What counts as a user?](/installation/plugin-licenses/#what-does-up-to-3-users-mean)).
-- **Install it** from **Company → Plugins** with the license key (see [Installing from the Marketplace](/installation/plugin-installation/#installing-from-the-marketplace)).
+- **Install it** from **Company → Plugins** (**Leantime Apps** on 3.18 or older) with the license key (see [Installing from the Marketplace](/installation/plugin-installation/#installing-from-the-marketplace)).
 
 There are no `.env` settings and no scheduled jobs. **Roles & Permissions** shows under **Company → Administration** once it's on.
 
 ## How do I keep it up to date?
 
-Leantime checks the marketplace for plugin updates every day and tells administrators. To have minor updates installed for you, turn on **Update plugins automatically** under **Plugin settings** on the **Plugins** page (see [How do plugin updates work?](/installation/plugin-licenses/#how-do-plugin-updates-work)).
+Leantime checks the marketplace for plugin updates every day and tells administrators. To have minor updates installed for you, turn on **Update plugins automatically** under **Plugin settings** on the **Plugins** page, or in **My Apps** on 3.18 or older (see [How do plugin updates work?](/installation/plugin-licenses/#how-do-plugin-updates-work)).
 
 ## Who can use it?
 
@@ -71,7 +71,7 @@ The license itself doesn't run out. Ending the yearly updates and support plan o
 
 Most problems come from the plugin being off, Leantime being too old, or a missing permission:
 
-- **There's no Roles & Permissions under Company:** check three things. The plugin is on under **Company → Plugins → Manage**. Your Leantime is 3.17.0 or later. Your role has **Manage roles and permissions**.
+- **There's no Roles & Permissions under Company:** check three things. The plugin is on under **Company → Plugins → Manage** (**Company → Leantime Apps → My Apps** on 3.18 or older). Your Leantime is 3.17.0 or later. Your role has **Manage roles and permissions**.
 - **The plugin shows "Not compatible":** your Leantime is older than 3.17.0. Update Leantime first (see [Upgrade guide](/installation/upgrade-guide/)).
 - **A permission is locked:** you don't hold it yourself, so you can't give it to a role.
 - **The plugin switched itself off:** your Leantime has more users than the license allows. Or the plugin kept causing errors. See [Plugin licenses, updates and problems](/installation/plugin-licenses/). Your custom roles keep working in the meantime.

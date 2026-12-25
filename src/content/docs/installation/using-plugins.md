@@ -50,7 +50,7 @@ Plugins add features to Leantime. Each one does one job, like planning a strateg
 
 ## How do I switch a plugin on?
 
-On your own server, open the **Manage** tab under **Company → Plugins**. Click **Turn on** next to the plugin. Its menu items and options appear right away. See [Installing plugins](/installation/plugin-installation/) for the license key and the first install.
+On your own server, open the **Manage** tab under **Company → Plugins**. Click **Turn on** next to the plugin. On 3.18 or older, click **Enable** in **Company → Leantime Apps → My Apps**. Its menu items and options appear right away. See [Installing plugins](/installation/plugin-installation/) for the license key and the first install.
 
 Some plugins add their own items to the menu, like **Whiteboards** in a project. Others add options to screens you already know, like an extra field in a to-do.
 
