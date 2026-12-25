@@ -68,7 +68,7 @@ Then open the idea in Leantime. Under **Linked Milestone**, link the milestone y
 
 ## What can go wrong?
 
-- **An idea lands in the wrong column:** drag the card on the board. If your project renamed its columns, the assistant may not know the new names.
+- **An idea lands in the wrong column:** drag the card on the board, or ask the assistant to move it. Use the column's name as your board shows it, even if your project renamed the columns. On Leantime 3.18 or older, the assistant may not know renamed columns.
 - **The assistant can't find Ideas:** Ideas may be switched off for this project. Check the **Modules** tab of **Project Settings**.
 - **Too many notifications:** see Step 1. Each new idea tells the team.
 
