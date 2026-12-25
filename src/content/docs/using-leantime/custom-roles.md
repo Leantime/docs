@@ -63,6 +63,7 @@ The role's page lists every permission in one table. They're grouped by area, li
 - **Applies in** says where a permission counts. **Projects** means in the projects a person is on. **Whole company** means across Leantime.
 - **Compared to** shows how the role differs from its base role: **Added** or **Removed**.
 - **Reset to … permissions** gives the role its base role's permissions again.
+- **Use AI assistants (MCP)**, under **Whole company**, decides whether people with the role can use an AI assistant with Leantime. Without it, an assistant can still connect, but Leantime refuses everything it asks. Every role has it at first. Leantime 3.19 and later (see [Step 1: Choose which roles can use assistants](/ai/set-up-ai-for-your-team/#step-1-choose-which-roles-can-use-assistants)).
 
 ### What does "based on" mean?
 
@@ -134,3 +135,4 @@ You saved a role without a single "View" permission. People with it would find L
 - [Users and roles](/using-leantime/user-management/)
 - [Custom Roles plugin](/plugins/custom-roles/)
 - [Company settings](/using-leantime/company-settings/)
+- [Set up AI assistants safely for your team](/ai/set-up-ai-for-your-team/)
