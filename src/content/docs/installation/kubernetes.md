@@ -141,7 +141,7 @@ Each restart or update of the Leantime pod also signs everyone out, because sign
 
 From chart 0.2.0, in Leantime 3.19, yes. Plugins you install in Leantime go on their own volume, like uploaded files. Before that, they were gone each time the pod was replaced. Their data in the database stayed.
 
-**Updating from chart 0.1.0?** Chart 0.2.0 comes with Leantime 3.19. Get it first. Your `values.yaml` stays as it is. In the folder where you cloned Leantime:
+**Updating from chart 0.1.0?** Chart 0.2.0 comes with Leantime 3.19. Get it first. Keep your `values.yaml`, but change `image.tag` to `"3.19.0"`. With the old tag, the update starts the old version again. Then, in the folder where you cloned Leantime:
 
 ```sh
 git -C leantime fetch --depth 1 origin tag v3.19.0
