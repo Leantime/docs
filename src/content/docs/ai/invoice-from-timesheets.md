@@ -142,8 +142,9 @@ A repeating to-do and a schedule do it. Each month, a draft waits for you on the
 
 ```
 Find my to-do "Prep invoices for Riverside Food Bank" in Leantime.
-Draft last month's invoice for the project "Website Redesign":
-only billable time that isn't invoiced yet, one line per to-do,
+Draft the invoice for the project "Website Redesign": all billable
+time up to the end of last month that isn't invoiced yet, also older
+hours logged late. One line per to-do,
 rate 90 per hour, in USD. Under each line, list its time entries
 with their IDs and hours. Add the lines and the total as a comment
 on that to-do, and set it to Waiting for Approval.
