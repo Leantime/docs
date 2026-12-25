@@ -115,5 +115,6 @@ More limits that apply to every guide are on [AI guides for Leantime](/ai/guides
 - [AI guides for Leantime](/ai/guides/): more guides
 - [Give each AI agent its own to-do list](/ai/agent-todo-lists/): you hand work to agents
 - [Keep a decision log your AI assistant can read](/ai/decision-log/)
+- [Keep your to-do list clear when AI agents work for you](/ai/keep-your-list-clear/): close work when it's done, and clean up on your own rhythm
 - [Turn a plan into a milestone you can track](/ai/plan-to-milestone/)
 - [MCP server: connect your own assistant](/installation/leantime-mcp/)

@@ -178,6 +178,8 @@ Set its status to **Archived**. Open the to-do and choose **Archived** under **S
 
 To see them again, switch to the **Table** view. Click **Filter**, choose **Archived** under **Status** and click **Search**. To bring one back, set it to any other status. The board has no Archived column, so it never shows them.
 
+Reports and milestone progress count **Archived** to-dos as finished. If you change its **Report As** (see [How do I change the statuses?](#how-do-i-change-the-statuses)), archived to-dos show in **My ToDos** and the **Not Done** filter again. For a regular clean-up of old to-dos, see [Keep your to-do list clear when AI agents work for you](/ai/keep-your-list-clear/).
+
 Archiving is the way to clear finished work off the board without deleting it. To archive a whole project, close it (see [Should I close or delete a finished project?](/using-leantime/managing-projects/#should-i-close-or-delete-a-finished-project)).
 
 ## How do I delete a to-do?
