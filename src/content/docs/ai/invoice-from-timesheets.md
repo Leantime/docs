@@ -136,7 +136,7 @@ Hours that are invoiced keep their invoice date. Invoiced and paid hours can't b
 
 A repeating to-do and a schedule do it. Each month, a draft waits for you on the to-do.
 
-1. **Add a to-do for it,** like "Prep invoices for Riverside Food Bank". Make it due on the 1st and repeat each month (see [How do I make a to-do repeat?](/using-leantime/task-management/#how-do-i-make-a-to-do-repeat)).
+1. **Add a to-do for it,** like "Prep invoices for Riverside Food Bank". Make it due on the 1st and repeat each month. Choose **Reset status to 'New'**, so it's the same to-do each month and the assistant finds the right one (see [How do I make a to-do repeat?](/using-leantime/task-management/#how-do-i-make-a-to-do-repeat)).
 2. **Give your assistant a schedule** that runs on the 1st (see [Run your assistant on a schedule](/ai/assistant-on-a-schedule/)). Ask it:
 
 ```

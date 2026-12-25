@@ -37,11 +37,11 @@ Three requests, in this order:
 
 | Step | You ask | The assistant |
 | --- | --- | --- |
-| 1 | Add the fields | Adds **Grant** and **Budget line** to the program's to-dos |
+| 1 | Add the fields | Adds **Grant** and **Budget line** to the project's to-dos |
 | 2 | Fill them in | Marks each to-do with its grant and budget line |
 | 3 | Total the hours | Adds up the logged hours for each grant and budget line |
 
-Step 1 is once per program. Do step 2 when new to-dos come in, and step 3 before each report.
+Step 1 is once per project. If the program has more than one project, name each one in the request. Do step 2 when new to-dos come in, and step 3 before each report.
 
 ## Step 1: Add the fields
 
