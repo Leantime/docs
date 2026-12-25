@@ -95,6 +95,8 @@ Free plugins like CalDAV Calendar Sync need a key too. The **Manage** tab links 
 
 To choose between a plugin and a bundle, see [Buy a plugin from the Leantime Marketplace](/installation/buy-plugins/).
 
+<span id="step-3-enter-the-key-and-install"></span>
+
 ### Step 3: Paste the key and install
 
 1. Back in Leantime, click **Already bought it? Install it** in the plugin's window. Or open the **Manage** tab. Each plugin you don't have yet has a **License key** box.
@@ -110,8 +112,6 @@ Some plugins say what turning them on changes. For example, MCP Server says that
 Some plugins need more setup, for example variables in your `config/.env` file. See [Plugin Configuration](#plugin-configuration).
 
 Leantime stores the key with the plugin, so updates don't ask for it again. For what happens when you add users, update Leantime or a plugin fails, see [Plugin Licenses, Updates and Problems](/installation/plugin-licenses/).
-
-<span id="step-3-enter-the-key-and-install"></span>
 
 ### Installing with a bundle key
 
@@ -403,7 +403,7 @@ This indicates the Plugins folder is not properly mounted as a volume. Without a
 
 1. Stop the container
 2. Update `docker-compose.yml` to mount the Plugins volume
-3. Reinstall plugins after restarting
+3. After restarting, open the **Manage** tab of the **Plugins** page. Click **Install again** next to each plugin. It uses the key Leantime has saved. On 3.18 or older, install each plugin again with its license key.
 
 <span id="marketplace-unreachable"></span>
 
@@ -514,7 +514,7 @@ The message `Class "ZipArchive" not found` has its own fix: see [Class "ZipArchi
 Installing works, but every update is undone. The full message starts with "The update of" and the plugin name, then "was rolled back to the previous version". Leantime tests a new version in a separate PHP process before it keeps it. Many shared hosts block that (`proc_open`).
 
 - Ask your host to allow `proc_open`. Then updates work as usual.
-- Or update by hand. Delete the plugin's folder from `app/Plugins/`. Then install the new version on the **Manage** tab of the **Plugins** page with your license key. The plugin's data stays in the database.
+- Or update by hand. Delete the plugin's folder from `app/Plugins/`. Then click **Install again** next to the plugin on the **Manage** tab of the **Plugins** page. It puts back the newest version with the key Leantime has saved. The plugin's data stays in the database. On 3.18 or older, install it again in **My Apps** with your license key.
 
 #### "Failed to install the … plugin DB"
 

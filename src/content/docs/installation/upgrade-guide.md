@@ -41,7 +41,7 @@ Make a backup and note your current version first:
 1. **Back up your database and files.** Follow [Backup and restore](/installation/backup-restore/). Some database changes can't be undone, so a backup is the only way back.
 2. **Find the version you run now.** In Leantime, open the help menu (the question mark icon at the top right). The version is under **System**, for example **Leantime V3.12.0**.
 3. **Read the notes for every version between yours and the new one.** Start with [What changed between versions?](#what-changed-between-versions) below, then the [release notes](https://github.com/Leantime/leantime/releases).
-4. **Check your plugins.** Leantime skips a plugin that says it doesn't support the new version. The plugin shows **Not compatible** on the **Manage** tab of the **Plugins** page until you update it. Update Leantime first, then update the plugins. Two kinds of plugin aren't checked, so check them yourself before you upgrade:
+4. **Check your plugins.** Leantime skips a plugin that says it doesn't support the new version. The plugin shows **Not compatible** on the **Manage** tab of the **Plugins** page (**My Apps** on 3.18 or older) until you update it. Update Leantime first, then update the plugins. Two kinds of plugin aren't checked, so check them yourself before you upgrade:
    - plugins you turn on with `LEAN_PLUGINS` in your configuration
    - plugins that don't say which versions they support. Leantime assumes they work with every 3.x version.
 5. **Pick a quiet time.** After an upgrade, people usually have to sign in again.
@@ -213,7 +213,7 @@ The notes below are the changes that affect an upgrade. Changes for plugin devel
 
 ### 3.14
 
-- **Custom Fields** versions before 1.6.0 don't load. Update Custom Fields on the **Manage** tab of the **Plugins** page.
+- **Custom Fields** versions before 1.6.0 don't load. Update Custom Fields in **My Apps** (from 3.19: the **Manage** tab of the **Plugins** page).
 - No database changes.
 
 ### 3.13
@@ -274,7 +274,7 @@ The notes below are the changes that affect an upgrade. Changes for plugin devel
 
 **The Update Database page shows "There was a problem updating your database".** See [What if a database update step fails?](#database-update-failed)
 
-**A plugin shows Not compatible.** Update it on the **Manage** tab of the **Plugins** page. Leantime skipped it, so it doesn't stop the rest of Leantime.
+**A plugin shows Not compatible.** Update it on the **Manage** tab of the **Plugins** page (**My Apps** on 3.18 or older). Leantime skipped it, so it doesn't stop the rest of Leantime.
 
 **Pages show an error 500.** Check the log, then clear the caches:
 
