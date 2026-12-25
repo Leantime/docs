@@ -27,7 +27,7 @@ On Leantime Cloud, there's nothing to buy. The marketplace plugins are already i
 
 ## How do I buy a plugin?
 
-1. **Find the plugin.** In Leantime, open **Company → Leantime Apps**, click **Learn More** on a plugin and then **Get a license**. Or go straight to [marketplace.leantime.io](https://marketplace.leantime.io/).
+1. **Find the plugin.** In Leantime, open **Company → Plugins**. Click **Learn More** on a plugin, then **Get it in the store**. On Leantime 3.18 or older, it's **Company → Leantime Apps** and **Get a license**. Or go straight to [marketplace.leantime.io](https://marketplace.leantime.io/).
 2. **Check that it supports your Leantime version.** The plugin's page shows the versions it needs, for example "For Leantime v3.13.0 & up". Your version is in Leantime's help menu (the question mark at the top right), under **System**.
 3. **Choose your size** by your number of users. Click **Buy Now**, or **Add to Cart** for a bundle. Then check out.
 4. **Look for the email** with your order receipt and your license key. Use the email address you bought with to find it later.
@@ -37,9 +37,11 @@ On Leantime Cloud, there's nothing to buy. The marketplace plugins are already i
 
 Either one. Each plugin in a bundle has its own license key. Your bundle key works for every plugin in the bundle too. Install the plugins one at a time:
 
-1. In **Company → Leantime Apps**, open the plugin's own card, not the bundle's. A bundle's card has no **Install** button.
-2. Paste the plugin's key or your bundle key, and click **Install**.
-3. Repeat for the next plugin.
+1. In **Company → Plugins**, open the **Manage** tab.
+2. Paste the plugin's key or your bundle key next to the plugin, and click **Install**.
+3. Leantime can then offer **Use this key for the rest**. It puts your bundle key in the other empty key boxes. Click **Install** next to each plugin you want.
+
+On Leantime 3.18 or older, use the plugin's own card in **Company → Leantime Apps**. Don't use the bundle's card. A bundle's card has no **Install** button. Install one plugin at a time.
 
 The bundle key works since November 2026. Bought your bundle before then? If Leantime doesn't accept the bundle key, use the plugin's own key.
 

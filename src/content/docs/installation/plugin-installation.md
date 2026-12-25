@@ -10,9 +10,9 @@ glance:
     - "On Docker: the plugins folder kept in a volume, so plugins survive a restart"
   where:
     - "The [Leantime Marketplace](https://marketplace.leantime.io/), to get a license key"
-    - "Leantime, under **Company → Leantime Apps**"
+    - "Leantime, under **Company → Plugins**"
     - "Leantime's `config/.env` file, only for plugins that need settings (such as Advanced Authentication)"
-  result: "The plugin installed and enabled in Leantime, ready to use."
+  result: "The plugin installed and turned on in Leantime, ready to use."
 ---
 
 Plugins add features to Leantime. You get them from the [Leantime Marketplace](https://marketplace.leantime.io/), or install your own plugin by hand.
@@ -73,36 +73,57 @@ Using File Manager:
 
 ## Installing from the Marketplace
 
-The easiest way to install plugins is through the built-in marketplace interface.
+From Leantime 3.19, one page does it all: **Plugins**. The **Store** tab shows what you can get. The **Manage** tab installs plugins with your key. It also turns them on and off and keeps them up to date. On Leantime 3.18 or older, the page is called **Leantime Apps** (see [On Leantime 3.18 or older](#on-leantime-318-or-older)).
 
-### Step 1: Open Leantime Apps
+### Step 1: Find a plugin in the Store
 
 1. Sign in to Leantime as an Owner or Administrator.
-2. Open **Company** in the top menu.
-3. In the left menu, under **Administration**, click **Leantime Apps**. The **Explore Apps** tab lists the plugins on the marketplace.
-4. Click **Learn More** on a plugin to see what it does and which Leantime versions it supports (the **Compatibility** tab).
+2. Open **Company** in the top menu. In the left menu, click **Plugins** under **Administration**. The **Store** tab lists the plugins and bundles.
+3. Click **Learn More** on a plugin. A window shows what it does, its price and the team size it covers.
 
-### Step 2: Get a License Key
+![The Store tab of the Plugins page in Leantime, with plugins grouped by what they help with](/_images/installation/leantime-plugins-store-tab.webp)
 
-1. On the plugin's **Learn More** screen, click **Get a license**. The plugin's page on [marketplace.leantime.io](https://marketplace.leantime.io/) opens.
+![The window about one plugin: pictures, what it does, the price, Get it in the store and Already bought it? Install it](/_images/installation/leantime-plugins-store-window.webp)
+
+### Step 2: Buy it and get your key
+
+1. In the plugin's window, click **Get it in the store**. The plugin's page on [marketplace.leantime.io](https://marketplace.leantime.io/) opens.
 2. Choose the number of users and complete the purchase.
-3. Your license key arrives by email with your order receipt. Lost it? The [Lost License](https://marketplace.leantime.io/lost-license/) page sends it again.
+3. Your license key arrives by email with your order receipt. It's also in your marketplace account under **License keys**. Lost it? The [Lost License](https://marketplace.leantime.io/lost-license/) page sends it again.
 
-In a bundle, each plugin has its own license key. Your bundle key works for all of them too. You install each plugin separately. To choose what to buy, see [Buy a plugin from the Leantime Marketplace](/installation/buy-plugins/).
+Free plugins like CalDAV Calendar Sync need a key too. The **Manage** tab links to the store page where you get it.
 
-### Step 3: Enter the Key and Install
+To choose between a plugin and a bundle, see [Buy a plugin from the Leantime Marketplace](/installation/buy-plugins/).
 
-1. Back in **Leantime Apps → Explore Apps**, click **Learn More** on the plugin you bought.
-2. Choose a version that supports your Leantime version (see the **Compatibility** tab), paste the key into **License Key** and click **Install**.
-3. Wait for "Plugin installed successfully!". If you see an error instead, see [License Key Not Recognized](#license-key-not-recognized).
+<span id="step-3-enter-the-key-and-install"></span>
 
-### Step 4: Enable the Plugin
+### Step 3: Paste the key and install
 
-1. Open the **My Apps** tab. The plugin is listed under **Installed Plugins**.
-2. Click **Enable**.
-3. Some plugins need more setup, for example variables in your `config/.env` file. If the plugin has a settings screen, a **Settings** link appears next to it. See [Plugin Configuration](#plugin-configuration).
+1. Back in Leantime, click **Already bought it? Install it** in the plugin's window. Or open the **Manage** tab. Each plugin you don't have yet has a **License key** box.
+2. Paste your key into the box next to the plugin and click **Install**. Leantime installs a version that works with your Leantime version.
+3. When it's done, the row asks "Installed. Turn it on now?". Click **Turn on** to start using it. Or click **Not now** and turn it on later.
+
+![The Manage tab with no plugins installed: a License key box and an Install button next to each plugin](/_images/installation/leantime-plugins-manage-paste-key.webp)
+
+![A plugin just installed, asking Installed. Turn it on now? with Turn on and Not now](/_images/installation/leantime-plugins-installed-turn-on.webp)
+
+Some plugins say what turning them on changes. For example, MCP Server says that anyone with an account can then connect an AI assistant. If the key isn't accepted, the row says why (see [License Key Not Recognized](#license-key-not-recognized)).
+
+Some plugins need more setup, for example variables in your `config/.env` file. See [Plugin Configuration](#plugin-configuration).
 
 Leantime stores the key with the plugin, so updates don't ask for it again. For what happens when you add users, update Leantime or a plugin fails, see [Plugin Licenses, Updates and Problems](/installation/plugin-licenses/).
+
+### Installing with a bundle key
+
+Your bundle key works for every plugin in the bundle. Paste it next to the first plugin and click **Install**. Leantime can then ask "Bought a bundle?" and offer **Use this key for the rest**. That puts the key in the other empty boxes on the page. Then click **Install** next to each plugin you want.
+
+### On Leantime 3.18 or older
+
+The page is **Company → Leantime Apps**, with two tabs:
+
+1. On **Explore Apps**, click **Learn More** on the plugin. Choose a version that supports your Leantime version (see the **Compatibility** tab). Paste the key into **License Key** and click **Install**.
+2. Wait for "Plugin installed successfully!".
+3. On **My Apps**, click **Enable** next to the plugin.
 
 ---
 
@@ -188,21 +209,43 @@ The `composer.json` needs at least:
 }
 ```
 
-Leantime needs `name`, `description`, `version`, `homepage` and `authors` to list the plugin. If one is missing, the plugin doesn't show under **Downloaded Plugins**.
+Leantime needs `name`, `description`, `version`, `homepage` and `authors` to list the plugin. If one is missing, the plugin doesn't show on the **Manage** tab. Leantime shows a message there instead, naming the folder it can't read.
 
 `extra.leantime.requires` lists the Leantime versions the plugin supports. Leantime doesn't load a plugin on other versions. A plugin that leaves it out is treated as supporting Leantime 3.x. See [Plugin Development](/development/plugin-development/).
 
-### Step 4: Activate and Enable
+### Step 4: Install and turn it on
 
-1. Go to **Company → Leantime Apps → My Apps**.
-2. Your plugin is listed under **Downloaded Plugins**. Click **Activate**.
-3. It moves to **Installed Plugins**. Click **Enable**.
+1. Go to **Company → Plugins** and open the **Manage** tab.
+2. Your plugin is listed with an **Install** button and no key box. Click **Install**.
+3. When it asks "Installed. Turn it on now?", click **Turn on**.
+
+On Leantime 3.18 or older, go to **Company → Leantime Apps → My Apps**. Click **Activate** next to the plugin under **Downloaded Plugins**, then **Enable**.
 
 ---
 
 ## Plugin Bundles
 
-[Bundles](https://marketplace.leantime.io/product-category/plugins/bundles/) get you several plugins for one team size in one purchase. Your bundle key works for every plugin in the bundle. Each plugin also has its own key. You [install each plugin](#step-3-enter-the-key-and-install) on its own, with either key.
+[Bundles](https://marketplace.leantime.io/product-category/plugins/bundles/) get you several plugins for one team size in one purchase. Your bundle key works for every plugin in the bundle. Each plugin also has its own key. You install each plugin on its own, with either key (see [Installing with a bundle key](#installing-with-a-bundle-key)).
+
+---
+
+## Managing Installed Plugins
+
+The **Manage** tab lists your plugins under **Installed**. Each shows **On** or **Turned off**. A plugin that's turned off has a **Turn on** button. The plugins you don't have yet are under **More plugins**.
+
+![The Manage tab with two installed plugins, one on and one turned off, and More plugins below with key boxes](/_images/installation/leantime-plugins-manage-installed.webp)
+
+Click a plugin's name to see more:
+
+- **Where to find it:** the page where the plugin shows up in Leantime.
+- **What it does** and its **Version**.
+- **Key:** the end of the license key it was installed with. Click **Change key** to paste a new one, for example after you upgrade your license.
+
+![An installed plugin opened: where to find it, what it does and its version](/_images/installation/leantime-plugins-row-details.webp)
+
+Each installed plugin has a menu (the three dots on the right) with **Turn off** and **Delete**.
+
+![The menu of an installed plugin with Turn off and Delete](/_images/installation/leantime-plugins-row-menu.webp)
 
 ---
 
@@ -210,41 +253,49 @@ Leantime needs `name`, `description`, `version`, `homepage` and `authors` to lis
 
 ### Marketplace Plugins
 
-1. Go to **Company → Leantime Apps → My Apps**. Leantime checks for updates once a day. Click **Check for updates** to check now.
-2. A plugin with an update shows the new version, for example "v1.4.0 available". Click **Update**.
+Leantime checks for updates once a day. To check now, open the page menu (the three dots at the top right of the **Plugins** page) and click **Check for updates**.
 
-Leantime uses the license key the plugin was installed with. It puts the previous version back if the new one doesn't load. To install minor and patch updates without clicking, turn on **Update plugins automatically**. See [How do plugin updates work?](/installation/plugin-licenses/#how-do-plugin-updates-work)
+A plugin with an update shows an **Update to** button with the new version, for example **Update to 1.4.0**. Click it. Owners and Administrators also get a notification.
+
+![The page menu of the Plugins page with Check for updates and Plugin settings](/_images/installation/leantime-plugins-page-menu.webp)
+
+Leantime uses the license key the plugin was installed with. It puts the previous version back if the new one doesn't load. See [How do plugin updates work?](/installation/plugin-licenses/#how-do-plugin-updates-work)
+
+To install small updates without clicking, click **Plugin settings** in the page menu. Turn on **Update plugins automatically** and click **Save**. Big updates still wait for you. The same settings also have **Show pictures from the store**. Turn it off and the **Store** tab shows words only.
+
+![The plugin settings: Update plugins automatically and Show pictures from the store](/_images/installation/leantime-plugins-settings.webp)
+
+On Leantime 3.18 or older, **Check for updates** and **Update plugins automatically** are on the **My Apps** tab. An update shows as "v1.4.0 available" with an **Update** button.
 
 ### Manual Updates
 
 For plugins you installed from a folder:
 
-1. Disable the plugin in **My Apps**.
+1. Turn the plugin off on the **Manage** tab (**Disable** in **My Apps** on 3.18 or older).
 2. Back up the existing plugin folder.
 3. Replace it with the new version's files.
 4. Clear the cache: `sudo -u www-data php ./bin/leantime cache:clearAll` (as the web server user, so new cache files don't belong to root)
-5. Enable the plugin again.
+5. Turn the plugin on again.
 
 ---
 
 ## Uninstalling Plugins
 
-### Disable First
+### Turn it off
 
-1. Go to **Company → Leantime Apps → My Apps**.
-2. Click **Disable** next to the plugin.
+On the **Manage** tab, open the plugin's menu (the three dots) and click **Turn off**. Turning it off keeps the plugin's data. Click **Turn on** to get it back.
 
-Disabling keeps the plugin's data. Click **Enable** to get it back.
-
-### Complete Removal
+### Delete it
 
 1. Back up your database.
-2. Disable the plugin, then click **Remove**.
-3. (Optional) Delete the plugin's folder from `app/Plugins/`.
+2. Open the plugin's menu and click **Delete**. If the plugin is on, Leantime offers to turn it off first. Then click **Delete** again.
+3. Confirm. Leantime deletes the plugin's files.
 
 :::note
-**Remove** runs the plugin's uninstall step. Some plugins delete their data there. Custom Fields, for example, deletes all your fields and their values. If you might want the data back, disable the plugin instead of removing it.
+**Delete** runs the plugin's uninstall step. Some plugins delete their data there. Custom Fields, for example, deletes all your fields and their values. It can't be undone. To keep the data, leave the plugin turned off instead. To install a marketplace plugin again, you need its license key.
 :::
+
+On Leantime 3.18 or older, click **Disable** and then **Remove** in **My Apps**. Then delete the plugin's folder from `app/Plugins/` if you like.
 
 ---
 
@@ -352,7 +403,7 @@ This indicates the Plugins folder is not properly mounted as a volume. Without a
 
 1. Stop the container
 2. Update `docker-compose.yml` to mount the Plugins volume
-3. Reinstall plugins after restarting
+3. After restarting, open the **Manage** tab of the **Plugins** page. Click **Install again** next to each marketplace plugin. It uses the key Leantime has saved. Plugins you added by hand have no **Install again**: copy their folders back into `app/Plugins/`. On 3.18 or older, install each plugin again with its license key.
 
 <span id="marketplace-unreachable"></span>
 
@@ -360,7 +411,7 @@ This indicates the Plugins folder is not properly mounted as a volume. Without a
 
 The marketplace may be down. Or a firewall or DNS problem blocks your server from reaching it. Your installed plugins keep working.
 
-Leantime gets plugins, licenses and updates from `marketplace.leantime.io`. When your server can't reach it, you see one of these on Leantime 3.18 and older:
+Leantime gets plugins, licenses and updates from `marketplace.leantime.io`. From Leantime 3.19, the **Plugins** page then says "Leantime can't reach the plugin store right now. Your installed plugins still work." On Leantime 3.18 and older, you see one of these:
 
 - **Leantime Apps** shows grey placeholder cards that never fill in, or says "Due to a global bit shortage our plugins are currently out of stock."
 - **Learn More** or **Install** ends in an error, such as `cURL error 6: Could not resolve host: marketplace.leantime.io` or `Connection timed out`.
@@ -380,17 +431,19 @@ Leantime gets plugins, licenses and updates from `marketplace.leantime.io`. When
 
 ### License Key Not Recognized
 
+From Leantime 3.19, the plugin's row says what's wrong. For example: "The plugin store doesn't know this license key. Copy it again from your order email." Or: "This key is for a bundle that doesn't include this plugin." Then check these:
+
 - Enter the key exactly as received, with no spaces before or after it.
 - Use the key for this plugin, or your bundle key if the plugin is in your bundle. A single plugin's key only installs that plugin. Bundles bought before November 2026 may need each plugin's own key.
 - Count your active users. If you have more than your license allows, the marketplace refuses the install. See [What counts as a user?](/installation/plugin-licenses/#what-does-up-to-3-users-mean)
-- Check the plugin's **Compatibility** tab supports your Leantime version.
+- Check that the plugin supports your Leantime version. From 3.19, the **Manage** tab says so next to the plugin if it doesn't. On 3.18 or older, see the plugin's **Compatibility** tab.
 - Make sure your server can reach `https://marketplace.leantime.io` (check firewall and proxy settings).
 - Lost the key? The [Lost License](https://marketplace.leantime.io/lost-license/) page sends it again.
 - Still stuck? [Contact the marketplace](https://marketplace.leantime.io/contact/).
 
 ### "There was an error installing the plugin"
 
-You see this in **Leantime Apps** when the marketplace didn't accept the install and didn't say why. When the marketplace gives a reason, like a wrong key, Leantime shows that reason instead.
+You see this on Leantime 3.18 or older, in **Leantime Apps**, when the marketplace didn't accept the install and didn't say why. When the marketplace gives a reason, like a wrong key, Leantime shows that reason instead.
 
 1. Check the key and your number of active users (see [License Key Not Recognized](#license-key-not-recognized)).
 2. Check that your server can reach `https://marketplace.leantime.io`. A firewall or proxy can block it.
@@ -413,7 +466,7 @@ The official Docker image already has the extension.
 
 ### "There was a problem enabling the plugin"
 
-You see this in **My Apps** when Leantime can't switch the plugin on. For a marketplace plugin, it usually means Leantime couldn't confirm the license with the marketplace. You may also get a notification that the plugin "has been disabled due to license validation failure." Check these, in order:
+From Leantime 3.19, the **Manage** tab says the plugin "could not be turned on". It gives the reason and a **Read more about this** link. On 3.18 or older, **My Apps** says "There was a problem enabling the plugin". Either way, Leantime can't switch the plugin on. For a marketplace plugin, it usually means Leantime couldn't confirm the license with the marketplace. You may also get a notification that the plugin "has been disabled due to license validation failure." Check these, in order:
 
 - **More active users than the license allows.** See [What happens when we have more users than the license allows?](/installation/plugin-licenses/#what-happens-when-we-have-more-users-than-the-license-allows)
 - **A wrong or missing key.** See [Where do I find my license key?](/installation/plugin-licenses/#where-do-i-find-my-license-key) and [License Key Not Recognized](#license-key-not-recognized).
@@ -423,7 +476,7 @@ You see this in **My Apps** when Leantime can't switch the plugin on. For a mark
 
 If the plugin doesn't support your Leantime version, the message says so instead (see [What happens to plugins when I update Leantime?](/installation/plugin-licenses/#what-happens-to-plugins-when-i-update-leantime)).
 
-"There was a problem installing the plugin" in **My Apps** means Leantime couldn't install a plugin you uploaded yourself. Check its folder (see [Plugin Not Appearing After Upload](#plugin-not-appearing-after-upload)) and the log file.
+"There was a problem installing the plugin" on the **Manage** tab (**My Apps** on 3.18 or older) means Leantime couldn't install a plugin you uploaded yourself. Check its folder (see [Plugin Not Appearing After Upload](#plugin-not-appearing-after-upload)) and the log file.
 
 <span id="plugin-not-supported-on-server"></span>
 
@@ -461,13 +514,13 @@ The message `Class "ZipArchive" not found` has its own fix: see [Class "ZipArchi
 Installing works, but every update is undone. The full message starts with "The update of" and the plugin name, then "was rolled back to the previous version". Leantime tests a new version in a separate PHP process before it keeps it. Many shared hosts block that (`proc_open`).
 
 - Ask your host to allow `proc_open`. Then updates work as usual.
-- Or update by hand. Delete the plugin's folder from `app/Plugins/`. Then install the new version from **Leantime Apps** with your license key. The plugin's data stays in the database.
+- Or update by hand. Delete the plugin's folder from `app/Plugins/`. Then click **Install again** next to the plugin on the **Manage** tab of the **Plugins** page. It puts back the newest version with the key Leantime has saved. The plugin's data stays in the database. On 3.18 or older, install it again in **My Apps** with your license key.
 
 #### "Failed to install the … plugin DB"
 
 Custom Fields, CalDAV Calendar Sync and Recurring Tasks make their own tables when they're turned on. If the database user isn't allowed to, every page shows an error until Leantime switches the plugin off. The notification then says it "was disabled because it kept causing errors".
 
-Give Leantime's database user the `CREATE`, `ALTER` and `DROP` rights on its database. Then turn the plugin on again in **My Apps**.
+Give Leantime's database user the `CREATE`, `ALTER` and `DROP` rights on its database. Then turn the plugin on again on the **Manage** tab.
 
 ### Plugin Was Disabled On Its Own
 
@@ -475,7 +528,7 @@ Leantime switches a plugin off when it keeps failing or when your active users g
 
 ### Plugin Causes Errors After Enabling
 
-1. Disable the plugin in **Company → Leantime Apps → My Apps**, or from the server with `sudo -u www-data php ./bin/leantime plugin:disable "<plugin name>"` (see [Using the Leantime CLI](/development/commandline/))
+1. Turn the plugin off under **Company → Plugins → Manage**, or from the server with `sudo -u www-data php ./bin/leantime plugin:disable "<plugin name>"` (see [Using the Leantime CLI](/development/commandline/))
 2. If you can't access Settings, disable via database:
 
 ```sql

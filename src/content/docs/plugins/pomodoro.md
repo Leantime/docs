@@ -29,14 +29,14 @@ Yes. Pomodoro is already on in every Leantime Cloud workspace. To start, see [Ho
 
 - **Leantime version:** any Leantime 3 release. To check yours, click the **?** (help) icon at the top right. The version is under **System**.
 - **Get a license:** on the Leantime Marketplace it's called [Pomodoro Timer](https://marketplace.leantime.io/product/leantime-pomodoro/). The license is sized by the number of users in your Leantime (see [What counts as a user?](/installation/plugin-licenses/#what-does-up-to-3-users-mean)).
-- **Install it** from **Company → Leantime Apps** with the license key (see [Installing from the Marketplace](/installation/plugin-installation/#installing-from-the-marketplace)), or upload it by hand (see [Manual plugin installation](/installation/plugin-installation/#manual-plugin-installation)).
+- **Install it** from **Company → Plugins** (**Leantime Apps** on 3.18 or older) with the license key (see [Installing from the Marketplace](/installation/plugin-installation/#installing-from-the-marketplace)), or upload it by hand (see [Manual plugin installation](/installation/plugin-installation/#manual-plugin-installation)).
 - **Nothing else to set up:** Pomodoro has no settings in `.env` and no scheduled jobs.
 
 After it's on, everyone can add the **Pomodoro Timer** widget to My Work in the Widget Manager.
 
 ## How do I keep it up to date?
 
-Leantime checks the marketplace for plugin updates every day and tells administrators. To have minor updates installed for you, turn on **Update plugins automatically** in **My Apps** (see [How do plugin updates work?](/installation/plugin-licenses/#how-do-plugin-updates-work)). Before you update Leantime itself, check that your Pomodoro version supports the new release (see [What happens to plugins when I update Leantime?](/installation/plugin-licenses/#what-happens-to-plugins-when-i-update-leantime)).
+Leantime checks the marketplace for plugin updates every day and tells administrators. To have minor updates installed for you, turn on **Update plugins automatically** under **Plugin settings** on the **Plugins** page, or in **My Apps** on 3.18 or older (see [How do plugin updates work?](/installation/plugin-licenses/#how-do-plugin-updates-work)). Before you update Leantime itself, check that your Pomodoro version supports the new release (see [What happens to plugins when I update Leantime?](/installation/plugin-licenses/#what-happens-to-plugins-when-i-update-leantime)).
 
 ## Who can use it?
 
@@ -44,7 +44,7 @@ Everyone can use the timer on their own My Work dashboard. Logging the time to a
 
 ## What if something goes wrong?
 
-- **There's no Pomodoro Timer in the Widget Manager:** check that the plugin is switched on under **Company → Leantime Apps → My Apps**.
+- **There's no Pomodoro Timer in the Widget Manager:** check that the plugin is switched on under **Company → Plugins → Manage** (**Company → Leantime Apps → My Apps** on 3.18 or older).
 - **No time shows on the to-do:** you need to drop the to-do onto the timer before you press play. Time tracking also needs to be on for the project (see [Time tracking](/using-leantime/timesheets/)).
 - **The plugin switched itself off:** your Leantime has more users than the license allows, or the plugin kept causing errors. See [Plugin licenses, updates and problems](/installation/plugin-licenses/#what-happens-when-we-have-more-users-than-the-license-allows).
 

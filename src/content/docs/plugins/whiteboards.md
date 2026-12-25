@@ -30,7 +30,7 @@ Yes. Whiteboards is already on in every Leantime Cloud workspace. To start, see 
 
 - **Leantime version:** 3.13 or later. To check yours, click the **?** (help) icon at the top right. The version is under **System**.
 - **Get a license:** on the Leantime Marketplace it's called [Whiteboards](https://marketplace.leantime.io/product/leantime-whiteboards/). The license is sized by the number of users in your Leantime (see [What counts as a user?](/installation/plugin-licenses/#what-does-up-to-3-users-mean)).
-- **Install it** from **Company → Leantime Apps** with the license key (see [Installing from the Marketplace](/installation/plugin-installation/#installing-from-the-marketplace)), or upload it by hand (see [Manual plugin installation](/installation/plugin-installation/#manual-plugin-installation)).
+- **Install it** from **Company → Plugins** (**Leantime Apps** on 3.18 or older) with the license key (see [Installing from the Marketplace](/installation/plugin-installation/#installing-from-the-marketplace)), or upload it by hand (see [Manual plugin installation](/installation/plugin-installation/#manual-plugin-installation)).
 - **Nothing to set up on the server:** Whiteboards has no settings in `.env` and no scheduled jobs.
 - **People's browsers need to reach `unpkg.com`.** The whiteboard loads its drawing tools (Excalidraw) from there when it opens. Leantime's own security headers already allow it. A firewall, proxy or content filter on your network must allow it too. The ready-made Library pieces are part of the plugin.
 
@@ -38,7 +38,7 @@ After it's on, **Whiteboards** shows in each project's menu, under **Make**. Eac
 
 ## How do I keep it up to date?
 
-Leantime checks the marketplace for plugin updates every day and tells administrators. To have minor updates installed for you, turn on **Update plugins automatically** in **My Apps** (see [How do plugin updates work?](/installation/plugin-licenses/#how-do-plugin-updates-work)). Before you update Leantime itself, check that your Whiteboards version supports the new release (see [What happens to plugins when I update Leantime?](/installation/plugin-licenses/#what-happens-to-plugins-when-i-update-leantime)).
+Leantime checks the marketplace for plugin updates every day and tells administrators. To have minor updates installed for you, turn on **Update plugins automatically** under **Plugin settings** on the **Plugins** page, or in **My Apps** on 3.18 or older (see [How do plugin updates work?](/installation/plugin-licenses/#how-do-plugin-updates-work)). Before you update Leantime itself, check that your Whiteboards version supports the new release (see [What happens to plugins when I update Leantime?](/installation/plugin-licenses/#what-happens-to-plugins-when-i-update-leantime)).
 
 ## Who can use it?
 
@@ -46,7 +46,7 @@ Whiteboards are for people with the Editor role or higher in the project.
 
 ## What if something goes wrong?
 
-- **There's no Whiteboards in the project menu:** check that the plugin is switched on under **Company → Leantime Apps → My Apps**, that whiteboards are switched on for the project, and that you have the Editor role or higher.
+- **There's no Whiteboards in the project menu:** check that the plugin is switched on under **Company → Plugins → Manage** (**Company → Leantime Apps → My Apps** on 3.18 or older), that whiteboards are switched on for the project, and that you have the Editor role or higher.
 - **A whiteboard opens blank:** the browser couldn't load the drawing tools from `unpkg.com`. Check that your network allows it. Also look in the browser's developer console for blocked requests. If you've added your own `Content-Security-Policy` in a reverse proxy, allow `unpkg.com` for scripts and fonts.
 - **The plugin switched itself off:** your Leantime has more users than the license allows, or the plugin kept causing errors. See [Plugin licenses, updates and problems](/installation/plugin-licenses/#what-happens-when-we-have-more-users-than-the-license-allows).
 

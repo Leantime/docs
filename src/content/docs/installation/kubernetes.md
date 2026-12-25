@@ -124,7 +124,7 @@ Other settings, like OpenID Connect, Redis or the sign-in limits, can't be set t
 ## What can't the chart do yet?
 
 - **Run more than one pod.** Keep `replicaCount: 1` and leave `autoscaling` off. Sign-ins are kept inside each pod. The file volumes can only be attached to one node (`ReadWriteOnce`). Every pod runs Leantime's scheduled jobs.
-- **Keep plugins.** The plugins folder isn't on a volume, so plugins you install in **My Apps** are gone when the pod restarts. Their data in the database stays.
+- **Keep plugins.** The plugins folder isn't on a volume, so plugins you install on the **Plugins** page are gone when the pod restarts. Their data in the database stays.
 - **Use your own database.** The chart always runs its own MariaDB 10.6 from Bitnami's archived `bitnamilegacy` images. Leantime always connects to it.
 - **Use LDAP without a small fix.** `app.ldap.baseDN` and `app.ldap.userDomain` don't reach Leantime. And with `app.ldap.keys` or `app.ldap.groupAssignment` set, the install fails with `expected string`. To fix that, open `leantime/helm/templates/deployment.yaml` and add `| quote` to those two lines, so they read:
 

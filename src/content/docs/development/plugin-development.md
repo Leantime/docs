@@ -54,7 +54,7 @@ Three rules make this work:
 ```
 
 - **`name`, `description`, `version`, `homepage` and `authors` are all needed.** Leantime reads them to list the plugin. If one is missing, the plugin doesn't appear under **Downloaded Plugins**. `storage/logs/` then shows "Can't create plugin from composer".
-- **`extra.leantime.requires`** lists the Leantime versions the plugin supports, as a [Composer version constraint](https://getcomposer.org/doc/articles/versions.md). On any other version, Leantime doesn't load the plugin, shows it as **Not compatible** in **My Apps**, and won't enable it. A plugin that leaves it out counts as `>=3.0 <4.0`.
+- **`extra.leantime.requires`** lists the Leantime versions the plugin supports, as a [Composer version constraint](https://getcomposer.org/doc/articles/versions.md). On any other version, Leantime doesn't load the plugin and won't turn it on. The **Manage** tab of the **Plugins** page (**My Apps** on 3.18 or older) shows it as **Not compatible**. A plugin that leaves it out counts as `>=3.0 <4.0`.
 - **`name`** is also the name the command-line tools use, for example `php bin/leantime plugin:enable "acme/helloworld"`.
 
 ## Step 2: Add the service class
@@ -205,9 +205,8 @@ For a path that doesn't fit this pattern, add a `routes.php` file with ordinary 
    php bin/leantime plugin:verify HelloWorld
    ```
 
-3. Go to **Company → Leantime Apps → My Apps**. The plugin is listed under **Downloaded Plugins**. Click **Activate**.
-4. It moves to **Installed Plugins**. Click **Enable**.
-5. Open **Hello World** in the personal menu, or go to `/helloworld/show`.
+3. Go to **Company → Plugins** and open the **Manage** tab. The plugin is listed with an **Install** button. Click **Install**, then **Turn on**. On Leantime 3.18 or older, go to **Company → Leantime Apps → My Apps**. Click **Activate** under **Downloaded Plugins**, then **Enable**.
+4. Open **Hello World** in the personal menu, or go to `/helloworld/show`.
 
 From the command line, use the `name` from `composer.json`:
 

@@ -128,7 +128,7 @@ php bin/leantime plugin:enable "<plugin name>"
 
 - **Use the name exactly as `plugin:list` shows it,** in quotes, with the same capitals. It isn't always the folder name.
 - **`plugin:enable`** doesn't switch on a plugin that doesn't support your Leantime version, or a marketplace plugin without a valid license.
-- **`plugin:install "<plugin name>"`** registers a plugin you've already copied into `app/Plugins/`. It doesn't download anything. Get marketplace plugins from **Company → Leantime Apps** (see [Installing plugins](/installation/plugin-installation/)).
+- **`plugin:install "<plugin name>"`** registers a plugin you've already copied into `app/Plugins/`. It doesn't download anything. Get marketplace plugins from **Company → Plugins**, or **Company → Leantime Apps** on 3.18 or older (see [Installing plugins](/installation/plugin-installation/)).
 - **`plugin:remove "<plugin name>"`** uninstalls a plugin. Some plugins delete their data when they're removed. To stop using one for now, disable it instead.
 - **`plugin:verify <Folder>`** checks that the plugin in `app/Plugins/<Folder>` loads without errors. This one takes the folder name. Add `--json` for output a script can read.
 
