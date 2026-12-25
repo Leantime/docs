@@ -105,6 +105,7 @@ Use one tag per kind of meeting, like `launch-checkin` or `client-weekly`, rathe
 
 ## Related
 
+- [Turn retro notes into a board and to-dos](/ai/retro-from-notes/)
 - [AI guides for Leantime](/ai/guides/): more guides
 - [Turn a photo of your whiteboard or notebook into to-dos](/ai/photo-to-todos/)
 - [Use Leantime from your AI assistant](/ai/use-leantime-from-your-ai-assistant/)

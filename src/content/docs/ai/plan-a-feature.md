@@ -125,6 +125,7 @@ The same shape works for anything with phases. You get a doc, a milestone per ph
 - [Turn a brain dump into a project](/ai/brain-dump-to-project/)
 - [Sort your ideas and pick what to do next](/ai/sort-your-ideas/)
 - [Turn a plan into a milestone you can track](/ai/plan-to-milestone/)
+- [Plan a sprint and check it's on track](/ai/run-a-sprint/)
 - [Keep a decision log your AI assistant can read](/ai/decision-log/)
 - [Give each AI agent its own to-do list](/ai/agent-todo-lists/)
 - [AI guides for Leantime](/ai/guides/)

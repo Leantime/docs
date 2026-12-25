@@ -124,6 +124,7 @@ If a to-do appears that wasn't finished recently, ask the assistant to leave it 
 
 ## Related
 
+- [Start and close your workday with your AI assistant](/ai/start-and-close-your-day/)
 - [AI guides for Leantime](/ai/guides/): more guides
 - [Turn your notes into to-dos](/ai/meeting-notes-to-todos/)
 - [Get a weekly project summary](/ai/weekly-summary/): the same idea, once a week, for the team, your manager or a client

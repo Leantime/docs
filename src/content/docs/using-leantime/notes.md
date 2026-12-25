@@ -28,7 +28,7 @@ Notes is there for people with the Editor role or higher, in the browser and in 
 
 ## Who can see my notes?
 
-Only you. Notes and notebooks belong to the person who wrote them. There's no way to share them. For writing your team should see, use the project's [Docs](/using-leantime/docs/).
+Only you. Notes and notebooks belong to the person who wrote them. There's no way to share them. Your AI assistant can save notes for you too, and it only sees your own (see [Save handwritten notes and a work log](/ai/notes-and-work-log/)). For writing your team should see, use the project's [Docs](/using-leantime/docs/).
 
 ## How do I organize my notes?
 
@@ -40,6 +40,7 @@ Only you. Notes and notebooks belong to the person who wrote them. There's no wa
 
 ## Related
 
+- [Save handwritten notes and a work log to your private Notes](/ai/notes-and-work-log/)
 - [Notes: install and set up](/plugins/notes/)
 - [Notes in the Leantime app](/using-leantime/mobile-app-how-to/#how-do-i-take-a-note)
 - [My Work Dashboard](/using-leantime/my-work-dashboard/)

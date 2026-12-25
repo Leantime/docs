@@ -139,6 +139,8 @@ More limits that apply to every guide are on [AI guides for Leantime](/ai/guides
 
 ## Related
 
+- [Start and close your workday with your AI assistant](/ai/start-and-close-your-day/)
+- [Save handwritten notes and a work log to your private Notes](/ai/notes-and-work-log/)
 - [AI guides for Leantime](/ai/guides/): more guides
 - [Turn your notes into to-dos](/ai/meeting-notes-to-todos/)
 - [Time tracking](/using-leantime/timesheets/)

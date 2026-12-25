@@ -20,6 +20,7 @@ On your own server? [Get Notes in the Leantime Marketplace](https://marketplace.
 - **Private notes** under **My Work → Notes**, with tags, search and pinning. See [Notes](/using-leantime/notes/).
 - **Notebooks** with their own colors, to keep notes apart. See [How do I organize my notes?](/using-leantime/notes/#how-do-i-organize-my-notes)
 - **A Notes widget** for the [My Work dashboard](/using-leantime/my-work-dashboard/), to start a note without leaving it.
+- **Notes from your AI assistant,** from Notes 1.6.0 with the MCP Server plugin. It can read your notes and save new ones, for example from a photo of handwriting. They stay private to you. See [Save handwritten notes and a work log to your private Notes](/ai/notes-and-work-log/).
 
 ## Do I have it on Leantime Cloud?
 
@@ -49,6 +50,7 @@ Notes is there for people with the Editor role or higher. Each person sees only 
 
 ## Related
 
+- [Save handwritten notes and a work log to your private Notes](/ai/notes-and-work-log/)
 - [Notes](/using-leantime/notes/)
 - [My Work Dashboard](/using-leantime/my-work-dashboard/)
 - [Installing plugins](/installation/plugin-installation/)
