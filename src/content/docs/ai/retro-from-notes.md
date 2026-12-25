@@ -76,7 +76,7 @@ Make a SWOT Analysis in Website Redesign from this planning doc.
 One card per point, in the right box.
 ```
 
-The assistant knows each board's boxes. If a card doesn't fit any box, it says so. Then it adds nothing, so the board is never half filled.
+The assistant knows each board's boxes. If a card doesn't fit any box, it says so and adds none of that batch. It adds up to 50 cards at a time. With more, the earlier batches stay if a later one fails. Look at the board before you ask again, so cards aren't added twice.
 
 ## Tips
 

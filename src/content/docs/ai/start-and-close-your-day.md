@@ -12,7 +12,8 @@ glance:
   minutes: 5
   level: "Beginner"
   needs:
-    - "An AI assistant connected to Leantime"
+    - "An AI assistant connected to Leantime as you"
+    - "The Editor role or higher in your projects"
     - "Leantime Cloud, or 3.19 with MCP Server 2.3.0"
   where:
     - "Your AI assistant"
@@ -20,6 +21,8 @@ glance:
 ---
 
 You can start and end your workday with an AI assistant like Claude in Leantime. In the morning, **start-work** suggests what to do now and starts it. In the evening, **close-day** puts what you did onto your to-dos. Each is one ready-made request. Nothing is written until you say yes.
+
+Connect your assistant as yourself: sign in, or use your own [Personal Access Token](/installation/leantime-mcp/#personal-access-token-recommended). With a shared API key, it reads the key's to-dos and time, not yours. Starting a to-do and updating it in the evening need the Editor role or higher in the project.
 
 ## How do I use a ready-made request?
 
