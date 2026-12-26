@@ -115,6 +115,8 @@ The Docker `sample.env` sets `28800` and calls it seconds. Leantime reads minute
 LEAN_SESSION_EXPIRATION = 480
 ```
 
+From Leantime 3.19, Administrators can also set **Sign out when idle** in Company Settings. No server change is needed. It warns people a minute before. Whichever limit is shorter signs people out first. See [How do I sign people out when they're idle?](/using-leantime/company-settings/#how-do-i-sign-people-out-when-theyre-idle)
+
 ## How do I protect sign-ins?
 
 - **Turn on two-factor authentication** for every Administrator and Owner. Ask everyone else to do the same. Each person turns it on in their own account settings. Leantime can't make it mandatory. It has no backup codes (see [What about two-factor authentication?](/using-leantime/user-management/#what-about-two-factor-authentication)).

@@ -25,18 +25,20 @@ Two other places show a calendar:
 | --- | --- |
 | **Your events** | Your own events, in the color shown next to **Events** in the left panel |
 | **To-dos with a due date** | "❕ Due To-Do:" with the to-do and its status, on its due date |
-| **Planned work** | "Planned Edit:" across the to-do's **Work Start** and **Work End** times. When neither has a time, it shows as an all-day "Planned:" item instead (Leantime 3.17 and later) |
+| **Planned work** | "Planned time:" across the to-do's **Planned date** and **Planned until** times. When neither has a time, it shows as an all-day "Planned:" item instead (Leantime 3.17 and later) |
 | **Connected calendars** | Each in the color you chose for it |
 
-To-dos show when you're assigned to them or a collaborator on them. They show from every project, done ones included. Their border has the color of their status. Click a to-do to open it.
+To-dos show when you're assigned to them or a collaborator on them. They show from every project, done ones included. Their border has the color of their status. Click a to-do to open it. From Leantime 3.19, hold the pointer over a to-do to see its project.
+
+Before Leantime 3.19, **Planned date** and **Planned until** were called **Work Start** and **Work End**, and "Planned time:" was "Planned Edit:".
 
 ## Why do some to-dos show as "Planned:"?
 
-From Leantime 3.17, a to-do whose **Work Start** has a date but no time shows as an all-day item, "Planned:" and the to-do's name. It marks a day you chose to work on it. Which days it covers depends on **Work End**:
+From Leantime 3.17, a to-do whose **Planned date** has a date but no time shows as an all-day item, "Planned:" and the to-do's name. It marks a day you chose to work on it. Which days it covers depends on **Planned until**:
 
-- **No Work End, or the same date:** the **Work Start** day.
-- **A later date without a time:** every day from **Work Start** up to the day before **Work End**.
-- **A Work End with a time:** it isn't a planned day. It shows as "Planned Edit:" until that time.
+- **No Planned until, or the same date:** that one day.
+- **A later date without a time:** every day from **Planned date** up to the day before **Planned until**.
+- **Planned until with a time:** it isn't a planned day. It shows as "Planned time:" until that time.
 
 A "Planned:" item shows on My Calendar, in the calendar on your My Work dashboard, and in your [calendar subscription](#how-do-i-see-my-leantime-calendar-in-google-outlook-or-apple-calendar). Dragging it to another day keeps it an all-day item.
 
@@ -46,7 +48,7 @@ To hide these all-day items:
 2. **Under Planned days, clear Show planned days on my calendar.**
 3. **Click Save.**
 
-This only hides "Planned:" items. "Planned Edit:" items always show. They have a set time on **Work Start** or **Work End**.
+This only hides "Planned:" items. "Planned time:" items always show. They have a set time on **Planned date** or **Planned until**.
 
 ## How do I add an event?
 
@@ -64,13 +66,13 @@ An event has only a title and a time. There's no description, location, guest li
 - **Change or delete an event:** click it, change the details and click **Save**, or click **Delete**.
 - **Move an event:** drag it to another day or time. Drag its bottom edge to make it longer or shorter.
 - **Move a due date:** drag a **Due To-Do** to another day. This changes the to-do's due date.
-- **Move planned work:** drag a **Planned Edit**. This changes the to-do's **Work Start** and **Work End**.
+- **Move planned work:** drag a **Planned time**. This changes the to-do's **Planned date** and **Planned until**.
 
 Events from connected calendars can't be moved here. Change them in their own calendar.
 
 ## How do I plan time for a to-do?
 
-Give it a **Work Start** and **Work End** on the to-do, or drag it from **My ToDos** onto the Calendar widget on [My Work](/using-leantime/my-work-dashboard/). Either way it shows on your calendar as a **Planned Edit** block. You can drag the block to another time. Working in fixed blocks like this is called [time boxing](/knowledge-base/timeboxing/).
+Give it a **Planned date** and **Planned until** on the to-do, or drag it from **My To-Dos** onto the Calendar widget on [My Work](/using-leantime/my-work-dashboard/). Either way it shows on your calendar as a **Planned time** block. You can drag the block to another time. Working in fixed blocks like this is called [time boxing](/knowledge-base/timeboxing/).
 
 ![The calendar in week view: a planned work block on Monday, a team check-in on Tuesday and an all-day event on Thursday](/_images/using-leantime/leantime-calendar-week-view.webp)
 
@@ -161,7 +163,7 @@ Everyone has a calendar and sees their own to-dos on it. Adding events and conne
 - **A connected calendar shows no events:** the link has to be an iCal (`.ics`) address. Open it in your browser: it should download a file, not show a sign-in page. For Google, use the **Secret address in iCal format**, not the public or embed link. After you fix the link, events can take up to 30 minutes to appear.
 - **My calendar app stopped updating:** someone clicked **Generate iCal URL** again, which replaced the old address. Subscribe again with the new one.
 - **Events are at the wrong time:** check **Timezone** under **My Profile → Settings**.
-- **A to-do isn't on my calendar:** it needs a due date or a **Work Start**. You also need to be assigned to it or a collaborator on it.
+- **A to-do isn't on my calendar:** it needs a due date or a **Planned date**. You also need to be assigned to it or a collaborator on it.
 
 ## Related
 

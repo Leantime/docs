@@ -54,7 +54,7 @@ Yes, on a to-do in a project with time tracking on. You need to be able to log t
 
 ## How do I see what changed on a to-do?
 
-Open the to-do's **History** tab. It lists who changed what and when, newest first: the headline, type, description, project, priority, due date, assignee, Work Start and Work End, planned hours and status.
+Open the to-do's **History** tab. It lists who changed what and when, newest first: the headline, type, description, project, priority, due date, assignee, **Planned date** and **Planned until**, planned hours and status.
 
 Comments aren't part of the History. They stay in the **Discussion**.
 
