@@ -103,7 +103,7 @@ Signs it's time to change:
 ## Who can see what in Leantime?
 
 - Each project chooses who can see it: only the people on its team, everyone assigned to its client, or everyone in your Leantime (see [Who can see a project?](/using-leantime/managing-projects/#who-can-see-a-project-in-leantime)).
-- **Everyone in this organization** includes your customers' accounts. Don't use it for projects customers shouldn't see.
+- **Everyone in this workspace** includes your customers' accounts. Don't use it for projects customers shouldn't see.
 - Each person belongs to one client at most, and each project to one client.
 - Administrators and Owners see every project.
 

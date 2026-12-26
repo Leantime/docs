@@ -15,18 +15,18 @@ There are three ways to log time. They all end up in the same timesheets.
 Start it from the to-do's ⋮ menu.
 
 1. **Open the to-do's ⋮ menu**, on its card or at the top right of the open to-do.
-2. **Click Start Work** under **Track Time**.
+2. **Click Start timer** under **Track Time**.
 
-![Leantime time tracking: a to-do's menu on the Kanban board, with Start Work under Track Time outlined](/_images/using-leantime/leantime-time-tracking-start-work.webp)
+![Leantime time tracking: a to-do's menu on the board, with Start timer under Track Time outlined](/_images/using-leantime/leantime-time-tracking-start-work.webp)
 
-While the timer runs, it shows at the top of the page next to the menu. When you're done, click it and choose **Stop Timer**. Or choose **Stop Work** in the to-do's ⋮ menu. The time goes into your timesheet as **General, billable**.
+While the timer runs, it shows at the top of the page next to the menu. When you're done, click it and choose **Stop Timer**. Or choose **Stop timer** in the to-do's ⋮ menu. The time goes into your timesheet as **General, billable**.
 
 Good to know:
 
 - **One timer at a time.** While a timer runs, other to-dos show **Timer set on another To-Do**.
 - **Very short sessions aren't logged.** Leantime rounds the time to hundredths of an hour. If you stop the timer in under 54 seconds, nothing is saved. From 54 seconds on, it saves at least 0.02 hours.
 - **Moving the to-do to a Done status stops its timer** and logs the time.
-- **On My Work,** the play button on a to-do in **My ToDos** starts and stops the same timer.
+- **On My Work,** the play button on a to-do in **My To-Dos** starts and stops the same timer.
 
 You can also start it with the Pomodoro timer, from your AI assistant or on your phone. See [All the ways to start a timer](/using-leantime/start-a-timer/).
 
@@ -79,7 +79,7 @@ The timer always logs **General, billable**. Change the type afterwards in **Lis
 
 ### How do I mark time as invoiced, approved or paid?
 
-Further along each row are three columns: **Invoiced**, **MGR Approval** and **Paid**. Tick the checkbox of each entry you've dealt with. Or use **Select all** under the column at the bottom of the table. Then click **Save**. Once saved, the checkbox is replaced by the date it was marked.
+Further along each row are three columns: **Invoiced**, **Approved** and **Paid**. Tick the checkbox of each entry you've dealt with. Or use **Select all** under the column at the bottom of the table. Then click **Save**. Once saved, the checkbox is replaced by the date it was marked.
 
 To turn the billable time into an invoice with an AI assistant first, see [Turn timesheets into an invoice](/ai/invoice-from-timesheets/).
 

@@ -82,7 +82,7 @@ In AdvancedAuth 1.4.1 and earlier, switching a provider off only hides its butto
 
 4. Open the login page in a private window. A button for the provider appears below the login form.
 
-   ![The login page with Google and Microsoft buttons under Or login with](/_images/plugins/leantime-advanced-auth-login-buttons.webp)
+   ![The login page with Google and Microsoft buttons under Or sign in with](/_images/plugins/leantime-advanced-auth-login-buttons.webp)
 
 ## How users are matched
 

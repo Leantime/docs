@@ -32,7 +32,7 @@ A planning page for each person, and a Plan menu on to-dos:
 
 - **A Weekly Planner page under My Work.** A column for each day of the week, plus **Any time** for to-dos without a day. See [How do I plan my week?](/using-leantime/weekly-planner/#how-do-i-plan-my-week)
 - **Ideas for the week.** Quick wins, to-dos due this week and to-dos left from last week. They come from each person's own to-dos. See [Where do the ideas come from?](/using-leantime/weekly-planner/#where-do-the-ideas-come-from)
-- **A Plan menu on to-dos.** Plan a to-do right from **My ToDos**: today, tomorrow, a day you pick or this week. See [How do I plan a to-do from My ToDos?](/using-leantime/weekly-planner/#how-do-i-plan-a-to-do-from-my-todos)
+- **A Plan menu on to-dos.** Plan a to-do right from **My To-Dos**: today, tomorrow, a day you pick or this week. See [How do I plan a to-do from My To-Dos?](/using-leantime/weekly-planner/#how-do-i-plan-a-to-do-from-my-to-dos)
 - **This week and next week.** Plan ahead on a Sunday, or look back on Friday.
 
 Planning a day sets the to-do's **Work Start** date. The due date stays as it is (see [What does putting a to-do on a day change?](/using-leantime/weekly-planner/#what-does-putting-a-to-do-on-a-day-change)).

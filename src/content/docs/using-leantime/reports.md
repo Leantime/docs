@@ -45,11 +45,11 @@ Open the project, open **Data Room** in the left menu and click **Reports**. The
 
 Planned and logged hours only show numbers when the team plans and [tracks time](/using-leantime/timesheets/) on their to-dos.
 
-How a to-do counts as new, in progress or done comes from its status's **Report As** setting (see [How do I change the to-do statuses?](/using-leantime/managing-projects/#how-do-i-change-the-to-do-statuses)).
+How a to-do counts as new, in progress or done comes from its status's **Counts as** setting (see [How do I change the to-do statuses?](/using-leantime/managing-projects/#how-do-i-change-the-to-do-statuses)).
 
 ## How does Leantime calculate progress?
 
-Progress shows up in several places. They don't all count the same way, because each answers a slightly different question. In all of them, a to-do counts as done when its status's **Report As** setting is **Done**.
+Progress shows up in several places. They don't all count the same way, because each answers a slightly different question. In all of them, a to-do counts as done when its status's **Counts as** setting is **Done**.
 
 | Where you see it | What it answers | How it's counted |
 |---|---|---|
@@ -100,5 +100,5 @@ Click **Print** at the top of the Status Report. Your browser's print window ope
 
 - **I don't see Reports in the left menu.** Reports may be switched off for this project on the **Modules** tab of **Project Settings** (see [How do I switch features on or off for a project?](/using-leantime/managing-projects/#how-do-i-switch-features-on-or-off-for-a-project)).
 - **The top of the report says "No update".** Nobody has posted a project update yet. Post one on the Project Overview with **Update Status**.
-- **Done to-dos don't count as done.** Check the **Report As** setting of the status they're in.
+- **Done to-dos don't count as done.** Check the **Counts as** setting of the status they're in.
 - **Hours show 0.** No time was logged on this project's to-dos in the period you picked. Check the timesheets for those dates (see [Time tracking](/using-leantime/timesheets/)). If Time tracking is switched off for the project, nobody can log new time. Hours logged earlier still count.

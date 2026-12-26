@@ -105,9 +105,9 @@ The new to-do is planned for that day. It has no due date. The **+** next to **A
 
 ![Adding a to-do to Tuesday: the title field and the project picker under Tuesday's name](/_images/using-leantime/leantime-weekly-planner-add-todo.webp)
 
-## How do I plan a to-do from My ToDos?
+## How do I plan a to-do from My To-Dos?
 
-You don't have to open the planner. In the **My ToDos** widget on [My Work](/using-leantime/my-work-dashboard/), open a to-do's **⋮** menu and choose **Plan**:
+You don't have to open the planner. In the **My To-Dos** widget on [My Work](/using-leantime/my-work-dashboard/), open a to-do's **⋮** menu and choose **Plan**:
 
 - **Today** or **Tomorrow**
 - **Pick a day:** choose a date
@@ -117,7 +117,7 @@ You don't have to open the planner. In the **My ToDos** widget on [My Work](/usi
 
 A planned to-do shows its day on its card. For example: **Mon, Dec 14**. Click it to change the plan.
 
-![The Plan menu on a to-do in My ToDos: Today, Tomorrow, Pick a day with a date field, and This week](/_images/using-leantime/leantime-weekly-planner-plan-menu.webp)
+![The Plan menu on a to-do in My To-Dos: Today, Tomorrow, Pick a day with a date field, and This week](/_images/using-leantime/leantime-weekly-planner-plan-menu.webp)
 
 ## What about to-dos with a set time?
 
@@ -173,7 +173,7 @@ Either the to-do has a set time, or you can't edit to-dos in its project.
 
 ### Can I plan further ahead than next week?
 
-The planner shows this week and next week. To plan a later day, use **Plan → Pick a day** in My ToDos.
+The planner shows this week and next week. To plan a later day, use **Plan → Pick a day** in My To-Dos.
 
 ### What happens to to-dos I don't finish?
 
