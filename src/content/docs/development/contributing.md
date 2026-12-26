@@ -6,7 +6,7 @@ head:
     content: "Contribute to Leantime: code, translations and more"
 ---
 
-Leantime is open source, and contributions of every kind help: reporting a bug, translating, improving these docs, answering someone's question, or writing code.
+Leantime is [open source](https://leantime.io/all-about-open-source-project-management/), and contributions of every kind help: reporting a bug, translating, improving these docs, answering someone's question, or writing code.
 
 ## How can I help without writing code?
 

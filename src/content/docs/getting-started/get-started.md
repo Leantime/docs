@@ -20,7 +20,7 @@ If you added a card, your plan starts when the free month ends, and your card is
 
 Leantime Cloud has no free plan. It starts with a free two-week trial. Add a card and you get a full month free, then your paid plan starts on its own. Without a card, you choose a plan when the trial ends. Plans don't limit projects or to-dos (see [Billing on Leantime Cloud](/using-leantime/cloud-billing/)).
 
-The open source edition is free: you can host it yourself at no cost, for as many people as you like. Paid plugins and support are optional.
+The open source edition is free: you can host it yourself at no cost, for as many people as you like. Paid plugins and support are optional. See [what's free and what each plugin adds](/getting-started/compare-open-source-and-cloud/), or read the overview of [open source project management with Leantime](https://leantime.io/all-about-open-source-project-management/).
 
 ## How do I install Leantime on my own server?
 
