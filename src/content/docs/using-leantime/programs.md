@@ -89,6 +89,8 @@ Yes. A person's hours are added up across all the projects in the program. If an
 
 When the total goes past their weekly hours, the People tab shows how far over they are, like "4h over capacity".
 
+![A program's People tab: four people with the hours booked on each project and logged this week, and Priya Nair 4h over capacity](/_images/plugins/leantime-program-resource-people.webp)
+
 Only hours booked on Resources count. Time estimates on to-dos don't count. Neither do projects that aren't in a program.
 
 ### How do I track the program's budget?
