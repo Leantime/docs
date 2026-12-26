@@ -178,7 +178,7 @@ Set its status to **Archived**. Open the to-do and choose **Archived** under **S
 
 To see them again, switch to the **Table** view. Click **Filter**, choose **Archived** under **Status** and click **Search**. To bring one back, set it to any other status. The board has no Archived column, so it never shows them.
 
-Archiving is the way to clear finished work off the board without deleting it. To archive a whole project, close it (see [Should I close or delete a finished project?](/using-leantime/managing-projects/#should-i-close-or-delete-a-finished-project)).
+Archiving is the way to clear finished work off the board without deleting it. It also keeps big projects fast (see [Keep Leantime fast](/using-leantime/keep-leantime-fast/)). To archive a whole project, close it (see [Should I close or delete a finished project?](/using-leantime/managing-projects/#should-i-close-or-delete-a-finished-project)).
 
 ## How do I delete a to-do?
 
@@ -190,7 +190,7 @@ Does the to-do have subtasks? From Leantime 3.18, tick **Also delete its subtask
 
 ### Can I delete several to-dos at once?
 
-No. Leantime deletes one to-do at a time. To clear finished work off the board without deleting it, move each to-do to **Archived**.
+No. Leantime deletes one to-do at a time. To clear finished work off the board without deleting it, move each to-do to **Archived**. A connected AI assistant can archive many at once (see [Can I archive many to-dos at once?](/using-leantime/keep-leantime-fast/#can-i-archive-many-to-dos-at-once)).
 
 ## Can Leantime remind me about a to-do?
 
