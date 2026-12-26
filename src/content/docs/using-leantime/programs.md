@@ -46,12 +46,12 @@ A project belongs to one program at a time. A program can itself sit under a [st
 
 - **Dashboard:** a card for each project, with its progress, status and team.
 - **Projects:** the projects as a board, with a column for each project status.
-- **Tasks:** every to-do from every project in the program, as **Kanban**, **Table** or **List**. The Kanban columns group to-dos by stage (New, In Progress and Done), so projects with their own statuses still line up. Each card shows its project and its own status.
+- **Tasks:** every to-do from every project in the program, as **Board**, **Table** or **List**. The Board columns group to-dos by stage (New, In Progress and Done), so projects with their own statuses still line up. Each card shows its project and its own status.
 - **Timeline:** every project and its milestones on one chart. Change the scale with **Timeframe**: day, week or month.
 
-![A program's to-dos on one Kanban board, from both of its projects, with Tasks outlined in the menu](/_images/plugins/leantime-program-kanban-board.webp)
+![A program's to-dos on one board, from both of its projects, with Tasks outlined in the menu](/_images/plugins/leantime-program-kanban-board.webp)
 
-![A program's Gantt timeline: both projects and their milestones from October to May](/_images/plugins/leantime-program-gantt-timeline.webp)
+![A program's Gantt timeline: both projects and their milestones from December to June](/_images/plugins/leantime-program-gantt-timeline.webp)
 
 ## Can projects in a program share sprints?
 
@@ -65,7 +65,7 @@ A program has its own **Goals**, like a project does (see [Goals](/using-leantim
 
 **Resources** (in beta) shows whether the program has what its work needs: how many hours each person has, how many they're booked for on each project, and how much time they've logged this week. It also tracks the program's [budget](#how-do-i-track-the-programs-budget) and the [outside partners](#how-do-i-keep-track-of-partners-the-program-relies-on) it relies on.
 
-![A program's Resources page: 80 of 112 hours a week allocated (outlined), hours logged this week, and planned against logged per project](/_images/plugins/leantime-program-resource-capacity.webp)
+![A program's Resources page: 94 of 108 hours a week allocated (outlined), hours logged this week, and planned against logged per project](/_images/plugins/leantime-program-resource-capacity.webp)
 
 1. **Click Resources** in the program menu. The first time, Leantime adds everyone on the program's projects for you. It also adds a budget line for each project that has a budget. To add someone else, use **Add Person** on the **People** tab.
 2. **Book their hours:** on the **People** tab, click the bar next to a person, enter the hours a week they'll spend on each project, and click **Done**.
