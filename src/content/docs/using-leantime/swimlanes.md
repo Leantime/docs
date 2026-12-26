@@ -14,10 +14,10 @@ In Leantime, swimlanes are under **Group By** on the Kanban board. There's no se
 ## How do I turn on swimlanes?
 
 1. Open the project and click **To-Dos** in the left menu.
-2. Make sure **Kanban** is selected at the top left.
+2. Make sure **Board** is selected at the top left.
 3. Click **Group By** at the top right and choose what each row stands for.
 
-![Leantime's Kanban board grouped by milestone: the Group By menu open, and a swimlane for each milestone across the status columns](/_images/using-leantime/leantime-kanban-swimlanes-group-by.webp)
+![Leantime's to-do board grouped by milestone: the Group By menu open, and the first milestone's swimlane across the status columns](/_images/using-leantime/leantime-kanban-swimlanes-group-by.webp)
 
 To go back to one board, click **Group By** and choose **No Grouping**. Grouping only changes the view. Nothing about your to-dos changes.
 
@@ -75,7 +75,7 @@ Yes. **Add To-Do** inside a row fills in that row's value for you, like the prio
 
 Yes. **Group By** in the Table and List views puts the to-dos in sections instead of rows across columns. There you can also group by **Status**. The Kanban board already shows statuses as columns.
 
-On your [My Work Dashboard](/using-leantime/my-work-dashboard/), the **My ToDos** widget has its own **Group By**: due dates, project or priority.
+On your [My Work Dashboard](/using-leantime/my-work-dashboard/), the **My To-Dos** widget has its own **Group By**: due dates, project or priority.
 
 ## Related
 

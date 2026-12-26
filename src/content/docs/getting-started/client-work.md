@@ -25,7 +25,7 @@ Starting out with a few customers and a small team? One project per customer is 
 3. **Add your staff to each project's Team tab.** Your own team usually doesn't belong to a client, so add them to the projects they work on.
 4. **Optional: let the customer follow along.** Add their people to their client and give them the **Commenter** or **Read Only** role. With **Everyone assigned to this client**, they see their own projects and nothing else.
 
-Never set a customer project or your internal projects to **Everyone in this organization**. That setting includes your customers' accounts.
+Never set a customer project or your internal projects to **Everyone in this workspace**. That setting includes your customers' accounts.
 
 ## How do I show customers how their work is going?
 

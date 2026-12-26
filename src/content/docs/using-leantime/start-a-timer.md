@@ -1,6 +1,6 @@
 ---
 title: "All the ways to start a timer"
-description: "Start a Leantime timer from a to-do's menu, My ToDos, the Pomodoro timer, your AI assistant or the phone app. See how to stop it and where the time goes."
+description: "Start a Leantime timer from a to-do's menu, My To-Dos, the Pomodoro timer, your AI assistant or the phone app. See how to stop it and where the time goes."
 head:
   - tag: title
     content: "Start a timer in Leantime: every way to track time"
@@ -25,9 +25,9 @@ Start the timer where you already are. Every way below logs to the same timeshee
 
 | Where you are | How to start it | Same timer? |
 |---|---|---|
-| On the board, table or list | The to-do's ⋮ menu → **Start Work** | Yes |
-| In an open to-do | The ⋮ menu at the top right → **Start Work** | Yes |
-| On My Work | The play button next to a to-do in **My ToDos** | Yes |
+| On the board, table or list | The to-do's ⋮ menu → **Start timer** | Yes |
+| In an open to-do | The ⋮ menu at the top right → **Start timer** | Yes |
+| On My Work | The play button next to a to-do in **My To-Dos** | Yes |
 | In a focus session | Drop a to-do on the **Pomodoro Timer**, then click play | Yes |
 | In a chat with your AI assistant | "Start my timer on …" | Yes |
 | On your phone | **You → Time → Punch In** | Yes |
@@ -35,19 +35,19 @@ Start the timer where you already are. Every way below logs to the same timeshee
 
 ## How do I start it from a to-do's menu?
 
-Open the to-do's ⋮ menu and click **Start Work** under **Track Time**. The menu is on every card on the board and on every row in the table and list.
+Open the to-do's ⋮ menu and click **Start timer** under **Track Time**. The menu is on every card on the board and on every row in the table and list.
 
-![Leantime time tracking: a to-do's menu on the Kanban board, with Start Work under Track Time outlined](/_images/using-leantime/leantime-time-tracking-start-work.webp)
+![Leantime time tracking: a to-do's menu on the board, with Start timer under Track Time outlined](/_images/using-leantime/leantime-time-tracking-start-work.webp)
 
-An open to-do has its ⋮ menu at the top right, next to the close button. **Start Work** is under **Track Time** there too.
+An open to-do has its ⋮ menu at the top right, next to the close button. **Start timer** is under **Track Time** there too.
 
-![An open to-do in Leantime: its menu at the top right, with Start Work under Track Time outlined](/_images/using-leantime/leantime-timer-open-todo-menu.webp)
+![An open to-do in Leantime: its menu at the top right, with Start timer under Track Time outlined](/_images/using-leantime/leantime-timer-open-todo-menu.webp)
 
-## How do I start it from My ToDos?
+## How do I start it from My To-Dos?
 
-Click the play button at the left of a to-do in **My ToDos** on My Work. Hold the mouse over it, and it says **Start Work**. While the timer runs, the button turns into a stop button.
+Click the play button at the left of a to-do in **My To-Dos** on My Work. Hold the mouse over it, and it says **Start timer**. While the timer runs, the button turns into a stop button.
 
-![My ToDos on My Work: the play button next to a to-do, with the tip Start Work](/_images/using-leantime/leantime-timer-my-todos-play.webp)
+![My To-Dos on My Work: the play button next to a to-do, with the tip Start timer](/_images/using-leantime/leantime-timer-my-todos-play.webp)
 
 ## How do I see and stop the running timer?
 
@@ -58,19 +58,19 @@ The running timer shows at the top of every page. It shows the hours and minutes
 You can stop it in any of these ways:
 
 - **At the top of the page:** click the timer, then **Stop Timer**.
-- **In the to-do's ⋮ menu:** click **Stop Work**.
-- **In My ToDos:** click the stop button next to the to-do.
+- **In the to-do's ⋮ menu:** click **Stop timer**.
+- **In My To-Dos:** click the stop button next to the to-do.
 - **Move the to-do to a Done status.** This stops its timer and logs the time.
 
 ## Can I run two timers at once?
 
-No. You have one timer at a time. While it runs, other to-dos show **Timer set on another To-Do** instead of **Start Work**. In **My ToDos,** they show a small clock icon instead of the play button. Stop the running timer first, then start the next one.
+No. You have one timer at a time. While it runs, other to-dos show **Timer set on another To-Do** instead of **Start timer**. In **My To-Dos,** they show a small clock icon instead of the play button. Stop the running timer first, then start the next one.
 
-![My ToDos while a timer runs: a stop button on the to-do being timed, and a clock icon on the others](/_images/using-leantime/leantime-timer-one-at-a-time.webp)
+![My To-Dos while a timer runs: a stop button on the to-do being timed, and a clock icon on the others](/_images/using-leantime/leantime-timer-one-at-a-time.webp)
 
 ## How do I start it with the Pomodoro timer?
 
-Drag a to-do from **My ToDos** onto **Drop a task here to start timer**. Then click the Pomodoro play button. It starts the countdown and the to-do's timer. Pause pauses the countdown and stops the to-do's timer. The Pomodoro timer is on My Work. It's on in Leantime Cloud. On your own server, install the [Pomodoro timer](/plugins/pomodoro/) plugin first.
+Drag a to-do from **My To-Dos** onto **Drop a task here to start timer**. Then click the Pomodoro play button. It starts the countdown and the to-do's timer. Pause pauses the countdown and stops the to-do's timer. The Pomodoro timer is on My Work. It's on in Leantime Cloud. On your own server, install the [Pomodoro timer](/plugins/pomodoro/) plugin first.
 
 ![The Pomodoro Timer on Leantime's My Work dashboard: 25:00, the play and reset buttons, and a drop zone to start the timer on a task](/_images/plugins/leantime-pomodoro-timer-widget.webp)
 
@@ -92,7 +92,7 @@ It's the same timer, so it shows at the top of the page in Leantime. You can sto
 
 ## How do I start it on my phone?
 
-Open **You → Time** in the Leantime app and tap **Punch In**. Then pick the task. This is the same timer as **Start Work** in Leantime. Tap **Punch Out** to stop it. You can also stop a timer here that you started on your computer.
+Open **You → Time** in the Leantime app and tap **Punch In**. Then pick the task. This is the same timer as **Start timer** in Leantime. Tap **Punch Out** to stop it. You can also stop a timer here that you started on your computer.
 
 The app also has its own timers. **Start Work** on a task opens the **Now** tab on **Track**. The **Now** tab also has a countdown **Timer**. These run on your phone. Leantime and your assistant can't see or stop them. **Track** logs the time when you tap **Stop & log**. The countdown logs it by itself when it ends. To end it early, tap **Stop & log**. See [How do I track my time?](/using-leantime/mobile-app-how-to/#how-do-i-track-my-time)
 
@@ -110,7 +110,7 @@ The time goes on the to-do and into your timesheet when you stop the timer. Good
 
 Most timer problems come from a switched-off setting or a timer that ran too short.
 
-- **There's no Start Work in the menu.** Time tracking may be switched off for the project (see [Can I switch time tracking off for a project?](/using-leantime/timesheets/#can-i-switch-time-tracking-off-for-a-project)). Read Only and Commenter users can't log time either.
+- **There's no Start timer in the menu.** Time tracking may be switched off for the project (see [Can I switch time tracking off for a project?](/using-leantime/timesheets/#can-i-switch-time-tracking-off-for-a-project)). Read Only and Commenter users can't log time either.
 - **I forgot to stop the timer.** Stop it, then fix the hours in your timesheet (see [How do I fill in a week at a time?](/using-leantime/timesheets/#how-do-i-fill-in-a-week-at-a-time)).
 - **The time didn't show up.** A timer stopped in under 54 seconds logs nothing. On your phone, **Track** needs at least a minute. It logs only when you tap **Stop & log**.
 - **Still stuck?** Click the chat button at the bottom right of this page.

@@ -42,7 +42,7 @@ In the project's **Project Details**, **Who can access this project?** decides w
 
 - **Only the users I choose under 'Team'** (the default): only the team members.
 - **Everyone assigned to this client:** the team members, plus everyone whose user account has the project's client.
-- **Everyone in this organization:** everyone with a Leantime account.
+- **Everyone in this workspace:** everyone with a Leantime account.
 
 Administrators and Owners can open every project, whatever this is set to.
 

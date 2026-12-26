@@ -5,7 +5,7 @@ description: "Collect, discuss and track ideas in Leantime with the Idea Wall an
 
 Good ideas turn up in the middle of other work and get lost. The Ideas board in each project gives them a place: write them down, talk them over, and move the promising ones forward until they become real work.
 
-![Leantime's Ideas board in Kanban view: ideas in New Idea, Discovery, Delivering and Accepted, with Add Idea outlined](/_images/using-leantime/leantime-ideas-kanban-board.webp)
+![Leantime's Ideas board in Board view: ideas in New Idea, Discovery, Delivering and Accepted, with Add Idea outlined](/_images/using-leantime/leantime-ideas-kanban-board.webp)
 
 ## How do I add an idea?
 
@@ -18,7 +18,7 @@ New ideas start as **New Idea**. Adding and changing ideas needs the Editor role
 
 ## How do I move an idea forward?
 
-Each idea has a status, shown as a column in the **Kanban** view:
+Each idea has a status, shown as a column in the **Board** view:
 
 | Status | Use it for |
 | --- | --- |

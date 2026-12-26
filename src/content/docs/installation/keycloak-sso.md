@@ -16,7 +16,7 @@ glance:
     - "Leantime's `.env` file, or the Leantime container's environment"
     - "A terminal on the Leantime server, to apply the settings"
     - "Leantime's login page, in a private browser window"
-  result: "An **OIDC Login** button on Leantime's login page that signs people in with Keycloak. People who sign in for the first time get a Leantime account automatically, if you allow it."
+  result: "A **Sign in with OIDC** button on Leantime's login page that signs people in with Keycloak. People who sign in for the first time get a Leantime account automatically, if you allow it."
 ---
 
 Your team can sign in to Leantime with their Keycloak accounts, using the OpenID Connect (OIDC) support built into Leantime. No plugin is needed for the web app. This guide gives every step for doing it by hand. It also gives the prompts to use if an AI assistant is helping you.
@@ -93,7 +93,7 @@ Then apply the settings. In Docker, run `docker compose up -d`. A restart alone 
 
 ## Step 5: Test it
 
-1. Open Leantime's login page in a private browser window. Below the login form you'll see **OIDC Login**.
+1. Open Leantime's login page in a private browser window. Below the login form you'll see **Sign in with OIDC**.
 2. Click it and sign in with a Keycloak user. You land on the Leantime dashboard.
 3. As an administrator, open **Company → User Management** in Leantime: the new person is there with the default role. Change their role or add them to projects as usual.
 
@@ -113,7 +113,7 @@ The Keycloak user's **Email verified** is off. Turn it on (step 3), then sign in
 
 The callback address in Keycloak's **Valid redirect URIs** doesn't match Leantime's. Check `LEAN_APP_URL`: Leantime builds the callback from it, so `http://` versus `https://` or a missing port makes them differ.
 
-### The OIDC Login button doesn't appear
+### The Sign in with OIDC button doesn't appear
 
 `LEAN_OIDC_ENABLE` isn't `true`, or the container wasn't recreated after you changed `.env`.
 

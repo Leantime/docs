@@ -35,7 +35,7 @@ For game studios, software and product teams, and startups: you build something,
 
 ## Tips for product and game teams
 
-- **Open source and community projects:** set the project to **Everyone in this organization** and give contributors the **Editor** or **Commenter** role.
+- **Open source and community projects:** set the project to **Everyone in this workspace** and give contributors the **Editor** or **Commenter** role.
 - **Switch off what you don't use** on the project's **Modules** tab, like Time tracking if nobody bills hours.
 
 Back to [How should I organize my work in Leantime?](/getting-started/organize-your-work/)

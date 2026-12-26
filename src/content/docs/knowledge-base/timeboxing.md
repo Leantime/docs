@@ -39,9 +39,9 @@ Francesco Cirillo created the Pomodoro technique. It's time boxing in short bloc
 ## Doing it in Leantime
 
 - **Time-box a to-do:** open it and give **Work Start** and **Work End** a time under **Schedule**. A date without a time only plans the day (see [How do I plan time for a to-do?](/using-leantime/calendars/#how-do-i-plan-time-for-a-to-do)).
-- **Plan your day by dragging:** on [My Work](/using-leantime/my-work-dashboard/#how-do-i-plan-my-day-with-the-calendar-widget), drag a to-do from **My ToDos** onto a time in the Calendar widget. It becomes a block on your calendar. Drag the block to move it.
+- **Plan your day by dragging:** on [My Work](/using-leantime/my-work-dashboard/#how-do-i-plan-my-day-with-the-calendar-widget), drag a to-do from **My To-Dos** onto a time in the Calendar widget. It becomes a block on your calendar. Drag the block to move it.
 - **See your week:** [My Calendar](/using-leantime/calendars/) shows your time boxes next to due dates and your other events. Subscribe to it from Google, Outlook or Apple Calendar to see the blocks there too.
-- **Check how it went:** **Time boxed tasks completed** on My Work counts how many of today's time-boxed to-dos are done.
+- **Check how it went:** **Scheduled to-dos done today** on My Work counts how many of today's time-boxed to-dos are done.
 - **Short focus blocks:** the [Pomodoro plugin](/plugins/pomodoro/) adds a timer to My Work and can log the time to the to-do you're working on.
 
 ## Sources and further reading
