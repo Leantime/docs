@@ -44,7 +44,7 @@ In the Table or on the board, click **Filter** and choose **Archived** under **S
 
 - **Show only open work.** In a big project, set **Filter** in the Table or List to **Status: Not Done**.
 - **Use the board for very big projects.** From Leantime 3.19, the board loads its cards in parts. It opens faster than the Table.
-- **Close finished projects.** A closed project leaves your menus, and its to-dos leave My Work and other lists that cover all your projects. Everything in it stays (see [Should I close or delete a finished project?](/using-leantime/managing-projects/#should-i-close-or-delete-a-finished-project)).
+- **Close finished projects.** A closed project leaves your menus. Its to-dos leave My Work, the calendar and other lists that cover all your projects, so those pages have less to load. Everything in it stays (see [Should I close or delete a finished project?](/using-leantime/managing-projects/#should-i-close-or-delete-a-finished-project)).
 - **Pick a shorter time span.** In **Company → All Timesheets**, set the dates to the weeks you need (see [How do I see everyone's time?](/using-leantime/timesheets/#how-do-i-see-everyones-time)).
 - **Deactivate people who left.** They can't sign in, and their work stays. Plugin licenses count only active users (see [How do I deactivate or delete someone?](/using-leantime/user-management/#how-do-i-deactivate-or-delete-someone)).
 
