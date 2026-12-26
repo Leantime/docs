@@ -106,7 +106,9 @@ The top of the tab adds it up: spent out of budgeted, the percentage, and how ma
 
 A project's **Budget Cost** in its **Project Settings** becomes a budget line the first time you open Resources. When a project's people or budget aren't in the plan yet, a wand button with a number shows at the top right of the page. Click it to add them. When there's nothing new, it says **Up to date**.
 
-Amounts are in dollars. Leantime doesn't take spending from time logged or from anywhere else: you update **spent** yourself, for example from your accounting each month.
+Budget amounts are in dollars ($) only. You can't choose another currency.
+
+Leantime doesn't take spending from time logged or from anywhere else: you update **spent** yourself, for example from your accounting each month.
 
 ### How do I keep track of partners the program relies on?
 
