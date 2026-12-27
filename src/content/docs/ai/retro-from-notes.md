@@ -69,7 +69,7 @@ At the next retro, ask: "Which to-dos from the Sprint 1 retro are done?" Start t
 
 ## The same for a SWOT or another blueprint
 
-Every [blueprint](/using-leantime/blueprints/) works this way. Name the board type and paste your notes or a document:
+The other boards on the [Blueprints](/using-leantime/blueprints/) page work this way too, except the Logic Model. Name the board type and paste your notes or a document:
 
 ```
 Make a SWOT Analysis in Website Redesign from this planning doc.
