@@ -14,7 +14,7 @@ My Work is your personal start page: your to-dos from every project, your calend
 ## What do the numbers at the top mean?
 
 - **Time boxed tasks completed:** how many of today's to-dos with a set time are done. A set time is a **Work Start** or **Work End** time. To-dos planned for today without a time don't count (see [What do planned and time-boxed mean?](/using-leantime/task-management/#what-do-planned-and-time-boxed-mean)).
-- **To-dos done in the last 7 days:** to-dos assigned to you that moved to a done status in the past seven days, whoever moved them.
+- **To-dos done in the last 7 days:** your to-dos that moved to a done status in the past week.
 - **To-dos left:** your open to-dos across all projects.
 - **Goals you're helping with:** goals that your to-dos help reach.
 
