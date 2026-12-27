@@ -6,7 +6,7 @@ head:
     content: "How to install Leantime: Docker, server or shared hosting"
 ---
 
-Choose how to install Leantime on your own server (self-hosted). Check the [system requirements](/installation/system-requirements/) first. If you'd rather not run a server, [Leantime Cloud](https://leantime.io/pricing/) runs Leantime for you.
+Choose how to install Leantime on your own server (self-hosted). Check the [system requirements](/installation/system-requirements/) first. If you'd rather not run a server, [Leantime Cloud](https://leantime.io/pricing/) runs Leantime for you. Still deciding? See [what's free and what each plugin adds](/getting-started/compare-open-source-and-cloud/), or read the overview of [open source project management with Leantime](https://leantime.io/all-about-open-source-project-management/).
 
 - [Package based installation](/installation/package-installation/)
 - [Shared hosting (cPanel)](/installation/shared-hosting/)
