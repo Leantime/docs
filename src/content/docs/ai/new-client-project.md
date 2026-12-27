@@ -33,7 +33,7 @@ This guide needs Leantime Cloud, or Leantime 3.19 with MCP Server plugin 2.3.0 o
 | 1 | Say who the client is and what you agreed | Adds the client and their project |
 | 2 | Name the stages and dates | Adds a milestone for each |
 | 3 | List the first steps | Adds the to-dos and your team |
-| 4 | Check who can see the project | Nothing: you do this one in Leantime |
+| 4 | Check who can see the project | Nothing: check it yourself in Leantime |
 
 Adding a client needs the **Administrator** role or higher. Creating a project needs **Company Manager** or higher. Ask an administrator to add the client if you can't.
 
@@ -91,10 +91,6 @@ Never choose **Everyone in this organization** for client work. Every client's p
 ### Can the assistant add a client in Leantime?
 
 Yes, from Leantime 3.19. It adds the client's name. It also adds the email, phone and website if you give them. It needs your role to be Administrator or higher. It won't add a second client with the same name.
-
-### Can the assistant decide who sees the project?
-
-No. A new project starts visible only to its team. You change who can see it in the project's settings.
 
 ### How should I set up clients in Leantime?
 
