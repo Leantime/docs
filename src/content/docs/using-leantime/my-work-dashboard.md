@@ -14,7 +14,7 @@ My Work is your personal start page: your to-dos from every project, your calend
 ## What do the numbers at the top mean?
 
 - **Time boxed tasks completed:** how many of today's to-dos with a set time are done. A set time is a **Work Start** or **Work End** time. To-dos planned for today without a time don't count (see [What do planned and time-boxed mean?](/using-leantime/task-management/#what-do-planned-and-time-boxed-mean)).
-- **To-dos done in the last 7 days:** to-dos you finished this week.
+- **To-dos done in the last 7 days:** to-dos assigned to you that moved to a done status in the past seven days, whoever moved them.
 - **To-dos left:** your open to-dos across all projects.
 - **Goals you're helping with:** goals that your to-dos help reach.
 
@@ -35,7 +35,7 @@ AI assistants filling your list? See [Keep your projects healthy when AI assista
 
 ## How do I plan my day with the Calendar widget?
 
-Drag a to-do from My To-Dos onto a time in the Calendar widget. This blocks time for it ([time boxing](/knowledge-base/timeboxing/)). It also counts toward **Scheduled to-dos done today**. Switch between **Month**, **Week**, **Day** and **List** with the calendar button at the top of the widget.
+Drag a to-do from My To-Dos onto a time in the Calendar widget. This blocks time for it ([time boxing](/knowledge-base/timeboxing/)). If you put it on today, it adds to the total in **Scheduled to-dos done today**. It adds to the done number once its status counts as Done. Switch between **Month**, **Week**, **Day** and **List** with the calendar button at the top of the widget.
 
 For more on calendars, see [Calendars](/using-leantime/calendars/).
 
@@ -45,7 +45,7 @@ For more on calendars, see [Calendars](/using-leantime/calendars/).
 2. **Switch widgets on or off** in the Widget Manager: **My To-Dos**, **Calendar** and **My Projects** (your projects, favorites first). Some plugins add more widgets, like the [Pomodoro timer](#how-do-i-use-the-pomodoro-timer) and [Notes](/using-leantime/notes/). Leantime Cloud also has the [Daily Intention](#how-do-i-set-a-daily-intention).
 3. **Close the Widget Manager.**
 
-![The Widget Manager: switches for My To-Dos, Calendar and My Projects, and Reset Dashboard](/_images/using-leantime/leantime-my-work-widget-manager.webp)
+![The Widget Manager: a switch for each widget, and Reset Dashboard](/_images/using-leantime/leantime-my-work-widget-manager.webp)
 
 To move a widget, drag it by the dotted handle at its top left. To hide one or fit it to its content, use the **⋮** menu at its top right. **Reset Dashboard** in the Widget Manager puts everything back the way it started.
 

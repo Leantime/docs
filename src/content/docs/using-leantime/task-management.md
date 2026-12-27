@@ -164,7 +164,7 @@ Every project starts with **New**, **Blocked**, **In Progress**, **Waiting for A
 
 To rename, add, reorder or hide statuses, open **Project Settings → Statuses**. For each status you set its label, color, whether it shows as a board column, and how Reports count it (**Counts as**: New, In Progress, Done, or **Not counted**). A to-do in a status that counts as Done counts as finished in Reports and milestone progress. If you move it there while your timer runs on it, your timer stops. Other people's timers keep running. **Archived** can't be renamed or removed. You need the Company Manager role or higher.
 
-![The Statuses tab in Project Settings (outlined): each status with its position, label, color, how it counts in reports and whether it shows on the board](/_images/using-leantime/leantime-todo-status-settings.webp)
+![The to-do status settings in Project Settings (outlined): each status with its position, label, color, how it counts in reports and whether it shows on the board](/_images/using-leantime/leantime-todo-status-settings.webp)
 
 The **⋮** menu on a Kanban column has the same options for that column: **Edit Label** and **Add/Remove Columns**.
 

@@ -93,7 +93,7 @@ Then apply the settings. In Docker, run `docker compose up -d`. A restart alone 
 
 ## Step 5: Test it
 
-1. Open Leantime's login page in a private browser window. Below the login form you'll see **Sign in with OIDC**.
+1. Open Leantime's login page in a private browser window. Below the login form you'll see **Sign in with OIDC** (**OIDC Login** before Leantime 3.19).
 2. Click it and sign in with a Keycloak user. You land on the Leantime dashboard.
 3. As an administrator, open **Company → User Management** in Leantime: the new person is there with the default role. Change their role or add them to projects as usual.
 
@@ -112,6 +112,8 @@ The Keycloak user's **Email verified** is off. Turn it on (step 3), then sign in
 ### Keycloak says "Invalid parameter: redirect_uri"
 
 The callback address in Keycloak's **Valid redirect URIs** doesn't match Leantime's. Check `LEAN_APP_URL`: Leantime builds the callback from it, so `http://` versus `https://` or a missing port makes them differ.
+
+<span id="the-oidc-login-button-doesnt-appear"></span>
 
 ### The Sign in with OIDC button doesn't appear
 

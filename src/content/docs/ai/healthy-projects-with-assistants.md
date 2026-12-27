@@ -97,6 +97,8 @@ An assistant should ask what changed, not read every to-do each time. Ask things
 
 Leantime answers these with a short summary: what moved, what's stuck and what's waiting on you. A list of every to-do hides that in the details. Put the same rule in your assistant's standing instructions, so scheduled runs follow it too.
 
+<span id="how-do-i-see-one-project-in-my-todos"></span>
+
 ## How do I see one project in My To-Dos?
 
 Click the filter button at the top of **My To-Dos** and choose the project. Choose **All Projects** to see everything again. To group the list by **Project**, use the group button next to it. See [Where do I see all my to-dos in Leantime?](/using-leantime/my-work-dashboard/#where-do-i-see-all-my-to-dos-in-leantime)

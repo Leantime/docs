@@ -76,7 +76,7 @@ Every project has its own list of statuses. They're the columns you see on the t
 3. **Set Counts as** for each status: **New**, **In Progress**, **Done** or **Not counted**. This decides how to-dos in that status count in progress bars and reports.
 4. **To add a status,** click **Add Status** at the bottom. Then click **Save**.
 
-![The Statuses tab in Project Settings, with the first status's Counts as setting outlined](/_images/using-leantime/leantime-project-todo-statuses.webp)
+![The to-do status settings in Project Settings, with the first status's reporting setting outlined](/_images/using-leantime/leantime-project-todo-statuses.webp)
 
 The **Archived** status can't be renamed or removed.
 

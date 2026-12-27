@@ -41,7 +41,9 @@ Open the to-do's ⋮ menu and click **Start timer** under **Track Time**. The me
 
 An open to-do has its ⋮ menu at the top right, next to the close button. **Start timer** is under **Track Time** there too.
 
-![An open to-do in Leantime: its menu at the top right, with Start timer under Track Time outlined](/_images/using-leantime/leantime-timer-open-todo-menu.webp)
+![An open to-do in Leantime: its menu at the top right, with the timer item under Track Time outlined](/_images/using-leantime/leantime-timer-open-todo-menu.webp)
+
+<span id="how-do-i-start-it-from-my-todos"></span>
 
 ## How do I start it from My To-Dos?
 
@@ -66,7 +68,7 @@ You can stop it in any of these ways:
 
 No. You have one timer at a time. While it runs, other to-dos show **Timer set on another To-Do** instead of **Start timer**. In **My To-Dos,** they show a small clock icon instead of the play button. Stop the running timer first, then start the next one.
 
-![My To-Dos while a timer runs: a stop button on the to-do being timed, and a clock icon on the others](/_images/using-leantime/leantime-timer-one-at-a-time.webp)
+![The to-do list on My Work while a timer runs: a stop button on the to-do being timed, and a clock icon on the others](/_images/using-leantime/leantime-timer-one-at-a-time.webp)
 
 ## How do I start it with the Pomodoro timer?
 

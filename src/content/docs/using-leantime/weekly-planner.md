@@ -105,6 +105,8 @@ The new to-do is planned for that day. It has no due date. The **+** next to **A
 
 ![Adding a to-do to Tuesday: the title field and the project picker under Tuesday's name](/_images/using-leantime/leantime-weekly-planner-add-todo.webp)
 
+<span id="how-do-i-plan-a-to-do-from-my-todos"></span>
+
 ## How do I plan a to-do from My To-Dos?
 
 You don't have to open the planner. In the **My To-Dos** widget on [My Work](/using-leantime/my-work-dashboard/), open a to-do's **⋮** menu and choose **Plan**:
