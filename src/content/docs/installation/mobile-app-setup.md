@@ -9,7 +9,7 @@ glance:
   level: "Some experience"
   needs:
     - "An administrator account on a self-hosted Leantime, 3.10.2 or later (3.16.0 or later for phone notifications)"
-    - "A license for the [Advanced Authentication](/plugins/advanced-authentication/) plugin"
+    - "A license for the paid [Advanced Authentication](/plugins/advanced-authentication/) plugin"
     - "HTTPS with a certificate from a public authority"
   where:
     - "Leantime, under **Company → Leantime Apps**, to install the plugin"
@@ -40,7 +40,7 @@ Still not working? Find the app's message in [What does the app's error message 
 | --- | --- | --- |
 | **Leantime 3.10.2 or later** | Everything in the app | Advanced Authentication needs it. |
 | **Leantime 3.16.0 or later** | Phone notifications | Earlier versions push every change in a project to everyone on it. |
-| **The [Advanced Authentication](/plugins/advanced-authentication/) plugin, enabled, with a valid license** | Everything in the app | It signs the app in with its own token, so the app never stores anyone's password. Access can be revoked without changing the password. The relay for phone notifications checks the same license. See [installing a plugin](/installation/plugin-installation/). |
+| **The paid [Advanced Authentication](/plugins/advanced-authentication/) plugin, enabled, with a valid license** | Everything in the app | It signs the app in with its own token, so the app never stores anyone's password. Access can be revoked without changing the password. The relay for phone notifications checks the same license. See [installing a plugin](/installation/plugin-installation/). |
 | **HTTPS with a certificate from a public authority,** such as Let's Encrypt, at an address phones can reach | Signing in | Phones don't accept self-signed certificates. A certificate from your own authority works only once it's installed and trusted on each phone. |
 | **Outgoing HTTPS to `accounts.leantime.io`** | Phone notifications | Your server sends notifications through Leantime's relay (see below). |
 
