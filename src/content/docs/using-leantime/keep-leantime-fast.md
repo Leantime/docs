@@ -38,7 +38,7 @@ In Leantime, you archive one to-do at a time. If you've [connected an AI assista
 
 ## How do I find or bring back an archived to-do?
 
-In the Table or on the board, click **Filter** and choose **Archived** under **Status**. To bring a to-do back, give it another status.
+Switch to the **Table** view. Click **Filter**, choose **Archived** under **Status** and click **Search**. To bring a to-do back, give it another status. The board has no Archived column, so it never shows them.
 
 ## What else helps?
 
