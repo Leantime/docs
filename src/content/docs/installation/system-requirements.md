@@ -8,6 +8,8 @@ head:
 
 Leantime needs **PHP 8.2 or later** and a database (**MySQL 8.0+**, **MariaDB 10.6+** or **PostgreSQL**), or a machine that runs **Docker**. These requirements apply to Leantime 3.2 and later. PostgreSQL works from Leantime 3.7.
 
+**For the phone app**, your server also needs the paid Advanced Authentication plugin. See [Set up the mobile app](/installation/mobile-app-setup/).
+
 ## What do I need to run Leantime with Docker?
 
 - **Docker with Docker Compose.** The official image [`leantime/leantime`](https://hub.docker.com/r/leantime/leantime) already contains PHP, the web server and every PHP extension Leantime needs. It runs on amd64 and ARM (arm64 and 32-bit arm), so it works on Raspberry Pi, Apple Silicon and ARM cloud servers.
