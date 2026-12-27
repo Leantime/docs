@@ -36,7 +36,7 @@ Add her to the Website Redesign and Harbor Coffee projects.
 **The assistant tells you what inviting means first.** It says how many active users you'll have once Rosa accepts. It says that plugins are licensed per user, so a plugin can turn off if you go over its licence. Its data is kept. Then it waits. Say yes, and Leantime emails Rosa an invitation to set her password.
 
 - **Pick the role.** Editor is the usual role for someone who does the work. You can't give a role above your own. See [Roles](/using-leantime/user-management/#roles).
-- **Already in Leantime?** Then there's nothing to invite. Ask the assistant to add them to the projects instead. If you try to invite them, the assistant tells you the email is already used.
+- **Already in Leantime?** Then there's nothing to invite. Ask the assistant to add them to the projects instead. If you try to invite them, the assistant still explains inviting first. After your yes, it tells you the email is already used.
 
 ## Step 2: Give them a first week
 
@@ -62,7 +62,7 @@ Open the project's settings and go to the **Team** tab. Rosa is on the list. It 
 
 - **The invitation never arrives:** see [Not getting emails from Leantime](/using-leantime/missing-emails/). An Administrator can also copy the invitation link from User Management and send it to her.
 - **The assistant can't invite people:** your role is below Company Manager. Ask an Administrator.
-- **A to-do can't be assigned to her:** she isn't on that project's team yet. Ask the assistant to add her first. See [Set up a project for someone else](/ai/project-for-someone-else/).
+- **A to-do can't be assigned to her:** she isn't on that project's team yet. Once she has accepted the invitation, ask the assistant to add her. Before that, add her in the project's **Team** tab. Naming her projects in the invitation, as in Step 1, avoids this. See [Set up a project for someone else](/ai/project-for-someone-else/).
 
 ## Questions people ask
 
