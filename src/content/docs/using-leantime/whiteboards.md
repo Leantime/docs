@@ -44,7 +44,7 @@ From Whiteboards 1.7.0, the editor also has elbow arrows, flowcharts, search, im
 
 ## Can I turn a diagram written as text into shapes?
 
-Yes, from Whiteboards 1.7.0. **Text to diagram** turns a Mermaid flowchart, sequence, class, ER or state diagram into shapes you can move and edit. Your AI assistant can write that text for you.
+Yes, from Whiteboards 1.7.0. **Text to diagram** turns a Mermaid flowchart, sequence, class, ER or state diagram into shapes you can move and edit. Your AI assistant can add the whole diagram for you (see [Draw a flowchart by describing it](/ai/flowchart-from-description/)).
 
 ## What's in the Library?
 

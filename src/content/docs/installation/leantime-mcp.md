@@ -599,6 +599,7 @@ For questions about Leantime itself, point your assistant to these docs. [`docs.
 | `getWhiteboards`, `getWhiteboardText` | Lists whiteboards, or reads one | Reads |
 | `createWhiteboard` | Creates a whiteboard | Adds |
 | `addWhiteboardNotes` | Adds sticky notes to a whiteboard | Adds |
+| `addWhiteboardDiagram` | Adds a diagram, like a flowchart, to a whiteboard (Whiteboards 1.7.0) | Adds |
 
 ### Custom Fields plugin
 
