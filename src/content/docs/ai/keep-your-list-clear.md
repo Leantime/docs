@@ -136,8 +136,12 @@ Make one numbered list in three groups:
 For each one, suggest: keep with a new date, hand to the agent
 tagged "agent-site", or archive, with a few words on why.
 Don't change anything until I answer.
+When you hand one to an agent, replace any other agent's tag and
+keep the other tags. If it's Blocked or Waiting for Approval, ask me
+for the answer first. Add it as a comment, then set it to New.
 ```
 
+- **One agent's tag per to-do.** With two agents' tags on it, both can pick it up. The ready-made request adds the new tag and keeps the others, so tell it which tag to take off.
 - **Unassigned agent work isn't in the list.** Both requests look at your own to-dos. To include the rest, add: "Also look at to-dos tagged agent-site that nobody is assigned to."
 - **A long list:** the assistant shows the 15 that matter most in each group and says how many more there are.
 
@@ -158,7 +162,7 @@ Yes. Open the project's **To-Dos** and switch to the **Table** view. Click **Fil
 ![The To-Dos Table view in Leantime with the filter open: Maya Chen under User and Not Done under Status, with Filter and Search outlined](/_images/ai/leantime-ai-clear-list-filter.webp)
 
 - To keep a to-do, give it a new due date.
-- To hand it to an agent, add the agent's tag and remove another agent's tag. If it's **Blocked** or **Waiting for Approval**, set it back to **New**.
+- To hand it to an agent, add the agent's tag and remove another agent's tag. If it's **Blocked** or **Waiting for Approval**, write your answer or the changes you want in a comment first. Then set it back to **New**.
 - To clear it, set its status to **Archived**.
 
 To carry over a sprint, see [What happens when a sprint ends?](/using-leantime/sprints/#what-happens-when-a-sprint-ends) To see one milestone's to-dos, use **Filter → Milestone** (see [How do I add to-dos to a milestone?](/using-leantime/roadmap-planning/#how-do-i-add-to-dos-to-a-milestone)).
