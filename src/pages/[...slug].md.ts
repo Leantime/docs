@@ -37,11 +37,26 @@ function plainMarkdown(body: string): string {
 		.trim() + '\n';
 }
 
+/**
+ * Note boxes (:::note, :::tip, :::caution, :::danger) become Markdown quotes that start with a bold
+ * label, like "> **Caution: Archived counts as Done**". Tools that read the copy may not know `:::`.
+ */
+function noteBoxes(body: string): string {
+	return body.replace(
+		/^([ \t]*):::(note|tip|caution|danger)(?:\[(.*)\])?[ \t]*\n([\s\S]*?)\n[ \t]*:::[ \t]*$/gm,
+		(_box, indent: string, type: string, title: string | undefined, text: string) => {
+			const label = type[0].toUpperCase() + type.slice(1);
+			const lines = [`**${title ? `${label}: ${title}` : label}**`, '', ...text.trim().split('\n')];
+			return lines.map((line) => `${indent}> ${line.startsWith(indent) ? line.slice(indent.length) : line}`.trimEnd()).join('\n');
+		},
+	);
+}
+
 export const GET: APIRoute<{ entry: CollectionEntry<'docs'> }> = ({ props }) => {
 	const { entry } = props;
 	const url = `${SITE}/${entry.id}/`;
 	// Root-relative links and images become absolute, so the file still works when copied elsewhere.
-	const source = entry.body ?? '';
+	const source = noteBoxes(entry.body ?? '');
 	const absolute = (text: string) => text.replace(/(\]\(|src=["'])\//g, `$1${SITE}/`);
 	const text = entry.id === 'whats-new' ? whatsNewMarkdown() : entry.id === 'plugins/whats-new' ? pluginUpdatesMarkdown() : entry.filePath?.endsWith('.mdx') ? plainMarkdown(source) : source;
 	// A picture written as <img> to set its width becomes a normal Markdown picture.
