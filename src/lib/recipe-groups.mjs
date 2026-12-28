@@ -33,6 +33,7 @@ export const AI_RECIPE_GROUPS = [
 			'ai/emails-to-tasks|Emails to tasks',
 			'ai/new-client-project|Set up a new client',
 			'ai/project-for-someone-else|A project for a teammate',
+			'ai/welcome-a-new-teammate|Welcome a new teammate',
 			'ai/check-your-weeks-time|Check your week\'s time',
 			'ai/invoice-from-timesheets|An invoice from timesheets',
 			'ai/goals-check-in|Goals and a weekly check-in',
