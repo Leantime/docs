@@ -57,7 +57,9 @@ that to the Decisions in "Online ordering: spec". Move any payment
 to-dos to phase 2.
 ```
 
-The assistant adds to the end of a doc. It doesn't rewrite what's there. To change the scope at the top, edit the doc in Leantime (see [Docs](/using-leantime/docs/)).
+From Leantime 3.19, the assistant can also change what's already in a doc. For example, it can update the scope at the top. A change replaces the doc's whole text, so ask it to show you the new text first. Each change is kept in the doc's history. On 3.18, it can only add to the end. Change the rest in Leantime (see [Docs](/using-leantime/docs/)).
+
+Deleting a doc can't be undone. The assistant asks you first.
 
 ## Start every phase with a plan to-do
 
@@ -123,6 +125,7 @@ The same shape works for anything with phases. You get a doc, a milestone per ph
 ## Related
 
 - [Turn a brain dump into a project](/ai/brain-dump-to-project/)
+- [Sort your ideas and pick what to do next](/ai/sort-your-ideas/)
 - [Turn a plan into a milestone you can track](/ai/plan-to-milestone/)
 - [Keep a decision log your AI assistant can read](/ai/decision-log/)
 - [Give each AI agent its own to-do list](/ai/agent-todo-lists/)

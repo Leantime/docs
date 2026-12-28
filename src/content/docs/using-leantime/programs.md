@@ -46,12 +46,12 @@ A project belongs to one program at a time. A program can itself sit under a [st
 
 - **Dashboard:** a card for each project, with its progress, status and team.
 - **Projects:** the projects as a board, with a column for each project status.
-- **Tasks:** every to-do from every project in the program, as **Kanban**, **Table** or **List**. The Kanban columns group to-dos by stage (New, In Progress and Done), so projects with their own statuses still line up. Each card shows its project and its own status.
+- **Tasks:** every to-do from every project in the program, as **Board**, **Table** or **List**. The Board columns group to-dos by stage (New, In Progress and Done), so projects with their own statuses still line up. Each card shows its project and its own status.
 - **Timeline:** every project and its milestones on one chart. Change the scale with **Timeframe**: day, week or month.
 
-![A program's to-dos on one Kanban board, from both of its projects, with Tasks outlined in the menu](/_images/plugins/leantime-program-kanban-board.webp)
+![A program's to-dos on one board, from both of its projects, with Tasks outlined in the menu](/_images/plugins/leantime-program-kanban-board.webp)
 
-![A program's Gantt timeline: both projects and their milestones from October to May](/_images/plugins/leantime-program-gantt-timeline.webp)
+![A program's Gantt timeline: both projects and their milestones from December to June](/_images/plugins/leantime-program-gantt-timeline.webp)
 
 ## Can projects in a program share sprints?
 
@@ -65,7 +65,7 @@ A program has its own **Goals**, like a project does (see [Goals](/using-leantim
 
 **Resources** (in beta) shows whether the program has what its work needs: how many hours each person has, how many they're booked for on each project, and how much time they've logged this week. It also tracks the program's [budget](#how-do-i-track-the-programs-budget) and the [outside partners](#how-do-i-keep-track-of-partners-the-program-relies-on) it relies on.
 
-![A program's Resources page: 80 of 112 hours a week allocated (outlined), hours logged this week, and planned against logged per project](/_images/plugins/leantime-program-resource-capacity.webp)
+![A program's Resources page: 94 of 108 hours a week allocated (outlined), hours logged this week, and planned against logged per project](/_images/plugins/leantime-program-resource-capacity.webp)
 
 1. **Click Resources** in the program menu. The first time, Leantime adds everyone on the program's projects for you. It also adds a budget line for each project that has a budget. To add someone else, use **Add Person** on the **People** tab.
 2. **Book their hours:** on the **People** tab, click the bar next to a person, enter the hours a week they'll spend on each project, and click **Done**.
@@ -73,6 +73,8 @@ A program has its own **Goals**, like a project does (see [Goals](/using-leantim
    - **Allocated:** the hours booked, out of everyone's weekly hours added together.
    - **Actual (this wk):** the time logged this week on the program's to-dos.
    - **Projects:** planned against logged hours for each project.
+
+A new grant? An AI assistant connected to Leantime can set up the program's people, budget and partners from your award letter. See [Set up a new grant after the award](/ai/set-up-a-new-grant/).
 
 ### Where do each person's hours come from?
 
@@ -86,6 +88,8 @@ The **Employment type** on their user shows as a badge next to the hours: **FTE*
 Yes. A person's hours are added up across all the projects in the program. If another program's Resources books them too, the People tab shows those hours as "8h elsewhere". They count against the person's weekly hours as well. It doesn't say which program, so no one sees work on programs they can't open.
 
 When the total goes past their weekly hours, the People tab shows how far over they are, like "4h over capacity".
+
+![A program's People tab: four people with the hours booked on each project and logged this week, and Priya Nair 4h over capacity](/_images/plugins/leantime-program-resource-people.webp)
 
 Only hours booked on Resources count. Time estimates on to-dos don't count. Neither do projects that aren't in a program.
 
@@ -104,7 +108,9 @@ The top of the tab adds it up: spent out of budgeted, the percentage, and how ma
 
 A project's **Budget Cost** in its **Project Settings** becomes a budget line the first time you open Resources. When a project's people or budget aren't in the plan yet, a wand button with a number shows at the top right of the page. Click it to add them. When there's nothing new, it says **Up to date**.
 
-Amounts are in dollars. Leantime doesn't take spending from time logged or from anywhere else: you update **spent** yourself, for example from your accounting each month.
+Budget amounts are plain numbers. There's no currency setting, and Leantime doesn't convert anything. Type amounts in your own currency. The Budget tab shows them with a $ sign.
+
+Leantime doesn't take spending from time logged or from anywhere else: you update **spent** yourself, for example from your accounting each month.
 
 ### How do I keep track of partners the program relies on?
 

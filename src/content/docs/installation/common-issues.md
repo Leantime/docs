@@ -200,6 +200,14 @@ Your Apache or IIS configuration only allows GET and POST. Leantime uses all HTT
 
 Leantime refused a form submission because it seemed to come from another site. This happens when the address in the browser doesn't match `LEAN_APP_URL`, for example `http://` versus `https://`, a different port, or a proxy that changes the host name. Fix `LEAN_APP_URL` (and the proxy's `Host` header).
 
+## Speed
+
+### Leantime is slow or pages hang
+
+1. **Every page loads until it times out?** If you use Redis, set `LEAN_REDIS_SCHEME`. Without it, Leantime connects with TLS. A Redis without TLS never answers (see [How do I turn on Redis?](/installation/scheduled-jobs-and-redis/#how-do-i-turn-on-redis)).
+2. **Update to Leantime 3.19 or later.** It makes the board, My Work and All Timesheets faster (see the [upgrade guide](/installation/upgrade-guide/)).
+3. **Only big projects are slow?** Finished to-dos stay in the Table and List until they're archived. Archive the old ones (see [Keep Leantime fast](/using-leantime/keep-leantime-fast/)).
+
 ## Still stuck?
 
 Search for your error message, then ask the community.
