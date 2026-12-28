@@ -5,7 +5,7 @@ head:
   - tag: title
     content: "Upgrade Leantime: new version and database update"
 edition: self-hosted
-checked: "3.18"
+checked: "3.19"
 glance:
   minutes: 15
   maxMinutes: 45
@@ -74,7 +74,7 @@ These steps are for the [Docker Compose setup](/installation/docker/). Your data
 
 1. Go to the folder with your `docker-compose.yml` and `.env` files.
 2. Choose the version. The image is `leantime/leantime:${LEAN_VERSION:-latest}`:
-   - To get a specific version, set it in `.env`, for example `LEAN_VERSION=3.18.0`.
+   - To get a specific version, set it in `.env`, for example `LEAN_VERSION=3.19.1`.
    - Without `LEAN_VERSION`, Docker uses `latest`.
 3. Download the new image and replace the container:
 
@@ -137,7 +137,7 @@ Use these steps if you can't use Docker or the updater, for example on shared ho
 2. Unzip it into a new, empty folder. The zip has no folder of its own, so name one:
 
    ```bash
-   unzip Leantime-v3.18.0.zip -d /var/www/leantime-new
+   unzip Leantime-v3.19.1.zip -d /var/www/leantime-new
    ```
 
 3. Stop changes to your data while you copy it. Stop the web server, and pause the [cron job](/installation/configuration/#cron-jobs) that runs Leantime's scheduled jobs. Otherwise a file someone uploads now stays behind in the old folder. You can't stop the web server on shared hosting. There, upgrade when nobody is using Leantime.
@@ -178,6 +178,13 @@ If you set a version number for Docker, or install by hand, Leantime doesn't upd
 ## What changed between versions?
 
 The notes below are the changes that affect an upgrade. Changes for plugin developers are in the [release notes](https://github.com/Leantime/leantime/releases).
+
+### 3.19
+
+- **Make a backup first and plan a quiet moment (3.19.0).** The database update copies some large tables once on MySQL and MariaDB, so it needs free disk space. If the backup before the update fails, the update stops. Fix the reason it shows, or make your own backup and update with `--skipDbBackup`.
+- **Email addresses with accents (3.19.1, MySQL and MariaDB).** é and e are now different letters in an email address, as on PostgreSQL. To find addresses with accents first, run `SELECT id, username FROM zp_user WHERE username <> CONVERT(username USING ascii);`. No rows means there's nothing to do. People with an accent in their address type it when they sign in. With a sign-in provider, check that it sends the same spelling as Leantime. If it doesn't, the sign-in fails with a message. An administrator then changes the address under **Users**.
+- **Sign-in providers and two-factor codes (3.19.1).** Sign-ins through a provider no longer ask for Leantime's two-factor code. OIDC changes when you update Leantime. Google, Microsoft, SAML and the others change with Advanced Authentication 1.6.1. If your provider doesn't ask for a second step, turn that on there before you update.
+- **Plugins:** with 3.19.0, update MCP Server 2.3.0, Custom Fields 1.8.0, Notes 1.6.0, Programs 1.8.0, Strategy Pro 1.8.0 and Whiteboards 1.7.0. With 3.19.1, update Strategy Pro 1.8.1, Programs 1.8.1, Weekly Planner 1.0.3, Advanced Authentication 1.6.1, Notes 1.6.1, Custom Fields 1.8.1 and Recurring Tasks 1.5.2.
 
 ### 3.18
 

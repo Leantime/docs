@@ -101,11 +101,11 @@ To choose between a plugin and a bundle, see [Buy a plugin from the Leantime Mar
 
 1. Back in Leantime, click **Already bought it? Install it** in the plugin's window. Or open the **Manage** tab. Each plugin you don't have yet has a **License key** box.
 2. Paste your key into the box next to the plugin and click **Install**. Leantime installs a version that works with your Leantime version.
-3. When it's done, the row asks "Installed. Turn it on now?". Click **Turn on** to start using it. Or click **Not now** and turn it on later.
+3. When it's done, click **Turn on** in the plugin's row to start using it. Or turn it on later.
 
-![The Manage tab with no plugins installed: a License key box and an Install button next to each plugin](/_images/installation/leantime-plugins-manage-paste-key.webp)
+![More plugins on the Manage tab: a License key box and an Install button next to each plugin](/_images/installation/leantime-plugins-manage-paste-key.webp)
 
-![A plugin just installed, asking Installed. Turn it on now? with Turn on and Not now](/_images/installation/leantime-plugins-installed-turn-on.webp)
+![The Manage tab: Bought a bundle? with a Bundle key box and Install all at the top, then Notes installed with a Turn on button in its row](/_images/installation/leantime-plugins-installed-turn-on.webp)
 
 Some plugins say what turning them on changes. For example, MCP Server says that anyone with an account can then connect an AI assistant. If the key isn't accepted, the row says why (see [License Key Not Recognized](#license-key-not-recognized)).
 
@@ -115,7 +115,21 @@ Leantime stores the key with the plugin, so updates don't ask for it again. For 
 
 ### Installing with a bundle key
 
-Your bundle key works for every plugin in the bundle. Paste it next to the first plugin and click **Install**. Leantime can then ask "Bought a bundle?" and offer **Use this key for the rest**. That puts the key in the other empty boxes on the page. Then click **Install** next to each plugin you want.
+On Leantime 3.19.1 or later, one bundle key installs the whole bundle:
+
+1. Go to **Company → Plugins** and open the **Manage** tab.
+2. Paste your bundle key under **Bought a bundle?** at the top and click **Install all**. Leantime installs each plugin in the bundle, one after the other. When it's done, it says how many were installed, for example "12 of 12 installed".
+3. Click **Turn on all** next to **Installed**. It turns on the plugins you just installed.
+
+**Turn on all** leaves three plugins off on purpose, because they affect your whole team:
+
+- **Advanced Authentication** can change how everyone signs in. The mobile app needs it to sign in.
+- **CalDAV Calendar Sync** opens a calendar address on your server that accepts Leantime passwords.
+- **MCP Server** lets anyone with an account connect an AI assistant that reads and changes what they can.
+
+When you're ready, turn each one on with **Turn on** in its row.
+
+**On Leantime 3.19.0:** paste the bundle key next to the first plugin and click **Install**. Leantime then offers **Use this key for the rest**, which puts the key in the other empty boxes. Click **Install** next to each plugin you want.
 
 ### On Leantime 3.18 or older
 
@@ -217,7 +231,7 @@ Leantime needs `name`, `description`, `version`, `homepage` and `authors` to lis
 
 1. Go to **Company → Plugins** and open the **Manage** tab.
 2. Your plugin is listed with an **Install** button and no key box. Click **Install**.
-3. When it asks "Installed. Turn it on now?", click **Turn on**.
+3. When it's installed, click **Turn on** in its row.
 
 On Leantime 3.18 or older, go to **Company → Leantime Apps → My Apps**. Click **Activate** next to the plugin under **Downloaded Plugins**, then **Enable**.
 
@@ -225,7 +239,7 @@ On Leantime 3.18 or older, go to **Company → Leantime Apps → My Apps**. Clic
 
 ## Plugin Bundles
 
-[Bundles](https://marketplace.leantime.io/product-category/plugins/bundles/) get you several plugins for one team size in one purchase. Your bundle key works for every plugin in the bundle. Each plugin also has its own key. You install each plugin on its own, with either key (see [Installing with a bundle key](#installing-with-a-bundle-key)).
+[Bundles](https://marketplace.leantime.io/product-category/plugins/bundles/) get you several plugins for one team size in one purchase. Your bundle key works for every plugin in the bundle. Each plugin also has its own key. On Leantime 3.19.1 or later, **Install all** installs the whole bundle with the bundle key. On older versions, you install each plugin on its own, with either key (see [Installing with a bundle key](#installing-with-a-bundle-key)).
 
 ---
 
