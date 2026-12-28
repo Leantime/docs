@@ -16,7 +16,7 @@ Use **+ New**, or add one straight into a column:
 
 - **From anywhere on the page:** click **+ New → Add To-Do**. A window opens where you fill in everything at once.
 - **Straight into a column:** click the **+** next to a Kanban column's name. It shows when you point at the column. On a board grouped with **Group By**, each swimlane has its own **+** at the top of each column. Before Leantime 3.18, it's **Add To-Do** at the top of the column. Type the title and press **Enter**. **Shift+Enter** saves it and starts the next one. **Esc** cancels (see [Keyboard shortcuts](/using-leantime/keyboard-shortcuts/)). The to-do starts in that column's status and is assigned to you.
-- **In the List view:** type in the **Add a to-do** box.
+- **In the List view:** type the title in the **Add a to-do** box and click **Save**.
 
 Adding to-dos needs the Editor role or higher.
 
@@ -136,11 +136,11 @@ Yes, for the details your team tracks that Leantime doesn't have a field for, li
 
 Switch between them at the top left of the To-Dos page. Leantime opens the one you used last.
 
-- **Kanban:** a column per status. Drag a card to change its status. Change a card's milestone, effort, priority or assignee from its chips, without opening it. **Board settings**, the gear at the top right, chooses what each card shows and how cards are sorted (before Leantime 3.18, the **Cards** menu). Click a column's name to highlight that column. Click it again to show all columns the same.
+- **Board:** a column per status. Drag a card to change its status. Change a card's milestone, effort, priority or assignee from its chips, without opening it. **Board settings**, the gear at the top right, chooses what each card shows and how cards are sorted (before Leantime 3.18, the **Cards** menu). Click a column's name to highlight that column. Click it again to show all columns the same.
 - **Table:** one row per to-do, with columns you can sort and hide (**Columns**), and **Export** to a CSV file.
 - **List:** to-dos on the left. Click one to edit it on the right.
 
-On a phone, the table has too many columns to read. From Leantime 3.19, phones show Kanban and List only. A link to the table opens the List view instead, with the same filters. Tap a to-do in the list to open it.
+On a phone, the table has too many columns to read. From Leantime 3.19, phones show Board and List only. A link to the table opens the List view instead, with the same filters. Tap a to-do in the list to open it.
 
 The timeline isn't here. It's under **Milestones** in the project menu. There, **Show Tasks** adds to-dos to it.
 

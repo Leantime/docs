@@ -39,12 +39,14 @@ Use the **Discussion** at the bottom of the idea to talk it over with the team.
 
 Got a long list of ideas? An AI assistant connected to Leantime can put them on a board and help you sort them. See [Sort your ideas and pick what to do next](/ai/sort-your-ideas/).
 
-## Wall or Kanban?
+<span id="wall-or-kanban"></span>
+
+## Wall or Board?
 
 Switch views at the top of the page:
 
 - **Wall:** all ideas as cards, for browsing and collecting.
-- **Kanban:** the ideas sorted into columns by status, for moving them forward.
+- **Board:** the ideas sorted into columns by status, for moving them forward.
 
 Leantime opens the view you used last.
 

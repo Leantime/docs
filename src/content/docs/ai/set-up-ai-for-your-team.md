@@ -81,9 +81,9 @@ Open each project's settings and check **Who can access this project?**
 
 - **Only the users I choose under 'Team'** keeps it to the team. New projects start here.
 - **Everyone assigned to this client** also lets in the client's people.
-- **Everyone in this organization** lets in everyone with a Leantime account, and their assistants.
+- **Everyone in this workspace** lets in everyone with a Leantime account, and their assistants.
 
-Keep client work and private projects off **Everyone in this organization** (see [Who can see a project?](/using-leantime/user-management/#who-can-see-a-project)).
+Keep client work and private projects off **Everyone in this workspace** (see [Who can see a project?](/using-leantime/user-management/#who-can-see-a-project)).
 
 ## Step 4: Share the rules with your team
 
