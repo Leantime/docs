@@ -78,7 +78,7 @@ Do this one in Leantime. Open the project's settings and check **Who can access 
 
 Want the client's people to follow along? Choose **Everyone assigned to this client**. Then add their people to the client with the **Commenter** or **Read Only** role. See [How do I let a client see only their own projects in Leantime?](/using-leantime/managing-clients/#how-do-i-let-a-client-see-only-their-own-projects-in-leantime)
 
-Never choose **Everyone in this organization** for client work. Every client's people would see it.
+Never choose **Everyone in this workspace** for client work. Every client's people would see it.
 
 ## What can go wrong?
 

@@ -269,7 +269,7 @@ Not directly. Each project has one set of to-do statuses. However, you can use m
 ### How do I track time on a to-do?
 
 Three ways:
-1. **Timer:** open the to-do's ⋮ menu and click **Start Work**. The timer shows at the top of the page while it runs.
+1. **Timer:** open the to-do's ⋮ menu and click **Start timer**. The timer shows at the top of the page while it runs.
 2. **On the to-do:** open its **Time Tracking** tab and enter the hours.
 3. **A week at a time:** click **My Work**, then **Timesheets**.
 
