@@ -86,7 +86,7 @@ A strategy's report works as your impact report on screen. To turn it into a wri
 
 ![A strategy report's Overview: milestones completed, goals on track, hours logged, projects that need an update, and theory health](/_images/plugins/leantime-strategy-report-overview.webp)
 
-![A program report's Resources & Coverage tab: people at 71% of capacity, weekly hours per project, and a capacity gap](/_images/plugins/leantime-program-report-resources.webp)
+![A program report's Resources & Coverage tab: people at 87% of capacity, budget and partners, weekly hours per project, and one person booked over their hours](/_images/plugins/leantime-program-report-resources.webp)
 
 At the top right, the report says **On track**, **At risk** or **Off track**. It comes from the latest status update on the program or strategy. Without one, it comes from its goals. The line under it says which. Open the menu (⋮) to set it yourself under **Set verdict**, go back to the calculated one with **Revert to metrics**, or **Print** the report or save it as a PDF.
 
