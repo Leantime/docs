@@ -13,14 +13,14 @@ My Work is your personal start page: your to-dos from every project, your calend
 
 ## What do the numbers at the top mean?
 
-- **Time boxed tasks completed:** how many of today's to-dos with a set time are done. A set time is a **Work Start** or **Work End** time. To-dos planned for today without a time don't count (see [What do planned and time-boxed mean?](/using-leantime/task-management/#what-do-planned-and-time-boxed-mean)).
+- **Scheduled to-dos done today:** how many of today's to-dos with a set time are done. A set time is a **Planned date** or **Planned until** time. To-dos planned for today without a time don't count (see [What do planned and time-boxed mean?](/using-leantime/task-management/#what-do-planned-and-time-boxed-mean)).
 - **To-dos done in the last 7 days:** your to-dos that moved to a done status in the past week.
 - **To-dos left:** your open to-dos across all projects.
 - **Goals you're helping with:** goals that your to-dos help reach.
 
 ## Where do I see all my to-dos in Leantime?
 
-My To-Dos lists the to-dos assigned to you, from every project.
+My To-Dos lists the to-dos assigned to you, from every project. From Leantime 3.19, it opens quickly even when the list is long. More to-dos load as you scroll down.
 
 - **Group them** with the group button at the top of the widget: by **Due Dates**, **Project** or **Priority**.
 - **Show one project** with the filter button next to it.
@@ -35,7 +35,7 @@ AI assistants filling your list? See [Keep your projects healthy when AI assista
 
 ## How do I plan my day with the Calendar widget?
 
-Drag a to-do from My To-Dos onto a time in the Calendar widget. This blocks time for it ([time boxing](/knowledge-base/timeboxing/)). If you put it on today, it adds to the total in **Scheduled to-dos done today**. It adds to the done number once its status counts as Done. Switch between **Month**, **Week**, **Day** and **List** with the calendar button at the top of the widget.
+Drag a to-do from My To-Dos onto a time in the Calendar widget. This blocks time for it ([time boxing](/knowledge-base/timeboxing/)). If you put it on today, it adds to the total in **Scheduled to-dos done today**. It adds to the done number once its status counts as Done. Switch between **Month**, **Week**, **Day** and **List** with the calendar button at the top of the widget. To see which project a to-do belongs to, hold the pointer over it (Leantime 3.19 and later).
 
 For more on calendars, see [Calendars](/using-leantime/calendars/).
 

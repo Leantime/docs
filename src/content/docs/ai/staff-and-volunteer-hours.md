@@ -68,7 +68,7 @@ It shows each person's hours available and planned, so you see who's booked past
 
 A person also needs to be on a project's team to log time there. The assistant tells you when someone isn't.
 
-![A program report's Resources & Coverage tab in Leantime: people at 71% of capacity, weekly hours per project, and a capacity gap](/_images/plugins/leantime-program-report-resources.webp)
+![A program report's Resources & Coverage tab in Leantime: people at 87% of capacity, budget and partners, weekly hours per project, and one person booked over their hours](/_images/plugins/leantime-program-report-resources.webp)
 
 ## When someone leaves or cuts back
 
@@ -102,7 +102,7 @@ Most problems come down to one of these:
 
 - **The assistant only sees your own hours:** reading your team's hours needs the Company Manager role or higher.
 - **Someone is missing:** they're not on the program's team. Add them to the team first.
-- **Sam asks where his week is:** his planned to-dos are on his **My Calendar**. Planned days show as "Planned:" items, and planned times as "Planned Edit:". No "Planned:" items? He may have turned off **Show planned days** in his calendar settings (see [Why do some to-dos show as "Planned:"?](/using-leantime/calendars/#why-do-some-to-dos-show-as-planned)).
+- **Sam asks where his week is:** his planned to-dos are on his **My Calendar**. Planned days show as "Planned:" items, and planned times as "Planned time:". No "Planned:" items? He may have turned off **Show planned days** in his calendar settings (see [Why do some to-dos show as "Planned:"?](/using-leantime/calendars/#why-do-some-to-dos-show-as-planned)).
 
 ## Questions people ask
 
