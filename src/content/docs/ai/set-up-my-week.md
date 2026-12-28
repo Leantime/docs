@@ -79,6 +79,7 @@ The assistant lists what you finished this week and what's left. On Leantime Clo
 
 ## Related
 
+- [Start and close your workday with your AI assistant](/ai/start-and-close-your-day/)
 - [Get unstuck: find the first step that fits your energy](/ai/get-unstuck/)
 - [Turn a brain dump into a project](/ai/brain-dump-to-project/)
 - [Have your AI assistant check in on a schedule](/ai/assistant-on-a-schedule/)

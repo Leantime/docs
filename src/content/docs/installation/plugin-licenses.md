@@ -49,7 +49,7 @@ More than 250 users? [Contact us](https://marketplace.leantime.io/contact/).
 Leantime checks the license once a day. If you have more active users than the license allows, the plugin switches off. Nothing is deleted. To get it back:
 
 1. Move to a bigger size, or deactivate users who left. A bundle can upgrade in your marketplace account. See [How do I add users or move to a bigger size?](/installation/buy-plugins/#how-do-i-add-users-or-move-to-a-bigger-size)
-2. Click **Enable** in **My Apps**.
+2. Click **Turn on** next to the plugin on the **Manage** tab of the **Plugins** page.
 
 For the details, see [What happens when we have more users than the license allows?](#what-happens-when-we-have-more-users-than-the-license-allows)
 
@@ -86,13 +86,14 @@ Yes. Your bundle key works for every plugin in the bundle. Each plugin also has 
 
 ### Where do I enter the license key?
 
-On the install screen for that plugin, inside Leantime:
+Next to the plugin, inside Leantime:
 
 1. Sign in as an Owner or Administrator.
-2. Open **Company** in the top menu, then **Leantime Apps** under **Administration** in the left menu.
-3. On the **Explore Apps** tab, click **Learn More** on the plugin.
-4. Choose the version, paste the key into **License Key** and click **Install**.
-5. When you see "Plugin installed successfully!", open the **My Apps** tab and click **Enable** next to the plugin.
+2. Open **Company** in the top menu, then **Plugins** under **Administration** in the left menu.
+3. Open the **Manage** tab. Paste the key into the **License key** box next to the plugin and click **Install**.
+4. When it asks "Installed. Turn it on now?", click **Turn on**.
+
+To change the key of an installed plugin, click its name and then **Change key**. On Leantime 3.18 or older, see [On Leantime 3.18 or older](/installation/plugin-installation/#on-leantime-318-or-older).
 
 Leantime stores the key with the plugin. Updates reuse it, so you won't need to enter it again.
 
@@ -108,7 +109,7 @@ When you move Leantime with its database and its `app/Plugins/` folder (see [Bac
 
 Leantime switches the plugin off at its next daily license check. Every Owner and Administrator gets a notification: "The plugin '…' has been disabled due to license validation failure." Nothing is deleted. The plugin's data stays in the database and comes back when the plugin is on again.
 
-To turn it back on, do one of these, then click **Enable** in **My Apps** (Leantime checks the license again when you enable it):
+To turn it back on, do one of these, then click **Turn on** next to the plugin on the **Manage** tab (Leantime checks the license again when you turn it on):
 
 - **Deactivate users who no longer need access.** Deactivated users don't count.
 - **Move to a bigger size.** For a bundle, upgrade in your marketplace account. You get credit for your smaller bundle. For a single plugin, contact us to get credit for what you paid. See [How do I add users or move to a bigger size?](/installation/buy-plugins/#how-do-i-add-users-or-move-to-a-bigger-size)
@@ -127,17 +128,17 @@ If Leantime can't reach marketplace.leantime.io during a check (a firewall, a pr
 
 Each plugin says which Leantime versions it supports. If you update Leantime to a version a plugin doesn't support, Leantime stops loading that plugin instead of letting it break pages:
 
-- **My Apps** shows the plugin as **Not compatible**, with the versions it supports.
+- The **Manage** tab shows the plugin as **Not compatible**, with the Leantime version it needs.
 - Owners and Administrators get one notification per plugin.
 - The plugin stays switched on, and its data stays. It loads again as soon as you install a version that supports your Leantime version.
 
-Before you update, the command line updater (`php bin/leantime system:update`) lists the enabled plugins that don't support the new version. Each plugin's **Learn More** screen has a **Compatibility** tab with the Leantime versions each plugin version supports.
+Before you update, the command line updater (`php bin/leantime system:update`) lists the enabled plugins that don't support the new version. On Leantime 3.18 or older, each plugin's **Learn More** screen has a **Compatibility** tab with the Leantime versions each plugin version supports.
 
 ### How do plugin updates work?
 
-Leantime asks the marketplace for new plugin versions once a day. You can also click **Check for updates** in **My Apps**. Only versions that support your Leantime version are offered.
+Leantime asks the marketplace for new plugin versions once a day. You can also click **Check for updates** in the menu at the top right of the **Plugins** page. Only versions that support your Leantime version are offered.
 
-When there's an update, **My Apps** shows it next to the plugin (for example, "v1.4.0 available"). Owners and Administrators get a notification. Click **Update** to install it. Leantime uses the license key the plugin was installed with. What each version changes, with security fixes first: [What's new in Leantime plugins](/plugins/whats-new/).
+When there's an update, the **Manage** tab shows an **Update to** button next to the plugin. For example: **Update to 1.4.0**. Owners and Administrators get a notification. Click the button to install it. On Leantime 3.18 or older, **My Apps** shows "v1.4.0 available" and an **Update** button. Leantime uses the license key the plugin was installed with. What each version changes, with security fixes first: [What's new in Leantime plugins](/plugins/whats-new/).
 
 Before updating, Leantime keeps a copy of the current version. If the new version doesn't load, Leantime puts the previous version back and tells you.
 
@@ -145,18 +146,22 @@ Your purchase includes updates for one year. After that, the plugin keeps workin
 
 ### Can plugins update automatically?
 
-Yes. Turn on **Update plugins automatically** in **My Apps**. It's off until you turn it on.
+Yes. Open the menu at the top right of the **Plugins** page and click **Plugin settings**. Turn on **Update plugins automatically** and click **Save**. It's off until you turn it on.
 
-With it on, the daily check installs new minor and patch versions (for example, 1.4.0 to 1.4.1 or 1.5.0). New major versions (for example, 2.0.0) wait for you to click **Update**, because they can change how the plugin works. Each automatic update is reported to Owners and Administrators. One that doesn't load is rolled back.
+With it on, the daily check installs new minor and patch versions (for example, 1.4.0 to 1.4.1 or 1.5.0). New major versions (for example, 2.0.0) wait for you to click **Update to**, because they can change how the plugin works. Each automatic update is reported to Owners and Administrators. One that doesn't load is rolled back.
 
 ## Turning plugins off
 
-### What's the difference between Disable and Remove?
+<span id="whats-the-difference-between-disable-and-remove"></span>
 
-- **Disable** switches the plugin off and keeps its data. Click **Enable** to get everything back.
-- **Remove** uninstalls the plugin. Some plugins delete their data when they're removed. Custom Fields, for example, deletes all your fields and their values. Back up your database before you remove a plugin you might want back.
+### What's the difference between Turn off and Delete?
 
-Removing a plugin in Leantime doesn't delete its folder from `app/Plugins/`. Removing also forgets the license key. To use a marketplace plugin again, [install it with its key](#where-do-i-enter-the-license-key) as before.
+Both are in the plugin's menu (the three dots) on the **Manage** tab. On Leantime 3.18 or older, they're called **Disable** and **Remove**.
+
+- **Turn off** switches the plugin off and keeps its data. Click **Turn on** to get everything back.
+- **Delete** uninstalls the plugin. Some plugins delete their data when they're deleted. Custom Fields, for example, deletes all your fields and their values. Back up your database before you delete a plugin you might want back.
+
+From Leantime 3.19, **Delete** also deletes the plugin's files. On 3.18 or older, **Remove** leaves its folder in `app/Plugins/`. Either way, Leantime forgets the license key. To use a marketplace plugin again, [install it with its key](#where-do-i-enter-the-license-key) as before.
 
 ### What happens when a plugin crashes?
 
@@ -168,7 +173,7 @@ The license stays active, so you don't need the key again. To get the plugin bac
 
 1. Check `storage/logs/` for the full error.
 2. Install the plugin's latest version if there is one (see [How do plugin updates work?](#how-do-plugin-updates-work)).
-3. Click **Enable** in **My Apps**. If the plugin keeps failing, Leantime switches it off again. You can then [ask for help](#where-can-i-get-help-with-a-plugin).
+3. Click **Turn on** next to the plugin on the **Manage** tab. If the plugin keeps failing, Leantime switches it off again. You can then [ask for help](#where-can-i-get-help-with-a-plugin).
 
 Plugins you load with `LEAN_PLUGINS` in your configuration (system plugins) are never switched off this way. Your deployment controls those.
 
