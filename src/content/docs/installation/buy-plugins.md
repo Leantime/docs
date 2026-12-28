@@ -41,7 +41,7 @@ On Leantime 3.19.1 or later:
 
 1. In **Company → Plugins**, open the **Manage** tab.
 2. Paste the bundle key under **Bought a bundle?** and click **Install all**.
-3. Click **Turn on all** next to **Installed**.
+3. Click **Turn on all** next to **Installed**. It also turns on plugins you installed earlier and never turned on. To pick, use **Turn on** in each plugin's row.
 
 Advanced Authentication, CalDAV Calendar Sync and MCP Server stay off because they affect your whole team. Turn each one on in its row when you're ready (see [Installing with a bundle key](/installation/plugin-installation/#installing-with-a-bundle-key)).
 

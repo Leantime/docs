@@ -119,7 +119,7 @@ On Leantime 3.19.1 or later, one bundle key installs the whole bundle:
 
 1. Go to **Company → Plugins** and open the **Manage** tab.
 2. Paste your bundle key under **Bought a bundle?** at the top and click **Install all**. Leantime installs each plugin in the bundle, one after the other. When it's done, it says how many were installed, for example "12 of 12 installed".
-3. Click **Turn on all** next to **Installed**. It turns on the plugins you just installed.
+3. Click **Turn on all** next to **Installed**. It turns on every installed plugin that was never turned on, also ones installed before the bundle. To turn on only some, click **Turn on** in each plugin's row instead.
 
 **Turn on all** leaves three plugins off on purpose, because they affect your whole team:
 
