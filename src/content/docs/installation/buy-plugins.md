@@ -125,7 +125,9 @@ Change your plan on the marketplace. It works for single plugins and for bundles
 
 Your license keys stay the same, so there's nothing to change in Leantime. The new size counts as soon as you've paid. Did Leantime switch a plugin off because you had too many users? Click **Turn on** next to it on the **Manage** tab.
 
-Write to [support@leantime.io](mailto:support@leantime.io) if you want a smaller size, or if you have the **MCP + Advanced Auth Bundle**. Has your plan ended? Start it again first.
+Write to [support@leantime.io](mailto:support@leantime.io) if you want a smaller size, or if you have the **MCP + Advanced Auth Bundle**.
+
+Did you cancel your plan? Bring it back before you change its size. Click **Reactivate** if it hasn't ended yet or **Start plan again** if it has. If you don't see the button, write to us.
 
 To switch from single plugins to a bundle, [contact us](https://marketplace.leantime.io/contact/). You can't do it from your account. We'll credit what you paid.
 
