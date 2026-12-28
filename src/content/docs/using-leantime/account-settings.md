@@ -54,7 +54,7 @@ If your company signs you in with LDAP or single sign-on, you can't change your 
 
 ## How do I turn on two-factor authentication?
 
-Two-factor authentication asks for a code from your phone each time you sign in. That way, a stolen password isn't enough to get in.
+Two-factor authentication asks for a code from your phone each time you sign in with your password. That way, a stolen password isn't enough to get in. Signing in with Google, Microsoft or your company's login? Then Leantime doesn't ask for its code (Leantime 3.19.1, and Advanced Authentication 1.6.1 for provider buttons). A second step there depends on how that login is set up: ask your administrator to turn it on.
 
 1. Install an authenticator app on your phone, like Google Authenticator, Microsoft Authenticator or 1Password.
 2. Open the **Security** tab and click **Manage two-factor authentication**.

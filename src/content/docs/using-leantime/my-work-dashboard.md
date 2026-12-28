@@ -23,6 +23,7 @@ My Work is your personal start page: your to-dos from every project, your calend
 My To-Dos lists the to-dos assigned to you, from every project. From Leantime 3.19, it opens quickly even when the list is long. More to-dos load as you scroll down.
 
 - **Group them** with the group button at the top of the widget: by **Due Dates**, **Project** or **Priority**.
+- **Put them in your own order** by dragging them. To go back, open the group menu and choose **Sort by due date** (**Sort by priority and due date** when grouped by priority). It shows once you've dragged one (Leantime 3.19.1 and later).
 - **Show one project** with the filter button next to it.
 - **Change a to-do's status** with the colored status button on the to-do.
 - **Edit, move, add a subtask, log time or delete** from the **⋮** menu on the to-do.

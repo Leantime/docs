@@ -146,6 +146,8 @@ Set `LEAN_REDIS_SCHEME`. Without it, Leantime connects with TLS. A Redis without
 
 Instead of the host, port and scheme, you can give one address: `LEAN_REDIS_URL = 'tcp://redis:6379'`.
 
+With TLS, Leantime checks the Redis server's certificate against your system's certificate authorities. If your own CA signed it, set `LEAN_REDIS_SSL_CA` to the path of that CA certificate (Leantime 3.19.1 and later).
+
 **Docker Compose:** add a Redis service to `docker-compose.yml`, next to `leantime_db`:
 
 ```yaml

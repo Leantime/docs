@@ -35,11 +35,17 @@ On Leantime Cloud, there's nothing to buy. The marketplace plugins are already i
 
 ## I bought a bundle. Which key do I use?
 
-Either one. Each plugin in a bundle has its own license key. Your bundle key works for every plugin in the bundle too. Install the plugins one at a time:
+Your bundle key. It works for every plugin in the bundle. Each plugin also has its own key, if you want to install just one.
+
+On Leantime 3.19.1 or later:
 
 1. In **Company → Plugins**, open the **Manage** tab.
-2. Paste the plugin's key or your bundle key next to the plugin, and click **Install**.
-3. Leantime can then offer **Use this key for the rest**. It puts your bundle key in the other empty key boxes. Click **Install** next to each plugin you want.
+2. Paste the bundle key under **Bought a bundle?** and click **Install all**.
+3. Click **Turn on all** next to **Installed**. It also turns on plugins you installed earlier and never turned on. To pick, use **Turn on** in each plugin's row.
+
+Advanced Authentication, CalDAV Calendar Sync and MCP Server stay off because they affect your whole team. Turn each one on in its row when you're ready (see [Installing with a bundle key](/installation/plugin-installation/#installing-with-a-bundle-key)).
+
+On Leantime 3.19.0, paste the key next to each plugin and click **Install**. Leantime can offer **Use this key for the rest** to fill the other boxes.
 
 On Leantime 3.18 or older, use the plugin's own card in **Company → Leantime Apps**. Don't use the bundle's card. A bundle's card has no **Install** button. Install one plugin at a time.
 

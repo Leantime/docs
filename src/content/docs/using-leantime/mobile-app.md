@@ -67,7 +67,7 @@ The **Notes** tab is for people with the Editor role or higher, as in the browse
 
 Yes, on a self-hosted server that offers one. The app's sign-in screen shows **Sign in with SSO**, or a button for your provider, such as Google, Microsoft or GitHub. Tap it and sign in on your company's page the way you always do. Then you're sent back to the app.
 
-If your account also uses Leantime's two-factor codes, the app asks for the code after the company login. SAML 2.0 logins don't work in the app yet.
+Your company's login may ask for its own second step. The app doesn't ask for Leantime's two-factor code after it on Leantime 3.19.1 with Advanced Authentication 1.6.1. With older versions, it does. SAML 2.0 logins don't work in the app yet.
 
 No button for your company login? Ask your administrator. What the server needs is in [Set up the mobile app on a self-hosted server](/installation/mobile-app-setup/#how-does-my-team-sign-in).
 
@@ -145,7 +145,7 @@ Find the sentence the app showed you. The last column is for your Leantime admin
 
 | The app says | What's usually going on | For your administrator |
 | --- | --- | --- |
-| Mobile sign-in isn't set up on *your server*. Older versions of the app say: Mobile access isn't available on this Leantime instance yet, or: We reached *your server*, but couldn't start mobile sign-in there. | The app reached the server, but mobile sign-in isn't set up there yet. **I'm the admin: show me how** opens the steps, and **Send the steps to my admin** shares them. | Follow [Mobile sign-in isn't set up?](/installation/mobile-app-setup/#mobile-sign-in-isnt-set-up): update to Leantime 3.10.2 or later if needed, and install and enable Advanced Authentication. If it was on before, check it's still enabled and its license is current. |
+| Mobile sign-in isn't set up on *your server*. Older versions of the app say: Mobile access isn't available on this Leantime instance yet, or: We reached *your server*, but couldn't start mobile sign-in there. | The app reached the server, but mobile sign-in isn't set up there yet. **I'm the admin: show me how** opens the steps, and **Send the steps to my admin** shares them. | Follow [Mobile sign-in isn't set up?](/installation/mobile-app-setup/#mobile-sign-in-isnt-set-up): update to Leantime 3.10.2 or later if needed, and install and enable Advanced Authentication. If it was on before, check it's still enabled and its license is current. With a bundle, **Turn on all** leaves Advanced Authentication off: click **Turn on** next to it in **Company → Plugins → Manage**. |
 | This Leantime instance is older than the app supports. | The server runs a version older than 3.9.5. | [Update Leantime](/installation/upgrade-guide/) to 3.10.2 or later, which Advanced Authentication needs. |
 | That URL responded, but it doesn't look like Leantime. | Something else answered: another site, a holding page, or a sign-in wall in front of Leantime. | If a sign-in wall is in front, let everything under `/advancedAuth/`, `/api/`, `/oidc/` and `/status` through to Leantime. If Leantime is in a folder, put the folder in front, for example `/leantime/api/`. |
 | Something in front of your server is asking for a sign-in the app can't complete. | A gatekeeper such as Cloudflare Access, Authelia, basic auth or a bot check answers before Leantime. | Exempt the paths above, or give phones a direct route to Leantime. |

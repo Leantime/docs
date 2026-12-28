@@ -82,7 +82,7 @@ Can't sign in, or can't find the email? Enter the email address you bought with 
 
 ### I bought a bundle. Is there one key for all the plugins?
 
-Yes. Your bundle key works for every plugin in the bundle. Each plugin also has its own key. Use either one. Bundles bought before November 2026 may need each plugin's own key. You still install each plugin on its own (see [I bought a bundle. Which key do I use?](/installation/buy-plugins/#i-bought-a-bundle-which-key-do-i-use)).
+Yes. Your bundle key works for every plugin in the bundle. Each plugin also has its own key. Use either one. Bundles bought before November 2026 may need each plugin's own key. On Leantime 3.19.1 or later, **Install all** installs them in one go. On older versions, you install each plugin on its own (see [I bought a bundle. Which key do I use?](/installation/buy-plugins/#i-bought-a-bundle-which-key-do-i-use)).
 
 ### Where do I enter the license key?
 
