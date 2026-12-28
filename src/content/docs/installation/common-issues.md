@@ -155,7 +155,7 @@ You can create a new Owner account from the command line, or set a new password 
 
 ### The login works but stops after an update
 
-If a plugin isn't compatible with the new version, Leantime shows it as **Not compatible** in **My Apps**. It also turns the plugin off, so it can't block logins. On versions before 3.12, disable plugins before a major upgrade. If you're already locked out, move the plugin folders out of `app/Plugins/`, log in, then reinstall the plugins from **My Apps**.
+If a plugin isn't compatible with the new version, Leantime shows it as **Not compatible** on the **Manage** tab of the **Plugins** page (**My Apps** on 3.18 or older). It also turns the plugin off, so it can't block logins. On versions before 3.12, disable plugins before a major upgrade. If you're already locked out, move the plugin folders out of `app/Plugins/` and log in. Then click **Install again** next to each marketplace plugin on the **Manage** tab. For plugins you added by hand, copy in a version that supports your Leantime. On 3.18 or older, install them again in **My Apps** with your keys.
 
 ### mkdir(): No such file or directory after an update
 
@@ -199,6 +199,14 @@ Your Apache or IIS configuration only allows GET and POST. Leantime uses all HTT
 ### "Cross-site request blocked."
 
 Leantime refused a form submission because it seemed to come from another site. This happens when the address in the browser doesn't match `LEAN_APP_URL`, for example `http://` versus `https://`, a different port, or a proxy that changes the host name. Fix `LEAN_APP_URL` (and the proxy's `Host` header).
+
+## Speed
+
+### Leantime is slow or pages hang
+
+1. **Every page loads until it times out?** If you use Redis, set `LEAN_REDIS_SCHEME`. Without it, Leantime connects with TLS. A Redis without TLS never answers (see [How do I turn on Redis?](/installation/scheduled-jobs-and-redis/#how-do-i-turn-on-redis)).
+2. **Update to Leantime 3.19 or later.** It makes the board, My Work and All Timesheets faster (see the [upgrade guide](/installation/upgrade-guide/)).
+3. **Only big projects are slow?** Finished to-dos stay in the Table and List until they're archived. Archive the old ones (see [Keep Leantime fast](/using-leantime/keep-leantime-fast/)).
 
 ## Still stuck?
 

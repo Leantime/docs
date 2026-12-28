@@ -50,7 +50,7 @@ The agent only knows what's in the to-do. Write it the way you would for a new c
 - **The title says what to do:** "Write the text for the 404 page", not "404".
 - **The description says when it's done,** and holds what the agent needs, like notes, links or examples.
 - **Add the agent's tag** in the to-do's **Tags** field. Set the priority and due date you want it to follow.
-- **Assign it to yourself, or leave it unassigned.** The tag says which agent does the work. Assigned to you, it shows in your **My ToDos** and counts as your work when it's done. Unassigned, your list shows only your own work.
+- **Assign it to yourself, or leave it unassigned.** The tag says which agent does the work. Assigned to you, it shows in your **My To-Dos** and counts as your work when it's done. Unassigned, your list shows only your own work.
 
 ![A to-do's fields in Leantime: Status New, Priority High, assigned to Ada, and the agent-docs tag](/_images/ai/leantime-ai-agent-todo-tags.webp)
 

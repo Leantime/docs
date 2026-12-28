@@ -68,7 +68,25 @@ It shows each person's hours available and planned, so you see who's booked past
 
 A person also needs to be on a project's team to log time there. The assistant tells you when someone isn't.
 
-![A program report's Resources & Coverage tab in Leantime: people at 71% of capacity, weekly hours per project, and a capacity gap](/_images/plugins/leantime-program-report-resources.webp)
+![A program report's Resources & Coverage tab in Leantime: people at 87% of capacity, budget and partners, weekly hours per project, and one person booked over their hours](/_images/plugins/leantime-program-report-resources.webp)
+
+## When someone leaves or cuts back
+
+Staff change in the middle of a grant. Someone leaves, or drops to part-time. Ask the assistant to move their hours and show you the gap:
+
+```
+Ben is leaving the Community Food Access grant on Friday. Sam takes
+12 of Ben's hours on the food pantry. Show me what's left uncovered,
+and check with me before you remove Ben from the plan.
+```
+
+The assistant reads the program's plan and books Sam's new hours. It sets Ben's hours to 0 and tells you how many hours nobody covers yet:
+
+> Ben had 20 hours a week on the food pantry. Sam now has 12 of them, so 8 hours a week are uncovered. Sam isn't on the food pantry's team yet, so he can't log time there. Should I add him?
+
+- **Removing someone from the plan can't be undone.** It only takes them off the program's **Resources**. The time they logged stays, and so do their project teams.
+- **Leaving for good?** Take them off the projects' teams too. An Administrator can then deactivate their user (see [How do I deactivate or delete someone?](/using-leantime/user-management/#how-do-i-deactivate-or-delete-someone)).
+- **Check the budget.** A change in staff often changes the personnel line. Some funders want to approve a change in key staff first.
 
 ## What should I check?
 
@@ -84,7 +102,7 @@ Most problems come down to one of these:
 
 - **The assistant only sees your own hours:** reading your team's hours needs the Company Manager role or higher.
 - **Someone is missing:** they're not on the program's team. Add them to the team first.
-- **Sam asks where his week is:** his planned to-dos are on his **My Calendar**. Planned days show as "Planned:" items, and planned times as "Planned Edit:". No "Planned:" items? He may have turned off **Show planned days** in his calendar settings (see [Why do some to-dos show as "Planned:"?](/using-leantime/calendars/#why-do-some-to-dos-show-as-planned)).
+- **Sam asks where his week is:** his planned to-dos are on his **My Calendar**. Planned days show as "Planned:" items, and planned times as "Planned time:". No "Planned:" items? He may have turned off **Show planned days** in his calendar settings (see [Why do some to-dos show as "Planned:"?](/using-leantime/calendars/#why-do-some-to-dos-show-as-planned)).
 
 ## Questions people ask
 
@@ -95,6 +113,10 @@ Start from the hours each volunteer can give and the work each program needs. In
 ### How do I keep staff from being overbooked?
 
 Set each person's weekly hours once, then plan against them. Leantime's Programs plugin warns about anyone booked past their hours. An AI assistant can move to-dos to the next week when someone is full.
+
+### What happens to a grant when someone leaves?
+
+Their hours need a new owner, and the funder may need to know. In Leantime the assistant moves their hours to someone else on the program and tells you what's left uncovered. The time they already logged stays.
 
 ### Can I use ChatGPT for this?
 

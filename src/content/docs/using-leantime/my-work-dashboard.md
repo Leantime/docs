@@ -9,20 +9,21 @@ checked: "3.14"
 
 My Work is your personal start page: your to-dos from every project, your calendar and a few numbers about your week, in one place. Open it with **My Work** in the top menu. Everyone has their own. You can choose what's on it.
 
-![Leantime's My Work dashboard: four key numbers, the My ToDos and Calendar widgets, and Update Dashboard outlined](/_images/using-leantime/leantime-my-work-dashboard.webp)
+![Leantime's My Work dashboard: four key numbers, the My To-Dos and Calendar widgets, and Update Dashboard outlined](/_images/using-leantime/leantime-my-work-dashboard.webp)
 
 ## What do the numbers at the top mean?
 
-- **Time boxed tasks completed:** how many of today's to-dos with a set time are done. A set time is a **Work Start** or **Work End** time. To-dos planned for today without a time don't count (see [What do planned and time-boxed mean?](/using-leantime/task-management/#what-do-planned-and-time-boxed-mean)).
-- **Tasks completed (last 7 days):** to-dos you finished this week.
-- **Total tasks left:** your open to-dos across all projects.
-- **Goals you are contributing to:** goals that your to-dos help reach.
+- **Scheduled to-dos done today:** how many of today's to-dos with a set time are done. A set time is a **Planned date** or **Planned until** time. To-dos planned for today without a time don't count (see [What do planned and time-boxed mean?](/using-leantime/task-management/#what-do-planned-and-time-boxed-mean)).
+- **To-dos done in the last 7 days:** your to-dos that moved to a done status in the past week.
+- **To-dos left:** your open to-dos across all projects.
+- **Goals you're helping with:** goals that your to-dos help reach.
 
 ## Where do I see all my to-dos in Leantime?
 
-My ToDos lists the to-dos assigned to you, from every project.
+My To-Dos lists the to-dos assigned to you, from every project. From Leantime 3.19, it opens quickly even when the list is long. More to-dos load as you scroll down.
 
 - **Group them** with the group button at the top of the widget: by **Due Dates**, **Project** or **Priority**.
+- **Put them in your own order** by dragging them. To go back, open the group menu and choose **Sort by due date** (**Sort by priority and due date** when grouped by priority). It shows once you've dragged one (Leantime 3.19.1 and later).
 - **Show one project** with the filter button next to it.
 - **Change a to-do's status** with the colored status button on the to-do.
 - **Edit, move, add a subtask, log time or delete** from the **⋮** menu on the to-do.
@@ -31,21 +32,21 @@ My ToDos lists the to-dos assigned to you, from every project.
 
 AI assistants filling your list? See [Keep your projects healthy when AI assistants work with you](/ai/healthy-projects-with-assistants/) and [Keep your to-do list clear when AI agents work for you](/ai/keep-your-list-clear/).
 
-![The My ToDos widget's Group By menu: Due Dates, Project and Priority](/_images/using-leantime/leantime-my-work-todos-group-by.webp)
+![The My To-Dos widget's Group By menu: Due Dates, Project and Priority](/_images/using-leantime/leantime-my-work-todos-group-by.webp)
 
 ## How do I plan my day with the Calendar widget?
 
-Drag a to-do from My ToDos onto a time in the Calendar widget. This blocks time for it ([time boxing](/knowledge-base/timeboxing/)). It also counts toward **Time boxed tasks completed**. Switch between **Month**, **Week**, **Day** and **List** with the calendar button at the top of the widget.
+Drag a to-do from My To-Dos onto a time in the Calendar widget. This blocks time for it ([time boxing](/knowledge-base/timeboxing/)). If you put it on today, it adds to the total in **Scheduled to-dos done today**. It adds to the done number once its status counts as Done. Switch between **Month**, **Week**, **Day** and **List** with the calendar button at the top of the widget. To see which project a to-do belongs to, hold the pointer over it (Leantime 3.19 and later).
 
 For more on calendars, see [Calendars](/using-leantime/calendars/).
 
 ## How do I add, remove or move widgets?
 
 1. **Click Update Dashboard**, the gear button at the top right of My Work.
-2. **Switch widgets on or off** in the Widget Manager: **My ToDos**, **Calendar** and **My Projects** (your projects, favorites first). Some plugins add more widgets, like the [Pomodoro timer](#how-do-i-use-the-pomodoro-timer) and [Notes](/using-leantime/notes/). Leantime Cloud also has the [Daily Intention](#how-do-i-set-a-daily-intention).
+2. **Switch widgets on or off** in the Widget Manager: **My To-Dos**, **Calendar** and **My Projects** (your projects, favorites first). Some plugins add more widgets, like the [Pomodoro timer](#how-do-i-use-the-pomodoro-timer) and [Notes](/using-leantime/notes/). Leantime Cloud also has the [Daily Intention](#how-do-i-set-a-daily-intention).
 3. **Close the Widget Manager.**
 
-![The Widget Manager: switches for My ToDos, Calendar and My Projects, and Reset Dashboard](/_images/using-leantime/leantime-my-work-widget-manager.webp)
+![The Widget Manager: a switch for each widget, and Reset Dashboard](/_images/using-leantime/leantime-my-work-widget-manager.webp)
 
 To move a widget, drag it by the dotted handle at its top left. To hide one or fit it to its content, use the **⋮** menu at its top right. **Reset Dashboard** in the Widget Manager puts everything back the way it started.
 
@@ -71,7 +72,7 @@ The timer doesn't move on to the break by itself. Choose **Short Break** or **Lo
 
 ### Can it log my time to a to-do?
 
-Yes. Drag a to-do from **My ToDos** on the dashboard onto **Drop a task here to start timer**. Now play also starts the to-do's time tracking, and pause stops it. Your focus time ends up on the to-do's timesheet. Click pause when you stop working, so the time on the to-do stays right.
+Yes. Drag a to-do from **My To-Dos** on the dashboard onto **Drop a task here to start timer**. Now play also starts the to-do's time tracking, and pause stops it. Your focus time ends up on the to-do's timesheet. Click pause when you stop working, so the time on the to-do stays right.
 
 Without a to-do dropped in, the timer just counts down and logs nothing. Logging time needs time tracking to be on for the project (see [Timesheets and time tracking](/using-leantime/timesheets/)).
 

@@ -62,11 +62,12 @@ It needs no sign-in and returns an empty page. Leantime runs the jobs after it a
 
 ## What happens without a cron job?
 
-Then the jobs only run from people's browsers. While someone is signed in with Leantime open, their browser asks Leantime to run them every 5 minutes. That has three gaps:
+Then the jobs only run from people's browsers. While someone is signed in with Leantime open, their browser asks Leantime to run them every 5 minutes. That's once per browser, however many tabs are open. That has gaps:
 
 - Nothing runs while nobody is signed in. Emails wait until someone opens Leantime.
 - The every-minute jobs only run every 5 minutes.
-- The daily jobs only run if one of those requests lands in the first minute after midnight UTC. Most days none does. Daily report snapshots, plugin license checks and plugin updates then get skipped.
+- **From Leantime 3.19, a missed job still runs.** Leantime remembers when each job last ran. A browser request also runs the jobs that came due since then, once each. So the daily jobs still run once a day, at the next browser request after midnight UTC. They may run hours late. If nobody signs in for several days, they run only once. Leantime starts keeping track at the first browser request after the update.
+- **Before Leantime 3.19,** the daily jobs only ran if a request landed in the first minute after midnight UTC. Most days none did. Daily report snapshots, plugin license checks and plugin updates were then skipped.
 
 Once a cron job (or `schedule:work`) runs the jobs, you can turn the browser requests off:
 
@@ -144,6 +145,8 @@ Set `LEAN_REDIS_SCHEME`. Without it, Leantime connects with TLS. A Redis without
 :::
 
 Instead of the host, port and scheme, you can give one address: `LEAN_REDIS_URL = 'tcp://redis:6379'`.
+
+With TLS, Leantime checks the Redis server's certificate against your system's certificate authorities. If your own CA signed it, set `LEAN_REDIS_SSL_CA` to the path of that CA certificate (Leantime 3.19.1 and later).
 
 **Docker Compose:** add a Redis service to `docker-compose.yml`, next to `leantime_db`:
 
