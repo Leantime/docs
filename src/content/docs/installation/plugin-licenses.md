@@ -48,7 +48,7 @@ More than 250 users? [Contact us](https://marketplace.leantime.io/contact/).
 
 Leantime checks the license once a day. If you have more active users than the license allows, the plugin switches off. Nothing is deleted. To get it back:
 
-1. Move to a bigger size, or deactivate users who left. A bundle can upgrade in your marketplace account. See [How do I add users or move to a bigger size?](/installation/buy-plugins/#how-do-i-add-users-or-move-to-a-bigger-size)
+1. Move to a bigger size with **Change plan** on the marketplace, or deactivate users who left. See [How do I add users or move to a bigger size?](/installation/buy-plugins/#how-do-i-add-users-or-move-to-a-bigger-size)
 2. Click **Turn on** next to the plugin on the **Manage** tab of the **Plugins** page.
 
 For the details, see [What happens when we have more users than the license allows?](#what-happens-when-we-have-more-users-than-the-license-allows)
@@ -76,7 +76,9 @@ In two places:
 - **In your email.** After you buy, the marketplace sends an email with the subject "Your plugin is ready. Your key is inside." A separate "We got your order" email arrives at the same time.
 - **In your marketplace account.** Sign in at [marketplace.leantime.io](https://marketplace.leantime.io/) and open **My Account** → **License keys**. Each key has a copy button.
 
-A bundle order lists the bundle key first, then one key for each plugin in it.
+Bought a bundle? Your bundle key is at the top. The keys for single plugins are below it. You can skip the ones marked **In your bundle**, because your bundle key covers them.
+
+![License keys on the Leantime Marketplace: the bundle key at the top with a Copy key button, and single plugin keys below, marked In your bundle](/_images/installation/marketplace-license-keys.webp)
 
 Can't sign in, or can't find the email? Enter the email address you bought with on the [Lost License](https://marketplace.leantime.io/lost-license/) page. The marketplace sends the key and receipt again.
 
@@ -91,7 +93,7 @@ Next to the plugin, inside Leantime:
 1. Sign in as an Owner or Administrator.
 2. Open **Company** in the top menu, then **Plugins** under **Administration** in the left menu.
 3. Open the **Manage** tab. Paste the key into the **License key** box next to the plugin and click **Install**.
-4. When it asks "Installed. Turn it on now?", click **Turn on**.
+4. When it's installed, click **Turn on** in its row.
 
 To change the key of an installed plugin, click its name and then **Change key**. On Leantime 3.18 or older, see [On Leantime 3.18 or older](/installation/plugin-installation/#on-leantime-318-or-older).
 
@@ -112,7 +114,7 @@ Leantime switches the plugin off at its next daily license check. Every Owner an
 To turn it back on, do one of these, then click **Turn on** next to the plugin on the **Manage** tab (Leantime checks the license again when you turn it on):
 
 - **Deactivate users who no longer need access.** Deactivated users don't count.
-- **Move to a bigger size.** For a bundle, upgrade in your marketplace account. You get credit for your smaller bundle. For a single plugin, contact us to get credit for what you paid. See [How do I add users or move to a bigger size?](/installation/buy-plugins/#how-do-i-add-users-or-move-to-a-bigger-size)
+- **Move to a bigger size.** On the marketplace, open **My Account** → **My plans**, open the plan and click **Change plan**. You only pay the difference. See [How do I add users or move to a bigger size?](/installation/buy-plugins/#how-do-i-add-users-or-move-to-a-bigger-size)
 
 The same count is checked when you install or update a plugin. If you're over the limit, the install screen shows the marketplace's error and nothing is installed.
 
@@ -142,7 +144,7 @@ When there's an update, the **Manage** tab shows an **Update to** button next to
 
 Before updating, Leantime keeps a copy of the current version. If the new version doesn't load, Leantime puts the previous version back and tells you.
 
-Your purchase includes updates for one year. After that, the plugin keeps working on the versions it supports. You can renew on the marketplace to get newer versions (see [Do I have to pay every year?](/installation/buy-plugins/#do-i-have-to-pay-every-year)).
+Your purchase includes updates for one year. After that, the plugin keeps working on the versions it supports. To get newer versions, renew your plan on the marketplace (see [How do I renew, cancel or restart my plan?](/installation/buy-plugins/#how-do-i-renew-cancel-or-restart-my-plan)).
 
 ### Can plugins update automatically?
 

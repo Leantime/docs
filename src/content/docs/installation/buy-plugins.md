@@ -5,7 +5,7 @@ head:
   - tag: title
     content: "Buy Leantime plugins: licenses, bundles and renewals"
 edition: self-hosted
-checked: "3.17"
+checked: "3.19"
 ---
 
 On your own server, you add paid plugins by buying a license on the [Leantime Marketplace](https://marketplace.leantime.io/) and installing the plugin with its license key. This page explains what you buy, how bundles and their keys work, and what the yearly renewal is for.
@@ -53,9 +53,9 @@ The bundle key works since November 2026. Bought your bundle before then? If Lea
 
 ### Do new plugins get added to my bundle?
 
-Yes, while your updates and support plan is active. When we add a plugin to a bundle, you get it at your bundle's size at no extra cost. Install it with your bundle key. Or use its own key from your account on [marketplace.leantime.io](https://marketplace.leantime.io/).
+Yes, while your updates and support plan is active. When we add a plugin to a bundle, you get it at your bundle's size at no extra cost. Install it with your bundle key. Or use its own key from **My Account** → **License keys** on [marketplace.leantime.io](https://marketplace.leantime.io/).
 
-Has your plan ended? Renew it in your marketplace account. Then you get the plugins added since it ended (see [Do I have to pay every year?](#do-i-have-to-pay-every-year)).
+Has your plan ended? Start it again and you get the plugins added since then (see [How do I renew, cancel or restart my plan?](#how-do-i-renew-cancel-or-restart-my-plan)).
 
 ## Do I have to pay every year?
 
@@ -66,7 +66,20 @@ What renews every year is the **updates and support plan**:
 - **With the plan,** you get plugin updates, including updates for new Leantime versions, and email support.
 - **Without it,** the plugin keeps working on the Leantime versions it supports. We can't guarantee that it works with Leantime versions released after your plan ends. When you update Leantime, a plugin that doesn't support the new version shows **Not compatible** and stops loading. It stays switched on. It loads again once you install a version that supports your Leantime version (see [What happens to plugins when I update Leantime?](/installation/plugin-licenses/#what-happens-to-plugins-when-i-update-leantime)).
 
-The plan renews automatically. You can cancel the renewal in your marketplace account at any time, even right after you buy. Cancelling doesn't take away your license.
+The plan renews automatically. You can cancel it at any time, even right after you buy. Cancelling doesn't take away your license.
+
+### How do I renew, cancel or restart my plan?
+
+1. **Sign in** at [marketplace.leantime.io](https://marketplace.leantime.io/) and open **My Account** → **My plans**.
+2. **Open the plan.** With one plan, it opens right away. With more than one, click **View** next to it.
+3. **Choose what to do:**
+   - **Renew now** renews it early.
+   - **Cancel** stops the next renewal.
+   - **Change plan** moves you to a bigger size (see [How do I add users or move to a bigger size?](#how-do-i-add-users-or-move-to-a-bigger-size)).
+   - **Reactivate** shows if you cancelled and the plan hasn't ended yet. It undoes the cancellation.
+   - **Start plan again** shows when the plan has ended.
+
+![A plan under My plans on the Leantime Marketplace, with its status, next payment date and the Change plan, Cancel and Renew now buttons](/_images/installation/marketplace-my-plans.webp)
 
 ### What happens if I cancel the renewal?
 
@@ -102,10 +115,17 @@ Email [support@leantime.io](mailto:support@leantime.io) and tell us about your o
 
 ## How do I add users or move to a bigger size?
 
-It depends on what you bought:
+Change your plan on the marketplace. It works for single plugins and for bundles with all the plugins:
 
-- **A bundle:** upgrade in your account on the marketplace. You get credit for your smaller bundle. You only pay for the step up.
-- **A single plugin:** to get credit for what you paid, [contact us](https://marketplace.leantime.io/contact/).
+1. Sign in at [marketplace.leantime.io](https://marketplace.leantime.io/) and open **My Account** → **My plans**.
+2. Open the plan and click **Change plan**.
+3. Click **Upgrade** next to the size you need, then check out. You only pay the difference for the time left on your plan.
+
+![Change your plan on the Leantime Marketplace: the current size is marked Your plan, and each bigger size has an Upgrade button](/_images/installation/marketplace-change-plan.webp)
+
+Your license keys stay the same, so there's nothing to change in Leantime. The new size counts as soon as you've paid. Did Leantime switch a plugin off because you had too many users? Click **Turn on** next to it on the **Manage** tab.
+
+Write to [support@leantime.io](mailto:support@leantime.io) if you want a smaller size, or if you have the **MCP + Advanced Auth Bundle**. Has your plan ended? Start it again first.
 
 To switch from single plugins to a bundle, [contact us](https://marketplace.leantime.io/contact/). You can't do it from your account. We'll credit what you paid.
 
@@ -115,7 +135,7 @@ To move to a bigger size, see [How do I add users or move to a bigger size?](#ho
 
 ## Where do I find my license key later?
 
-In the email "Your plugin is ready. Your key is inside.", and in your marketplace account under **My Account** → **License keys** (see [Where do I find my license key?](/installation/plugin-licenses/#where-do-i-find-my-license-key)). If you can't find either, enter the email address you bought with on the [Lost License](https://marketplace.leantime.io/lost-license/) page. The marketplace sends your license and receipt again. If your email address has changed, [contact the marketplace](https://marketplace.leantime.io/contact/).
+In the email "Your plugin is ready. Your key is inside.", and in your marketplace account under **My Account** → **License keys**. A bundle key is at the top (see [Where do I find my license key?](/installation/plugin-licenses/#where-do-i-find-my-license-key)). If you can't find either, enter the email address you bought with on the [Lost License](https://marketplace.leantime.io/lost-license/) page. The marketplace sends your license and receipt again. If your email address has changed, [contact the marketplace](https://marketplace.leantime.io/contact/).
 
 Inside Leantime, the key is stored with the plugin, so updates don't ask for it again.
 
