@@ -8,6 +8,13 @@
       "marketplace": "https://marketplace.leantime.io/product/advanced-auth/",
       "releases": [
         {
+          "version": "1.6.1",
+          "released": "2026-12-28",
+          "needs": "3.19.1",
+          "kind": "feature",
+          "text": "Signing in with Google, SAML or another provider no longer asks for Leantime's two-factor code. Password sign-ins still do."
+        },
+        {
           "version": "1.6.0",
           "released": "2026-12-13",
           "needs": "3.18.0",
@@ -131,6 +138,21 @@
       "marketplace": "https://marketplace.leantime.io/product/leantime-customfields/",
       "releases": [
         {
+          "version": "1.8.1",
+          "released": "2026-12-28",
+          "needs": "3.19.1",
+          "kind": "fix",
+          "text": "Opening a to-do is faster in workspaces with many to-dos."
+        },
+        {
+          "version": "1.8.0",
+          "released": "2026-12-24",
+          "needs": "3.19.0",
+          "kind": "feature",
+          "text": "AI assistants can read and fill in a to-do's custom fields.",
+          "details": "Duplicating a project keeps custom fields that aren't tied to it. Number and choice fields only take valid values, and a required field can't be saved empty."
+        },
+        {
           "version": "1.7.0",
           "released": "2026-12-13",
           "needs": "3.15",
@@ -204,6 +226,14 @@
       "marketplace": "https://marketplace.leantime.io/product/mcp-server/",
       "releases": [
         {
+          "version": "2.3.0",
+          "released": "2026-12-24",
+          "needs": "3.19.0",
+          "kind": "feature",
+          "text": "New tools for Blueprints boards, sprints, docs, time entries, files, clients, archived to-dos and statuses, and four new prompts.",
+          "details": "Admins can switch AI assistants off for a role with the Custom Roles plugin. A call that leaves out a required argument says which one is missing."
+        },
+        {
           "version": "2.2.0",
           "released": "2026-12-13",
           "needs": "3.13",
@@ -266,6 +296,20 @@
       "link": "/plugins/notes/",
       "marketplace": "https://marketplace.leantime.io/product/leantime-notes/",
       "releases": [
+        {
+          "version": "1.6.1",
+          "released": "2026-12-28",
+          "needs": "3.19.1",
+          "kind": "fix",
+          "text": "The notes wall opens fast with hundreds of notes."
+        },
+        {
+          "version": "1.6.0",
+          "released": "2026-12-24",
+          "needs": "3.19.0",
+          "kind": "feature",
+          "text": "Your AI assistant can list, read and save your own notes."
+        },
         {
           "version": "1.5.2",
           "released": "2026-11-23",
@@ -351,6 +395,22 @@
       "marketplace": "https://marketplace.leantime.io/product/leantime-program-plans/",
       "releases": [
         {
+          "version": "1.8.1",
+          "released": "2026-12-28",
+          "needs": "3.19.1",
+          "kind": "fix",
+          "text": "The program report counts every goal once and shows where goals stood at the end of a past period.",
+          "details": "Everyone on the program can open its page. Hours over someone's capacity stand out on Resources. Assistants see which budget lines are at risk. A program is called Program everywhere."
+        },
+        {
+          "version": "1.8.0",
+          "released": "2026-12-24",
+          "needs": "3.19.0",
+          "kind": "feature",
+          "text": "The program's task board opens fast in big programs, and program pages follow custom roles.",
+          "details": "Assistants ask for a confirmation before they remove something from a program's resources."
+        },
+        {
           "version": "1.7.0",
           "released": "2026-12-13",
           "needs": "3.13",
@@ -421,6 +481,21 @@
       "marketplace": "https://marketplace.leantime.io/product/recurring-tasks/",
       "releases": [
         {
+          "version": "1.5.2",
+          "released": "2026-12-28",
+          "needs": "3.19.1",
+          "kind": "fix",
+          "text": "Boards, tables and lists open much faster when many to-dos repeat."
+        },
+        {
+          "version": "1.5.1",
+          "released": "2026-12-24",
+          "needs": "3.19.0",
+          "kind": "fix",
+          "text": "Weekly repeats on several days land on each of those days.",
+          "details": "On a new to-do, the repeat options stay open while you pick them. My To-Dos keeps the repeat icon after a save."
+        },
+        {
           "version": "1.5.0",
           "released": "2026-12-13",
           "needs": null,
@@ -477,6 +552,22 @@
       "link": "/plugins/strategy-pro/",
       "marketplace": "https://marketplace.leantime.io/product/leantime-strategies/",
       "releases": [
+        {
+          "version": "1.8.1",
+          "released": "2026-12-28",
+          "needs": "3.19.1",
+          "kind": "fix",
+          "text": "The strategy report counts every goal once and shows where goals stood at the end of a past period.",
+          "details": "The status at the top follows the goals. Saving a strategy's settings keeps its budgets and client. Screens say Program instead of Plan."
+        },
+        {
+          "version": "1.8.0",
+          "released": "2026-12-24",
+          "needs": "3.19.0",
+          "kind": "feature",
+          "text": "The Logic Model board opens faster and reads well in dark mode, and strategy pages follow custom roles.",
+          "details": "Goal links in emails open the goal, and saving a goal keeps its status. Assistants can create a strategy's Logic Model board."
+        },
         {
           "version": "1.7.0",
           "released": "2026-12-13",
@@ -555,6 +646,21 @@
       "marketplace": "https://marketplace.leantime.io/product/weekly-planner/",
       "releases": [
         {
+          "version": "1.0.3",
+          "released": "2026-12-28",
+          "needs": "3.19.1",
+          "kind": "feature",
+          "text": "To-dos with a set time get Clear date and time, and Plan keeps their time.",
+          "details": "The To-Do table, My To-Dos and the board open faster in big projects when the Weekly Planner is on."
+        },
+        {
+          "version": "1.0.2",
+          "released": "2026-12-24",
+          "needs": "3.19.0",
+          "kind": "fix",
+          "text": "Dragging works after saving a to-do, and the planner is readable in dark mode."
+        },
+        {
           "version": "1.0.1",
           "released": "2026-12-13",
           "needs": "3.17",
@@ -578,6 +684,14 @@
       "link": "/plugins/whiteboards/",
       "marketplace": "https://marketplace.leantime.io/product/leantime-whiteboards/",
       "releases": [
+        {
+          "version": "1.7.0",
+          "released": "2026-12-24",
+          "needs": "3.19.0",
+          "kind": "feature",
+          "text": "A newer drawing editor with elbow arrows, flowcharts, search and image cropping, and AI assistants can add diagrams you can edit.",
+          "details": "The editor comes with the plugin and uses your Leantime language. A whiteboard that can't be opened is never saved over. People who can only view a whiteboard see it read-only."
+        },
         {
           "version": "1.6.0",
           "released": "2026-12-13",
