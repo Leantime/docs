@@ -77,7 +77,7 @@ The assistant only sorted what you gave it. Your team knows what's missing. Go t
 - **What's a fact, and what's a guess?** Ask: "Which of these cards have nothing in the notes to back them up?"
 - **What's missing?** An empty box is a good question for the team.
 
-To change a card, just ask: "Move 'Offices nearby ask for catering' to Strengths."
+To change a card, just ask: "Change 'Only two people can open and close' to 'Only Maya and Ben can open and close'." The assistant can also move a card to another box.
 
 ## Step 3: Turn the top cards into work
 
