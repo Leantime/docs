@@ -76,7 +76,7 @@ Make a SWOT Analysis in Website Redesign from this planning doc.
 One card per point, in the right box.
 ```
 
-The assistant knows each board's boxes. If a card doesn't fit any box, it says so and adds none of that batch. It adds up to 50 cards at a time. With more, the earlier batches stay if a later one fails. Look at the board before you ask again, so cards aren't added twice.
+The assistant knows each board's boxes. If a card doesn't fit any box, it says so and adds none of that batch. It adds up to 50 cards at a time. With more, the earlier batches stay if a later one fails. Look at the board before you ask again, so cards aren't added twice. For which board to pick and what to check, see [Turn your notes into a SWOT analysis or a canvas](/ai/notes-to-swot-or-canvas/).
 
 ## Tips
 
@@ -114,6 +114,7 @@ Turn each one into a to-do with an owner and a due date, as in step 2. Then chec
 ## Related
 
 - [Retrospectives](/using-leantime/retrospectives/)
+- [Turn your notes into a SWOT analysis or a canvas](/ai/notes-to-swot-or-canvas/)
 - [Blueprints](/using-leantime/blueprints/)
 - [Plan a sprint and check it's on track](/ai/run-a-sprint/)
 - [Turn your notes into to-dos](/ai/meeting-notes-to-todos/)

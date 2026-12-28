@@ -24,6 +24,7 @@ export const AI_RECIPE_GROUPS = [
 			'ai/plan-a-feature|Plan a new feature',
 			'ai/run-a-sprint|Plan a sprint',
 			'ai/retro-from-notes|Retro notes to a board',
+			'ai/notes-to-swot-or-canvas|Notes to a SWOT or canvas',
 			'ai/start-and-close-your-day|Start and close your day',
 			'ai/sort-your-ideas|Sort your ideas',
 			'ai/standup-report|A standup report every morning',
