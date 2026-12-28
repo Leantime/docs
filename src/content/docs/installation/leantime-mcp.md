@@ -81,7 +81,7 @@ You need:
 | HTTPS | Included | Required for Claude and ChatGPT, and strongly recommended for everything else. |
 | Reachable from the internet | Included | Needed for Claude and ChatGPT: they connect from their own servers, not from your computer. Claude also needs the standard HTTPS port. An address with a port, like `https://pm.example.com:8443`, doesn't connect. |
 
-And an AI assistant that can connect to a remote MCP server:
+And an AI assistant that can connect to a remote MCP server. Claude and ChatGPT connect by signing in. Most other apps use a token.
 
 | Assistant | How it connects | Notes |
 |---|---|---|
@@ -92,7 +92,7 @@ And an AI assistant that can connect to a remote MCP server:
 | VS Code (GitHub Copilot agent mode) | Token | Built in |
 | Windsurf | Token | Built in |
 | OpenAI Codex CLI | Token | Built in |
-| CoChat | Token | Built in, as a custom server |
+| CoChat | Token | Has its own Leantime integration |
 
 > Your Leantime data goes to the AI provider you use (Anthropic, OpenAI, Cursor, …) as part of the conversation. Check that this is allowed for your organization before connecting.
 
@@ -326,6 +326,17 @@ Add this to `~/.codex/config.toml`, and set the token as an environment variable
 url = "https://your-leantime-url/mcp"
 bearer_token_env_var = "LEANTIME_TOKEN"
 ```
+
+### CoChat
+
+CoChat has its own Leantime integration, so you don't have to add a custom server.
+
+1. In CoChat, open **Integrations** and search for **Leantime**. Click **Connect**.
+2. Under **Domain**, enter your Leantime address without `https://`, like `yourteam.leantime.io`.
+3. Under **API Key**, paste a [personal access token](#personal-access-token-recommended) from Leantime. CoChat calls it an API key, but a key from Leantime's **Company Settings** acts as its own user, not as you.
+4. Click **Connect**.
+
+**Adding it as a custom server instead?** Under **Integrations → Custom**, click **Add Server**. Enter `https://your-leantime-url/mcp` as the **Server URL**. Set **Authentication** to **API Key** and paste the same personal access token.
 
 ### Any other assistant
 
@@ -747,7 +758,7 @@ Self-hosted only. Set these in `config/.env`:
 | Variable | Default | What it does |
 |---|---|---|
 | `LEAN_RATELIMIT_MCP` | `300` | MCP requests per minute, per user and IP. |
-| `LEAN_OAUTH_ENABLED` | `true` | Lets Claude, ChatGPT and other apps connect by signing in. Set to `false` to switch sign-in off. Tokens keep working. |
+| `LEAN_OAUTH_ENABLED` | `true` | Lets Claude, ChatGPT and apps on your own computer connect by signing in. To allow other web apps, use `LEAN_OAUTH_REDIRECT_DOMAINS`. Set to `false` to switch sign-in off. Tokens keep working. |
 | `LEAN_OAUTH_REDIRECT_DOMAINS` | empty | Extra web addresses that apps may return to after sign-in, comma separated. Each has to start with `https://`, like `https://app.example.com`. Leantime ignores the others. Claude, ChatGPT and your own computer (`localhost`) are always allowed. |
 | `LEAN_OAUTH_CUSTOM_SCHEMES` | empty | App addresses like `cursor` or `vscode` to allow for sign-in, comma separated. |
 | `LEAN_RATELIMIT_OAUTH_REGISTER` | `10` | How many new apps one IP address can register per hour. |
@@ -776,7 +787,7 @@ Also make sure the proxy doesn't buffer or time out short requests to `/mcp`. Re
 - Check `LEAN_APP_URL` and your proxy (see [Settings for administrators](#settings-for-administrators)).
 - "This sign-in link has expired": start connecting again from the app.
 
-**"This redirect URL is not allowed", or a `400` error when you connect**
+**"This redirect URL is not allowed", "Failed to register OAuth client" or a `400` error when you connect**
 - Your app tried to connect by signing in, and Leantime doesn't allow its address. Connect with a [personal access token](#personal-access-token-recommended) instead.
 - On your own server, an administrator can allow the app with `LEAN_OAUTH_REDIRECT_DOMAINS` (see [Settings for administrators](#settings-for-administrators)). Only add apps you trust.
 
