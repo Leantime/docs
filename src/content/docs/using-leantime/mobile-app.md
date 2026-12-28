@@ -44,7 +44,7 @@ Everything in the app works on Leantime Cloud, with no plugins or setup.
 
 ## How do I connect the app to my self-hosted Leantime?
 
-Your Leantime administrator sets up the server first: it needs Leantime 3.10.2 or later, the [Advanced Authentication](https://marketplace.leantime.io/product/advanced-auth/) plugin and an HTTPS certificate from a public authority. The details for administrators are in [Set up the mobile app on a self-hosted server](/installation/mobile-app-setup/).
+Your Leantime administrator sets up the server first: it needs Leantime 3.10.2 or later, the paid [Advanced Authentication](https://marketplace.leantime.io/product/advanced-auth/) plugin and an HTTPS certificate from a public authority. The details for administrators are in [Set up the mobile app on a self-hosted server](/installation/mobile-app-setup/).
 
 Then, in the app:
 
@@ -53,13 +53,15 @@ Then, in the app:
 3. **Sign in** with your Leantime email and password, or with your company login (see the next section).
 4. **Enter your code** if your account uses two-factor authentication.
 
-![The Your own server screen: Server address, Continue, and My address ends in .leantime.io](/_images/using-leantime/leantime-mobile-app-self-hosted.webp)
+![The Your own server screen on Android: Server address, Continue, My address ends in .leantime.io, and a note that mobile sign-in needs a paid plugin](/_images/using-leantime/leantime-mobile-app-self-hosted.webp)
+
+The note under the button links back to this section. On iPhone it says your admin sets up mobile sign-in first.
 
 Typed your own server's address on the Cloud screen? The app notices: it says **This is your own server's address** and offers **Connect to your own server**. Each screen also links to the other one: **My team runs its own server** and **My address ends in .leantime.io**.
 
 **Quick test:** open the same address in your phone's browser. If Leantime's login page loads and you can sign in there, your phone can reach the server. If the app still can't sign in, the server may be missing Advanced Authentication or dropping the app's sign-in token. See [What does the app's error message mean?](#what-does-the-apps-error-message-mean).
 
-The **Notes** tab is for people with the Editor role or higher, as in the browser. It also needs the [Notes](https://marketplace.leantime.io/product/leantime-notes/) plugin on your server. Without it, the app tells you instead of showing an empty tab.
+The **Notes** tab is for people with the Editor role or higher, as in the browser. It also needs the paid [Notes](https://marketplace.leantime.io/product/leantime-notes/) plugin on your server. Without it, the app tells you instead of showing an empty tab.
 
 ## Can I sign in with my company login (SSO)?
 
