@@ -6,7 +6,7 @@ head:
     content: "Company Settings in Leantime: logo, defaults, API keys"
 ---
 
-Company Settings holds what applies to your whole Leantime: its language and name, the logo, defaults for notifications, phone notifications, usage statistics (telemetry) and API keys. Administrators and Owners can open it.
+Company Settings holds what applies to your whole Leantime: its language and name, the logo, idle sign-out, defaults for notifications, phone notifications, usage statistics (telemetry) and API keys. Administrators and Owners can open it.
 
 ![Leantime's Company Settings, Details tab: language, company name, default email frequency and the logo upload](/_images/using-leantime/leantime-company-settings.webp)
 
@@ -28,6 +28,7 @@ The company's name and language, notification defaults and a few company-wide sw
 | **Help make Leantime better!** | Sends a daily usage summary to Leantime (see [Telemetry](#telemetry)) |
 | **Email frequency** | The shortest wait between two update emails, for everyone. Each person can choose a longer wait, not a shorter one (see [Notifications](/using-leantime/notifications/)) |
 | **Send morning summaries** (under **Reminders**, with its own **Save**) | Turns the daily morning summary and to-do reminders on or off for everyone. Leantime 3.17 and later (see [Reminders and the morning summary](/using-leantime/reminders/)) |
+| **Sign out when idle** (under **Security**) | Signs people out of the web app after a time without activity. Off by default. Leantime 3.19 and later (see [How do I sign people out when they're idle?](#how-do-i-sign-people-out-when-theyre-idle)) |
 | **Default notification types for new users** | Which kinds of changes people hear about until they save their own choice: Tasks & Milestones, Comments, Goals, Ideas, Project Updates, and Boards & Whiteboards |
 | **Default notification level** | **All Activity** or **My Work Only**, for people who haven't chosen their own |
 | **Mobile push notifications** | On your own server only: send notifications to the Leantime mobile app through Leantime's relay (see [Set up the mobile app](/installation/mobile-app-setup/#how-do-i-turn-on-phone-notifications)) |
@@ -36,6 +37,25 @@ The company's name and language, notification defaults and a few company-wide sw
 Click **Save** at the bottom. **Company Name** and **Language** both need a value, or the other settings aren't saved.
 
 On your own server, the **Language** and **Company Name** saved here win over `LEAN_LANGUAGE` and `LEAN_SITENAME` in your `.env` file.
+
+## How do I sign people out when they're idle?
+
+Many security policies ask for this. It's on the **Details** tab, from Leantime 3.19:
+
+1. **Find Security** on the **Details** tab.
+2. **Choose a time under Sign out when idle:** 10, 15, 20 or 30 minutes, or 1, 2, 4 or 8 hours. **Off** keeps people signed in as before.
+3. **Click Save** at the bottom.
+
+![The Security section of Leantime's Company Settings: Sign out when idle, set to Off, signs people out of the web app after a time without activity](/_images/using-leantime/leantime-sign-out-when-idle.webp)
+
+What people see:
+
+- **A minute before,** a notice says they'll be signed out. **Stay signed in** keeps them in.
+- **After the time is up,** Leantime signs them out. The sign-in page says why.
+
+Moving the mouse, typing, tapping and opening a page all count as activity. A page left open on its own doesn't, even when parts of it refresh. Open tabs share one timer, so working in one tab keeps the others signed in.
+
+It only applies to the web app. API keys and access tokens aren't affected, so AI assistants and other connections keep working. On your own server, `LEAN_SESSION_EXPIRATION` still applies too. Whichever is shorter signs people out first (see [How long do sign-ins last?](/installation/security-checklist/#how-long-do-sign-ins-last)).
 
 ## How do I change the logo?
 
