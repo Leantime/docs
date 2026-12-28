@@ -67,7 +67,7 @@ The **Notes** tab is for people with the Editor role or higher, as in the browse
 
 Yes, on a self-hosted server that offers one. The app's sign-in screen shows **Sign in with SSO**, or a button for your provider, such as Google, Microsoft or GitHub. Tap it and sign in on your company's page the way you always do. Then you're sent back to the app.
 
-Your company's login may ask for its own second step. The app doesn't ask for Leantime's two-factor code after it (on servers before Leantime 3.19.1, it does). SAML 2.0 logins don't work in the app yet.
+Your company's login may ask for its own second step. The app doesn't ask for Leantime's two-factor code after it on Leantime 3.19.1 with Advanced Authentication 1.6.1. With older versions, it does. SAML 2.0 logins don't work in the app yet.
 
 No button for your company login? Ask your administrator. What the server needs is in [Set up the mobile app on a self-hosted server](/installation/mobile-app-setup/#how-does-my-team-sign-in).
 
