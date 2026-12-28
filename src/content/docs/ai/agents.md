@@ -26,7 +26,7 @@ You stay in charge of the plan. The agents work inside it:
 
 ## What can an agent see and change?
 
-An agent works with the access of the account it connects with. Connected with your sign-in or your personal token, it sees and changes only what you can. A tag tells it which to-dos are its own, but it doesn't limit what it can change. Its rules do that. An API key works as its own API user instead (see [Step 2: Create a token](/installation/leantime-mcp/#step-2-create-a-token)). For every safety step in one place, see [Use AI assistants and agents safely](/ai/use-ai-safely/).
+An agent works with the access of the account it connects with. Connected with your sign-in or your personal token, it sees and changes only what you can. A tag tells it which to-dos are its own, but it doesn't limit what it can change. Its rules do that. An API key works as its own API user instead (see [Step 2: Create a token](/installation/leantime-mcp/#step-2-create-a-token)). From Leantime 3.19, an administrator can switch assistants off for a role (see [Choose who can use assistants](/ai/use-ai-safely/#choose-who-can-use-assistants)). For every safety step in one place, see [Use AI assistants and agents safely](/ai/use-ai-safely/). Admins can follow [Set up AI assistants safely for your team](/ai/set-up-ai-for-your-team/).
 
 ## Where do I keep track?
 

@@ -18,6 +18,7 @@ export const AI_RECIPE_GROUPS = [
 		items: [
 			'ai/meeting-notes-to-todos|Notes to to-dos',
 			'ai/photo-to-todos|A photo of your list to to-dos',
+			'ai/todos-from-attached-file|An attached file to to-dos',
 			'ai/plan-to-milestone|A plan to a milestone',
 			'ai/plan-a-feature|Plan a new feature',
 			'ai/sort-your-ideas|Sort your ideas',
@@ -26,6 +27,7 @@ export const AI_RECIPE_GROUPS = [
 			'ai/assistant-on-a-schedule|On a schedule',
 			'ai/log-finished-work|Log your time',
 			'ai/emails-to-tasks|Emails to tasks',
+			'ai/new-client-project|Set up a new client',
 			'ai/project-for-someone-else|A project for a teammate',
 			'ai/invoice-from-timesheets|An invoice from timesheets',
 			'ai/goals-check-in|Goals and a weekly check-in',
@@ -35,6 +37,7 @@ export const AI_RECIPE_GROUPS = [
 		label: 'AI agent orchestration',
 		anchor: 'ai-agent-orchestration',
 		items: [
+			'ai/set-up-ai-for-your-team|Set up AI for your team',
 			'ai/coding-agent|To-dos for a coding agent',
 			'ai/agent-todo-lists|A to-do list for each agent',
 			'ai/agents-hand-off|Agents that hand off work',

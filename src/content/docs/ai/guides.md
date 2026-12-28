@@ -84,6 +84,7 @@ Every guide needs Leantime connected to your AI assistant (see [Connect your ass
 | --- | --- | --- |
 | What's on your mind, or a meeting's action items, to become assigned to-dos | [Turn your notes into to-dos](/ai/meeting-notes-to-todos/) <span class="lt-pills"><span class="lt-pill lt-pill-time">About 1 min</span></span> | — |
 | Your whiteboard, notebook page or sticky notes to become to-dos, without typing them again | [Turn a photo of your whiteboard or notebook into to-dos](/ai/photo-to-todos/) <span class="lt-pills"><span class="lt-pill lt-pill-time">About 1 min</span></span> | <span class="lt-pill">Photos</span> |
+| A brief, list or notes attached to a to-do to become to-dos, without downloading or copying | [Turn a file attached to a to-do into to-dos](/ai/todos-from-attached-file/) <span class="lt-pills"><span class="lt-pill lt-pill-time">About 5 min</span></span> | — |
 | A plan you made in the chat to become one milestone, with an owner, a due date and a "you should see" for each step | [Turn a plan into a milestone you can track](/ai/plan-to-milestone/) <span class="lt-pills"><span class="lt-pill lt-pill-time">About 5 min</span></span> | — |
 | A feature idea turned into a spec doc, a milestone for each phase and tagged to-dos your team and AI agents work from | [Plan a new feature with your AI assistant](/ai/plan-a-feature/) <span class="lt-pills"><span class="lt-pill lt-pill-time">About 15 min</span></span> | — |
 | A pile of ideas on one board, sorted, and the best one planned as a milestone with to-dos | [Sort your ideas and pick what to do next](/ai/sort-your-ideas/) <span class="lt-pills"><span class="lt-pill lt-pill-time">About 10 min</span></span> | — |
@@ -91,6 +92,7 @@ Every guide needs Leantime connected to your AI assistant (see [Connect your ass
 | A weekly summary posted for the team, your manager or a client: done, blocked, coming up, milestones and decisions | [Get a weekly project summary](/ai/weekly-summary/) <span class="lt-pills"><span class="lt-pill lt-pill-time">About 10 min</span></span> | <span class="lt-pill">Schedule</span> |
 | To log your time from a chat: work you already finished, a timer while you work, and your hours for the week | [Log your time and the work you already did](/ai/log-finished-work/) <span class="lt-pills"><span class="lt-pill lt-pill-time">About 2 min</span></span> | <span class="lt-pill">Gmail</span> |
 | Customer emails to become tasks with an owner, a priority and a due date | [Turn emails into tasks](/ai/emails-to-tasks/) <span class="lt-pills"><span class="lt-pill lt-pill-time">About 10 min</span></span> | <span class="lt-pill">Gmail</span> |
+| A new client in Leantime: the client, their first project, the stages you agreed on and the first to-dos | [Set up a new client and their first project](/ai/new-client-project/) <span class="lt-pills"><span class="lt-pill lt-pill-time">About 10 min</span></span> | — |
 | A project ready for a teammate: the project, its team and their first to-dos | [Set up a project for someone else](/ai/project-for-someone-else/) | — |
 | An invoice from the billable time your team logged, and the time marked as invoiced | [Turn timesheets into an invoice](/ai/invoice-from-timesheets/) <span class="lt-pills"><span class="lt-pill lt-pill-time">About 10 min</span></span> | <span class="lt-pill">Files</span> |
 | Goals with a number to move, the milestones behind them, and a check-in every week | [Set goals and check in on them every week](/ai/goals-check-in/) <span class="lt-pills"><span class="lt-pill lt-pill-time">About 5 min</span></span> | <span class="lt-pill">Schedule</span> |
@@ -103,6 +105,7 @@ For when AI agents do some of the work alongside you. They work from your plan i
 
 | You want | Guide | Also needs |
 | --- | --- | --- |
+| Assistants set up for your team as an admin: who can use them, a user for each agent, project access and removing old access | [Set up AI assistants safely for your team](/ai/set-up-ai-for-your-team/) <span class="lt-pills"><span class="lt-pill lt-pill-time">About 20 min</span></span> | — |
 | A coding agent to pick up to-dos you tag for it, and hand them back for review | [Hand to-dos to a coding agent](/ai/coding-agent/) <span class="lt-pills"><span class="lt-pill lt-pill-time">About 15 min</span></span> | <span class="lt-pill">Coding agent</span> |
 | Several AI agents, each working through the to-dos tagged for it, in the order you set | [Give each AI agent its own to-do list](/ai/agent-todo-lists/) <span class="lt-pills"><span class="lt-pill lt-pill-time">About 15 min</span></span> | — |
 | Several AI chats or assistants that leave to-dos for each other, write down what they finished and wait for you on approvals | [Run a team of AI agents that hand work to each other](/ai/agents-hand-off/) <span class="lt-pills"><span class="lt-pill lt-pill-time">About 15 min</span></span> | — |
@@ -193,7 +196,7 @@ Leantime isn't only for work. At home, the same assistant can be your personal a
 Ask in plain words. The assistant works out the rest. You can ask it to:
 
 - **Find and plan your work:** find to-dos by person, status, tag or date, and pick what to do next.
-- **Add and change to-dos:** one or many at once, with subtasks, tags, dates and owners. Attach a photo, archive a to-do, or delete one after you confirm.
+- **Add and change to-dos:** one or many at once, with subtasks, tags, dates and owners. Attach a photo, or archive a to-do and bring it back.
 - **Run projects and milestones:** find projects and their teams, add milestones, and set up new projects.
 - **Report:** get a project's standup, a weekly summary or your week ahead.
 - **Track goals:** add goals, update their numbers, and link them to milestones.
@@ -296,7 +299,7 @@ A few, and they apply to every guide:
 - **Self-hosted Leantime needs the MCP Server plugin.** For Claude on the web and scheduled tasks, it also has to be reachable from the internet.
 - **What you share goes to your AI provider.** The notes, emails and to-dos the assistant reads are part of your conversation with it. Check that this is allowed for your team.
 - **Text it reads can hide instructions.** An email, a web page or a comment can contain lines written to steer an assistant. This is called prompt injection. Assistants try to ignore them, but they can miss some. Keep approvals on for changes, especially in guides that read emails or web pages.
-- **It asks before it deletes.** From Leantime 3.18, the assistant can delete a to-do, but only after you confirm. Archiving keeps the to-do, so ask for that when you're not sure.
+- **It archives instead of deleting.** From Leantime 3.19, asking the assistant to delete a to-do archives it. "Undo that" brings it back. Deleting for good is done in Leantime. On 3.18, it deletes after you confirm.
 - **Check its work at first.** Until you trust a guide, ask the assistant to show you its changes first.
 
 For every safety step in one place, see [Use AI assistants and agents safely](/ai/use-ai-safely/).
