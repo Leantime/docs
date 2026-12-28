@@ -172,7 +172,7 @@ See [How do I mark time as invoiced, approved or paid?](/using-leantime/timeshee
 
 - **Rates aren't in Leantime.** Put them in the request, per person or one for everyone.
 - **Billable means the type.** Time logged as **General, billable** counts. If your team also bills other types like **Development**, name them in the request.
-- **Approved isn't invoiced.** A manager's mark in the **MGR Approval** column is separate. The assistant only looks at **Invoiced** and **Paid**.
+- **Approved isn't invoiced.** A manager's mark in the **Approved** column is separate. The assistant only looks at **Invoiced** and **Paid**.
 - **Use the same dates** in the draft and when you mark the hours. Better still, ask to mark "the entries on this invoice".
 
 ## What if something goes wrong?

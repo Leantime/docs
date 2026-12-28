@@ -35,7 +35,7 @@ This guide needs Leantime Cloud, or Leantime 3.19 with MCP Server plugin 2.3.0 o
 
 Check before someone else uses your time. For most people, that's Friday afternoon:
 
-- **Before your manager approves it,** in the **MGR Approval** column.
+- **Before your manager approves it,** in the **Approved** column.
 - **Before it's billed** (see [Turn timesheets into an invoice](/ai/invoice-from-timesheets/)).
 - **Before a report or a grant budget** uses the hours (see [Time and effort reporting](/ai/time-and-effort-reporting/)).
 
@@ -90,7 +90,7 @@ Don't change anything.
 
 Then ask each person to fix their own entries. Or fix one yourself, the same way: "Change Ben's entry #11 to 4 hours."
 
-When it's right, approve it in the **MGR Approval** column of **Company → All Timesheets** (see [How do I mark time as invoiced, approved or paid?](/using-leantime/timesheets/#how-do-i-mark-time-as-invoiced-approved-or-paid)).
+When it's right, approve it in the **Approved** column of **Company → All Timesheets** (see [How do I mark time as invoiced, approved or paid?](/using-leantime/timesheets/#how-do-i-mark-time-as-invoiced-approved-or-paid)).
 
 ## Make it a Friday habit
 

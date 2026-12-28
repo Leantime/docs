@@ -69,7 +69,7 @@ Some plugins add their own switches to this list.
 
 ## How do I change the to-do statuses?
 
-Every project has its own list of statuses. They're the columns you see on the to-do board.
+Every project has its own list of statuses. They're the columns you see on the to-do board. Before Leantime 3.19, the tab is **To-Do Status Settings**, and **Counts as** is **Report As**.
 
 1. **Open Project Settings** and go to the **Statuses** tab.
 2. **Change a status:** its **Label**, its **Color**, its **Order**, and whether it appears as a column (**Show as a board column**).
