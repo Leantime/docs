@@ -14,7 +14,7 @@ glance:
     - "Leantime Cloud, or self-hosted Leantime 3.13 or later with a license for the [MCP Server](https://marketplace.leantime.io/product/mcp-server/) plugin (3.16 or later to connect Claude and ChatGPT by signing in)"
     - "An AI assistant that connects to remote MCP servers: Claude, ChatGPT, Claude Code, Cursor, VS Code, Windsurf or Codex"
   where:
-    - "Leantime, under **Leantime Apps** (self-hosted only), to install the plugin"
+    - "Leantime, under **Company → Plugins** (self-hosted only), to install the plugin"
     - "Your AI assistant's connector or MCP settings"
     - "Leantime, under **My Profile → Personal Access Tokens**, for assistants that use a token"
   result: "An AI assistant that lists your Leantime projects and can find and update to-dos, log time and more, with your permissions."
@@ -100,10 +100,12 @@ And an AI assistant that can connect to a remote MCP server:
 
 Skip this step on Leantime Cloud.
 
-1. In Leantime, open the **Administration** menu and choose **Leantime Apps** (you need to be an Owner or Administrator).
-2. On the **App Marketplace** tab, find **MCP Server**.
-3. Buy a license, enter the license key and click **Install**.
-4. On the **My Apps** tab, click **Enable** next to MCP Server.
+1. In Leantime, open **Company** and choose **Plugins** under **Administration** (you need to be an Owner or Administrator).
+2. On the **Store** tab, click **Learn More** on **MCP Server**. Click **Get it in the store** to buy a license.
+3. On the **Manage** tab, paste the license key next to MCP Server and click **Install**.
+4. When it asks "Installed. Turn it on now?", click **Turn on**.
+
+On Leantime 3.18 or older, the page is **Leantime Apps**. Install from **Explore Apps**, then click **Enable** on **My Apps** (see [Install and configure plugins](/installation/plugin-installation/#on-leantime-318-or-older)).
 
 The server is now live at `https://your-leantime-url/mcp`. If Leantime is installed in a subfolder, include it: `https://example.com/leantime/mcp`.
 
