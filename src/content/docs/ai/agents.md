@@ -50,6 +50,7 @@ No. Leantime works fully without AI, and the open source edition has no AI built
 - [Run a team of AI agents that hand work to each other](/ai/agents-hand-off/)
 - [Keep a decision log your AI assistant can read](/ai/decision-log/)
 - [Keep your projects healthy when AI assistants work with you](/ai/healthy-projects-with-assistants/)
+- [Keep your to-do list clear when AI agents work for you](/ai/keep-your-list-clear/)
 - [Get a standup report every morning](/ai/standup-report/)
 
 ## Related

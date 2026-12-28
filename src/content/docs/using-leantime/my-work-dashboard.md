@@ -30,7 +30,7 @@ My To-Dos lists the to-dos assigned to you, from every project. From Leantime 3.
 - **Start a timer** with the play button on the to-do, and stop it the same way (see [All the ways to start a timer](/using-leantime/start-a-timer/)).
 - **Add a to-do** with the **+** button next to a group.
 
-AI assistants filling your list? See [Keep your projects healthy when AI assistants work with you](/ai/healthy-projects-with-assistants/).
+AI assistants filling your list? See [Keep your projects healthy when AI assistants work with you](/ai/healthy-projects-with-assistants/) and [Keep your to-do list clear when AI agents work for you](/ai/keep-your-list-clear/).
 
 ![The My To-Dos widget's Group By menu: Due Dates, Project and Priority](/_images/using-leantime/leantime-my-work-todos-group-by.webp)
 
