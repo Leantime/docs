@@ -20,6 +20,7 @@ On your own server? [Get Whiteboards in the Leantime Marketplace](https://market
 - **Whiteboards in every project,** under **Make** in the project menu. You keep them in groups you name yourself. See [Whiteboards](/using-leantime/whiteboards/).
 - **Excalidraw's drawing tools:** shapes, arrows that stay attached, freehand drawing, text and images. The drawing saves as you go. See [How do I draw on a whiteboard?](/using-leantime/whiteboards/#how-do-i-draw-on-a-whiteboard)
 - **A Library of ready-made pieces:** sticky notes, org charts, decision flows, a Gantt chart, a customer journey map and wireframing kits. See [What's in the Library?](/using-leantime/whiteboards/#whats-in-the-library)
+- **Diagrams from your AI assistant,** from version 1.7.0: describe a process and get a flowchart you can edit. See [Draw a flowchart by describing it](/ai/flowchart-from-description/).
 - **Export** a whiteboard as an image or a file. See [Can I export a whiteboard?](/using-leantime/whiteboards/#can-i-export-a-whiteboard)
 
 ## Do I have it on Leantime Cloud?

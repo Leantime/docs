@@ -367,7 +367,7 @@ You don't call these tools yourself. The assistant picks them from what you ask.
 
 **Type** says what a tool does to your data. **Reads** only looks. **Adds** creates something new. **Changes** edits something that exists. **Deletes** removes it.
 
-Leantime has 114 tools. Six plugins add 30 more, 144 in all. Tools marked **(3.18)** need Leantime Cloud, or Leantime 3.18 or later with MCP Server plugin 2.2.0 or later. Tools marked **(3.19)** need Leantime Cloud, or Leantime 3.19 or later with MCP Server plugin 2.3.0 or later. Plugin tools also need the latest version of their plugin.
+Leantime has 114 tools. Six plugins add 31 more, 145 in all. Tools marked **(3.18)** need Leantime Cloud, or Leantime 3.18 or later with MCP Server plugin 2.2.0 or later. Tools marked **(3.19)** need Leantime Cloud, or Leantime 3.19 or later with MCP Server plugin 2.3.0 or later. Plugin tools also need the latest version of their plugin.
 
 A tool can only do what your role allows in that project. For example, a Read Only user can use the "Reads" tools but can't change to-dos.
 
@@ -599,6 +599,7 @@ For questions about Leantime itself, point your assistant to these docs. [`docs.
 | `getWhiteboards`, `getWhiteboardText` | Lists whiteboards, or reads one | Reads |
 | `createWhiteboard` | Creates a whiteboard | Adds |
 | `addWhiteboardNotes` | Adds sticky notes to a whiteboard | Adds |
+| `addWhiteboardDiagram` | Adds a diagram, like a flowchart, to a whiteboard (Whiteboards 1.7.0) | Adds |
 
 ### Custom Fields plugin
 

@@ -16,6 +16,7 @@ const TAGS = {
 	programs: 'Programs',
 	notes: 'Notes',
 	'custom-fields': 'Custom Fields',
+	whiteboards: 'Whiteboards',
 };
 
 const fromFrontMatter = {};
