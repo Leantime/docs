@@ -36,7 +36,7 @@ Click a to-do's title to open it. The **Details** tab holds everything about it:
 | **Due Date** | When it's due, with an optional time |
 | **Tags** | Your own labels, to find related to-dos (see [Tags](/using-leantime/tags/)) |
 | **Type**, **Project**, **Milestone**, **Sprint**, **Related To** | Under **Organization**: what kind of to-do it is (Task, Subtask, Story or Bug), which project and milestone it belongs to, which sprint, and which to-do it's part of |
-| **Work Start**, **Work End**, **Planned Hours / Hours Left** | Under **Schedule**: when you plan to work on it and how long it should take |
+| **Planned date**, **Planned until**, **Planned Hours / Hours Left** | Under **Schedule**: when you plan to work on it and how long it should take |
 
 Below the form are the to-do's **Subtasks** and the **Discussion**, where your team comments and @mentions each other (see [Comments, @mentions and reactions](/using-leantime/comments/)). The other tabs hold the to-do's **Files** (see [Files](/using-leantime/files/#how-do-i-attach-a-file-to-a-to-do)), its **Time Tracking** and its **History**.
 
@@ -77,16 +77,16 @@ Leantime links to-dos in one way: a subtask belongs to its parent (**Related To*
 
 ## What do planned and time-boxed mean?
 
-**Work Start** and **Work End**, under **Schedule**, say when you plan to work on a to-do. Each has a date and an optional time. The time decides what kind of plan it is:
+**Planned date** and **Planned until**, under **Schedule**, say when you plan to work on a to-do. Each has a date and an optional time. Before Leantime 3.19, they were called **Work Start** and **Work End**. The time decides what kind of plan it is:
 
 | Kind | What you set | How it shows on your calendar |
 | --- | --- | --- |
-| **Planned** | A **Work Start** date, without a time | An all-day "Planned:" item. With a later **Work End** date, one on every day from **Work Start** up to the day before **Work End**. |
-| **Time-boxed** | A time on **Work Start** or **Work End** | A "Planned Edit:" block from **Work Start** to **Work End** |
+| **Planned** | A **Planned date**, without a time | An all-day "Planned:" item. With a later **Planned until** date, one on every day from **Planned date** up to the day before **Planned until**. |
+| **Time-boxed** | A time on **Planned date** or **Planned until** | A "Planned time:" block from **Planned date** to **Planned until** |
 
 - **A time-boxed to-do is planned too.** Both kinds put the to-do on your calendar for the days they cover.
 - **The Due Date is separate.** It's when the to-do has to be done, not when you'll work on it.
-- **To plan a whole week at once,** use the [Weekly Planner](/using-leantime/weekly-planner/). Putting a to-do on a day there sets its **Work Start** date.
+- **To plan a whole week at once,** use the [Weekly Planner](/using-leantime/weekly-planner/). Putting a to-do on a day there sets its **Planned date**.
 - **Only time-boxed to-dos count** toward **Time boxed tasks completed** on [My Work](/using-leantime/my-work-dashboard/). To time-box a to-do quickly, drag it from **My ToDos** onto a time in the calendar there.
 - **All-day "Planned:" items are new in Leantime 3.17.** Before 3.17, every planned to-do showed as "Planned Edit:". To hide them, open **My Calendar**, then **Calendar Settings**. Under **Planned days**, clear **Show planned days on my calendar**.
 
@@ -117,7 +117,7 @@ It depends on **Trigger Recurrence On**:
 | Trigger | When the next one comes |
 | --- | --- |
 | **Due Date** | When the next due date arrives. The copy is created then, already due, not ahead of time. |
-| **Scheduled Start Date** | When the next start date arrives, counted from the to-do's **Work Start** date. |
+| **Scheduled Start Date** | When the next start date arrives, counted from the to-do's **Planned date**. |
 | **Task is set to done** | Shortly after someone moves it to a Done status, so the next one only comes once this one is finished. |
 
 The new to-do is a copy: same title, description, assignee, project and milestone, starting in **New**. Each copy shows up as a subtask of the first to-do, so the repeats stay together. If the first to-do is a subtask itself, the copies go under its parent. With **Reset status to 'New'**, the same to-do goes back to **New** instead. With the **Due Date** or **Scheduled Start Date** trigger, its date moves to the next time too.
@@ -139,6 +139,8 @@ Switch between them at the top left of the To-Dos page. Leantime opens the one y
 - **Kanban:** a column per status. Drag a card to change its status. Change a card's milestone, effort, priority or assignee from its chips, without opening it. **Board settings**, the gear at the top right, chooses what each card shows and how cards are sorted (before Leantime 3.18, the **Cards** menu). Click a column's name to highlight that column. Click it again to show all columns the same.
 - **Table:** one row per to-do, with columns you can sort and hide (**Columns**), and **Export** to a CSV file.
 - **List:** to-dos on the left. Click one to edit it on the right.
+
+On a phone, the table has too many columns to read. From Leantime 3.19, phones show Kanban and List only. A link to the table opens the List view instead, with the same filters. Tap a to-do in the list to open it.
 
 The timeline isn't here. It's under **Milestones** in the project menu. There, **Show Tasks** adds to-dos to it.
 
@@ -172,13 +174,15 @@ The **⋮** menu on a Kanban column has the same options for that column: **Edit
 
 Open the to-do's **⋮** menu and choose **Move To-Do**, then pick the project. Its sprint, milestone and parent are cleared, because they belong to the old project. You need edit rights in both projects.
 
+From Leantime 3.19, its subtasks move with it, so nothing is left behind in the old project. That includes subtasks of subtasks. They also lose the old project's sprint and milestone. Before, the subtasks stayed in the old project.
+
 ## How do I archive a to-do?
 
 Set its status to **Archived**. Open the to-do and choose **Archived** under **Status**. Archived to-dos are hidden from the board, but nothing is lost. Their comments, files and logged time stay.
 
 To see them again, switch to the **Table** view. Click **Filter**, choose **Archived** under **Status** and click **Search**. To bring one back, set it to any other status. The board has no Archived column, so it never shows them.
 
-Archiving is the way to clear finished work off the board without deleting it. To archive a whole project, close it (see [Should I close or delete a finished project?](/using-leantime/managing-projects/#should-i-close-or-delete-a-finished-project)).
+Archiving is the way to clear finished work off the board without deleting it. It also keeps big projects fast (see [Keep Leantime fast](/using-leantime/keep-leantime-fast/)). To archive a whole project, close it (see [Should I close or delete a finished project?](/using-leantime/managing-projects/#should-i-close-or-delete-a-finished-project)).
 
 ## How do I delete a to-do?
 
@@ -190,7 +194,7 @@ Does the to-do have subtasks? From Leantime 3.18, tick **Also delete its subtask
 
 ### Can I delete several to-dos at once?
 
-No. Leantime deletes one to-do at a time. To clear finished work off the board without deleting it, move each to-do to **Archived**.
+No. Leantime deletes one to-do at a time. To clear finished work off the board without deleting it, move each to-do to **Archived**. A connected AI assistant can archive many at once (see [Can I archive many to-dos at once?](/using-leantime/keep-leantime-fast/#can-i-archive-many-to-dos-at-once)).
 
 ## Can Leantime remind me about a to-do?
 

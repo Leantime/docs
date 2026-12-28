@@ -117,6 +117,7 @@ Most timer problems come from a switched-off setting or a timer that ran too sho
 
 ## Related
 
+- [Start and close your workday with your AI assistant](/ai/start-and-close-your-day/)
 - [Timesheets and time tracking](/using-leantime/timesheets/)
 - [My Work Dashboard](/using-leantime/my-work-dashboard/)
 - [Everyday tasks in the Leantime app](/using-leantime/mobile-app-how-to/)

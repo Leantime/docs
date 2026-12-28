@@ -43,7 +43,7 @@ Finished to-dos stay on their day, crossed through. That way you can look back a
 
 ## What does putting a to-do on a day change?
 
-It sets the to-do's **Work Start** date to that day. That makes it a planned to-do (see [What do planned and time-boxed mean?](/using-leantime/task-management/#what-do-planned-and-time-boxed-mean)). Anyone who can open the to-do sees that date. It also shows as an all-day **Planned:** item on the calendars of the people assigned to it or collaborating on it. Each person can hide those items (see [Why do some to-dos show as "Planned:"?](/using-leantime/calendars/#why-do-some-to-dos-show-as-planned)).
+It sets the to-do's **Planned date** to that day. That makes it a planned to-do (see [What do planned and time-boxed mean?](/using-leantime/task-management/#what-do-planned-and-time-boxed-mean)). Anyone who can open the to-do sees that date. It also shows as an all-day **Planned:** item on the calendars of the people assigned to it or collaborating on it. Each person can hide those items (see [Why do some to-dos show as "Planned:"?](/using-leantime/calendars/#why-do-some-to-dos-show-as-planned)).
 
 The due date stays as it is. Planning Wednesday for a to-do due Friday leaves Friday as the due date.
 
@@ -62,7 +62,7 @@ It takes four steps:
 3. **Put each one on a day.** Drag it from **Any time** onto the day you plan to work on it. You can also drag an idea straight onto a day.
 4. **Order the day.** Drag to-dos up or down within a day.
 
-To move a to-do to another day, drag it there. To keep it for the week without a day, drag it back to **Any time**. That clears its **Work Start** date.
+To move a to-do to another day, drag it there. To keep it for the week without a day, drag it back to **Any time**. That clears its **Planned date**.
 
 :::tip
 Working on a smaller screen? Click **‹** at the top of the ideas to hide them. The whole week then fits. Click **›** to show them again.
@@ -112,7 +112,7 @@ You don't have to open the planner. In the **My ToDos** widget on [My Work](/usi
 - **Today** or **Tomorrow**
 - **Pick a day:** choose a date
 - **This week:** add it to the week without a day
-- **Clear the plan:** remove its **Work Start** date
+- **Clear the plan:** remove its **Planned date**
 - **Take out of this week:** remove it from your week
 
 A planned to-do shows its day on its card. For example: **Mon, Dec 14**. Click it to change the plan.
@@ -121,7 +121,7 @@ A planned to-do shows its day on its card. For example: **Mon, Dec 14**. Click i
 
 ## What about to-dos with a set time?
 
-A to-do with a time on **Work Start** is time-boxed. It shows on its day with a clock and the time, like **10:00 AM**. The planner doesn't move it, so you can't drag it to another day. To change it, open the to-do and change the time under **Schedule**.
+A to-do with a time on **Planned date** is time-boxed. It shows on its day with a clock and the time, like **10:00 AM**. The planner doesn't move it, so you can't drag it to another day. To change it, open the to-do and change the time under **Schedule**.
 
 ## How does it work with my one thing from the phone?
 
@@ -154,11 +154,11 @@ Click the gear at the top right. Every change saves right away.
 
 ### Does the Weekly Planner change due dates?
 
-No. It only sets and clears the **Work Start** date. Due dates stay as they are. Choosing your one thing in the mobile app, or planning from it, doesn't change them either.
+No. It only sets and clears the **Planned date**. Due dates stay as they are. Choosing your one thing in the mobile app, or planning from it, doesn't change them either.
 
 ### Can my team see my plan?
 
-Anyone who can open a to-do you planned sees its **Work Start** date. People assigned to it or collaborating on it also see the all-day item on their calendar. Nobody sees your week's list: which to-dos you picked is only yours. The to-dos themselves stay visible as usual, including the ones under **Any time**.
+Anyone who can open a to-do you planned sees its **Planned date**. People assigned to it or collaborating on it also see the all-day item on their calendar. Nobody sees your week's list: which to-dos you picked is only yours. The to-dos themselves stay visible as usual, including the ones under **Any time**.
 
 ### Why is Saturday showing when I only work weekdays?
 
@@ -177,7 +177,7 @@ The planner shows this week and next week. To plan a later day, use **Plan → P
 
 ### What happens to to-dos I don't finish?
 
-They keep their **Work Start** date. Next week, they show under **Left from last week**. Add them again from there.
+They keep their **Planned date**. Next week, they show under **Left from last week**. Add them again from there.
 
 ### What's different on Leantime 3.17?
 

@@ -14,6 +14,8 @@ const TAGS = {
 	caldav: 'CalDAV',
 	'strategy-pro': 'Strategy Pro',
 	programs: 'Programs',
+	notes: 'Notes',
+	'custom-fields': 'Custom Fields',
 };
 
 const fromFrontMatter = {};

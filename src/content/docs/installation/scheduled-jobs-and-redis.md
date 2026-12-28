@@ -62,11 +62,12 @@ It needs no sign-in and returns an empty page. Leantime runs the jobs after it a
 
 ## What happens without a cron job?
 
-Then the jobs only run from people's browsers. While someone is signed in with Leantime open, their browser asks Leantime to run them every 5 minutes. That has three gaps:
+Then the jobs only run from people's browsers. While someone is signed in with Leantime open, their browser asks Leantime to run them every 5 minutes. That's once per browser, however many tabs are open. That has gaps:
 
 - Nothing runs while nobody is signed in. Emails wait until someone opens Leantime.
 - The every-minute jobs only run every 5 minutes.
-- The daily jobs only run if one of those requests lands in the first minute after midnight UTC. Most days none does. Daily report snapshots, plugin license checks and plugin updates then get skipped.
+- **From Leantime 3.19, a missed job still runs.** Leantime remembers when each job last ran. A browser request also runs the jobs that came due since then, once each. So the daily jobs still run once a day, at the next browser request after midnight UTC. They may run hours late. If nobody signs in for several days, they run only once. Leantime starts keeping track at the first browser request after the update.
+- **Before Leantime 3.19,** the daily jobs only ran if a request landed in the first minute after midnight UTC. Most days none did. Daily report snapshots, plugin license checks and plugin updates were then skipped.
 
 Once a cron job (or `schedule:work`) runs the jobs, you can turn the browser requests off:
 

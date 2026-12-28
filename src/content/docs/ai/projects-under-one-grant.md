@@ -67,6 +67,8 @@ Add Ana to field work and analysis, and Ben to outreach.
 
 People need to be on a project's team before to-dos can be assigned to them. If you add the team after the to-dos, ask the assistant to assign the first to-dos then.
 
+With the Programs plugin, the assistant can also add the budget lines and each person's hours a week. See [Set up a new grant after the award](/ai/set-up-a-new-grant/).
+
 ## What should I check?
 
 Look over these before you rely on the result:
@@ -99,6 +101,7 @@ Yes. Leantime works with Claude, ChatGPT or any AI assistant that supports MCP. 
 
 ## Related
 
+- [Set up a new grant after the award](/ai/set-up-a-new-grant/)
 - [Turn your specific aims into milestones](/ai/specific-aims-to-milestones/)
 - [Turn a grant or thesis timeline into milestones](/ai/research-timeline-to-milestones/)
 - [Write a grant progress report from your program](/ai/grant-progress-report/)

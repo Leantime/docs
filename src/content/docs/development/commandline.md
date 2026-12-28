@@ -85,7 +85,12 @@ It doesn't update the database itself. Run `db:migrate` afterwards. Make your ow
 
 ## Can I back up the database with the CLI?
 
-`php bin/leantime db:backup` saves the database to a `.sql` file in the folder set in `LEAN_DB_BACKUP_PATH`. It needs MySQL's `mysqldump` on the server. The official Docker image has the MariaDB version of `mysqldump`. With that version, the file comes out empty. Check that the file isn't empty, or back up with `mysqldump` directly as described in [Backup and restore](/installation/backup-restore/). Uploaded files aren't part of it either way.
+`php bin/leantime db:backup` saves the database to a `.sql` file in the folder set in `LEAN_DB_BACKUP_PATH`. It needs `mysqldump` on the server. Uploaded files aren't part of it.
+
+- **From Leantime 3.19,** it works with MySQL's and MariaDB's `mysqldump`, including the one in the official Docker image. A backup only counts when it's complete. An empty or cut-off file is deleted, and the command says "The database backup failed. No backup file was made." with the tool's error.
+- **Official Docker image with MySQL 8.4,** as in Leantime's `docker-compose.yml`: the image's `mysqldump` can't sign in to MySQL 8.4 yet. The backup fails with `Plugin caching_sha2_password could not be loaded`. Back up from the database container instead (see [Backup and restore](/installation/backup-restore/#docker)).
+- **On 3.18 and older,** MariaDB's `mysqldump` (in the official Docker image) leaves an empty file. Check that the file isn't empty, or back up with `mysqldump` directly (see [Backup and restore](/installation/backup-restore/)).
+- **PostgreSQL:** `db:backup` only backs up MySQL and MariaDB. Use `pg_dump`.
 
 ## How do I run Leantime's scheduled jobs?
 

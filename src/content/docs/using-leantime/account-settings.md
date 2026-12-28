@@ -1,13 +1,13 @@
 ---
 title: "Your account and settings"
-description: "Change your Leantime profile, photo, password and two-factor authentication, your language and time zone, and the theme, font and colors you see."
+description: "Change your Leantime profile, photo, password and two-factor authentication, language, time zone and work hours, and the theme, font and colors."
 head:
   - tag: title
     content: "Leantime account settings: password, 2FA, language, theme"
 checked: "3.15"
 ---
 
-Account Settings is where you change your own details: your name, email and photo, your password and two-factor authentication, your language and time zone, how Leantime looks, and which notifications you get. Changes here only affect you.
+Account Settings is where you change your own details: your name, email and photo, your password and two-factor authentication, your language, time zone and work hours, how Leantime looks, and which notifications you get. Changes here only affect you.
 
 ## How do I open my account settings?
 
@@ -19,7 +19,7 @@ Click your profile picture (or your initials) at the top right, then **My Profil
 | --- | --- |
 | **Profile information** | Your name, email, phone and photo |
 | **Security** | Your password and two-factor authentication |
-| **Settings** | Language, date format, time format and time zone |
+| **Settings** | Language, date format, time format, time zone and work hours |
 | **Notifications** | Which notifications you get, by email and on your phone (see [Notifications](/using-leantime/notifications/)) |
 | **Webhooks** | Sending your notifications to a web address of your own (see [Can I get notifications in Slack, Discord or another chat tool?](/using-leantime/notifications/#can-i-get-notifications-in-slack-discord-or-another-chat-tool)) |
 | **Theme** | Light or dark mode, the font and the colors |
@@ -85,6 +85,19 @@ Open the **Settings** tab, choose them and click **Save**:
 - **Language:** 44 languages. Found a wrong translation? You can fix it (see [Translate Leantime](/development/translations/)).
 - **Date Format** and **Time Format:** how dates and times look everywhere in Leantime, like `11/22/2026` or `2026-11-22`, and `01:00 PM` or `13:00`.
 - **Timezone:** the times you see and enter are in this time zone. Until you choose one, Leantime uses your company's default.
+
+## How do I set my work hours?
+
+Your work hours tell Leantime when your day starts and ends. The [Leantime phone app](/using-leantime/mobile-app/) starts your daily reminders at these times.
+
+To set them, open the **Settings** tab. Under **Timezone**, choose your hours and click **Save**:
+
+- **Work day starts:** the hour you usually start, in your time zone.
+- **Work day ends:** the hour you usually stop. It can be after midnight, like 10 PM to 6 AM for a night shift. It can't be the same as the start.
+
+:::note[Which version?]
+You can set your work hours here on Leantime Cloud and Leantime 3.19. On Leantime 3.18 or older, you set them once when you accept your invite. From 3.19, the sign-up screens no longer ask (see [What happens when I first sign in?](/getting-started/get-started/#what-happens-when-i-first-sign-in)).
+:::
 
 ## How do I change how Leantime looks?
 

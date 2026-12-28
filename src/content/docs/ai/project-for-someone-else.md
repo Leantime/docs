@@ -46,6 +46,7 @@ Someone who isn't in Leantime yet? The assistant can invite them too. See [Welco
 
 - [AI guides for Leantime](/ai/guides/): more guides
 - [Use Leantime from your AI assistant: start a new project in one message](/ai/use-leantime-from-your-ai-assistant/#start-a-new-project-in-one-message)
+- [Set up a new client and their first project](/ai/new-client-project/)
 - [Projects](/using-leantime/managing-projects/)
 - [Notifications](/using-leantime/notifications/)
 - [Welcome a new teammate with your AI assistant](/ai/welcome-a-new-teammate/)
