@@ -27,7 +27,7 @@ To get started with Leantime, make sure you meet the [**system requirements and 
 
 1. Download the latest [**release package**](https://github.com/Leantime/leantime/releases): under **Assets**, the file named `Leantime-vX.Y.Z.zip`. Don't use **Source code**. It has no `vendor` folder, and Leantime won't start without it (see [Folder 'vendor' cannot be found](/installation/common-issues/#folder-vendor-cannot-be-found)).
 
-2. Create an empty database (MySQL 8.0+, MariaDB 10.6+ or PostgreSQL) and a database user that can use it. See [How should the database be set up?](/installation/system-requirements/#how-should-the-database-be-set-up)
+2. Create an empty database (MySQL 8.0+, MariaDB 10.6+ or PostgreSQL) and a database user that can use it. See [How should the database be set up?](/installation/system-requirements/#how-should-the-database-be-set-up) To choose a database, see [Which setups does Leantime test?](/installation/system-requirements/#which-setups-does-leantime-test)
 
 3. Unzip the release package into a new `leantime` folder. The zip has no folder of its own, so `-d` puts its contents into the folder you name:
 
