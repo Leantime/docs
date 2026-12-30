@@ -76,7 +76,7 @@ The ideas are your own open to-dos, sorted into groups. A to-do shows in one gro
 |---|---|
 | **Quick wins** | Small to-dos (effort XS) due this week, or already past due |
 | **Due this week** | To-dos due between today and the end of the week |
-| **Tasks to consider** | Recent or high-priority to-dos without a due date |
+| **To-dos to consider** (**Tasks to consider** before Weekly Planner 1.0.2) | Recent or high-priority to-dos without a due date |
 | **Left from last week** | To-dos you picked last week and haven't finished |
 | **Overdue** | To-dos past their due date |
 
@@ -84,7 +84,7 @@ On next week, the groups read **Due next week** and **Left from this week**.
 
 **Plan more for this week** at the bottom lists your other open to-dos, soonest due first. It includes to-dos without a due date.
 
-![Ideas for next week: Quick wins, Due next week, Tasks to consider and Left from this week, each with a + to add a to-do](/_images/using-leantime/leantime-weekly-planner-ideas.webp)
+![Ideas for next week: Quick wins, Due next week and To-dos to consider, each with a + to add a to-do](/_images/using-leantime/leantime-weekly-planner-ideas.webp)
 
 ### How do I choose which groups show?
 
