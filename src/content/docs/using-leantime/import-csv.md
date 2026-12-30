@@ -188,7 +188,7 @@ Leantime knows how Jira names its columns and values. It translates them for you
 | Jira | In Leantime |
 |---|---|
 | To Do, Open, Backlog, Selected for Development | **New** |
-| In Progress, In Review, Review | **In progress** |
+| In Progress, In Review, Review | **In Progress** |
 | Done, Closed, Resolved | **Done** |
 | Highest, Blocker | **Critical** priority |
 | Major | **Medium** priority |
