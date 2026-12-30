@@ -86,7 +86,7 @@ Open the funder's own page before you spend time on it. Check two things yoursel
 - **Who can apply.** A grant can fit your work and still not be open to you.
 - **The due date,** with the hour and the time zone.
 
-AI search can get both wrong. When we tested this in December 2026, the search results showed three different deadlines for one US food program. The funder's own page had no 2027 deadline at all.
+AI search can get the due date wrong. When we tested this in December 2026, the search results showed three different deadlines for one US food program. The funder's own page had no 2027 deadline yet.
 
 Two rules that surprise people:
 
@@ -102,6 +102,18 @@ Move Maple Street Foundation to Writing.
 ```
 
 The reason helps next year, when the same grant comes back.
+
+### How do I set the due date in Leantime?
+
+Tell the assistant the date you saw on the funder's page:
+
+```
+I checked the Lakeshore Health Fund grant. It's due February 24,
+2027 at 5 pm Eastern. Set that as the due date and add a comment
+that I checked it on the funder's page.
+```
+
+Or open the to-do in Leantime and change the due date yourself. The reminders and your calendar use this date, so set it before you plan the steps.
 
 ## How do I plan the steps before a grant deadline?
 
