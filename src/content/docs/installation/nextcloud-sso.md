@@ -16,7 +16,7 @@ glance:
     - "Nextcloud's **Apps** and **Administration settings**"
     - "Leantime's `.env` file, or the Leantime container's environment"
     - "Leantime's login page, in a private browser window"
-  result: "An **OIDC Login** button on Leantime's login page that signs people in with their Nextcloud accounts."
+  result: "A **Sign in with OIDC** button on Leantime's login page that signs people in with their Nextcloud accounts."
 ---
 
 If your team already has Nextcloud accounts, they can use them to sign in to Leantime. Nextcloud becomes the sign-in provider through the **OIDC Identity Provider** app. Leantime's built-in OpenID Connect (OIDC) support does the rest, so the web app needs no plugin.
@@ -37,7 +37,7 @@ Three addresses matter. Write yours down before you start:
 | Leantime's callback address | `https://projects.example.com/oidc/callback` | **Redirection URI** in Nextcloud |
 | Nextcloud's address | `https://cloud.example.com` | `LEAN_OIDC_PROVIDER_URL` in Leantime |
 
-When someone clicks **OIDC Login**, Leantime sends them to Nextcloud. They sign in there. Nextcloud sends them back to the callback address. Leantime then logs them in by their email address.
+When someone clicks **Sign in with OIDC**, Leantime sends them to Nextcloud. They sign in there. Nextcloud sends them back to the callback address. Leantime then logs them in by their email address.
 
 ## Step 1: Install the app and add Leantime as a client
 
@@ -81,7 +81,7 @@ Then apply the settings. With Docker Compose, run `docker compose up -d`. With `
 
 ## Step 4: Test it
 
-1. Open Leantime's login page in a private browser window. Below the login form you'll see **OIDC Login**.
+1. Open Leantime's login page in a private browser window. Below the login form you'll see **Sign in with OIDC** (**OIDC Login** before Leantime 3.19).
 2. Click it and sign in with a Nextcloud account that has an email address.
 3. Nextcloud asks once: "Leantime is requesting access to your account." Click **Allow**. You land on the Leantime dashboard.
 4. As an administrator, open **Company → User Management** in Leantime. The new person is there with their first and last name and the default role. Change their role or add them to projects as usual.
@@ -97,7 +97,7 @@ Nextcloud marks the address as unverified. Change **Email Verified Flag** (step 
 ### Why does Leantime say "The received provider … does not match the local setting …"?
 `LEAN_OIDC_PROVIDER_URL` isn't exactly Nextcloud's issuer. Copy `issuer` from `https://cloud.example.com/.well-known/openid-configuration`. Is Nextcloud behind a reverse proxy? Then its own address settings must be right. Otherwise the issuer can start with `http://` (see Nextcloud's [reverse proxy guide](https://docs.nextcloud.com/server/latest/admin_manual/configuration_server/reverse_proxy_configuration.html)).
 
-### Why doesn't the OIDC Login button appear?
+### Why doesn't the Sign in with OIDC button appear?
 
 `LEAN_OIDC_ENABLE` isn't `true`, or the container wasn't recreated after you changed `.env`.
 
