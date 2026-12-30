@@ -92,7 +92,7 @@ The **Archived** status can't be renamed or removed.
 
 The Project Hub shows your projects as cards, favorites first. Each card shows enough to see where things stand without opening the project.
 
-![The Project Hub: a favorite project with 20% progress and On Track, its star outlined, and all assigned projects below](/_images/using-leantime/leantime-project-hub.webp)
+![The Project Hub: a favorite project with 18% progress and On Track, its star outlined, and all assigned projects below](/_images/using-leantime/leantime-project-hub.webp)
 
 Open it from **My Work → Project Hub**. Each card shows:
 
@@ -109,9 +109,9 @@ Open it from **My Work → Project Hub**. Each card shows:
 
 The Project Overview is each project's start page. You get there by picking the project in the Projects menu.
 
-![A Project Overview: checklist, background, latest to-dos, project updates, progress and milestones](/_images/using-leantime/leantime-project-overview.webp)
+![A Project Overview: background, latest to-dos, project updates, progress and milestones](/_images/using-leantime/leantime-project-overview.webp)
 
-- **Project Checklist:** suggested steps to set up the project well.
+- **Project Checklist** (before Leantime 3.19): suggested steps to set up the project well.
 - **Background:** the description from the project's settings.
 - **Latest To-Dos**, with **Create To-Do** to add one.
 - **Project Updates:** short status notes for the team. Click **Update Status** to post one. An AI assistant can post them too, like [a standup report every morning](/ai/standup-report/).
