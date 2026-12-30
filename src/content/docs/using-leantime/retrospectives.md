@@ -30,12 +30,15 @@ A retrospective only helps if something changes. For each card under **Start**:
 - **Add to-dos** to that milestone for the work.
 - **Look back** at the last board at the start of your next retrospective: did it happen?
 
+An AI assistant can fill the board from your notes and add the to-dos for you. See [Turn retro notes into a board and to-dos](/ai/retro-from-notes/).
+
 ## Where else do I find retrospectives?
 
 Retrospectives is one of the [Blueprints](/using-leantime/blueprints/). From a board's **⋮** menu at the top right, you can **Edit** its title, **Export** or **Print** it, or **Delete** it.
 
 ## Related
 
+- [Turn retro notes into a board and to-dos](/ai/retro-from-notes/)
 - [Agile](/knowledge-base/agile/): reflecting and adjusting after each cycle
 - [Lean](/knowledge-base/whatislean/): continuous improvement
 - [Milestones](/using-leantime/roadmap-planning/)
