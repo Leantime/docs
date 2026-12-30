@@ -19,7 +19,7 @@ A burndown chart shows the work left on each day, next to the pace you'd need to
 - **The ideal line:** a straight line from the full amount on day one to zero on the last day.
 - **The actual line:** the work that was really left at the end of each day.
 
-The actual line only goes down when work is finished. Work that's half done still counts as left.
+When you count items or points, the actual line goes down when an item is done. Work that's half done still counts as left. When you count hours, the line follows the hours left on each item. So it can go down while an item is still open.
 
 ## Where does the burndown chart come from?
 
@@ -35,9 +35,9 @@ Compare the actual line with the ideal line, and watch its shape over several da
 | --- | --- |
 | The actual line is above the ideal line | The team is behind. Talk about it now, not on the last day. |
 | The actual line is below the ideal line | The team is ahead. There may be room for more, or the estimates were high. |
-| A flat stretch | Nothing was finished for a few days. Work may be stuck, or nobody moved it to done. |
-| A sudden drop near the end | A lot was finished at once. The pieces of work may be too big. |
-| The line goes up | Work was added after the start. |
+| A flat stretch | The work left didn't change for a few days. Work may be stuck, or nobody updated it. |
+| A sudden drop near the end | A lot was finished at once, so the pieces of work may be too big. Or work was taken out. |
+| The line goes up | Work was added after the start, or an estimate of the hours left went up. |
 
 A chart that hugs the ideal line every day is rare. Small ups and downs are normal. Look for trends that last more than a day or two.
 
@@ -70,7 +70,7 @@ Most mistakes make the chart look better or worse than the work really is.
 - **Sprint Burndown:** with [sprints](/using-leantime/sprints/) in use, **Delivery Metrics** in [Reports](/using-leantime/reports/#whats-in-delivery-metrics) shows a Sprint Burndown. It has the ideal line to zero and the work left each day. Switch between **Number of To-Dos**, **Effort** and **Hours**.
 - **What counts as done:** a to-do whose status reports as done. See [How do I change the to-do statuses?](/using-leantime/managing-projects/#how-do-i-change-the-to-do-statuses).
 - **One point a day:** Leantime takes a snapshot of each project once a day. Put the to-dos in the sprint before it starts. Then the chart starts from the full amount. See [How do I follow a sprint's progress?](/using-leantime/sprints/#how-do-i-follow-a-sprints-progress).
-- **Work added later:** Leantime doesn't draw a burnup chart. The [Cumulative Flow](/knowledge-base/cumulative-flow-diagram/) chart next to it shows new work arriving, so you can see when the scope grew.
+- **Work added later:** Leantime doesn't draw a burnup chart. The [Cumulative Flow](/knowledge-base/cumulative-flow-diagram/) chart next to it shows when to-dos were added to the project. It covers the whole project, so moving a to-do from the backlog into the sprint doesn't show there.
 
 ## Sources and further reading
 

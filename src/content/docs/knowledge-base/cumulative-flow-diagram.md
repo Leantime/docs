@@ -26,7 +26,7 @@ It's called cumulative because finished items stay counted in done. So the done 
 Read it in three directions. Each one tells you something different:
 
 - **Up and down:** the height of a band on one day is how many items were in that stage. The in-progress band shows your work in progress.
-- **Left to right:** an item enters the in-progress band and later reaches done. The gap between the two is roughly how long work takes. Teams call this cycle time.
+- **Left to right:** look at the top edge of the in-progress band and the top edge of the done band. The sideways gap between them is roughly how long work takes on average. Teams call this cycle time. It works best when work flows steadily, and it doesn't tell you the time of one single item.
 - **The slope of the done band:** how fast work gets finished. A steep slope means a lot gets done each day. Teams call this throughput.
 
 Work in progress, cycle time and throughput are three of the four flow measures in the [Kanban Guide](https://kanbanguides.org/english/). A CFD shows all three in one picture.
@@ -57,6 +57,7 @@ Many teams use both. The [Scrum Guide](https://scrumguides.org/scrum-guide.html)
 ## Doing it in Leantime
 
 - **Cumulative Flow:** **Delivery Metrics** in [Reports](/using-leantime/reports/#whats-in-delivery-metrics) shows a Cumulative Flow chart with three bands: new, in progress and done. Switch between **Number of To-Dos**, **Effort** and **Hours** above the chart.
+- **To see how work flows, use Number of To-Dos.** **Hours** shows something else: the hours left and the hours logged. It has no in-progress band.
 - **Your stages:** a status's **Report As** setting decides its band. See [How do I change the to-do statuses?](/using-leantime/managing-projects/#how-do-i-change-the-to-do-statuses). Check it when you add a status, or the bands will be off.
 - **One point a day:** Leantime takes a snapshot of each project once a day. The chart grows by one day at a time.
 - **Next to it:** with [sprints](/using-leantime/sprints/) in use, the Sprint Burndown sits on the same page.
