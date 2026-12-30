@@ -271,7 +271,7 @@ Apps you connected by signing in are listed under **My Profile → Personal Acce
 
 ## Which assistant can do what?
 
-Most guides work with any assistant that can connect to Leantime. Some need more: photos, a schedule, files, or working in your browser. We tested Claude and ChatGPT with Leantime. Gemini and Microsoft 365 Copilot are from their own help pages and aren't tested with Leantime yet.
+Most guides work with any assistant that can connect to Leantime. Some need more: photos, a schedule, files, or working in your browser. We tested Claude with Leantime. In ChatGPT, we tested connecting, reading projects and adding a to-do. Gemini and Microsoft 365 Copilot are from their own help pages and aren't tested with Leantime yet.
 
 | | Claude | ChatGPT | Gemini | Microsoft 365 Copilot |
 | --- | --- | --- | --- | --- |
@@ -284,7 +284,7 @@ Most guides work with any assistant that can connect to Leantime. Some need more
 | **Files** (PDF, spreadsheet) | Yes | Documents and spreadsheets | Yes | Word, Excel, PowerPoint |
 
 - **Not every plan has every feature.** Each assistant's own pages say what your plan includes: [Claude](https://support.claude.com/en/articles/11175166-getting-started-with-custom-connectors-using-remote-mcp), [ChatGPT](https://help.openai.com/en/articles/12584461), [Gemini](https://support.google.com/gemini/answer/17209137), [Microsoft 365 Copilot](https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/set-up-custom-federated-connectors).
-- **Not confirmed** means the assistant can run on a schedule, but its help pages don't say a scheduled run can use a connector like Leantime.
+- **Not confirmed** means the assistant can run on a schedule and may use some apps in it. Its help pages don't name Leantime or other apps you add yourself.
 - **Coding agents** can connect Leantime too: Claude Code, Codex, Cursor, VS Code and others (see [MCP server: connect your own assistant](/installation/leantime-mcp/#step-3-connect-your-ai-assistant)).
 
 ## When the assistant has no tool for it

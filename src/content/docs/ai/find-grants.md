@@ -21,6 +21,7 @@ glance:
   needs:
     - "Leantime Cloud, or Leantime 3.19 with MCP Server 2.3.0"
     - "An AI assistant that can search the web"
+    - "The Company Manager role or higher, to create the project and its statuses"
   where:
     - "A chat with your AI assistant"
     - "Leantime, for the board, the whiteboard and the timeline"
@@ -41,16 +42,17 @@ Your AI assistant can run most of the grant process for you in Leantime. It sear
 
 ## Which AI assistants does this work with?
 
-Claude can do every part of this guide. The others can do most of it. We tested Claude and ChatGPT with Leantime. The rest comes from each assistant's own help pages, checked in December 2026.
+Claude has everything this guide needs. The others have most of it. The table comes from each assistant's own help pages, checked in December 2026.
 
 | | Claude | ChatGPT | Gemini | Microsoft 365 Copilot |
 | --- | --- | --- | --- | --- |
 | **Connects to Leantime** | Yes | Yes | Yes, only in the US for now | Yes, your admin connects it |
 | **Searches the web** | Yes | Yes | Yes | Yes |
 | **Reads your email** | Gmail, Outlook | Gmail, Outlook | Gmail | Outlook |
-| **Checks for grants every week** | Yes | Not confirmed | Not confirmed | Not confirmed |
+| **Runs on a schedule with Leantime** | Yes | Not confirmed | Not confirmed | Not confirmed |
 
-- **Not confirmed** means it can run on a schedule, but its help pages don't say a scheduled run can use Leantime. You can still ask for the check yourself each week.
+- **What we tested:** Claude can read Leantime on a schedule. ChatGPT can connect, read projects and add a to-do. We haven't tested the weekly search or reading email yet.
+- **Not confirmed** means it can run on a schedule, but its help pages don't say a scheduled run can use an app you connect yourself, like Leantime. You can still ask for the check yourself each week.
 - **Your plan matters.** Not every plan has every feature, and your organization may have to allow it. See [Which assistant can do what?](/ai/guides/#which-assistant-can-do-what)
 
 ## How do I set up a grant tracker?
@@ -190,7 +192,7 @@ Remind me more often about the grant itself.
 - **Submit a few days early.** Funder websites can be slow on the last day.
 - **The status New keeps the board clear.** You hid that column, so the board shows only the grants. The steps are inside each grant, and in **My Work** for the person who does them.
 
-A grant with **more** reminders shows in your morning summary for the three days before it's due (see [Reminders and the morning summary](/using-leantime/reminders/)).
+A grant with **more** reminders shows in your morning summary for the three days before it's due and on the day itself. If it has a start date, it shows every morning from that day (see [Reminders and the morning summary](/using-leantime/reminders/)).
 
 ### See all your applications on a timeline
 
@@ -242,9 +244,9 @@ due in the next 30 days and which steps are late. Don't fill in any
 form or contact anyone. If nothing is new, tell me in one line.
 ```
 
-On Monday, the new grants are on your board and the list is in your chat.
+Look at the result after the first Monday. Check that the new grants are on your board and the dates are right.
 
-**The first run may stop and ask you.** Adding a to-do needs your OK. In Claude, you can choose **Allow for all scheduled runs** for that one tool. Later runs won't wait for you. Keep asking for anything that deletes or sends.
+**The run may stop and wait for you.** The assistant may need your OK to add a to-do. Claude's help pages say you can choose **Allow for all scheduled runs** when it asks (see [Gmail in Claude](https://claude.com/docs/connectors/google/gmail)). Then later runs won't wait for you. Choose it only for adding to-dos, never for anything that deletes or sends.
 
 ## Can AI write the grant application?
 
@@ -252,7 +254,7 @@ It depends on the funder. Read their rules before you use AI for any of the text
 
 | Funder | What it says |
 |---|---|
-| National Institutes of Health (US) | It doesn't accept applications that AI wrote large parts of. It also takes at most six applications a year from one lead researcher. See the [NIH notice](https://grants.nih.gov/grants/guide/notice-files/NOT-OD-25-132.html). |
+| National Institutes of Health (US) | It doesn't accept applications if AI wrote large parts or whole sections of them. It also takes at most six applications a year from one lead researcher. See the [NIH notice](https://grants.nih.gov/grants/guide/notice-files/NOT-OD-25-132.html). |
 | Horizon Europe (EU) | You can use AI with care. You're responsible for all of the text. You have to say which tools you used and how. See the [application form](https://ec.europa.eu/info/funding-tenders/opportunities/docs/2021-2027/horizon/temp-form/af/af_he-ria-ia_en.pdf). |
 | UK Research and Innovation | You can use AI with care, and you say so if it did more than small fixes. It can't write a whole section on its own. See the [UKRI policy](https://www.ukri.org/publications/generative-artificial-intelligence-in-application-and-assessment-policy/). |
 
@@ -280,6 +282,7 @@ Then add the rest:
 - **A due date is wrong or missing.** The assistant may have used another site. Open the funder's page and correct the date in Leantime.
 - **A due date is only planned.** Funders list some grants before they open. Write "planned" in the title, and check again when it opens.
 - **The board fills up with steps.** The subtasks are in **Found**. Ask: "Set all subtasks in my Grants project to New."
+- **The assistant can't create the project or change its statuses.** Your role has to be Company Manager or higher. Ask someone with that role to set up the project and add you to it.
 - **The assistant can't hide a status.** That needs Leantime 3.19. On Leantime 3.18, you can do it yourself (see [How do I change the to-do statuses?](/using-leantime/managing-projects/#how-do-i-change-the-to-do-statuses)).
 - **A page tells the assistant what to do.** Web pages can hide instructions. Keep "don't fill in any form or contact anyone" in your request, and keep approvals on.
 
