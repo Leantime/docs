@@ -100,6 +100,10 @@ Yes, read-only. The sync carries events only, not to-dos. To see your due to-dos
 
 The subscription also has your Leantime events. If you sync events too, they show in both calendars. Nextcloud refreshes subscriptions on its own schedule, so changes can take a while to show up. Nextcloud doesn't subscribe to addresses on your own network unless its administrator allows them (see Nextcloud's [calendar administration guide](https://docs.nextcloud.com/server/latest/admin_manual/groupware/calendar.html)).
 
+### Can my team sign in to Leantime with their Nextcloud accounts?
+
+Yes. With Nextcloud's OIDC Identity Provider app, Nextcloud becomes the sign-in provider for Leantime. It takes two settings in the app. See [Sign in to Leantime with Nextcloud](/installation/nextcloud-sso/).
+
 ### Is the CalDAV Calendar Sync plugin free?
 
 Yes. It costs nothing on the Leantime Marketplace. You still choose a size for your number of active users (see [What does "up to 3 users" mean?](/installation/plugin-licenses/#what-does-up-to-3-users-mean)). Then you get a license key by email.
@@ -115,3 +119,4 @@ Yes. Leantime's CalDAV plugin works with any CalDAV server, such as ownCloud, Ba
 - [Install Leantime with Docker](/installation/docker/)
 - [Run Leantime behind a reverse proxy](/installation/reverse-proxy/)
 - [Scheduled jobs and Redis](/installation/scheduled-jobs-and-redis/)
+- [Sign in to Leantime with Nextcloud](/installation/nextcloud-sso/)
