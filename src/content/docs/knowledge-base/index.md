@@ -13,6 +13,8 @@ You don't need a method to start. Most teams borrow a few practices that fit, li
 - **[Agile](/knowledge-base/agile/):** work in small steps, check in often, and change course when you learn something.
 - **[Scrum](/knowledge-base/scrum/):** a framework for agile work in fixed-length sprints, with set roles and meetings.
 - **[Kanban](/knowledge-base/kanban/):** make work visible, limit how much is in progress, and keep it flowing.
+- **[Burndown charts](/knowledge-base/burndown-chart/):** see how much work is left in a sprint, and whether it will be done in time.
+- **[Cumulative flow diagrams](/knowledge-base/cumulative-flow-diagram/):** see how work moves through your stages, and where it gets stuck.
 - **[Phases of a project](/knowledge-base/phasesofproject/):** the stages most projects go through, and when to plan them all up front.
 - **[Design thinking](/knowledge-base/idea-development/):** understand people's needs before deciding what to build.
 - **[Time boxing](/knowledge-base/timeboxing/):** give work a fixed block of time on your calendar, and stop when it's up.
@@ -26,6 +28,8 @@ They overlap more than their names suggest. Lean is the oldest of them. It came 
 | Stop starting more than you finish | [Kanban](/knowledge-base/kanban/) |
 | Plan and deliver in regular cycles | [Scrum](/knowledge-base/scrum/) |
 | Find out whether an idea is worth pursuing | [Design thinking](/knowledge-base/idea-development/), [Lean](/knowledge-base/whatislean/) |
+| See if a sprint will finish on time | [Burndown charts](/knowledge-base/burndown-chart/) |
+| Find where work gets stuck | [Cumulative flow diagrams](/knowledge-base/cumulative-flow-diagram/) |
 | Plan a project with fixed stages and dates | [Phases of a project](/knowledge-base/phasesofproject/) |
 
 ## Related
