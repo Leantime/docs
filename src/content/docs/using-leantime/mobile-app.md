@@ -44,7 +44,7 @@ Everything in the app works on Leantime Cloud, with no plugins or setup.
 
 ## How do I connect the app to my self-hosted Leantime?
 
-Your Leantime administrator sets up the server first: it needs Leantime 3.10.2 or later, the paid [Advanced Authentication](https://marketplace.leantime.io/product/advanced-auth/) plugin and an HTTPS certificate from a public authority. The details for administrators are in [Set up the mobile app on a self-hosted server](/installation/mobile-app-setup/).
+Your Leantime administrator sets up the server first: it needs Leantime 3.10.2 or later, the paid [Advanced Authentication](https://marketplace.leantime.io/product/advanced-auth/) plugin and an HTTPS certificate from a public authority. The details for administrators are in [Set up the mobile app on a self-hosted server](/installation/mobile-app-setup/). Some app features need a newer Leantime. See [Mobile app features by Leantime version](/installation/mobile-app-versions/).
 
 Then, in the app:
 
@@ -154,6 +154,7 @@ Find the sentence the app showed you. The last column is for your Leantime admin
 | You signed in, but the server is rejecting the app's requests. | Something between the phone and PHP drops the app's sign-in token. | Pass the `Authorization` header through to PHP. On Apache with PHP-FPM, add `SetEnvIf Authorization "(.*)" HTTP_AUTHORIZATION=$1` or `CGIPassAuth On`. On nginx with PHP-FPM, add `fastcgi_param HTTP_AUTHORIZATION $http_authorization;` to the PHP `location` block if the header goes missing. When nginx is a reverse proxy in front of another server, add `proxy_set_header Authorization $http_authorization;`. Behind any other reverse proxy, make sure it forwards the `Authorization` header. Then sign out of the app and back in. |
 | *Your server* has an update to finish. Open *your server* in a web browser and follow the steps there. Then come back and connect again. | Leantime was updated, and its database update isn't finished yet. Leantime Cloud does this to a workspace after a release. Tap **Open *your server* in the browser**, select **Update Now!**, and come back. The app tries again by itself. | Open Leantime in a browser and select **Update Now!** (see [How do I know if there's a database update?](/installation/frequently-asked-questions/#how-do-i-know-if-theres-a-database-update)). Until then, the app and AI assistants connected through MCP can't reach Leantime. |
 | Too many sign-in attempts right now. | The server limits sign-ins per minute, and people behind one office address count together. | Wait a minute. If it happens often, raise the limit (`LEAN_RATELIMIT_AUTH`). |
+| Workspace deleted. This workspace no longer exists, so you were signed out. Sign in to another workspace. | The Leantime Cloud workspace was deleted. Its Owner deleted the account, or it stayed archived for 180 days without a plan. The app signs you out once and shows this message. If you try to connect to that workspace again, it says: "The workspace at *address* was deleted, so you can't sign in to it." | A deleted workspace can't be restored (see [Delete your Leantime Cloud account](/using-leantime/delete-cloud-account/)). Sign in to a workspace that still exists. |
 
 ### Problems without their own message
 

@@ -81,7 +81,7 @@ You need:
 | HTTPS | Included | Required for Claude and ChatGPT, and strongly recommended for everything else. |
 | Reachable from the internet | Included | Needed for Claude and ChatGPT: they connect from their own servers, not from your computer. Claude also needs the standard HTTPS port. An address with a port, like `https://pm.example.com:8443`, doesn't connect. |
 
-And an AI assistant that can connect to a remote MCP server:
+And an AI assistant that can connect to a remote MCP server. Claude and ChatGPT connect by signing in. Most other apps use a token.
 
 | Assistant | How it connects | Notes |
 |---|---|---|
@@ -92,7 +92,7 @@ And an AI assistant that can connect to a remote MCP server:
 | VS Code (GitHub Copilot agent mode) | Token | Built in |
 | Windsurf | Token | Built in |
 | OpenAI Codex CLI | Token | Built in |
-| CoChat | Token | Built in, as a custom server |
+| CoChat | Token | Has its own Leantime integration |
 
 > Your Leantime data goes to the AI provider you use (Anthropic, OpenAI, Cursor, …) as part of the conversation. Check that this is allowed for your organization before connecting.
 
@@ -113,7 +113,18 @@ The server is now live at `https://your-leantime-url/mcp`. If Leantime is instal
 
 Connecting Claude or ChatGPT by signing in? Skip this step and go to [Step 3](#step-3-connect-your-ai-assistant).
 
-The MCP server accepts two kinds of credentials. Use a **Personal Access Token** unless you are setting up a shared automation.
+The MCP server takes two kinds of secrets: a personal access token and an API key. They're easy to mix up, and one doesn't work in place of the other. **For your own assistant, use a personal access token.**
+
+| | Personal access token | API key |
+| --- | --- | --- |
+| **Use it for** | Your own assistant | A shared automation |
+| **Acts as** | You | Its own API user |
+| **Where you create it** | **My Profile → Personal Access Tokens** | **Company Settings → API Keys** |
+| **Who can create it** | Everyone | Administrators and Owners |
+| **What it looks like** | 40 random letters and numbers | Starts with `lt_` |
+| **Header** | `Authorization: Bearer YOUR_TOKEN` | `x-api-key: lt_...` |
+
+**Does your app ask for an "API key"?** Try a personal access token there first. Many apps use that name for any secret and send it as `Authorization: Bearer`. A Leantime API key doesn't work that way. If the app lets you choose the header, use the one in the table.
 
 ### Personal Access Token (recommended)
 
@@ -316,9 +327,22 @@ url = "https://your-leantime-url/mcp"
 bearer_token_env_var = "LEANTIME_TOKEN"
 ```
 
+### CoChat
+
+CoChat has its own Leantime integration, so you don't have to add a custom server.
+
+1. In CoChat, open **Integrations** and search for **Leantime**. Click **Connect**.
+2. Under **Domain**, enter your Leantime address without `https://`, like `yourteam.leantime.io`.
+3. Under **API Key**, paste a [personal access token](#personal-access-token-recommended) from Leantime. CoChat calls it an API key, but a key from Leantime's **Company Settings** acts as its own user, not as you.
+4. Click **Connect**.
+
+**Adding it as a custom server instead?** Under **Integrations → Custom**, click **Add Server**. Enter `https://your-leantime-url/mcp` as the **Server URL**. Set **Authentication** to **API Key** and paste the same personal access token.
+
 ### Any other assistant
 
 Any assistant that supports **Streamable HTTP** MCP servers with custom headers works. Give it the URL `https://your-leantime-url/mcp` and the `Authorization: Bearer …` header. Assistants that only support local (stdio) servers can use `mcp-remote` as shown for Claude Desktop.
+
+**Connect with a token, not by signing in.** Sign-in works for Claude, ChatGPT and apps that run on your own computer. Leantime refuses other web apps, so a stranger's app can't collect sign-ins. If your app offers OAuth, choose the token option instead. It may be called Bearer, API key or custom header.
 
 ## Step 4: Check the connection
 
@@ -734,8 +758,8 @@ Self-hosted only. Set these in `config/.env`:
 | Variable | Default | What it does |
 |---|---|---|
 | `LEAN_RATELIMIT_MCP` | `300` | MCP requests per minute, per user and IP. |
-| `LEAN_OAUTH_ENABLED` | `true` | Lets Claude, ChatGPT and other apps connect by signing in. Set to `false` to switch sign-in off. Tokens keep working. |
-| `LEAN_OAUTH_REDIRECT_DOMAINS` | empty | Extra web addresses that apps may return to after sign-in, comma separated. Claude, ChatGPT and your own computer (`localhost`) are always allowed. |
+| `LEAN_OAUTH_ENABLED` | `true` | Lets Claude, ChatGPT and apps on your own computer connect by signing in. To allow other web apps, use `LEAN_OAUTH_REDIRECT_DOMAINS`. Set to `false` to switch sign-in off. Tokens keep working. |
+| `LEAN_OAUTH_REDIRECT_DOMAINS` | empty | Extra web addresses that apps may return to after sign-in, comma separated. Each has to start with `https://`, like `https://app.example.com`. Leantime ignores the others. Claude, ChatGPT and your own computer (`localhost`) are always allowed. |
 | `LEAN_OAUTH_CUSTOM_SCHEMES` | empty | App addresses like `cursor` or `vscode` to allow for sign-in, comma separated. |
 | `LEAN_RATELIMIT_OAUTH_REGISTER` | `10` | How many new apps one IP address can register per hour. |
 | `LEAN_OAUTH_PRIVATE_KEY`, `LEAN_OAUTH_PUBLIC_KEY` | empty | The key pair that signs sign-in tokens. Leave empty: Leantime creates one and stores it encrypted in the database. |
@@ -763,7 +787,12 @@ Also make sure the proxy doesn't buffer or time out short requests to `/mcp`. Re
 - Check `LEAN_APP_URL` and your proxy (see [Settings for administrators](#settings-for-administrators)).
 - "This sign-in link has expired": start connecting again from the app.
 
+**"This redirect URL is not allowed", "Failed to register OAuth client" or a `400` error when you connect**
+- Your app tried to connect by signing in, and Leantime doesn't allow its address. Connect with a [personal access token](#personal-access-token-recommended) instead.
+- On your own server, an administrator can allow the app with `LEAN_OAUTH_REDIRECT_DOMAINS` (see [Settings for administrators](#settings-for-administrators)). Only add apps you trust.
+
 **`401 Unauthorized`**
+- Check that you didn't mix up the two secrets. A key that starts with `lt_` is an API key and only works in the `x-api-key` header. After `Bearer`, Leantime expects a personal access token (see [Step 2](#step-2-create-a-token)).
 - Check the header format: `Authorization: Bearer <token>` (with a space after `Bearer`) or `x-api-key: lt_...`.
 - The token may have been revoked. Create a new one.
 - A reverse proxy may be removing the `Authorization` header. See [Settings for administrators](#settings-for-administrators). Test with the curl command from Step 4 on the server itself.

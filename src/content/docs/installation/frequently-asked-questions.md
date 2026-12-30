@@ -19,7 +19,7 @@ Leantime 3.2 and later require:
 - MySQL 8.0+, MariaDB 10.6+, or PostgreSQL (since Leantime 3.7)
 - Web server (Apache, Nginx, or IIS)
 
-For Docker installations, you need Docker and Docker Compose installed. See [System Requirements](/installation/system-requirements/) for the PHP extensions and database settings.
+For Docker installations, you need Docker and Docker Compose installed. See [System Requirements](/installation/system-requirements/) for the PHP extensions and database settings. To choose a database, see [Which setups does Leantime test?](/installation/system-requirements/#which-setups-does-leantime-test)
 
 ### How do I install Leantime with Docker?
 
