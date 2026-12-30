@@ -76,6 +76,8 @@ This needs Leantime 3.17 or later. In Docker, run `docker compose up -d` afterwa
 
 Some can. Claude and ChatGPT connect from their own servers, not from your computer. So they can't reach a Leantime that's only on your VPN. Assistants that run on your computer connect from there, so they work while you're on the VPN. Examples are [Claude Code](/installation/leantime-mcp/#claude-code), Cursor and VS Code.
 
+You can also run the AI yourself, with [LM Studio](/installation/leantime-mcp/#lm-studio) or [Open WebUI](/installation/leantime-mcp/#open-webui). In our test, that worked without an internet connection.
+
 ## What about a tunnel, like Cloudflare Tunnel or Tailscale Funnel?
 
 A tunnel is the opposite of a VPN. It puts Leantime on the internet without opening ports on your server. Anyone with the address can reach your login page. So with a tunnel:

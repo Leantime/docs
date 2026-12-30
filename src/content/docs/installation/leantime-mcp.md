@@ -1,6 +1,6 @@
 ---
 title: "MCP server: connect AI assistants to Leantime"
-description: "Connect Claude, ChatGPT or another AI assistant to Leantime. Turn notes and emails into to-dos, log time and get reports. Setup takes about 10 minutes."
+description: "Connect Claude, ChatGPT or a local AI like LM Studio to Leantime. Turn notes and emails into to-dos, log time and get reports. It takes about 10 minutes."
 head:
   - tag: title
     content: "Project Management MCP Server: Connect Claude to Leantime"
@@ -11,8 +11,8 @@ glance:
   minutes: 10
   level: "Some experience"
   needs:
-    - "Leantime Cloud, or self-hosted Leantime 3.13 or later with a license for the [MCP Server](https://marketplace.leantime.io/product/mcp-server/) plugin (3.16 or later to connect Claude and ChatGPT by signing in)"
-    - "An AI assistant that connects to remote MCP servers: Claude, ChatGPT, Claude Code, Cursor, VS Code, Windsurf or Codex"
+    - "Leantime Cloud, or self-hosted Leantime 3.13 or later with a license for the [MCP Server](https://marketplace.leantime.io/product/mcp-server/) plugin (3.16 or later to connect Claude, ChatGPT or Open WebUI by signing in)"
+    - "An AI assistant that connects to remote MCP servers: Claude, ChatGPT, Claude Code, Cursor, VS Code, Windsurf or Codex. Or one you run yourself, like LM Studio or Open WebUI"
   where:
     - "Leantime, under **Company → Plugins** (self-hosted only), to install the plugin"
     - "Your AI assistant's connector or MCP settings"
@@ -63,8 +63,8 @@ https://your-leantime-url/mcp
 
 Your AI assistant connects to that address in one of two ways:
 
-- **Sign in (Claude and ChatGPT):** you add the address in the assistant, sign in to Leantime and click **Allow access**. Nothing to copy.
-- **Token (Cursor, VS Code, Windsurf, Codex and others):** you create a token in Leantime and add it to the assistant's settings. The assistant sends it with every request.
+- **Sign in (Claude, ChatGPT and Open WebUI):** you add the address in the assistant, sign in to Leantime and click **Allow access**. Nothing to copy.
+- **Token (Cursor, VS Code, Windsurf, Codex, LM Studio and others):** you create a token in Leantime and add it to the assistant's settings. The assistant sends it with every request.
 
 Either way, Leantime works out which user is connecting and runs each request as that user. Nothing is installed on your computer apart from the assistant itself.
 
@@ -76,12 +76,12 @@ You need:
 
 | Detail | Leantime Cloud | Self-hosted |
 |---|---|---|
-| Leantime version | Always current | **3.13 or later** (MCP Server plugin 2.x). Signing in from Claude and ChatGPT needs **3.16 or later**. |
+| Leantime version | Always current | **3.13 or later** (MCP Server plugin 2.x). Signing in from Claude, ChatGPT and Open WebUI needs **3.16 or later**. |
 | MCP Server plugin | Included, nothing to install | Install from the [Marketplace](https://marketplace.leantime.io/product/mcp-server/) |
 | HTTPS | Included | Required for Claude and ChatGPT, and strongly recommended for everything else. |
 | Reachable from the internet | Included | Needed for Claude and ChatGPT: they connect from their own servers, not from your computer. Claude also needs the standard HTTPS port. An address with a port, like `https://pm.example.com:8443`, doesn't connect. |
 
-And an AI assistant that can connect to a remote MCP server. Claude and ChatGPT connect by signing in. Most other apps use a token.
+And an AI assistant that can connect to a remote MCP server. Claude, ChatGPT and Open WebUI connect by signing in. Most other apps use a token.
 
 | Assistant | How it connects | Notes |
 |---|---|---|
@@ -93,8 +93,10 @@ And an AI assistant that can connect to a remote MCP server. Claude and ChatGPT 
 | Windsurf | Token | Built in |
 | OpenAI Codex CLI | Token | Built in |
 | CoChat | Token | Has its own Leantime integration |
+| [LM Studio](#lm-studio) | Token | Runs the AI on your own computer |
+| [Open WebUI](#open-webui) | Sign in | Runs on your own computer or server. Works with a local AI, like one in Ollama |
 
-> Your Leantime data goes to the AI provider you use (Anthropic, OpenAI, Cursor, …) as part of the conversation. Check that this is allowed for your organization before connecting.
+> Your Leantime data goes to the AI provider you use (Anthropic, OpenAI, Cursor, …) as part of the conversation. Check that this is allowed for your organization before connecting. With an AI you run yourself, there is no AI provider (see [What if you run the AI yourself?](/ai/use-ai-safely/#what-if-you-run-the-ai-yourself)).
 
 ## Step 1: Install the plugin (self-hosted only)
 
@@ -111,7 +113,7 @@ The server is now live at `https://your-leantime-url/mcp`. If Leantime is instal
 
 ## Step 2: Create a token
 
-Connecting Claude or ChatGPT by signing in? Skip this step and go to [Step 3](#step-3-connect-your-ai-assistant).
+Connecting Claude, ChatGPT or Open WebUI by signing in? Skip this step and go to [Step 3](#step-3-connect-your-ai-assistant).
 
 The MCP server takes two kinds of secrets: a personal access token and an API key. They're easy to mix up, and one doesn't work in place of the other. **For your own assistant, use a personal access token.**
 
@@ -338,11 +340,124 @@ CoChat has its own Leantime integration, so you don't have to add a custom serve
 
 **Adding it as a custom server instead?** Under **Integrations → Custom**, click **Add Server**. Enter `https://your-leantime-url/mcp` as the **Server URL**. Set **Authentication** to **API Key** and paste the same personal access token.
 
+### LM Studio
+
+[LM Studio](https://lmstudio.ai/) runs an AI model on your own computer. It connects to Leantime with your token. Nothing goes to an AI provider.
+
+> Tested on December 30, 2026 with LM Studio 0.4.32, the Qwen 3.5 9B model, Leantime 3.19.1 and MCP Server 2.3.0. Everything ran on one Mac with an M5 chip and 24 GB of memory. It also worked with no internet connection.
+
+1. In LM Studio, download a model that can use tools. Open a chat and load the model.
+2. Click the hammer icon to open **Integrations**. Click **Install** and choose **Edit mcp.json**.
+3. Add Leantime and save the file. Keep any servers you already have:
+
+```json
+{
+  "mcpServers": {
+    "leantime": {
+      "url": "https://your-leantime-url/mcp",
+      "headers": { "Authorization": "Bearer YOUR_TOKEN" }
+    }
+  }
+}
+```
+
+4. Under **Integrations**, turn on **mcp/leantime**.
+5. Untick the tools you don't need (see [Which tools should a local AI have?](#which-tools-should-a-local-ai-have)).
+
+LM Studio asks before it uses a tool. You see what it wants to send to Leantime. Click **Proceed** or **Deny**. If you deny a change, nothing is saved.
+
+Below the buttons is **Always allow**. Leave it off for tools that add or change things. Otherwise LM Studio stops asking.
+
+![LM Studio asks before it adds a to-do to Leantime: the details, Proceed and Deny, and the list of Leantime tools with only some of them ticked](/_images/installation/leantime-mcp-lm-studio-approve.webp)
+
+- **For quicker answers,** turn off **Think** below the message box. In our test, the same question took 65 seconds with it and about 10 to 20 seconds without it.
+- **Did it stop answering after you changed the token?** Close LM Studio and open it again.
+- **When you stop using LM Studio with Leantime,** delete its token in Leantime too, under **My Profile → Personal Access Tokens**. The token works until you delete it.
+
+### Open WebUI
+
+[Open WebUI](https://openwebui.com/) is a chat page you run yourself. Your team can share it, and each person signs in to Leantime with their own account. It works with AI models on your own computer, for example in [Ollama](https://ollama.com/).
+
+> Tested on December 30, 2026 with Open WebUI 0.14.3, Ollama 0.40.26, the Qwen 3.5 9B model, Leantime 3.19.1 and MCP Server 2.3.0. Everything ran on one Mac with an M5 chip and 24 GB of memory. It also worked with no internet connection. We haven't tested Open WebUI on a second computer.
+
+Signing in needs Leantime Cloud, or self-hosted Leantime 3.16 or later.
+
+**An administrator adds Leantime once:**
+
+1. In Open WebUI, open **Settings → Integrations**. Click **+** next to **Connectors** and choose **MCP**.
+2. Enter "Leantime" as the name and `https://your-leantime-url/mcp` as the URL.
+3. Under **Auth**, choose **OAuth 2.1** and click **Register Client**. It should say **Registered**.
+4. Open **Advanced**. Under **Function Name Filter List**, enter the tools you need (see [Which tools should a local AI have?](#which-tools-should-a-local-ai-have)).
+5. Click **Access** and change **Private** to **Public**, so everyone on your Open WebUI can use it. Or add only some people or groups.
+6. Click **Save**.
+
+![Adding Leantime in Open WebUI: the name, the Leantime address, OAuth 2.1 with Registered next to it, the list of tools and the Access button](/_images/installation/leantime-mcp-open-webui-connector.webp)
+
+The picture shows a shorter list of tools, as an example.
+
+**Then each person signs in:**
+
+1. In a new chat, click **+**, then **Tools**, and turn on **Leantime**.
+2. Leantime opens. Sign in with your own account and click **Allow access**. Leantime warns that it hasn't verified the app: see [Why does Leantime say it hasn't verified the app?](#why-does-leantime-say-it-hasnt-verified-the-app)
+
+Now each person sees and changes only what their own Leantime account can.
+
+### Does Open WebUI ask before it changes something?
+
+Not until you set it up. At first, it adds and changes to-dos right away. To have it ask:
+
+1. An administrator opens **Settings → Features**, turns on **Tool Permissions** and saves. Open WebUI marks this setting as experimental.
+2. Each person clicks **+** in a chat, then **Tool Permissions**, and chooses **Ask for approval**.
+
+<img src="/_images/installation/leantime-mcp-open-webui-ask-for-approval.webp" alt="The Tool Permissions menu in an Open WebUI chat, with Full access and Ask for approval" width="340" />
+
+Open WebUI then asks before each tool it uses, also when it only reads.
+
+### Can people sign in when Open WebUI has its own web address?
+
+Yes, on self-hosted Leantime. It needs an `https://` address, and your administrator has to allow it with `LEAN_OAUTH_REDIRECT_DOMAINS`. The address in the browser decides if you need this:
+
+| You open Open WebUI at | What to do |
+|---|---|
+| `http://localhost` with any port | Nothing. Signing in works. |
+| An `https://` address, like `https://chat.example.com` | Add the address to `LEAN_OAUTH_REDIRECT_DOMAINS` in Leantime's `config/.env` file. Until then, **Register Client** fails. |
+| An `http://` address on your network, like `http://192.168.1.20:3000` | Signing in doesn't work here, even with the setting. Give Open WebUI an `https://` address. |
+
+```ini
+LEAN_OAUTH_REDIRECT_DOMAINS = 'https://chat.example.com'
+```
+
+With this setting, Leantime accepted an `https://` address and Open WebUI could register. We haven't tested the full sign-in at such an address yet.
+
+**On Leantime Cloud,** you can't change this setting. Open WebUI at `http://localhost` can sign in. At another address, use a token under **Auth → Bearer**, but only if you're the only person using that Open WebUI.
+
+**Can you use one token for everyone instead?** Don't. Open WebUI also takes a token under **Auth → Bearer**, but then everyone works as the person who made it (see [Why should everyone connect as themselves?](/ai/use-ai-safely/#why-should-everyone-connect-as-themselves)).
+
+### Which tools should a local AI have?
+
+Only the ones you use. Leantime has up to 145 tools, and the AI reads the whole list before it answers. That's a lot for a model on your own computer.
+
+In our test, answers took about 80 seconds with every tool on. With 12 tools, most took less than 40 seconds. This list covers finding, adding and changing to-dos:
+
+```
+findTasks,getTicket,getComingUp,getWeekAhead,getNextWork,addTask,editTask,getAllProjects,findProject,addComment,getStatusLabels,search
+```
+
+In LM Studio, leave these ticked. In Open WebUI, paste the list. For what each one does, see [What the assistant can do](#what-the-assistant-can-do).
+
+**Say the year when you give a date.** Small models can get it wrong. When we asked for a to-do due "January 9" at the end of December 2026, it was saved for January 2025. With the year in the request, the date was right.
+
 ### Any other assistant
 
 Any assistant that supports **Streamable HTTP** MCP servers with custom headers works. Give it the URL `https://your-leantime-url/mcp` and the `Authorization: Bearer …` header. Assistants that only support local (stdio) servers can use `mcp-remote` as shown for Claude Desktop.
 
-**Connect with a token, not by signing in.** Sign-in works for Claude, ChatGPT and apps that run on your own computer. Leantime refuses other web apps, so a stranger's app can't collect sign-ins. If your app offers OAuth, choose the token option instead. It may be called Bearer, API key or custom header.
+**Does your app offer both a token and signing in (OAuth)?** A token always works. It may be called Bearer, API key or custom header. Signing in works for:
+
+- Claude and ChatGPT
+- apps you open on your own computer at `localhost`, like [Open WebUI](#open-webui)
+- on self-hosted Leantime, web apps that your administrator allowed with `LEAN_OAUTH_REDIRECT_DOMAINS` (see [Settings for administrators](#settings-for-administrators))
+
+Leantime refuses other web apps, so a stranger's app can't collect sign-ins.
 
 ## Step 4: Check the connection
 
@@ -790,12 +905,23 @@ Also make sure the proxy doesn't buffer or time out short requests to `/mcp`. Re
 **"This redirect URL is not allowed", "Failed to register OAuth client" or a `400` error when you connect**
 - Your app tried to connect by signing in, and Leantime doesn't allow its address. Connect with a [personal access token](#personal-access-token-recommended) instead.
 - On your own server, an administrator can allow the app with `LEAN_OAUTH_REDIRECT_DOMAINS` (see [Settings for administrators](#settings-for-administrators)). Only add apps you trust.
+- For Open WebUI, on your own server or on Leantime Cloud, see [Can people sign in when Open WebUI has its own web address?](#can-people-sign-in-when-open-webui-has-its-own-web-address)
 
 **`401 Unauthorized`**
 - Check that you didn't mix up the two secrets. A key that starts with `lt_` is an API key and only works in the `x-api-key` header. After `Bearer`, Leantime expects a personal access token (see [Step 2](#step-2-create-a-token)).
 - Check the header format: `Authorization: Bearer <token>` (with a space after `Bearer`) or `x-api-key: lt_...`.
 - The token may have been revoked. Create a new one.
 - A reverse proxy may be removing the `Authorization` header. See [Settings for administrators](#settings-for-administrators). Test with the curl command from Step 4 on the server itself.
+
+**LM Studio: "exceeds the available context size" or "This message contains no content"**
+- The list of tools is too long for the model's memory. Untick the tools you don't need (see [Which tools should a local AI have?](#which-tools-should-a-local-ai-have)).
+- Or click the gear next to the model's name, raise **Context Length** and click **Reload to apply changes**. All 145 tools worked with 40,960. A higher number uses more of your computer's memory.
+
+**Ollama: the assistant ignores Leantime or forgets what you asked**
+- Ollama gives the model a small memory on many computers. Use fewer tools, or raise it (see Ollama's page on [context length](https://docs.ollama.com/context-length)).
+
+**Open WebUI: "Failed to create MCP client"**
+- Open WebUI doesn't trust your Leantime's HTTPS certificate. This happens with a certificate you made yourself. Use one from a public authority like Let's Encrypt, or make the computer that runs Open WebUI trust yours.
 
 **`404 Not Found` on `/mcp`**
 - Self-hosted: the MCP Server plugin isn't installed or enabled.
@@ -843,11 +969,15 @@ Also make sure the proxy doesn't buffer or time out short requests to `/mcp`. Re
 
 ### Is it available on Leantime Cloud?
 
-Yes. Use the address you open Leantime Cloud with, plus `/mcp`. Connect Claude or ChatGPT by signing in, and other assistants with a Personal Access Token.
+Yes. Use the address you open Leantime Cloud with, plus `/mcp`. Connect Claude, ChatGPT or Open WebUI on your own computer by signing in. Most other assistants use a Personal Access Token.
 
 ### Can I use it with ChatGPT or Claude.ai in the browser, or on my phone?
 
 Yes, on Leantime Cloud and on self-hosted Leantime 3.16 or later: add it as a connector and sign in (see [Step 3](#step-3-connect-your-ai-assistant)). A Claude connector you add on the web also works in the Claude phone apps. Your Leantime has to be reachable from the internet over HTTPS, and not installed in a subfolder.
+
+### Can I use it with an AI that runs on my own computer?
+
+Yes. [LM Studio](#lm-studio) and [Open WebUI](#open-webui) both work with a model on your own computer. Your Leantime doesn't have to be reachable from the internet. Keep the list of tools short, and check the dates it saves.
 
 ### Can I give the assistant read-only access?
 
