@@ -1,0 +1,185 @@
+---
+/**
+ * "What would it cost for my team?": Leantime Cloud, open source, the plugin bundle and each plugin,
+ * for one team size.
+ *
+ * Prices come from src/data/plugin-prices.json (update them there, with the date they were checked).
+ * The rows come from src/lib/prices.ts, which also writes the page's Markdown copy, so both match.
+ * Every team size renders on the server as its own pair of small tables with a caption ("Prices for
+ * up to 10 users"), so search engines, AI tools and readers without JavaScript read every price in
+ * plain rows. The script adds a team-size dropdown and shows only that size (?users=25 opens on 25).
+ * The dropdown opens on 10 users.
+ */
+import {
+	sizes,
+	DEFAULT_SIZE,
+	sizeLabel as label,
+	checkedDate,
+	optionRows,
+	pluginRows,
+	PLUGIN_CAPTION_TAIL,
+	NOTE_TEXT,
+	PRICING_URL,
+	MARKETPLACE_URL,
+} from '../lib/prices';
+import '../styles/whats-new.css';
+---
+
+<div class="lt-price" data-default={DEFAULT_SIZE}>
+	<div class="lt-wn-pick not-content" hidden>
+		<label for="lt-price-size">Your team:</label>
+		<select id="lt-price-size">
+			{sizes.map((n) => <option value={n} selected={n === DEFAULT_SIZE}>{label(n)[0].toUpperCase() + label(n).slice(1)}</option>)}
+		</select>
+	</div>
+
+	{sizes.map((n) => (
+		<section class="lt-price-size" data-size={n} aria-label={`Prices for ${label(n)}`}>
+			<table>
+				<caption>Your options for {label(n)}</caption>
+				<thead>
+					<tr>
+						<th scope="col">Option</th>
+						<th scope="col">First-year price</th>
+						<th scope="col">How you pay</th>
+						<th scope="col">What you get</th>
+					</tr>
+				</thead>
+				<tbody>
+					{optionRows(n).map((r) => (
+						<tr>
+							<th scope="row">{r.option}</th>
+							<td data-label="First-year price">{r.firstYear}</td>
+							<td data-label="How you pay">{r.howYouPay}</td>
+							<td data-label="What you get">{r.whatYouGet}</td>
+						</tr>
+					))}
+				</tbody>
+			</table>
+
+			<table>
+				<caption>Single plugins for {label(n)}, {PLUGIN_CAPTION_TAIL}</caption>
+				<thead>
+					<tr>
+						<th scope="col">Plugin</th>
+						<th scope="col">One-time price</th>
+						<th scope="col">What it adds</th>
+					</tr>
+				</thead>
+				<tbody>
+					{pluginRows(n).map((p) => (
+						<tr>
+							<th scope="row"><a href={p.url}>{p.name}</a></th>
+							<td data-label="One-time price">{p.price}</td>
+							<td data-label="What it adds">{p.adds}</td>
+						</tr>
+					))}
+				</tbody>
+			</table>
+		</section>
+	))}
+
+	<p class="lt-price-note">{NOTE_TEXT} Prices checked on {checkedDate}. For current prices, see the <a href={PRICING_URL}>pricing page</a> and the <a href={MARKETPLACE_URL}>Leantime Marketplace</a>.</p>
+</div>
+
+<style>
+	.lt-price table {
+		width: 100%;
+	}
+	.lt-price caption {
+		caption-side: top;
+		text-align: start;
+		font-weight: 600;
+		padding-block: 0.5rem;
+		color: var(--sl-color-white);
+	}
+	.lt-price th[scope='row'] {
+		font-weight: 600;
+	}
+	.lt-price thead th:nth-child(2) {
+		white-space: nowrap;
+	}
+	/* Price column: numbers line up, and the eye finds them first. */
+	.lt-price td:nth-of-type(1) {
+		font-variant-numeric: tabular-nums;
+		font-weight: 600;
+		white-space: nowrap;
+	}
+	.lt-price tbody tr:hover {
+		background: color-mix(in srgb, var(--sl-color-text-accent) 8%, transparent);
+	}
+	.lt-price-size + .lt-price-size {
+		margin-block-start: 2rem;
+	}
+	.lt-price-note {
+		color: var(--sl-color-gray-2);
+	}
+	/* Phones: each row becomes a small card, with its column names as labels. The markup stays a table. */
+	@media (max-width: 40rem) {
+		.lt-price table,
+		.lt-price tbody,
+		.lt-price tr,
+		.lt-price th[scope='row'],
+		.lt-price td {
+			display: block;
+			width: auto;
+		}
+		.lt-price thead {
+			position: absolute;
+			width: 1px;
+			height: 1px;
+			overflow: hidden;
+			clip: rect(0 0 0 0);
+		}
+		.lt-price tbody tr {
+			padding-block: 0.5rem;
+			border-block-end: 1px solid var(--sl-color-gray-5);
+		}
+		.lt-price th[scope='row'],
+		.lt-price td {
+			border: 0;
+			padding: 0.15rem 0;
+		}
+		.lt-price caption {
+			display: block;
+			width: 100%;
+		}
+		.lt-price th[scope='row'] + td,
+		.lt-price td + td {
+			margin-block-start: 0 !important;
+		}
+		.lt-price td::before {
+			content: attr(data-label) ': ';
+			font-weight: 600;
+			color: var(--sl-color-gray-2);
+		}
+		.lt-price td:nth-of-type(1) {
+			white-space: normal;
+		}
+	}
+	/* With the script: one team size at a time. */
+	.lt-price[data-picked] .lt-price-size:not([data-on]) {
+		display: none;
+	}
+</style>
+
+<script>
+	const root = document.querySelector<HTMLElement>('.lt-price');
+	const select = root?.querySelector<HTMLSelectElement>('#lt-price-size');
+	if (root && select) {
+		const show = (size: string) => {
+			root.querySelectorAll<HTMLElement>('.lt-price-size').forEach((el) => el.toggleAttribute('data-on', el.dataset.size === size));
+			root.setAttribute('data-picked', size);
+		};
+		const fromUrl = new URLSearchParams(location.search).get('users');
+		if (fromUrl && [...select.options].some((o) => o.value === fromUrl)) select.value = fromUrl;
+		select.closest<HTMLElement>('.lt-wn-pick')!.hidden = false;
+		select.addEventListener('change', () => {
+			show(select.value);
+			const url = new URL(location.href);
+			url.searchParams.set('users', select.value);
+			history.replaceState(null, '', url);
+		});
+		show(select.value);
+	}
+</script>

@@ -62,11 +62,12 @@ It needs no sign-in and returns an empty page. Leantime runs the jobs after it a
 
 ## What happens without a cron job?
 
-Then the jobs only run from people's browsers. While someone is signed in with Leantime open, their browser asks Leantime to run them every 5 minutes. That has three gaps:
+Then the jobs only run from people's browsers. While someone is signed in with Leantime open, their browser asks Leantime to run them every 5 minutes. That's once per browser, however many tabs are open. That has gaps:
 
 - Nothing runs while nobody is signed in. Emails wait until someone opens Leantime.
 - The every-minute jobs only run every 5 minutes.
-- The daily jobs only run if one of those requests lands in the first minute after midnight UTC. Most days none does. Daily report snapshots, plugin license checks and plugin updates then get skipped.
+- **From Leantime 3.19, a missed job still runs.** Leantime remembers when each job last ran. A browser request also runs the jobs that came due since then, once each. So the daily jobs still run once a day, at the next browser request after midnight UTC. They may run hours late. If nobody signs in for several days, they run only once. Leantime starts keeping track at the first browser request after the update.
+- **Before Leantime 3.19,** the daily jobs only ran if a request landed in the first minute after midnight UTC. Most days none did. Daily report snapshots, plugin license checks and plugin updates were then skipped.
 
 Once a cron job (or `schedule:work`) runs the jobs, you can turn the browser requests off:
 
@@ -77,6 +78,26 @@ LEAN_POOR_MANS_CRON = false
 ## Do I need a queue worker?
 
 No. Leantime keeps its queue (notification emails and webhooks) in its own database. The scheduled jobs send what's in it. From Leantime 3.18, they also run the job queue for the summaries themselves (`queue:work` above). You don't need a separate `queue:work` process, Supervisor workers for the queue, or Redis for the queue. A separate `queue:work` process can still share the work.
+
+<span id="jobs-not-running"></span>
+
+## What if the background jobs aren't running?
+
+Set up the jobs for your hosting, then check that they run.
+
+Leantime keeps working, but everything in the table above stops or waits. You notice it as:
+
+- Notification emails and webhooks arrive late, or only while someone has Leantime open.
+- Morning and weekly summaries don't arrive. On Leantime 3.17 and later, the reminder settings say "Reminders aren't going out".
+- Reports and the sprint burndown have gaps, because the daily snapshots were skipped.
+- Plugin licenses aren't checked and plugin updates aren't found.
+
+1. **Set up the jobs for your hosting:**
+   - **Docker:** the official image runs them. If they stop, check that the container is running and healthy with `docker compose ps`.
+   - **Your own server:** add the cron line from [How do I run the scheduled jobs?](#how-do-i-run-the-scheduled-jobs) for the web server's user, with the right Leantime folder.
+   - **Shared hosting:** add a cron job in your control panel. If your plan has none, have an uptime monitor open `/cron/run` every minute.
+2. **Check that they run,** as described below.
+3. **Look for errors** in the log. A job that fails every time writes its error there.
 
 ## How do I check that the jobs run?
 
@@ -124,6 +145,8 @@ Set `LEAN_REDIS_SCHEME`. Without it, Leantime connects with TLS. A Redis without
 :::
 
 Instead of the host, port and scheme, you can give one address: `LEAN_REDIS_URL = 'tcp://redis:6379'`.
+
+With TLS, Leantime checks the Redis server's certificate against your system's certificate authorities. If your own CA signed it, set `LEAN_REDIS_SSL_CA` to the path of that CA certificate (Leantime 3.19.1 and later).
 
 **Docker Compose:** add a Redis service to `docker-compose.yml`, next to `leantime_db`:
 
