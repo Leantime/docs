@@ -34,6 +34,8 @@ Write `LT-` and the to-do's number anywhere in the text. Every to-do has a numbe
 
 Capital or small letters both work. Name several to-dos and each one gets the comment. Text without `LT-` is ignored. So `#42` on its own still means GitHub's issue 42, not your to-do.
 
+**Where the examples look:** the GitHub example reads the pull request title and the branch name. It doesn't read each commit message. The GitLab and Bitbucket examples read the newest commit message only. If you push several commits at once, put the number in the last one or in the merge commit.
+
 ## Step 1: Create an API key
 
 1. **Open Company Settings** in Leantime and go to the **API Keys** tab (see [How do I create an API key?](/api/usage/#how-do-i-create-an-api-key)).
@@ -67,18 +69,25 @@ if [ -z "${LEANTIME_API_KEY:-}" ]; then
   exit 0
 fi
 
-ids=$(printf '%s\n%s' "$LT_TEXT" "${LT_BRANCH:-}" | grep -oiE 'lt-[0-9]+' | cut -d- -f2 | sort -un || true)
+ids=$(printf '%s\n%s' "$LT_TEXT" "${LT_BRANCH:-}" | grep -oiE '(^|[^[:alnum:]])lt-[0-9]+' | grep -oE '[0-9]+$' | sort -un || true)
 if [ -z "$ids" ]; then
   echo "No LT-<number> found. Nothing to do."
   exit 0
 fi
 
+# Leantime sends most errors with HTTP status 200, so the answer is checked too.
 call() {
-  curl -sS --fail-with-body "$LEANTIME_URL/api/jsonrpc" \
+  local answer
+  answer=$(curl -sS --fail-with-body "$LEANTIME_URL/api/jsonrpc" \
     -H "x-api-key: $LEANTIME_API_KEY" \
     -H "Content-Type: application/json" \
-    -d "$1"
-  echo
+    -d "$1") || { echo "$answer"; exit 1; }
+  echo "$answer"
+  case "$(jq -r '.error.code // empty' <<<"$answer")" in
+    "") return 0 ;;
+    -32002) return 1 ;; # no such to-do, or the key can't see it: go on with the next one
+    *) echo "Leantime returned an error. Stopping."; exit 1 ;;
+  esac
 }
 
 title=$(printf '%s' "$LT_TEXT" | head -n 1)
@@ -91,10 +100,10 @@ for id in $ids; do
     params: {
       module: "ticket", entityId: $id,
       values: {text: "<p>\($title | @html)</p><p><a href=\"\($link | @html)\">\($link | @html)</a></p>"}
-    }}')"
+    }}')" || continue
   if [ "${LT_DONE:-false}" = "true" ]; then
     call "$(jq -n --argjson id "$id" '{
-      jsonrpc: "2.0", id: 2, method: "leantime.rpc.tickets.markTicketDone", params: {id: $id}}')"
+      jsonrpc: "2.0", id: 2, method: "leantime.rpc.tickets.markTicketDone", params: {id: $id}}')" || continue
   fi
 done
 ```
@@ -184,9 +193,10 @@ A comment on the to-do, from your API key's name. It has the title and a link to
 
 ## What if something goes wrong?
 
-The script prints each answer from Leantime in the job's log. A wrong to-do number doesn't fail your pipeline. The script carries on with the next one. A wrong key or an unreachable Leantime does fail the step, so you notice.
+The script prints each answer from Leantime in the job's log. A wrong to-do number doesn't fail your pipeline. The script carries on with the next one. A wrong key, an unreachable Leantime or any other error does fail the step, so you notice.
 
 - **"Could not find ticket #42, or you do not have access to it."** The number is wrong, or the API key isn't on that to-do's project. Edit the key and tick the project.
+- **"You are not allowed to perform this action."** The API key's role is too low. Give it the Editor role.
 - **"No LT-<number> found."** The text had no `LT-` number. Check the branch name and the title.
 - **"LEANTIME_API_KEY is empty."** The secret isn't set, or the run comes from a fork. GitHub doesn't share secrets with pull requests from forks.
 - **`curl: (6) Could not resolve host` or a timeout.** The CI runner can't reach your Leantime. A server on a private network needs a runner inside that network. See [Run Leantime on a VPN or private network](/installation/private-network/).
