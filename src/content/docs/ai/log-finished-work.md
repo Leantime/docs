@@ -95,7 +95,7 @@ Start my timer on the Leantime to-do "Set up the new printer in reception".
 Stop my timer.
 ```
 
-When you stop it, the time is logged on the to-do: 40 minutes shows as 0.67 hours. It's the same timer as **Start Work** in Leantime, so you can also stop it there. On your phone, open **You → Time** in the mobile app and tap **Punch Out**.
+When you stop it, the time is logged on the to-do: 40 minutes shows as 0.67 hours. It's the same timer as **Start timer** in Leantime, so you can also stop it there. On your phone, open **You → Time** in the mobile app and tap **Punch Out**.
 
 The timer logs time as **General, billable**. For work that isn't billable, change the type in your timesheet afterwards (see [Time tracking](/using-leantime/timesheets/)). Or skip the timer and log the time at the end of the day, as above.
 
@@ -139,8 +139,11 @@ More limits that apply to every guide are on [AI guides for Leantime](/ai/guides
 
 ## Related
 
+- [Start and close your workday with your AI assistant](/ai/start-and-close-your-day/)
+- [Save handwritten notes and a work log to your private Notes](/ai/notes-and-work-log/)
 - [AI guides for Leantime](/ai/guides/): more guides
 - [Turn your notes into to-dos](/ai/meeting-notes-to-todos/)
+- [Check your week's time before it's approved or billed](/ai/check-your-weeks-time/)
 - [Time tracking](/using-leantime/timesheets/)
 - [All the ways to start a timer](/using-leantime/start-a-timer/)
 - [Leantime mobile app: how to](/using-leantime/mobile-app-how-to/)

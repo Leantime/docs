@@ -5,7 +5,7 @@ description: "Collect, discuss and track ideas in Leantime with the Idea Wall an
 
 Good ideas turn up in the middle of other work and get lost. The Ideas board in each project gives them a place: write them down, talk them over, and move the promising ones forward until they become real work.
 
-![Leantime's Ideas board in Kanban view: ideas in New Idea, Discovery, Delivering and Accepted, with Add Idea outlined](/_images/using-leantime/leantime-ideas-kanban-board.webp)
+![Leantime's Ideas board in Board view: ideas in New Idea, Discovery, Delivering and Accepted, with Add Idea outlined](/_images/using-leantime/leantime-ideas-kanban-board.webp)
 
 ## How do I add an idea?
 
@@ -18,7 +18,7 @@ New ideas start as **New Idea**. Adding and changing ideas needs the Editor role
 
 ## How do I move an idea forward?
 
-Each idea has a status, shown as a column in the **Kanban** view:
+Each idea has a status, shown as a column in the **Board** view:
 
 | Status | Use it for |
 | --- | --- |
@@ -37,12 +37,16 @@ Open the idea. Once it's saved, **Linked Milestone** lets you **create and link 
 
 Use the **Discussion** at the bottom of the idea to talk it over with the team.
 
-## Wall or Kanban?
+Got a long list of ideas? An AI assistant connected to Leantime can put them on a board and help you sort them. See [Sort your ideas and pick what to do next](/ai/sort-your-ideas/).
+
+<span id="wall-or-kanban"></span>
+
+## Wall or Board?
 
 Switch views at the top of the page:
 
 - **Wall:** all ideas as cards, for browsing and collecting.
-- **Kanban:** the ideas sorted into columns by status, for moving them forward.
+- **Board:** the ideas sorted into columns by status, for moving them forward.
 
 Leantime opens the view you used last.
 
@@ -56,3 +60,4 @@ Yes. A board called **Board** is made for you the first time you open Ideas. To 
 - [Milestones](/using-leantime/roadmap-planning/)
 - [Blueprints](/using-leantime/blueprints/): boards for thinking through a problem
 - [Plan a party or a wedding](/ai/plan-a-party/): an Ideas board as a Pinterest-style board of pictures
+- [Sort your ideas and pick what to do next](/ai/sort-your-ideas/): an AI assistant sorts your ideas with you

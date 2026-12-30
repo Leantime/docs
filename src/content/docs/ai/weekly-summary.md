@@ -114,5 +114,6 @@ Good to know:
 
 - [AI guides for Leantime](/ai/guides/): more guides
 - [Get a standup report every morning](/ai/standup-report/)
+- [Keep your to-do list clear when AI agents work for you](/ai/keep-your-list-clear/): a clean-up next to the weekly summary
 - [Use Leantime from your AI assistant: routines worth keeping](/ai/use-leantime-from-your-ai-assistant/#routines-worth-keeping)
 - [Projects: what's on the project overview](/using-leantime/managing-projects/#whats-on-the-project-overview)
