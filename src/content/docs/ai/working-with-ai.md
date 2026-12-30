@@ -56,4 +56,4 @@ Precise words get precise answers. "It doesn't work" leads to guesses. Saying "t
 
 Yes. With the [MCP Server](https://marketplace.leantime.io/product/mcp-server/) plugin, Claude, Cursor, VS Code and other MCP clients can read and update your projects, to-dos, timesheets and calendar. They act as you, with your permissions. See [MCP server: connect AI assistants](/installation/leantime-mcp/).
 
-Want to keep everything on your own computer? You can run the AI yourself (see [What if you run the AI yourself?](/ai/use-ai-safely/#what-if-you-run-the-ai-yourself)).
+Don't want your data to go to an AI provider? You can run the AI yourself (see [What if you run the AI yourself?](/ai/use-ai-safely/#what-if-you-run-the-ai-yourself)).

@@ -71,7 +71,7 @@ A token can do everything its user can, and so can a password.
 
 - **Never paste them into a chat,** a doc or a code repository. That means passwords, API keys, tokens and full exports of your team's data.
 - **Use one token per assistant or agent,** so you can remove one without breaking the others.
-- **Prefer signing in** where your assistant supports it, like Claude and ChatGPT. There's no token to keep safe.
+- **Prefer signing in** where your assistant supports it, like Claude, ChatGPT and Open WebUI. There's no token to keep safe.
 
 ## Know what goes to your AI provider
 
@@ -85,11 +85,13 @@ Everything the assistant reads becomes part of your conversation with your AI pr
 
 Then there is no AI provider. Apps like [LM Studio](/installation/leantime-mcp/#lm-studio) and [Open WebUI](/installation/leantime-mcp/#open-webui) can use a model on your own computer or server. Your Leantime doesn't have to be open to the internet for this.
 
-**What stays with you:** your questions, the answers and everything the assistant reads in Leantime. We tested both apps with no internet connection, and they kept working.
+**What stays away from AI providers:** your questions, the answers and everything the assistant reads in Leantime.
+
+**Is your Leantime on your own server too?** Then all of it stays with you. We tested both apps this way with no internet connection, and they kept working. With Leantime Cloud, your to-dos are still stored in Leantime Cloud.
 
 **What can still leave:** some of these apps also offer models that run in the cloud, web search and other connections. Data you use with those goes to that service. Check that the model you picked runs on your computer.
 
-Running it yourself keeps your data private. It doesn't make the assistant more careful:
+Running it yourself keeps your data away from AI providers. It doesn't make the assistant more careful:
 
 - **Check if it asks before it changes something.** LM Studio does from the start. Open WebUI doesn't until you set it up (see [Does Open WebUI ask before it changes something?](/installation/leantime-mcp/#does-open-webui-ask-before-it-changes-something)).
 - **Check the dates.** Small models can get the year wrong. In our test, "January 9" was saved two years too early. Say the year: "due January 9, 2027".
