@@ -62,7 +62,7 @@ The installer shows this when it can't create Leantime's tables. The real error 
 - **Leantime can't connect to the database.** See [Why can't the installer connect to the database?](#install-database-connection).
 - **Tables from an earlier try are still there.** The installer creates every table from scratch, so leftover `zp_` tables make it fail. See [What if the install stopped halfway and every new try fails?](#install-incomplete).
 - **The database user can't create tables,** or the database in `LEAN_DB_DATABASE` doesn't exist. Create the database, and give the user full rights on it (see [Get the files and the database ready](/installation/package-installation/#get-the-files-and-the-database-ready)).
-- **The database server is too old.** Leantime needs MySQL 8.0+, MariaDB 10.6+ or PostgreSQL (see [System requirements](/installation/system-requirements/)).
+- **The database server is too old.** Leantime needs MySQL 8.0+, MariaDB 10.6+ or PostgreSQL (see [Which setups does Leantime test?](/installation/system-requirements/#which-setups-does-leantime-test)).
 
 <span id="install-incomplete"></span>
 

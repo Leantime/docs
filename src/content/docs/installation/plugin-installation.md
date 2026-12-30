@@ -500,9 +500,19 @@ Some plugins need things that not every server has. Leantime 3.18 and older don'
 
 #### Your database is PostgreSQL
 
-Most plugins need MySQL or MariaDB. On PostgreSQL, these plugins don't work: Custom Fields, CalDAV Calendar Sync, Recurring Tasks, Notes, Custom Roles, Program Plans and Strategies. Pomodoro works.
+Use Leantime 3.19 or later, and the newest version of each plugin. These plugins work on PostgreSQL from the version shown:
 
-- On Leantime 3.18.0, no plugin can be added on PostgreSQL. The install ends with `SQLSTATE[22008]: Datetime field overflow`. The next release fixes this.
+| Plugin | Version |
+|---|---|
+| CalDAV Calendar Sync | 1.1.2 |
+| Custom Fields | 1.8.0 |
+| Custom Roles | 1.0.1 |
+| Notes | 1.6.0 |
+| Program Plans | 1.8.0 |
+| Recurring Tasks | 1.5.1 |
+| Strategies | 1.8.0 |
+
+- Does the install end with `SQLSTATE[22008]: Datetime field overflow`? Update Leantime to 3.19 or later, then install the plugin again.
 - Leantime switches off a plugin that fails on every page after 5 errors. See [Plugin Was Disabled On Its Own](#plugin-was-disabled-on-its-own). To switch it off sooner, see [How do I switch a plugin off when Leantime won't load?](/installation/plugin-licenses/#how-do-i-switch-a-plugin-off-when-leantime-wont-load)
 
 #### "mkdir(): Permission denied"
