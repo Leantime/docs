@@ -576,7 +576,7 @@ These work on **your own** summaries and reminders. They need Leantime Cloud, or
 
 #### Imports
 
-For Administrators and Owners (see [Import from Jira, Trello, Asana, Excel or CSV](/using-leantime/import-csv/)).
+For Administrators and Owners (see [Import from Jira, Trello, Asana, ClickUp, monday.com, Excel or CSV](/using-leantime/import-csv/)).
 
 | Tool | What it does | Type |
 |---|---|---|

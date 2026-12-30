@@ -105,7 +105,7 @@ Export your issues from Jira as a CSV file with all fields, then import it into 
 - **Statuses, priorities and types** are translated. You can undo each one.
 - **Story points and estimates** go into **Effort**, **Planned Hours** and **Hours Left**.
 
-Nothing is imported until you click the import button. The steps are in [Import from Jira, Trello, Asana, Excel or CSV](/using-leantime/import-csv/#what-happens-when-i-import-from-jira).
+Nothing is imported until you click the import button. The steps are in [Import from Jira, Trello, Asana, ClickUp, monday.com, Excel or CSV](/using-leantime/import-csv/#what-happens-when-i-import-from-jira).
 
 **Moving over a few days?** Import a newer export later. Leantime recognises the issues it imported before, and asks whether to update those to-dos or add them as new.
 
@@ -133,7 +133,7 @@ Most of an issue comes over. These parts don't, or need a step from you:
 
 ## Related
 
-- [Import from Jira, Trello, Asana, Excel or CSV](/using-leantime/import-csv/)
+- [Import from Jira, Trello, Asana, ClickUp, monday.com, Excel or CSV](/using-leantime/import-csv/)
 - [To-dos](/using-leantime/task-management/)
 - [Roadmap and milestones](/using-leantime/roadmap-planning/)
 - [Sprints](/using-leantime/sprints/)
