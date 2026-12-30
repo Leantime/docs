@@ -54,6 +54,10 @@ Leantime checks these on every sign-in. Each provider guide sets them up:
 - **A verified email,** or no `email_verified` claim at all. An address the provider marks as unverified is refused, unless you set `LEAN_OIDC_REQUIRE_VERIFIED_EMAIL = false`.
 - **The client secret in the request body** (`client_secret_post`).
 
+## Do people still need Leantime's two-factor code?
+
+Not after signing in with OIDC, from Leantime 3.19.1. So turn on a second step at your provider. The same goes for the plugin's sign-in buttons (see [Advanced Authentication](/plugins/advanced-authentication/#do-people-still-need-leantimes-two-factor-code)). LDAP sign-ins still ask for Leantime's code, if the person has turned it on.
+
 ## Sign-in error messages
 
 The messages Leantime shows on its login page, with their cause and fix.
@@ -93,6 +97,10 @@ Older versions say "refused the login". The provider sent an error back instead 
 The person has no Leantime account with that email, and `LEAN_OIDC_CREATE_USER` isn't `true`.
 **Fix:** create the account in Leantime with the same email, or set `LEAN_OIDC_CREATE_USER = true`.
 
+### What does "Leantime couldn't find your account" mean?
+Leantime couldn't create an account for this person on their first sign-in.
+**Fix:** check the person's email address at the provider. An administrator can also create the account in Leantime with that email.
+
 ### What does "Your Leantime account is not active. Please contact your workspace owner" mean?
 The account exists in Leantime, but it's deactivated, or the person hasn't accepted their invitation yet.
 **Fix:** activate the account in [User Management](/using-leantime/user-management/), or ask the person to accept the invitation first.
@@ -129,9 +137,9 @@ The person came back to Leantime without a sign-in code. This can happen when th
 The sign-in started in one browser session and came back in another. The session cookie can also get lost.
 **Fix:** start again from Leantime's login page. If it keeps happening, check `LEAN_SESSION_SECURE` and `LEAN_APP_URL` (see [Correct password, but the login page just reloads](/installation/authentication-configuration/#correct-password-but-the-login-page-just-reloads)).
 
-### What does "Username or password incorrect!" mean with LDAP?
+### What does "That email or password didn't match" mean with LDAP?
 
-With lldap or OpenLDAP, people must type their **username**, not their email. Also check `LEAN_LDAP_DN`. See [LDAP sign-in](/installation/ldap-sso/#why-does-leantime-say-username-or-password-incorrect-with-the-right-password).
+Before Leantime 3.19, the message is "Username or password incorrect!". With lldap or OpenLDAP, people must type their **username**, not their email. Also check `LEAN_LDAP_DN`. See [LDAP sign-in](/installation/ldap-sso/#why-does-leantime-say-that-email-or-password-didnt-match-with-the-right-password).
 
 ## Can an AI assistant help with sign-in errors?
 
