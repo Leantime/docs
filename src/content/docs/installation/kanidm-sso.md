@@ -135,7 +135,7 @@ Set `LEAN_OIDC_FIELD_FIRSTNAME = 'name'` (step 3). Fix accounts that already exi
 
 ## Can an AI assistant set this up?
 
-Yes. Kanidm is set up with commands, so an AI assistant that can run commands (Claude Code, Cursor, Codex or similar) can do most of this. A chat assistant (Claude, ChatGPT) can give you each command to run. Either way, give it the facts first, so it doesn't guess setting names.
+Yes. Kanidm is set up with commands. An AI assistant that can run commands, like Claude Code or Codex, can do most of this. A chat assistant (Claude, ChatGPT) can give you each command to run. Either way, give it the facts first, so it doesn't guess setting names.
 
 **1. Give it this guide.** Give it the Markdown address `https://docs.leantime.io/installation/kanidm-sso.md`, or open that address and paste the text into the chat.
 
