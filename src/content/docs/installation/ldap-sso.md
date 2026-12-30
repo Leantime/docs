@@ -118,12 +118,14 @@ You should see a `memberOf:` line for each group.
 ## Step 4: Test it
 
 1. Open Leantime's login page in a private browser window.
-2. Type a directory **username** (not the email address) and its password, and click **Login**. You land on the Leantime dashboard.
+2. Type a directory **username** (not the email address) and its password, and click **Sign in** (**Login** before Leantime 3.19). You land on the Leantime dashboard.
 3. As an administrator, open **Company → User Management**. The person is there with their first and last name, and the role from their group.
 
 ## Errors and how to fix them
 
-### Why does Leantime say "Username or password incorrect!" with the right password?
+### Why does Leantime say "That email or password didn't match" with the right password?
+
+Before Leantime 3.19, the message is "Username or password incorrect!". The usual causes:
 
 - The person typed their email address. With lldap and OpenLDAP, only the username works.
 - `LEAN_LDAP_DN` doesn't point to where people are. Leantime looks for `uid=<username>,<LEAN_LDAP_DN>`.
