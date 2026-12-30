@@ -117,6 +117,8 @@ The Project Overview is each project's start page. You get there by picking the 
 - **Project Updates:** short status notes for the team. Click **Update Status** to post one. An AI assistant can post them too, like [a standup report every morning](/ai/standup-report/).
 - **Project Progress** and **Milestones:** how much is done.
 
+<span id="how-do-i-copy-or-duplicate-a-project-in-leantime"></span>
+
 ## How do I copy a project or use it as a template?
 
 Copying is useful when you run the same kind of project again, like a yearly event or a client onboarding. Leantime has no separate template feature: any project can be the template that you copy.
@@ -138,7 +140,7 @@ Make one project that you only copy, never work in, like "Template: new client o
 
 - **Keep its to-dos open.** Leave them in a status like **New**, so every copy starts with nothing done.
 - **Leave the to-dos unassigned** if different people run each copy. Then assign them in the copy.
-- **Plan the dates from one start date.** Put the first to-do on the start date and the rest after it, like day 1, day 5 and day 20. The copy moves every date by the same amount, so the earliest one lands on the new **Planned Start Date**.
+- **Plan the dates from one start date.** Put the first to-do on the start date and the rest after it, like day 1, day 5 and day 20. The copy moves every date by the same amount, so the earliest one lands on the new **Planned Start Date** (Leantime 3.19 and later).
 - **Add milestones, ideas, goals and docs** you want in every copy. They're copied too.
 - **Keep the template active.** The copy gets the template's **Project Status**, so a copy of a closed project starts closed. Start the name with "Template:" so everyone can tell it apart in the Projects menu.
 
