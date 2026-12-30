@@ -47,7 +47,7 @@ People don't get one email per row. Each person gets one summary per project. Fo
 
 | Tool | Where to find the export |
 |---|---|
-| Jira | Filters → **Export** → **Export Excel CSV (all fields)** |
+| Jira | Search for the work items, then **Export** → a CSV with **all fields** (see [From Jira](#from-jira)) |
 | Trello | Board menu → **Print, export and share** → **Export as CSV** (not on every Trello plan) |
 | Asana | Project menu → **Export/Print** → **CSV** |
 | Excel | Use the file as it is (`.xlsx`), or **Save as** → **CSV UTF-8** |
@@ -101,7 +101,7 @@ The guide next to the columns says what each field accepts:
 | **Dates** | Your date format from **My Profile**, or like 2026-12-01. |
 | **Hours** | Numbers like 1.5 or 1,5. |
 
-![The Match step after Match the columns for me: Matched as a Jira export, Project for these to-dos, each column with its first value and Leantime field, and What Leantime needs on the right](/_images/using-leantime/leantime-import-match.webp)
+![The Match step after Match the columns for me: Matched as an export from Jira, Project for these to-dos, each column with its first value and Leantime field, and What Leantime needs on the right](/_images/using-leantime/leantime-import-match.webp)
 
 Click **Next: check rows**.
 
@@ -135,7 +135,7 @@ A project can't be skipped. Choose one, or create it.
 When nothing is left to fix or answer, you see **Ready to import** and the number of rows. Leantime lists what it set up from your file. Open a line to see a preview made from your own rows. For example:
 
 - how a to-do will look, including its sub-tasks;
-- how each value maps, like "In Review → In progress";
+- how each value maps, like "In Review → In Progress";
 - epics becoming milestones;
 - the sprints that will be created, with their dates;
 - a new project with its team: you and the people its to-dos are assigned to. Only they can see it. Administrators and owners see every project.
@@ -162,14 +162,33 @@ Did you skip questions? Then **To finish** lists the to-dos to fill in. Each sho
 
 ![Done: 7 to-dos imported into Website, also 1 milestone and 2 new sprints, Open Website and Import another file, and To finish with one to-do marked Person to check](/_images/using-leantime/leantime-import-done.webp)
 
-## What happens when I import from Jira?
+## From Jira
+
+Leantime recognises a Jira export. It puts your epics, stories and sub-tasks back together, and brings the sprints along. Export with all fields, so Leantime has every column it needs.
+
+### How do I export my issues from Jira?
+
+Export them from Jira's search, as a CSV file with all fields. Here's how:
+
+1. **Search for the work you want to move.** In Jira, open the search for work items (issues). Narrow it to what you want. For example, all of one project: `project = WEB`.
+2. **Open the export menu.** In Jira Cloud, it's **•••** (More actions) → **Export**. In Jira Data Center, it's **Export** above the results.
+3. **Choose all fields.** In Jira Cloud, choose **Export Excel CSV (all fields)** or **Export CSV (all fields)**. In Jira Data Center, choose **CSV (All fields)**.
+4. **Upload the file to Leantime** as it is. Don't open and save it in a spreadsheet first. That can change the dates.
+
+Export one project at a time if you can. A Jira project that isn't in Leantime yet can be created during the import.
+
+**A large project?** Jira Cloud exports up to 10,000 work items at once. For more, split the search into smaller parts and import each file. For example, export one year with `project = WEB AND created >= 2025-01-01 AND created < 2026-01-01`. Then change both dates for the next file. Import the oldest file first. A sub-task or story finds its parent or epic only if that one is in the same file or was imported before. If two files overlap, Leantime recognises the rows it imported before. The **Check** step asks whether to update them or import them as new. See Atlassian's [Export search results](https://support.atlassian.com/jira-software-cloud/docs/export-search-results/) and [Export over 10,000 work items](https://support.atlassian.com/jira/kb/export-over-10-000-work-items-in-jira-cloud/).
+
+**Current fields instead of all fields?** Leantime usually still recognises the file as a Jira export. But only the columns you had showing come along. Without Parent and Sprint, epics, sub-tasks and sprints can't be put back together. If you hid most columns, Leantime may not recognise the file at all.
+
+### What happens when I import from Jira?
 
 Leantime knows how Jira names its columns and values. It translates them for you, and you can undo each one on the **Check** step.
 
 | Jira | In Leantime |
 |---|---|
 | To Do, Open, Backlog, Selected for Development | **New** |
-| In Progress, In Review, Review | **In progress** |
+| In Progress, In Review, Review | **In Progress** |
 | Done, Closed, Resolved | **Done** |
 | Highest, Blocker | **Critical** priority |
 | Major | **Medium** priority |
@@ -183,22 +202,24 @@ Leantime knows how Jira names its columns and values. It translates them for you
 | Original and Remaining Estimate | **Planned Hours** and **Hours Left** |
 | Labels and Components | **Tags** |
 | Sprint | **Sprint** |
-| Start date | **Work Start** |
+| Start date | **Planned date** (**Work Start** before Leantime 3.19) |
 | Due date | **Due Date** |
 
 High, Medium and Low priorities stay as they are. So they aren't in the list of translated values.
 
-![Values from your file are matched: Improvement to Story, In Review to In progress, Backlog to New, Highest to Critical, Minor to Low](/_images/using-leantime/leantime-import-ready-values.webp) Epics, stories and sub-tasks are put back together from Jira's Parent and Epic Link columns. Sub-tasks land under their parent's **Sub-tasks**.
+![Values from your file are matched: Improvement to Story, In Review to In Progress, Backlog to New, Highest to Critical, Minor to Low](/_images/using-leantime/leantime-import-ready-values.webp)
+
+Epics, stories and sub-tasks are put back together from Jira's Parent and Epic Link columns. Sub-tasks land under their parent's **Sub-tasks**.
 
 A to-do has one sprint in Leantime. A Jira issue that was in several sprints goes into its last one.
 
-### Which Jira columns can't be imported yet?
+#### Which Jira columns can't be imported yet?
 
-Reporter, Creator, Updated, Resolved, Time Spent, Comment, Watchers, Attachment, Fix versions and Rank. They're marked **Leantime can't import this yet**. Set them to **Keep in the description** to keep their text with each to-do.
+Reporter, Creator, Updated, Resolved, Time Spent, Comment, Watchers, Attachment, Fix versions, Rank and Parent summary. They're marked **Leantime can't import this yet**. Set them to **Keep in the description** to keep their text with each to-do.
 
-Next to Parent, Parent id and Epic Link, the page says **Used to put epics, stories and sub-tasks together on the next step**. Issue key and Issue id are **Kept for links and re-imports**.
+Next to Parent, Parent id and Epic Link, the page says **Used on the next step to put each row under its parent**. Issue key and Issue id are **Kept for links and re-imports**.
 
-![Jira columns on the Match step: Parent used to put epics, stories and sub-tasks together, Comment marked Leantime can't import this yet, and estimates and story points matched to Planned Hours and Effort](/_images/using-leantime/leantime-import-match-jira-columns.webp)
+![Jira columns on the Match step: Parent used on the next step to put each row under its parent, Comment marked Leantime can't import this yet, and estimates and story points matched to Planned Hours and Effort](/_images/using-leantime/leantime-import-match-jira-columns.webp)
 
 ## Why didn't everything import?
 
@@ -218,12 +239,14 @@ To-dos, projects, people, ideas, goals and milestones. These are the fields for 
 
 | Import | Required | Other fields you can fill |
 |---|---|---|
-| To-Dos | Title | Description, Type, Assigned To, Priority, Status, Due Date, Work Start, Work End, Effort, Planned Hours, Hours Left, Sprint, Tags, Milestone, Project, Created On |
+| To-Dos | Title | Description, Type, Assigned To, Priority, Status, Due Date, Planned date, Planned until, Effort, Planned Hours, Hours Left, Sprint, Tags, Milestone, Project, Created On |
 | Projects | Project Name, ClientId (the Id of a client, or `0` for none) | Details, Start Date, End Date, Hour Budget, Dollar Budget, Assigned Users (email addresses), Permission Settings (`all`, `clients` or `restricted`) |
 | Users | Email, First Name, Role (`readonly`, `commenter`, `editor`, `manager`, `admin` or `owner`), Send Invite | Last Name, ClientId, Job Title, Job Level, Department, Phone |
 | Ideas | Title, Description, CanvasId (the Id of an idea board) | Author, Status, MilestoneId |
 | Goals | Title, CanvasId (the Id of a goal board), Start Value, Current Value, End Value | Metric, Metric Type, Status, Start Date, End Date, Assigned To |
-| Milestones | Title, Work Start and Work End (the milestone's dates) | Description, Assigned To, Status, Project |
+| Milestones | Title, Planned Start Date and Planned End Date | Description, Assigned To, Status, Project |
+
+Before Leantime 3.19, the planned dates are called **Work Start** and **Work End**.
 
 An email that's already in Leantime updates that person instead of adding them again.
 
