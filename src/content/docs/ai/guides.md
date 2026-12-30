@@ -271,11 +271,13 @@ Apps you connected by signing in are listed under **My Profile → Personal Acce
 
 ## Which assistant can do what?
 
-Most guides work with any assistant that can connect to Leantime. Some need more: photos, a schedule, files, or working in your browser. We tested Claude with Leantime. The others are from their own help pages and aren't tested with Leantime yet.
+Most guides work with any assistant that can connect to Leantime. Some need more: photos, a schedule, files, or working in your browser. We tested Claude and ChatGPT with Leantime. Gemini and Microsoft 365 Copilot are from their own help pages and aren't tested with Leantime yet.
 
 | | Claude | ChatGPT | Gemini | Microsoft 365 Copilot |
 | --- | --- | --- | --- | --- |
-| **Connect Leantime** | Yes | Yes | Yes | Yes, your admin connects it |
+| **Connect Leantime** | Yes, tested | Yes, tested | Yes, only in the US for now | Yes, your admin connects it |
+| **Search the web** | Yes | Yes | Yes | Yes |
+| **Read your email** | Gmail, Outlook | Gmail, Outlook | Gmail | Outlook |
 | **Photos** | Yes | Yes | Yes | Yes |
 | **Schedule, using Leantime** | Yes, tested | Not confirmed | Not confirmed | Not confirmed |
 | **Works in your browser** | Yes | Yes | Yes | Yes, in Edge |

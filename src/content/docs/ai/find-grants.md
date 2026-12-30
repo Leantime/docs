@@ -39,6 +39,20 @@ Your AI assistant can run most of the grant process for you in Leantime. It sear
 
 ![A Grants board in Leantime with the columns Found, Checking, Writing, Submitted, Awarded and Not this time, and one card for each grant](/_images/using-leantime/leantime-grant-tracker-board.webp)
 
+## Which AI assistants does this work with?
+
+Claude can do every part of this guide. The others can do most of it. We tested Claude and ChatGPT with Leantime. The rest comes from each assistant's own help pages, checked in December 2026.
+
+| | Claude | ChatGPT | Gemini | Microsoft 365 Copilot |
+| --- | --- | --- | --- | --- |
+| **Connects to Leantime** | Yes | Yes | Yes, only in the US for now | Yes, your admin connects it |
+| **Searches the web** | Yes | Yes | Yes | Yes |
+| **Reads your email** | Gmail, Outlook | Gmail, Outlook | Gmail | Outlook |
+| **Checks for grants every week** | Yes | Not confirmed | Not confirmed | Not confirmed |
+
+- **Not confirmed** means it can run on a schedule, but its help pages don't say a scheduled run can use Leantime. You can still ask for the check yourself each week.
+- **Your plan matters.** Not every plan has every feature, and your organization may have to allow it. See [Which assistant can do what?](/ai/guides/#which-assistant-can-do-what)
+
 ## How do I set up a grant tracker?
 
 Ask your assistant once. It makes a project with a column for each stage:
@@ -207,7 +221,7 @@ Where do our grants stand? List each one with its stage, its due
 date and the next step.
 ```
 
-If your assistant can also read your email, it can pick up answers from funders:
+Connect your email to your assistant, and it can pick up answers from funders:
 
 ```
 Check my email for answers about the grants in my Grants project. For
@@ -229,6 +243,8 @@ form or contact anyone. If nothing is new, tell me in one line.
 ```
 
 On Monday, the new grants are on your board and the list is in your chat.
+
+**The first run may stop and ask you.** Adding a to-do needs your OK. In Claude, you can choose **Allow for all scheduled runs** for that one tool, and later runs won't wait for you. Keep asking for anything that deletes or sends.
 
 ## Can AI write the grant application?
 
