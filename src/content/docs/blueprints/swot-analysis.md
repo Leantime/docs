@@ -25,7 +25,7 @@ Each card has a **Description** and **Data**: what backs it up.
 
 ## How do I use it?
 
-1. **Fill it in together.** Different people see different strengths and threats.
+1. **Fill it in together.** Different people see different strengths and threats. Already have notes? Your AI assistant can sort them into the boxes (see [Turn your notes into a SWOT analysis or a canvas](/ai/notes-to-swot-or-canvas/)).
 2. **Tag each card** with **Relates to**: **Customers**, **Offerings**, **Capabilities**, **Financials**, **Markets**, **Environment** or **Firm**. The **All related** filter then shows, for example, everything about your finances.
 3. **Pick what matters most.** Not every card needs action. Look for strengths you can use to take an opportunity, and weaknesses that make a threat worse.
 4. **Turn the top items into work.** Open the card and use **Linked Milestone** to create a milestone for it.

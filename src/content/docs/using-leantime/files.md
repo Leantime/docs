@@ -67,4 +67,5 @@ Yes. In **Project Settings → Modules**, switch off **Files**. That hides the p
 
 - [Docs](/using-leantime/docs/)
 - [To-Dos](/using-leantime/task-management/)
+- [Turn a file attached to a to-do into to-dos](/ai/todos-from-attached-file/): your AI assistant reads it
 - [Project settings](/using-leantime/managing-projects/)

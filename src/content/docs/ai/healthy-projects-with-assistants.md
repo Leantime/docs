@@ -15,24 +15,24 @@ glance:
     - "An AI assistant or agent connected to Leantime"
   where:
     - "Your assistant's standing instructions, for its rules"
-    - "Leantime, in the **My ToDos** widget on **My Work**"
+    - "Leantime, in the **My To-Dos** widget on **My Work**"
   result: "Projects where every open to-do is work someone still has to do, and a weekly tidy-up that you approve"
 ---
 
-AI assistants can add to-dos in Leantime faster than anyone closes them. A healthy project shows what's left to do, who does it and what's stuck. Give your assistant a few rules: who owns what it adds, who decides it's done and how to tag it. Then tidy up once a week. Your projects and your **My ToDos** list keep showing the work that's really left.
+AI assistants can add to-dos in Leantime faster than anyone closes them. A healthy project shows what's left to do, who does it and what's stuck. Give your assistant a few rules: who owns what it adds, who decides it's done and how to tag it. Then tidy up once a week. Your projects and your **My To-Dos** list keep showing the work that's really left.
 
 These tips work with any assistant connected to Leantime's MCP server, such as Claude, ChatGPT, Claude Code, Codex or Cursor.
 
 ## Who should own the to-dos an assistant adds?
 
-Assign a to-do to the person who has to do something next. Every open to-do assigned to you shows in **My ToDos** on your [My Work dashboard](/using-leantime/my-work-dashboard/). If the assistant assigns everything to you, its notes and records fill your list too.
+Assign a to-do to the person who has to do something next. Every open to-do assigned to you shows in **My To-Dos** on your [My Work dashboard](/using-leantime/my-work-dashboard/). For work the assistant does itself, you choose. Assigned to you, it shows in your list and counts as your work when it's done. Unassigned, your list shows only what you do yourself. Either way, its tag shows which assistant does it.
 
 | The to-do is | Assign it to |
 | --- | --- |
 | Work you have to do | You |
 | Work a teammate has to do | That teammate |
-| Work the assistant does itself | Nobody. Tag it for the assistant instead. |
-| A record of work that's already finished | Nobody, and add it as **Done** |
+| Work the assistant does itself | You, or nobody. Either way, add the assistant's tag. |
+| A record of work that's already finished | You, and add it as **Done** |
 
 ## Who decides a to-do is done?
 
@@ -54,8 +54,9 @@ Put these rules in your assistant's standing instructions, like a Claude project
 ```
 ## Keeping my Leantime to-dos tidy
 
-- Assign a to-do only to the person who has to do something next.
-  Leave work you do yourself unassigned.
+- Assign a to-do to the person who has to do something next.
+  Assign work you do yourself to me, with your tag.
+  (To keep it off my list, write: leave it unassigned.)
 - When you finish the work on a to-do, set it to "Waiting for
   Approval" and put the result in a comment. I set it to "Done".
 - When I tell you about work I already finished, add it as "Done".
@@ -67,6 +68,8 @@ Put these rules in your assistant's standing instructions, like a Claude project
 ```
 
 ## How do I tidy up my to-dos each week?
+
+Once a week is a good start. For a clean-up at the end of each milestone, sprint or month, with stale, overdue and duplicate to-dos in one list, see [Keep your to-do list clear when AI agents work for you](/ai/keep-your-list-clear/).
 
 Ask your assistant to list your open to-dos that haven't changed in a while. It suggests what to do with each one, and you decide. It doesn't change anything until you answer:
 
@@ -97,15 +100,17 @@ An assistant should ask what changed, not read every to-do each time. Ask things
 
 Leantime answers these with a short summary: what moved, what's stuck and what's waiting on you. A list of every to-do hides that in the details. Put the same rule in your assistant's standing instructions, so scheduled runs follow it too.
 
-## How do I see one project in My ToDos?
+<span id="how-do-i-see-one-project-in-my-todos"></span>
 
-Click the filter button at the top of **My ToDos** and choose the project. Choose **All Projects** to see everything again. To group the list by **Project**, use the group button next to it. See [Where do I see all my to-dos in Leantime?](/using-leantime/my-work-dashboard/#where-do-i-see-all-my-to-dos-in-leantime)
+## How do I see one project in My To-Dos?
+
+Click the filter button at the top of **My To-Dos** and choose the project. Choose **All Projects** to see everything again. To group the list by **Project**, use the group button next to it. See [Where do I see all my to-dos in Leantime?](/using-leantime/my-work-dashboard/#where-do-i-see-all-my-to-dos-in-leantime)
 
 ## When should steps be subtasks?
 
 Use subtasks when several steps make up one piece of work. The work stays together as one to-do, with its steps on it. Ten separate to-dos for one piece of work look like ten pieces of work. Ask your assistant: "Add this as one to-do, with each step as a subtask." To add subtasks yourself, see [How do I break a to-do into subtasks?](/using-leantime/task-management/#how-do-i-break-a-to-do-into-subtasks)
 
-In **My ToDos**, subtasks fold under their to-do when it's in your list too, in the same group. Group by **Project** to keep them together. Grouped by **Due Dates** or **Priority**, a subtask with a different date or priority shows on its own line. So does a subtask whose to-do isn't assigned to you or is already Done.
+In **My To-Dos**, subtasks fold under their to-do when it's in your list too, in the same group. Group by **Project** to keep them together. Grouped by **Due Dates** or **Priority**, a subtask with a different date or priority shows on its own line. So does a subtask whose to-do isn't assigned to you or is already Done.
 
 ## What if something goes wrong?
 
@@ -117,6 +122,7 @@ Most problems come from a to-do archived by mistake or a rule the assistant didn
 
 ## Related
 
+- [Keep your to-do list clear when AI agents work for you](/ai/keep-your-list-clear/): a clean-up on your own rhythm
 - [Give each AI agent its own to-do list](/ai/agent-todo-lists/): one tag per agent
 - [Log your time and the work you already did](/ai/log-finished-work/): records added as Done
 - [Run a team of AI agents that hand work to each other](/ai/agents-hand-off/)
