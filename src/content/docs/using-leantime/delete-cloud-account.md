@@ -39,7 +39,7 @@ There's no single export of the whole workspace. Every export is on one page: [E
 
 **Shortcut:** sign in, then open `yourteam.leantime.io/billing/deleteAccount` with your workspace's address. On the Leantime phone app, **Settings → Delete Account** opens the same page in your browser.
 
-**Phones:** after you delete, the Leantime phone app signs out of the workspace and says **Workspace deleted**. People can then sign in to another workspace. This needs version 1.1.0 of the app or later.
+**Phones:** after you delete, the Leantime phone app signs out of the workspace and says **Workspace deleted**. People can then sign in to another workspace. The app needs its latest update for this. To get it, open the app, close it fully, then open it again.
 
 ## Why can't I find Billing or Delete Account?
 
