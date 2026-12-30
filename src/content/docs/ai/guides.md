@@ -154,7 +154,7 @@ For grant writing and grant reporting. They work for nonprofits, universities an
 
 | You want | Guide | Also needs |
 | --- | --- | --- |
-| Open grants that fit you on one board, with the deadline, the funder's page and the steps to apply | [Find grants and track every deadline with AI](/ai/find-grants/) <span class="lt-pills"><span class="lt-pill lt-pill-time">About 20 min</span></span> | <span class="lt-pill">Schedule</span> |
+| Open grants that fit you on one board, with the deadline, the funder's page and the steps to apply | [Find grants and track every deadline with AI](/ai/find-grants/) <span class="lt-pills"><span class="lt-pill lt-pill-time">About 30 min</span></span> | <span class="lt-pill">Schedule</span> <span class="lt-pill">Whiteboards</span> |
 | A logic model drafted from your grant proposal, its outcomes set up as goals with targets | [Fill in a logic model from your grant proposal](/ai/logic-model-from-grant-proposal/) <span class="lt-pills"><span class="lt-pill lt-pill-time">About 15 min</span></span> | <span class="lt-pill">Strategy Pro</span> <span class="lt-pill">Programs</span> |
 | An evaluation plan: each outcome's indicator, data source, timing and owner, plus rows that test your assumptions | [Draft an evaluation plan from your logic model](/ai/evaluation-plan/) <span class="lt-pills"><span class="lt-pill lt-pill-time">About 10 min</span></span> | <span class="lt-pill">Strategy Pro</span> |
 | Your specific aims as goals with a number, milestones for each year and the first to-dos | [Turn your specific aims into milestones](/ai/specific-aims-to-milestones/) <span class="lt-pills"><span class="lt-pill lt-pill-time">About 10 min</span></span> | — |
@@ -287,7 +287,7 @@ Most guides work with any assistant that can connect to Leantime. Some need more
 
 ## When the assistant has no tool for it
 
-A few things in Leantime still have no assistant tool, like deleting a project or drawing on a whiteboard. Some tools also need a newer Leantime.
+A few things in Leantime still have no assistant tool, like deleting a project. Some tools also need a newer Leantime.
 
 You can do these in Leantime yourself. Or use an assistant that works in your web browser, clicking and typing in Leantime the way you would:
 

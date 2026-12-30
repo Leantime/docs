@@ -12,15 +12,18 @@ alsoNeeds:
   - need: schedule
     for: "for the weekly check"
     without: "ask for a check yourself once a week"
+  - need: whiteboards
+    for: "version 1.7.0 or later, for the mind map and the step flow"
+    without: "leave out those two steps"
 glance:
-  minutes: 20
+  minutes: 30
   level: "Beginner"
   needs:
-    - "Leantime Cloud, or Leantime 3.19 with the MCP Server plugin"
+    - "Leantime Cloud, or Leantime 3.19 with MCP Server 2.3.0"
     - "An AI assistant that can search the web"
   where:
     - "A chat with your AI assistant"
-    - "Leantime, for the board and the doc"
+    - "Leantime, for the board, the whiteboard and the timeline"
   result: "Every grant you found on one board, with its deadline, the funder's page and the steps to apply"
 ---
 
@@ -30,6 +33,7 @@ Your AI assistant can run most of the grant process for you in Leantime. It sear
 |---|---|
 | Searches for grants and adds them to Leantime | Say what you need money for |
 | Reads the funder's page and sets the due date | Decide which grants to apply for |
+| Collects your ideas and draws them as a mind map | Choose the idea and correct the drawing |
 | Plans the steps, letters and budget with dates | Check the due date and rules before you start |
 | Moves each grant along and tells you what's next | Write the application and send it |
 
@@ -115,6 +119,46 @@ Two rules that surprise people:
 - **Small businesses in the US:** the Small Business Administration [doesn't give grants to start or grow a business](https://www.sba.gov/funding-programs/grants). Some research grants are open to small businesses.
 - **Horizon Europe:** most projects need at least three organizations from three different countries. The call says what applies.
 
+## How do I plan the project we need money for?
+
+Funders ask what you'll do, for whom and how. Work that out with the assistant before you write. It keeps everything in your Grants project.
+
+### Collect your project ideas
+
+```
+Make an idea board called "Project ideas for grants" in my Grants
+project. Add these ideas, and note which grant could pay for each:
+- Cooking classes for families
+- Pantry on wheels
+- Garden plots for schools
+```
+
+An idea that doesn't fit this grant may fit the next one. For more, see [Sort your ideas and pick what to do next](/ai/sort-your-ideas/).
+
+### Draw a mind map of the best idea
+
+```
+Draw a mind map of "Pantry on wheels" on a new whiteboard in my
+Grants project. Put the idea in the middle, with four branches:
+people we reach, what it costs, partners and results. Ask me about
+anything you don't know.
+```
+
+![A mind map on a Leantime whiteboard: Pantry on wheels, with branches for the people we reach, what it costs, partners and results](/_images/ai/leantime-ai-grant-mind-map.webp)
+
+Open the whiteboard and move or change any box. An empty branch shows what you still need to find out.
+
+### Draw how the project will work
+
+```
+Draw the steps of a delivery on a new whiteboard in my Grants
+project: a family signs up. If they live in our area, we plan the
+route, pack the boxes and deliver on Thursday. If not, we send them
+to a partner pantry.
+```
+
+This helps you explain the project in the application. For more, see [Draw a flowchart by describing it](/ai/flowchart-from-description/).
+
 ## How do I plan the steps before a grant deadline?
 
 Work back from the due date. Ask:
@@ -133,6 +177,18 @@ Remind me more often about the grant itself.
 - **The status New keeps the board clear.** You hid that column, so the board shows only the grants. The steps are inside each grant, and in **My Work** for the person who does them.
 
 A grant with **more** reminders shows in your morning summary for the three days before it's due (see [Reminders and the morning summary](/using-leantime/reminders/)).
+
+### See all your applications on a timeline
+
+Are you writing more than one application? Give each its own milestone:
+
+```
+Add a milestone for each grant in Writing or Checking, from the day
+we start until its due date. Put the grant under its milestone. Tell
+me which weeks have more than one application.
+```
+
+Open **Make → Milestones** to see them on the [timeline](/using-leantime/roadmap-planning/). You can see early when two deadlines are close together.
 
 ## How do I keep the grants up to date?
 
@@ -188,7 +244,20 @@ This guide uses AI to find grants and plan the work. The words in your applicati
 
 ## What do I do when we get the grant?
 
-Move it to **Awarded**. Then ask the assistant to [set up the new grant](/ai/set-up-a-new-grant/) with its projects, budget and people. From then on, [track every grant across your programs](/ai/grant-tracking/).
+Your plan is already in Leantime, so the assistant can start from it:
+
+```
+We got the Maple Street Foundation grant! Move it to Awarded. Then
+read its to-do, the "Pantry on wheels" mind map and the delivery
+steps. Suggest a project with milestones, first to-dos and the dates
+we promised. Show me the plan and wait for my OK.
+```
+
+Then add the rest:
+
+- **Budget, staff hours and partners:** [Set up a new grant after the award](/ai/set-up-a-new-grant/)
+- **Several projects paid by one grant:** [Set up several projects under one grant](/ai/projects-under-one-grant/)
+- **All your grants each month:** [Track every grant across your programs](/ai/grant-tracking/)
 
 ## What can go wrong?
 
