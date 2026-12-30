@@ -1,6 +1,6 @@
 ---
 title: "Use AI assistants and agents safely"
-description: "MCP security best practices for Leantime: what your AI assistant can see, agent permissions, approvals, prompt injection, trusted servers, tokens and privacy."
+description: "MCP security best practices for Leantime: what your AI assistant can see, agent permissions, approvals, prompt injection, tokens, privacy and local AI."
 head:
   - tag: title
     content: "MCP security best practices: use AI agents safely in Leantime"

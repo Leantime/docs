@@ -56,7 +56,7 @@ The built-in roles can't be changed. To switch assistants off for some people, m
 Who might not need it:
 
 - **Clients and guests** who only follow along.
-- **People who work with private data** that shouldn't go to an AI provider, like health records or a client's files.
+- **People who work with private data** that shouldn't go to an AI provider, like health records or a client's files. They could use an AI you run yourself instead (see [What if you run the AI yourself?](/ai/use-ai-safely/#what-if-you-run-the-ai-yourself)).
 
 Without the permission, an assistant can still connect. But Leantime refuses everything it asks and says the role can't use AI assistants. Nothing is read or changed.
 

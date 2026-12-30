@@ -1,6 +1,6 @@
 ---
 title: "MCP server: connect AI assistants to Leantime"
-description: "Connect Claude, ChatGPT or another AI assistant to Leantime. Turn notes and emails into to-dos, log time and get reports. Setup takes about 10 minutes."
+description: "Connect Claude, ChatGPT or a local AI like LM Studio to Leantime. Turn notes and emails into to-dos, log time and get reports. It takes about 10 minutes."
 head:
   - tag: title
     content: "Project Management MCP Server: Connect Claude to Leantime"
@@ -366,10 +366,13 @@ CoChat has its own Leantime integration, so you don't have to add a custom serve
 
 LM Studio asks before it uses a tool. You see what it wants to send to Leantime. Click **Proceed** or **Deny**. If you deny a change, nothing is saved.
 
+Below the buttons is **Always allow**. Leave it off for tools that add or change things. Otherwise LM Studio stops asking.
+
 ![LM Studio asks before it adds a to-do to Leantime: the details, Proceed and Deny, and the list of Leantime tools with only some of them ticked](/_images/installation/leantime-mcp-lm-studio-approve.webp)
 
 - **For quicker answers,** turn off **Think** below the message box. In our test, the same question took 65 seconds with it and about 10 to 20 seconds without it.
 - **Did it stop answering after you changed the token?** Close LM Studio and open it again.
+- **When you stop using LM Studio with Leantime,** delete its token in Leantime too, under **My Profile → Personal Access Tokens**. The token works until you delete it.
 
 ### Open WebUI
 
@@ -406,9 +409,9 @@ Not until you set it up. At first, it adds and changes to-dos right away. To hav
 
 Open WebUI then asks before each tool it uses, also when it only reads.
 
-### When do you need `LEAN_OAUTH_REDIRECT_DOMAINS`?
+### Can people sign in when Open WebUI has its own web address?
 
-Only when people open Open WebUI at its own web address. The address in their browser decides:
+It needs an `https://` address that your Leantime allows. An administrator adds it to `LEAN_OAUTH_REDIRECT_DOMAINS`. The address in the browser decides if you need this:
 
 | You open Open WebUI at | What to do |
 |---|---|
@@ -896,7 +899,7 @@ Also make sure the proxy doesn't buffer or time out short requests to `/mcp`. Re
 **"This redirect URL is not allowed", "Failed to register OAuth client" or a `400` error when you connect**
 - Your app tried to connect by signing in, and Leantime doesn't allow its address. Connect with a [personal access token](#personal-access-token-recommended) instead.
 - On your own server, an administrator can allow the app with `LEAN_OAUTH_REDIRECT_DOMAINS` (see [Settings for administrators](#settings-for-administrators)). Only add apps you trust.
-- For Open WebUI, see [When do you need `LEAN_OAUTH_REDIRECT_DOMAINS`?](#when-do-you-need-lean_oauth_redirect_domains)
+- For Open WebUI, see [Can people sign in when Open WebUI has its own web address?](#can-people-sign-in-when-open-webui-has-its-own-web-address)
 
 **`401 Unauthorized`**
 - Check that you didn't mix up the two secrets. A key that starts with `lt_` is an API key and only works in the `x-api-key` header. After `Bearer`, Leantime expects a personal access token (see [Step 2](#step-2-create-a-token)).
