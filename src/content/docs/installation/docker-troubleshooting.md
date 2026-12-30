@@ -125,7 +125,7 @@ The image accepts uploads up to 100 MB.
 
 ## Using PostgreSQL
 
-The image includes the PostgreSQL driver. Set `LEAN_DB_DEFAULT_CONNECTION=pgsql` and `LEAN_DB_PORT=5432` along with your database settings. See [System requirements](/installation/system-requirements/).
+The image includes the PostgreSQL driver. Set `LEAN_DB_DEFAULT_CONNECTION=pgsql` and `LEAN_DB_PORT=5432` along with your database settings. See [Using PostgreSQL](/installation/system-requirements/#using-postgresql) and [Which setups does Leantime test?](/installation/system-requirements/#which-setups-does-leantime-test)
 
 ## Logs
 
