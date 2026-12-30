@@ -89,4 +89,5 @@ Other assistants can run on a schedule too. We haven't tested them with Leantime
 - [AI guides for Leantime](/ai/guides/): guides that use a schedule
 - [Get a standup report every morning](/ai/standup-report/)
 - [Get a weekly project summary](/ai/weekly-summary/)
+- [Keep your to-do list clear when AI agents work for you](/ai/keep-your-list-clear/): a clean-up list on a schedule
 - [Reminders and your morning summary](/using-leantime/reminders/)

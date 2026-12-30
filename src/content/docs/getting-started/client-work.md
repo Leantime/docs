@@ -25,7 +25,9 @@ Starting out with a few customers and a small team? One project per customer is 
 3. **Add your staff to each project's Team tab.** Your own team usually doesn't belong to a client, so add them to the projects they work on.
 4. **Optional: let the customer follow along.** Add their people to their client and give them the **Commenter** or **Read Only** role. With **Everyone assigned to this client**, they see their own projects and nothing else.
 
-Never set a customer project or your internal projects to **Everyone in this organization**. That setting includes your customers' accounts.
+Never set a customer project or your internal projects to **Everyone in this workspace**. That setting includes your customers' accounts.
+
+Using an AI assistant? It can add the client, the project, the milestones and the first to-dos from what you agreed (see [Set up a new client and their first project](/ai/new-client-project/)).
 
 ## How do I show customers how their work is going?
 
@@ -37,7 +39,7 @@ Never set a customer project or your internal projects to **Everyone in this org
 ## Tips for client work in Leantime
 
 - **Track time per project** if you bill by the hour (see [Time tracking](/using-leantime/timesheets/)).
-- **Copy a project** for work you repeat, like onboarding a new customer (see [How do I copy or duplicate a project in Leantime?](/using-leantime/managing-projects/#how-do-i-copy-or-duplicate-a-project-in-leantime)).
+- **Copy a project** for work you repeat, like onboarding a new customer (see [How do I copy a project or use it as a template?](/using-leantime/managing-projects/#how-do-i-copy-a-project-or-use-it-as-a-template)).
 - **Mark the projects you're busy with this week as favorites** (the star), so they sit at the top of your Project Hub. To see only one customer's projects, choose the customer under **All Clients**.
 - **Several projects for one big customer?** A [program](/using-leantime/programs/) groups them, so you can see the whole account in one place.
 

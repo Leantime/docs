@@ -21,11 +21,11 @@ const pageExists = (slug) =>
 const USE_LEANTIME_GROUPS = [
 	['Your day', ['my-work-dashboard', 'weekly-planner', 'search', 'calendars', 'timesheets|Time tracking', 'start-a-timer|Start a timer', 'notes', 'notifications', 'reminders']],
 	['Your account and phone', ['account-settings|Your account', 'missing-emails|Missing emails', 'mobile-app|On your phone', 'mobile-app-how-to|Everyday tasks in the app', 'keyboard-shortcuts', 'accessibility']],
-	['Plan and track', ['managing-projects', 'task-management|To-Dos', 'swimlanes|Kanban swimlanes', 'tags', 'custom-fields|Custom Fields', 'roadmap-planning|Milestones', 'sprints', 'goals']],
+	['Plan and track', ['managing-projects', 'task-management|To-Dos', 'keep-leantime-fast', 'swimlanes|Kanban swimlanes', 'tags', 'custom-fields|Custom Fields', 'roadmap-planning|Milestones', 'sprints', 'goals']],
 	['Above your projects', ['programs', 'strategies']],
 	['Think', ['idea-management|Ideas', 'blueprints', 'whiteboards', 'retrospectives']],
 	['Write and share', ['comments|Comments and @mentions', 'docs', 'files', 'reports']],
-	['Your team and company', ['managing-clients', 'user-management', 'custom-roles', 'company-settings', 'integrations|Chat tool updates', 'import-csv', 'move-from-trello', 'export-data|Export your data']],
+	['Your team and company', ['managing-clients', 'user-management', 'custom-roles', 'company-settings', 'integrations|Chat tool updates', 'import-csv', 'move-from-jira', 'move-from-trello', 'export-data|Export your data']],
 ];
 // using-leantime pages that sit in another menu group instead (the Leantime Cloud group).
 const PLACED_ELSEWHERE = ['delete-cloud-account', 'cloud-billing', 'cloud-security'];
@@ -58,6 +58,8 @@ const START_HERE = [
 	'getting-started/get-started',
 	DOWNLOAD_LABEL,
 	'getting-started/features',
+	'getting-started/compare-open-source-and-cloud|Compare self-hosted and Cloud',
+	'getting-started/prices|What Leantime costs',
 	'getting-started/organize-your-work',
 	WORK_TYPES_LABEL,
 	'getting-started/switch-from-jira|Switch from Jira',
@@ -167,6 +169,8 @@ const CONCEPT_PAGES = [
 	'knowledge-base/agile|Agile',
 	'knowledge-base/scrum',
 	'knowledge-base/kanban',
+	'knowledge-base/burndown-chart|Burndown charts',
+	'knowledge-base/cumulative-flow-diagram|Cumulative flow diagrams',
 	'knowledge-base/phasesofproject',
 	'knowledge-base/idea-development',
 	'knowledge-base/logic-model|Logic models',
@@ -174,9 +178,10 @@ const CONCEPT_PAGES = [
 ];
 
 /**
- * Site-wide structured data: who publishes the docs, the product they describe and its source code.
+ * Site-wide structured data: who publishes the docs and the docs site itself.
  * The Organization @id matches the one on leantime.io, so search engines join the two sites.
- * Per-page data (TechArticle / APIReference, BreadcrumbList, FAQPage) is added in src/routeData.ts.
+ * The product and its source code (src/lib/software-schema.ts) are on the home page only, and
+ * per-page data (TechArticle / APIReference, BreadcrumbList, FAQPage) is added in src/routeData.ts.
  */
 const siteSchema = {
 	'@context': 'https://schema.org',
@@ -204,47 +209,6 @@ const siteSchema = {
 			inLanguage: 'en',
 			about: { '@id': 'https://leantime.io/#software' },
 			publisher: { '@id': 'https://leantime.io/#organization' },
-		},
-		{
-			'@type': 'SoftwareApplication',
-			'@id': 'https://leantime.io/#software',
-			name: 'Leantime',
-			description:
-				'Open source project management system for non-project managers. Combines strategy, planning and execution, and is designed for people with ADHD, dyslexia and autism. Self-hosted or cloud.',
-			applicationCategory: 'BusinessApplication',
-			applicationSubCategory: 'Project management software',
-			operatingSystem: 'Linux, Windows, macOS (Docker, or PHP 8.2+ with MySQL or MariaDB)',
-			softwareRequirements: 'PHP 8.2 or later and MySQL 8.0+ or MariaDB 10.6+, or Docker',
-			featureList: [
-				'Task management with kanban boards, lists and Gantt timelines',
-				'Milestones, sprints and roadmaps',
-				'Goals and strategy boards (Lean Canvas, SWOT, idea boards)',
-				'Timesheets and time tracking',
-				'Docs and wiki',
-				'Single sign-on with OpenID Connect and LDAP',
-				'JSON-RPC API and MCP server for AI assistants',
-				'Plugins and marketplace',
-			],
-			keywords: 'open source project management, self-hosted project management, kanban, agile, scrum, Jira alternative, Asana alternative, ClickUp alternative, neurodiversity-friendly',
-			url: 'https://leantime.io/',
-			downloadUrl: 'https://github.com/Leantime/leantime/releases',
-			installUrl: `${SITE}/installation/installation-types/`,
-			license: 'https://www.gnu.org/licenses/agpl-3.0.en.html',
-			isAccessibleForFree: true,
-			offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD', description: 'Free and open source to self-host' },
-			publisher: { '@id': 'https://leantime.io/#organization' },
-			sameAs: ['https://github.com/Leantime/leantime', 'https://hub.docker.com/r/leantime/leantime'],
-		},
-		{
-			'@type': 'SoftwareSourceCode',
-			'@id': 'https://github.com/Leantime/leantime#code',
-			name: 'Leantime',
-			codeRepository: 'https://github.com/Leantime/leantime',
-			programmingLanguage: ['PHP', 'JavaScript'],
-			runtimePlatform: 'PHP 8.2+',
-			license: 'https://www.gnu.org/licenses/agpl-3.0.en.html',
-			targetProduct: { '@id': 'https://leantime.io/#software' },
-			author: { '@id': 'https://leantime.io/#organization' },
 		},
 	],
 };
@@ -357,6 +321,19 @@ export default defineConfig({
 		// Everyday workflows became the AI guides page; its two workflows have their own pages now.
 		'/ai/everyday-workflows': '/ai/guides/',
 		'/ai/recipes': '/ai/guides/',
+		// Addresses people tried that never existed here (typed, or from other sites and search results).
+		'/docs/goals': '/using-leantime/goals/',
+		'/apps/calendar': '/using-leantime/calendars/',
+		'/features/notifications': '/using-leantime/notifications/',
+		'/configuration/language': '/installation/configuration/#site-name-language--timezone',
+		'/user-guide/locked-out': '/installation/common-issues/#signing-in',
+		'/using-leantime/my-work': '/using-leantime/my-work-dashboard/',
+		'/time-tracking': '/using-leantime/timesheets/',
+		'/installation/updating': '/installation/upgrade-guide/',
+		'/installation/docker-installation': '/installation/docker/',
+		'/installation/oidc': '/installation/authentication-configuration/#openid-connect-oidc',
+		'/usage/artificial-intelligence': '/ai/',
+		'/api/methods': '/api/',
 	},
 	integrations: [
 		// Starlight adds this itself unless it's listed here. It's listed to leave out the search page
@@ -452,6 +429,7 @@ export default defineConfig({
 								{ label: 'Portainer', slug: 'installation/portainer' },
 								{ label: 'Unraid', slug: 'installation/unraid' },
 								{ label: 'TrueNAS, Raspberry Pi', slug: 'installation/other-methods' },
+								{ label: 'With Nextcloud', slug: 'installation/nextcloud' },
 								...menuEntries(['installation/one-click-installs|One-click installs']),
 							],
 						},
@@ -461,10 +439,19 @@ export default defineConfig({
 								{ label: 'Overview', slug: 'installation/configuration' },
 								{ label: 'Email', slug: 'installation/email-configuration' },
 								{ label: 'Authentication', slug: 'installation/authentication-configuration' },
+								{ label: 'Single sign-on providers', slug: 'installation/sign-in-providers' },
 								{ label: 'Keycloak SSO', slug: 'installation/keycloak-sso' },
+								{ label: 'Authelia SSO', slug: 'installation/authelia-sso' },
+								{ label: 'Authentik SSO', slug: 'installation/authentik-sso' },
+								{ label: 'Kanidm SSO', slug: 'installation/kanidm-sso' },
+								{ label: 'Nextcloud SSO', slug: 'installation/nextcloud-sso' },
+								{ label: 'Pocket ID SSO', slug: 'installation/pocket-id-sso' },
+								{ label: 'LDAP (lldap, OpenLDAP)', slug: 'installation/ldap-sso' },
 								...menuEntries(['installation/reverse-proxy|Reverse proxy']), // appears once docs#102 is converted
 								...menuEntries(['installation/scheduled-jobs-and-redis|Scheduled jobs and Redis']),
 								{ label: 'Mobile app', slug: 'installation/mobile-app-setup' },
+								{ label: 'Mobile app by version', slug: 'installation/mobile-app-versions' },
+								{ label: 'VPN or private network', slug: 'installation/private-network' },
 							],
 						},
 						{ label: 'Plugins', items: menuEntries(PLUGIN_PAGES) },

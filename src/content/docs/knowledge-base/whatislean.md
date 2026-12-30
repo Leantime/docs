@@ -67,6 +67,8 @@ Yes, but it needs translating. Factory work repeats. Projects, research and crea
 - **Perfection:** a [retrospective](/using-leantime/retrospectives/) after each stretch of work asks what to continue, stop and start.
 - **A one-page problem summary, like an A3:** the [Project Value Canvas](/blueprints/project-value-canvas/) fits the problem, who it affects, the solution and its benefits on one page. Leantime has no A3 template. The canvas covers the same ground at the start of a project.
 
+For how lean applies to running projects, with worked examples, read [Lean Project Management Software: Optimizing the Work Not the Headcount](https://leantime.io/lean-project-management-software/) on the Leantime blog.
+
 ## Sources and further reading
 
 - James P. Womack and Daniel T. Jones, *Lean Thinking* (1996)

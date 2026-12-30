@@ -35,21 +35,21 @@ Open the project, open **Data Room** in the left menu and click **Reports**. The
 
 ## What's in Delivery Metrics?
 
-![Delivery Metrics: planned, remaining and logged hours, open to-dos, and the Cumulative Flow chart with its switch outlined](/_images/using-leantime/leantime-reports-cumulative-flow.webp)
+![Delivery Metrics: planned, remaining and logged hours, open to-dos, the Sprint Burndown, and the Cumulative Flow chart with its switch outlined](/_images/using-leantime/leantime-reports-cumulative-flow.webp)
 
 - **Summary:** planned hours, hours left, logged hours and open to-dos.
-- **Cumulative Flow:** how many to-dos were new, in progress and done on each day. Switch between **Number of To-Dos**, **Effort** and **Hours** above the chart. A band that keeps growing while **Done** stays flat means work is piling up.
-- **Sprint Burndown:** the work left in the sprint you pick, day by day. It shows when the project has [sprints](/using-leantime/sprints/#how-do-i-follow-a-sprints-progress).
+- **Cumulative Flow:** how many to-dos were new, in progress and done on each day. Switch between **Number of To-Dos**, **Effort** and **Hours** above the chart. A band that keeps growing while **Done** stays flat means work is piling up. See [how to read a cumulative flow diagram](/knowledge-base/cumulative-flow-diagram/#how-do-i-read-a-cumulative-flow-diagram).
+- **Sprint Burndown:** the work left in the sprint you pick, day by day. It shows when the project has [sprints](/using-leantime/sprints/#how-do-i-follow-a-sprints-progress). See [how to read a burndown chart](/knowledge-base/burndown-chart/#how-do-i-read-a-burndown-chart).
 - **Project Progress:** done and open to-dos as a ring.
 - **Milestones:** each milestone's due date and progress.
 
 Planned and logged hours only show numbers when the team plans and [tracks time](/using-leantime/timesheets/) on their to-dos.
 
-How a to-do counts as new, in progress or done comes from its status's **Report As** setting (see [How do I change the to-do statuses?](/using-leantime/managing-projects/#how-do-i-change-the-to-do-statuses)).
+How a to-do counts as new, in progress or done comes from its status's **Counts as** setting (see [How do I change the to-do statuses?](/using-leantime/managing-projects/#how-do-i-change-the-to-do-statuses)).
 
 ## How does Leantime calculate progress?
 
-Progress shows up in several places. They don't all count the same way, because each answers a slightly different question. In all of them, a to-do counts as done when its status's **Report As** setting is **Done**.
+Progress shows up in several places. They don't all count the same way, because each answers a slightly different question. In all of them, a to-do counts as done when its status's **Counts as** setting is **Done**.
 
 | Where you see it | What it answers | How it's counted |
 |---|---|---|
@@ -86,7 +86,7 @@ A strategy's report works as your impact report on screen. To turn it into a wri
 
 ![A strategy report's Overview: milestones completed, goals on track, hours logged, projects that need an update, and theory health](/_images/plugins/leantime-strategy-report-overview.webp)
 
-![A program report's Resources & Coverage tab: people at 71% of capacity, weekly hours per project, and a capacity gap](/_images/plugins/leantime-program-report-resources.webp)
+![A program report's Resources & Coverage tab: people at 87% of capacity, budget and partners, weekly hours per project, and one person booked over their hours](/_images/plugins/leantime-program-report-resources.webp)
 
 At the top right, the report says **On track**, **At risk** or **Off track**. It comes from the latest status update on the program or strategy. Without one, it comes from its goals. The line under it says which. Open the menu (⋮) to set it yourself under **Set verdict**, go back to the calculated one with **Revert to metrics**, or **Print** the report or save it as a PDF.
 
@@ -100,5 +100,5 @@ Click **Print** at the top of the Status Report. Your browser's print window ope
 
 - **I don't see Reports in the left menu.** Reports may be switched off for this project on the **Modules** tab of **Project Settings** (see [How do I switch features on or off for a project?](/using-leantime/managing-projects/#how-do-i-switch-features-on-or-off-for-a-project)).
 - **The top of the report says "No update".** Nobody has posted a project update yet. Post one on the Project Overview with **Update Status**.
-- **Done to-dos don't count as done.** Check the **Report As** setting of the status they're in.
+- **Done to-dos don't count as done.** Check the **Counts as** setting of the status they're in.
 - **Hours show 0.** No time was logged on this project's to-dos in the period you picked. Check the timesheets for those dates (see [Time tracking](/using-leantime/timesheets/)). If Time tracking is switched off for the project, nobody can log new time. Hours logged earlier still count.

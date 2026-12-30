@@ -29,7 +29,7 @@ Click the name next to **To-Dos** at the top of the page. The menu has:
 - **Backlog:** the to-dos that aren't in any sprint.
 - **Each sprint,** with its dates.
 
-![The To-Dos sprint menu (outlined): Create Sprint, All To-Dos, Backlog, and the current sprint with its dates](/_images/using-leantime/leantime-sprint-menu.webp)
+![The To-Dos sprint menu (outlined): Create Sprint, All To-Dos, Backlog, and two sprints with their dates](/_images/using-leantime/leantime-sprint-menu.webp)
 
 Your choice applies to the Kanban, Table and List views. Leantime keeps it while you move around. The number of to-dos in the view shows at the top right.
 
@@ -50,7 +50,7 @@ To see the sprint on the board in other ways:
 
 ## How do I follow a sprint's progress?
 
-Open **Reports** (under **Data Room** in the left menu) and click **Delivery Metrics**. **Sprint Burndown** shows how much work is left in the sprint each day, next to a straight line to zero at the end of the sprint. Pick the sprint above the chart, and switch between **Number of To-Dos**, **Effort** and **Hours**.
+Open **Reports** (under **Data Room** in the left menu) and click **Delivery Metrics**. **Sprint Burndown** shows how much work is left in the sprint each day, next to a straight line to zero at the end of the sprint. New to burndown charts? See [how to read one](/knowledge-base/burndown-chart/#how-do-i-read-a-burndown-chart). Pick the sprint above the chart, and switch between **Number of To-Dos**, **Effort** and **Hours**.
 
 - The chart grows one point a day. Leantime takes a snapshot of each project once a day. A new sprint's chart stays empty until the first snapshot.
 - The starting point is the first day's snapshot. Put the to-dos in the sprint before it starts, so the chart starts from the full amount.
@@ -64,7 +64,7 @@ Nothing changes on its own. To-dos that aren't done stay in the old sprint. To c
 1. [Create the next sprint](#how-do-i-create-a-sprint).
 2. Open the old sprint and click **Table**. Move each open to-do to the new sprint, or back to the backlog.
 
-Then look back with the team: what worked, and what to change next time. See [Retrospectives](/using-leantime/retrospectives/).
+An AI assistant can also do this for you (see [Plan a sprint and check it's on track](/ai/run-a-sprint/)). Then look back with the team: what worked, and what to change next time. See [Retrospectives](/using-leantime/retrospectives/).
 
 ## How do I change or delete a sprint?
 
@@ -86,6 +86,7 @@ See [User Management](/using-leantime/user-management/) for what each role does.
 
 ## Related
 
+- [Plan a sprint and check it's on track](/ai/run-a-sprint/)
 - [To-Dos](/using-leantime/task-management/)
 - [Scrum](/knowledge-base/scrum/)
 - [Reports](/using-leantime/reports/)

@@ -24,6 +24,8 @@ For a ready-made starting point, see the examples at the end.
 
 When you self-host, Programs and Strategies come from the [Programs](/plugins/programs/) and [Strategy Pro](/plugins/strategy-pro/) plugins. They're included in Leantime Cloud. Everything else is core (see [What can Leantime do?](/getting-started/features/)).
 
+Coming from Jira? [Move from Jira to Leantime](/using-leantime/move-from-jira/) shows what each Jira idea is called here.
+
 ## Can a to-do have more than one person in Leantime?
 
 Yes. A to-do has one **assignee**. The assignee owns it, so it's always clear who is moving it forward. Add anyone else who works on it or needs to follow it as a **collaborator**. Collaborators show next to the assignee. They get notified when the to-do changes, even if they've turned other notifications down.
@@ -103,7 +105,7 @@ Signs it's time to change:
 ## Who can see what in Leantime?
 
 - Each project chooses who can see it: only the people on its team, everyone assigned to its client, or everyone in your Leantime (see [Who can see a project?](/using-leantime/managing-projects/#who-can-see-a-project-in-leantime)).
-- **Everyone in this organization** includes your customers' accounts. Don't use it for projects customers shouldn't see.
+- **Everyone in this workspace** includes your customers' accounts. Don't use it for projects customers shouldn't see.
 - Each person belongs to one client at most, and each project to one client.
 - Administrators and Owners see every project.
 

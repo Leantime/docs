@@ -1,6 +1,6 @@
 ---
 title: "Projects"
-description: "Create a project in Leantime, choose who can see it, add your team and their roles, switch features on or off, and copy, close or delete projects."
+description: "Create a project in Leantime, choose who can see it, add your team, switch features on or off, use a project as a template, and close or delete it."
 head:
   - tag: title
     content: "Projects in Leantime: create, share and organize projects"
@@ -33,7 +33,7 @@ You choose this under **Who can access this project?** when you create the proje
 |---|---|
 | **Only the users I choose under 'Team'** | Only the people you add on the **Team** tab |
 | **Everyone assigned to this client** | Everyone who belongs to the project's client, plus the team |
-| **Everyone in this organization** | Everyone with an account in your Leantime |
+| **Everyone in this workspace** | Everyone with an account in your Leantime |
 
 Administrators and Owners can always see every project.
 
@@ -69,14 +69,14 @@ Some plugins add their own switches to this list.
 
 ## How do I change the to-do statuses?
 
-Every project has its own list of statuses. They're the columns you see on the to-do board.
+Every project has its own list of statuses. They're the columns you see on the to-do board. Before Leantime 3.19, the tab is **To-Do Status Settings**, and **Counts as** is **Report As**.
 
-1. **Open Project Settings** and go to the **To-Do Status Settings** tab.
-2. **Change a status:** its **Label**, its **Color**, its order (**Sort Position**), and whether it appears as a column (**Show on Kanban Board**).
-3. **Set Report As** for each status: **New**, **In Progress**, **Done** or **Don't Include in Reports**. This decides how to-dos in that status count in progress bars and reports.
+1. **Open Project Settings** and go to the **Statuses** tab.
+2. **Change a status:** its **Label**, its **Color**, its **Order**, and whether it appears as a column (**Show as a board column**).
+3. **Set Counts as** for each status: **New**, **In Progress**, **Done** or **Not counted**. This decides how to-dos in that status count in progress bars and reports.
 4. **To add a status,** click **Add Status** at the bottom. Then click **Save**.
 
-![The To-Do Status Settings tab, with the first status's Report As setting outlined](/_images/using-leantime/leantime-project-todo-statuses.webp)
+![The to-do status settings in Project Settings, with the first status's reporting setting outlined](/_images/using-leantime/leantime-project-todo-statuses.webp)
 
 The **Archived** status can't be renamed or removed.
 
@@ -92,7 +92,7 @@ The **Archived** status can't be renamed or removed.
 
 The Project Hub shows your projects as cards, favorites first. Each card shows enough to see where things stand without opening the project.
 
-![The Project Hub: a favorite project with 20% progress and On Track, its star outlined, and all assigned projects below](/_images/using-leantime/leantime-project-hub.webp)
+![The Project Hub: a favorite project with 18% progress and On Track, its star outlined, and all assigned projects below](/_images/using-leantime/leantime-project-hub.webp)
 
 Open it from **My Work → Project Hub**. Each card shows:
 
@@ -109,17 +109,19 @@ Open it from **My Work → Project Hub**. Each card shows:
 
 The Project Overview is each project's start page. You get there by picking the project in the Projects menu.
 
-![A Project Overview: checklist, background, latest to-dos, project updates, progress and milestones](/_images/using-leantime/leantime-project-overview.webp)
+![A Project Overview: background, latest to-dos, project updates, progress and milestones](/_images/using-leantime/leantime-project-overview.webp)
 
-- **Project Checklist:** suggested steps to set up the project well.
+- **Project Checklist:** suggested steps to set up the project well. From Leantime 3.19, it doesn't show by default.
 - **Background:** the description from the project's settings.
 - **Latest To-Dos**, with **Create To-Do** to add one.
 - **Project Updates:** short status notes for the team. Click **Update Status** to post one. An AI assistant can post them too, like [a standup report every morning](/ai/standup-report/).
 - **Project Progress** and **Milestones:** how much is done.
 
-## How do I copy or duplicate a project in Leantime?
+<span id="how-do-i-copy-or-duplicate-a-project-in-leantime"></span>
 
-Copying is useful when you run the same kind of project again, like a yearly event or a client onboarding.
+## How do I copy a project or use it as a template?
+
+Copying is useful when you run the same kind of project again, like a yearly event or a client onboarding. Leantime has no separate template feature: any project can be the template that you copy.
 
 1. **Open Project Settings** and click **Copy** at the top right.
 2. **Fill in the new project's details:** **New Project Name**, **Planned Start Date** and **Client / Product**.
@@ -130,12 +132,24 @@ Copying is useful when you run the same kind of project again, like a yearly eve
 
 The copy gets the project's to-dos and milestones, its Ideas, Goals and Docs, its **Lean Canvas** boards, its to-do statuses and its module switches. Dates move so that the copy starts on the new start date. Other Blueprints (like **SWOT Analysis**, **Project Brief** or **Retrospectives**), comments, files and logged time aren't copied.
 
+Each to-do keeps its **status** and its **assignee**. A to-do that's done in the original is done in the copy too.
+
+### How do I set up a template project?
+
+Make one project that you only copy, never work in, like "Template: new client onboarding".
+
+- **Keep its to-dos open.** Leave them in a status like **New**, so every copy starts with nothing done.
+- **Leave the to-dos unassigned** if different people run each copy. Then assign them in the copy.
+- **Plan the dates from one start date.** Put the first to-do on the start date and the rest after it, like day 1, day 5 and day 20. The copy moves every date by the same amount, so the earliest one lands on the new **Planned Start Date** (Leantime 3.19 and later).
+- **Add milestones, ideas, goals and docs** you want in every copy. They're copied too.
+- **Keep the template active.** The copy gets the template's **Project Status**, so a copy of a closed project starts closed. Start the name with "Template:" so everyone can tell it apart in the Projects menu.
+
 ## Should I close or delete a finished project?
 
 **Close it**, unless you're sure you'll never need it again.
 
 - **To close a project,** open **Project Settings**, set **Project Status** to **Closed** on the **Project Details** tab, and click **Save**. The project leaves the Projects menu and the Project Hub. Everything in it stays. To open it again, find it under **Company → All Projects** and set its **Project Status** back to **Active**.
-- **To delete a project,** open **Project Settings**, click **Delete** at the top right, and confirm with **Yes, delete!**. Leantime deletes the project and all its to-dos. You can't undo it. [Back up your database](/installation/backup-restore/) first if you might need anything from it.
+- **To delete a project,** open **Project Settings**, click **Delete** at the top right, and confirm with **Delete**. Leantime deletes the project and all its to-dos. You can't undo it. [Back up your database](/installation/backup-restore/) first if you might need anything from it.
 
 ### Can I archive a project?
 

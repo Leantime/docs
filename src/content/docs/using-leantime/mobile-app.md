@@ -16,7 +16,7 @@ The app is for your own day, not for setting up projects. Use it to see what's d
 
 Download it from your phone's app store. To see what it does first, visit [Leantime Mobile](https://leantime.io/mobile/) on leantime.io.
 
-- **iPhone:** [Leantime Mobile on the App Store](https://apps.apple.com/app/leantime-mobile/id6773767264). In the EU, the app isn't in the App Store yet. Join the [TestFlight beta](https://testflight.apple.com/join/nHF3AGwx) instead. Install Apple's free TestFlight app first, then open the link on your iPhone. TestFlight builds expire after 90 days and update as new versions come out.
+- **iPhone:** [Leantime Mobile on the App Store](https://apps.apple.com/app/leantime-mobile/id6773767264). In the EU with an iPhone? The App Store version is coming soon. For now, get the app through TestFlight, Apple's app for early versions: install TestFlight from the App Store first, then open the [TestFlight beta](https://testflight.apple.com/join/nHF3AGwx) link on your iPhone. TestFlight builds expire after 90 days and update as new versions come out.
 - **Android:** [Leantime Mobile on Google Play](https://play.google.com/store/apps/details?id=io.leantime.mobile).
 
 The app is for phones. There's no tablet layout yet. It's free. On Leantime Cloud it works with your plan at no extra cost, trials included. On a self-hosted server it needs the [Advanced Authentication](/plugins/advanced-authentication/) plugin. It's a paid plugin from the marketplace.
@@ -44,7 +44,7 @@ Everything in the app works on Leantime Cloud, with no plugins or setup.
 
 ## How do I connect the app to my self-hosted Leantime?
 
-Your Leantime administrator sets up the server first: it needs Leantime 3.10.2 or later, the [Advanced Authentication](https://marketplace.leantime.io/product/advanced-auth/) plugin and an HTTPS certificate from a public authority. The details for administrators are in [Set up the mobile app on a self-hosted server](/installation/mobile-app-setup/).
+Your Leantime administrator sets up the server first: it needs Leantime 3.10.2 or later, the paid [Advanced Authentication](https://marketplace.leantime.io/product/advanced-auth/) plugin and an HTTPS certificate from a public authority. The details for administrators are in [Set up the mobile app on a self-hosted server](/installation/mobile-app-setup/). Some app features need a newer Leantime. See [Mobile app features by Leantime version](/installation/mobile-app-versions/).
 
 Then, in the app:
 
@@ -53,19 +53,21 @@ Then, in the app:
 3. **Sign in** with your Leantime email and password, or with your company login (see the next section).
 4. **Enter your code** if your account uses two-factor authentication.
 
-![The Your own server screen: Server address, Continue, and My address ends in .leantime.io](/_images/using-leantime/leantime-mobile-app-self-hosted.webp)
+![The Your own server screen on Android: Server address, Continue, My address ends in .leantime.io, and a note that mobile sign-in needs a paid plugin](/_images/using-leantime/leantime-mobile-app-self-hosted.webp)
+
+The note under the button links back to this section. On iPhone it says your admin sets up mobile sign-in first.
 
 Typed your own server's address on the Cloud screen? The app notices: it says **This is your own server's address** and offers **Connect to your own server**. Each screen also links to the other one: **My team runs its own server** and **My address ends in .leantime.io**.
 
 **Quick test:** open the same address in your phone's browser. If Leantime's login page loads and you can sign in there, your phone can reach the server. If the app still can't sign in, the server may be missing Advanced Authentication or dropping the app's sign-in token. See [What does the app's error message mean?](#what-does-the-apps-error-message-mean).
 
-The **Notes** tab is for people with the Editor role or higher, as in the browser. It also needs the [Notes](https://marketplace.leantime.io/product/leantime-notes/) plugin on your server. Without it, the app tells you instead of showing an empty tab.
+The **Notes** tab is for people with the Editor role or higher, as in the browser. It also needs the paid [Notes](https://marketplace.leantime.io/product/leantime-notes/) plugin on your server. Without it, the app tells you instead of showing an empty tab.
 
 ## Can I sign in with my company login (SSO)?
 
 Yes, on a self-hosted server that offers one. The app's sign-in screen shows **Sign in with SSO**, or a button for your provider, such as Google, Microsoft or GitHub. Tap it and sign in on your company's page the way you always do. Then you're sent back to the app.
 
-If your account also uses Leantime's two-factor codes, the app asks for the code after the company login. SAML 2.0 logins don't work in the app yet.
+Your company's login may ask for its own second step. The app doesn't ask for Leantime's two-factor code after it on Leantime 3.19.1 with Advanced Authentication 1.6.1. With older versions, it does. SAML 2.0 logins don't work in the app yet.
 
 No button for your company login? Ask your administrator. What the server needs is in [Set up the mobile app on a self-hosted server](/installation/mobile-app-setup/#how-does-my-team-sign-in).
 
@@ -143,7 +145,7 @@ Find the sentence the app showed you. The last column is for your Leantime admin
 
 | The app says | What's usually going on | For your administrator |
 | --- | --- | --- |
-| Mobile sign-in isn't set up on *your server*. Older versions of the app say: Mobile access isn't available on this Leantime instance yet, or: We reached *your server*, but couldn't start mobile sign-in there. | The app reached the server, but mobile sign-in isn't set up there yet. **I'm the admin: show me how** opens the steps, and **Send the steps to my admin** shares them. | Follow [Mobile sign-in isn't set up?](/installation/mobile-app-setup/#mobile-sign-in-isnt-set-up): update to Leantime 3.10.2 or later if needed, and install and enable Advanced Authentication. If it was on before, check it's still enabled and its license is current. |
+| Mobile sign-in isn't set up on *your server*. Older versions of the app say: Mobile access isn't available on this Leantime instance yet, or: We reached *your server*, but couldn't start mobile sign-in there. | The app reached the server, but mobile sign-in isn't set up there yet. **I'm the admin: show me how** opens the steps, and **Send the steps to my admin** shares them. | Follow [Mobile sign-in isn't set up?](/installation/mobile-app-setup/#mobile-sign-in-isnt-set-up): update to Leantime 3.10.2 or later if needed, and install and enable Advanced Authentication. If it was on before, check it's still enabled and its license is current. With a bundle, **Turn on all** leaves Advanced Authentication off: click **Turn on** next to it in **Company → Plugins → Manage**. |
 | This Leantime instance is older than the app supports. | The server runs a version older than 3.9.5. | [Update Leantime](/installation/upgrade-guide/) to 3.10.2 or later, which Advanced Authentication needs. |
 | That URL responded, but it doesn't look like Leantime. | Something else answered: another site, a holding page, or a sign-in wall in front of Leantime. | If a sign-in wall is in front, let everything under `/advancedAuth/`, `/api/`, `/oidc/` and `/status` through to Leantime. If Leantime is in a folder, put the folder in front, for example `/leantime/api/`. |
 | Something in front of your server is asking for a sign-in the app can't complete. | A gatekeeper such as Cloudflare Access, Authelia, basic auth or a bot check answers before Leantime. | Exempt the paths above, or give phones a direct route to Leantime. |
@@ -152,6 +154,7 @@ Find the sentence the app showed you. The last column is for your Leantime admin
 | You signed in, but the server is rejecting the app's requests. | Something between the phone and PHP drops the app's sign-in token. | Pass the `Authorization` header through to PHP. On Apache with PHP-FPM, add `SetEnvIf Authorization "(.*)" HTTP_AUTHORIZATION=$1` or `CGIPassAuth On`. On nginx with PHP-FPM, add `fastcgi_param HTTP_AUTHORIZATION $http_authorization;` to the PHP `location` block if the header goes missing. When nginx is a reverse proxy in front of another server, add `proxy_set_header Authorization $http_authorization;`. Behind any other reverse proxy, make sure it forwards the `Authorization` header. Then sign out of the app and back in. |
 | *Your server* has an update to finish. Open *your server* in a web browser and follow the steps there. Then come back and connect again. | Leantime was updated, and its database update isn't finished yet. Leantime Cloud does this to a workspace after a release. Tap **Open *your server* in the browser**, select **Update Now!**, and come back. The app tries again by itself. | Open Leantime in a browser and select **Update Now!** (see [How do I know if there's a database update?](/installation/frequently-asked-questions/#how-do-i-know-if-theres-a-database-update)). Until then, the app and AI assistants connected through MCP can't reach Leantime. |
 | Too many sign-in attempts right now. | The server limits sign-ins per minute, and people behind one office address count together. | Wait a minute. If it happens often, raise the limit (`LEAN_RATELIMIT_AUTH`). |
+| Workspace deleted. This workspace no longer exists, so you were signed out. Sign in to another workspace. | The Leantime Cloud workspace was deleted. Its Owner deleted the account, or it stayed archived for 180 days without a plan. The app signs you out once and shows this message. If you try to connect to that workspace again, it says: "The workspace at *address* was deleted, so you can't sign in to it." | A deleted workspace can't be restored (see [Delete your Leantime Cloud account](/using-leantime/delete-cloud-account/)). Sign in to a workspace that still exists. |
 
 ### Problems without their own message
 

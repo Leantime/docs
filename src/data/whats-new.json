@@ -1,5 +1,5 @@
 {
-  "latest": "3.18",
+  "latest": "3.19",
   "oldest": "3.6",
   "versions": [
     "3.5",
@@ -15,7 +15,8 @@
     "3.15",
     "3.16",
     "3.17",
-    "3.18"
+    "3.18",
+    "3.19"
   ],
   "released": {
     "3.6.0": "2026-01-22",
@@ -41,7 +42,9 @@
     "3.15.3": "2026-11-16",
     "3.16.0": "2026-11-23",
     "3.17.0": "2026-11-23",
-    "3.18.0": "2026-12-13"
+    "3.18.0": "2026-12-13",
+    "3.19.0": "2026-12-24",
+    "3.19.1": "2026-12-28"
   },
   "themes": [
     {
@@ -94,6 +97,184 @@
     }
   ],
   "items": [
+    {
+      "since": "3.19.1",
+      "theme": "admin",
+      "title": "Install a bundle in one go",
+      "highlight": true,
+      "text": "Paste a bundle's key once under Plugins → Manage and press Install all. Then Turn on all turns on what you just installed. Advanced Authentication, CalDAV and the MCP Server stay off until you turn them on, because they affect your whole team.",
+      "link": "/installation/plugin-installation/#installing-with-a-bundle-key"
+    },
+    {
+      "since": "3.19.1",
+      "theme": "security",
+      "title": "Single sign-on without a second code",
+      "text": "Signing in through OIDC, Google, Microsoft, SAML or another provider no longer asks for Leantime's two-factor code. Password and LDAP sign-ins still ask for it. Google, Microsoft, SAML and the others need Advanced Authentication 1.6.1.",
+      "link": "/plugins/advanced-authentication/#do-people-still-need-leantimes-two-factor-code"
+    },
+    {
+      "since": "3.19.1",
+      "theme": "projects",
+      "title": "Reports show what you reached",
+      "text": "Strategy and program reports show the numbers you recorded for your goals and the updates from your projects. A report about a past period shows where you stood then. Every page prints, without the menu.",
+      "link": "/using-leantime/reports/"
+    },
+    {
+      "since": "3.19.1",
+      "theme": "tasks",
+      "title": "Faster My Work and long lists",
+      "text": "My Work shows its boxes sooner. The To-Do board and table open faster with many to-dos. Boards and the project page stay still while they load."
+    },
+    {
+      "since": "3.19.1",
+      "theme": "tasks",
+      "title": "Back to due date order",
+      "text": "Dragged My To-Dos into your own order? Sort by due date in the group menu puts them back.",
+      "link": "/using-leantime/my-work-dashboard/"
+    },
+    {
+      "since": "3.19.1",
+      "theme": "app",
+      "title": "Program, everywhere",
+      "text": "A program is called Program on every screen and in every language. Before, some screens said Plan.",
+      "link": "/using-leantime/programs/"
+    },
+    {
+      "since": "3.19.1",
+      "theme": "ai",
+      "title": "Assistants change projects and sum up time",
+      "text": "patchProject takes the same fields as editProject. getTimesheetSummary groups days and weeks in your timezone, Monday to Sunday. With Program 1.8.1, assistants see which budget lines are at risk.",
+      "link": "/installation/leantime-mcp/#what-the-assistant-can-do"
+    },
+    {
+      "since": "3.19.1",
+      "theme": "admin",
+      "title": "Redis with your own certificate",
+      "text": "Set `LEAN_REDIS_SSL_CA` to the CA certificate that signed your Redis server's certificate.",
+      "link": "/installation/scheduled-jobs-and-redis/"
+    },
+    {
+      "since": "3.19.1",
+      "theme": "fixes",
+      "title": "Fixes you'll notice in 3.19.1",
+      "text": "Dates stay on the day you picked, in the mobile app and in every date format. Save stays in view in the to-do window on phones. Hours typed without a to-do stay in the row on My Timesheets. To-dos without planned dates show on their due date on the timeline. Create New Board works on the Ideas board. The star on project cards works on PostgreSQL."
+    },
+    {
+      "since": "3.19.0",
+      "theme": "admin",
+      "title": "Move in from the tool you use now",
+      "highlight": true,
+      "text": "Drop in an export from Trello, Asana, ClickUp, monday.com, Microsoft Planner or To Do. Leantime recognizes the tool, matches the columns and brings subtasks and finished work along.",
+      "link": "/using-leantime/import-csv/"
+    },
+    {
+      "since": "3.19.0",
+      "theme": "tasks",
+      "title": "Faster on big workspaces",
+      "highlight": true,
+      "text": "The To-Do board, My To-Dos, the top of My Work and All Timesheets open quickly, even with years of work in them."
+    },
+    {
+      "since": "3.19.0",
+      "theme": "app",
+      "title": "Easier to read on every screen",
+      "highlight": true,
+      "text": "Status and priority colors are readable in light and dark mode. Windows fit phones and tablets. Every icon button has a name for screen readers."
+    },
+    {
+      "since": "3.19.0",
+      "theme": "ai",
+      "title": "Your assistant does more, and you decide who uses it",
+      "highlight": true,
+      "text": "Assistants can plan sprints, fix time entries, edit docs, work on Blueprints boards, and archive or restore to-dos. A new permission, Use AI assistants (MCP), is on for every role. Turn it off for a role with Custom Roles.",
+      "link": "/installation/leantime-mcp/#what-the-assistant-can-do"
+    },
+    {
+      "since": "3.19.0",
+      "theme": "app",
+      "title": "Names that changed",
+      "text": "Plainer names across the app. Kanban → Board. My ToDos → My To-Dos. Start Work and Stop Work → Start timer and Stop timer. Work Start and Work End → Planned date and Planned until. To-Do Status Settings → Statuses, and Report As → Counts as. Login → Sign in. Leantime Apps → Plugins. Organization → Workspace."
+    },
+    {
+      "since": "3.19.0",
+      "theme": "tasks",
+      "title": "To-do list on phones",
+      "text": "Phones show your to-dos as a list in place of the wide table.",
+      "link": "/using-leantime/task-management/"
+    },
+    {
+      "since": "3.19.0",
+      "theme": "notify",
+      "title": "A calmer weekly summary",
+      "text": "Your week is grouped by day. Summary settings save as you change them, and the morning and weekly emails are easier to scan.",
+      "link": "/using-leantime/reminders/#whats-in-my-weekly-summary"
+    },
+    {
+      "since": "3.19.0",
+      "theme": "calendar",
+      "title": "Projects on the calendar",
+      "text": "Hover over a to-do on the calendar to see its project.",
+      "link": "/using-leantime/calendars/"
+    },
+    {
+      "since": "3.19.0",
+      "theme": "app",
+      "title": "Work hours in your profile",
+      "text": "Set when your work day starts and ends.",
+      "link": "/using-leantime/account-settings/"
+    },
+    {
+      "since": "3.19.0",
+      "theme": "projects",
+      "title": "A starter project that starts empty",
+      "text": "A new account's first project has no sample to-dos to clean up."
+    },
+    {
+      "since": "3.19.0",
+      "theme": "app",
+      "title": "Sign-up, one question at a time",
+      "text": "Setting up an account asks one question per screen and shows a live preview of your choices."
+    },
+    {
+      "since": "3.19.0",
+      "theme": "admin",
+      "title": "Sign people out when idle",
+      "text": "A company setting signs people out after 10 minutes to 8 hours without activity. It's off by default.",
+      "link": "/using-leantime/company-settings/"
+    },
+    {
+      "since": "3.19.0",
+      "theme": "admin",
+      "title": "One page for plugins",
+      "text": "Plugins now has a Store tab and a Manage tab. Install, turn on, update and delete plugins in one place. Bought a bundle? Paste its key once.",
+      "link": "/installation/using-plugins/"
+    },
+    {
+      "since": "3.19.0",
+      "theme": "admin",
+      "title": "PostgreSQL behind a connection pooler",
+      "text": "Set `LEAN_DB_DISABLE_PREPARES` to run Leantime behind PgBouncer or a similar pooler.",
+      "link": "/installation/system-requirements/"
+    },
+    {
+      "since": "3.19.0",
+      "theme": "admin",
+      "title": "Helm keeps your plugins",
+      "text": "Plugins stay installed when a pod is replaced.",
+      "link": "/installation/kubernetes/"
+    },
+    {
+      "since": "3.19.0",
+      "theme": "app",
+      "title": "Polish",
+      "text": "The Polish translation is complete."
+    },
+    {
+      "since": "3.19.0",
+      "theme": "fixes",
+      "title": "Fixes you'll notice",
+      "text": "A to-do moved to another project takes its subtasks along. Overdue follows your own timezone. Each milestone shows once on the project calendar, over its real dates. Saving a form keeps & and quotes as you typed them."
+    },
     {
       "since": "3.18.0",
       "theme": "notify",
@@ -713,10 +894,21 @@
       "plugins": "MCP Server 2.1.0 for the reminder tools. CalDAV 1.1.0."
     },
     {
+      "since": "3.19.0",
+      "kind": "database",
+      "text": "Make a backup first and plan a quiet moment. The database update copies some large tables once on MySQL and MariaDB, so it needs free disk space. If the backup fails, the update stops: fix the reason it shows, or make your own backup and update with `--skipDbBackup`.",
+      "plugins": "Update your plugins to their December 24 releases: MCP Server 2.3.0, Custom Fields 1.8.0, Notes 1.6.0, Programs 1.8.0, Strategy Pro 1.8.0 and Whiteboards 1.7.0 need 3.19."
+    },
+    {
       "since": "3.18.0",
       "kind": "database",
       "text": "Finish the database update before AI assistants and the mobile app can connect again. Weekly summaries start for everyone and need the scheduled jobs, which now also run Leantime's job queue.",
       "plugins": "MCP Server 2.2.0 for the new tools. CalDAV 1.1.1 if you installed it from the marketplace. Advanced Authentication 1.6.0 needs 3.18."
+    },
+    {
+      "since": "3.19.1",
+      "text": "On MySQL and MariaDB, é and e are now different letters in an email address. Check for addresses with accents first, and that your sign-in provider sends the same spelling. Sign-ins through a provider no longer ask for Leantime's two-factor code: turn on a second step at the provider first.",
+      "plugins": "Update at the same time: Strategy 1.8.1, Program 1.8.1, Weekly Planner 1.0.3, Advanced Authentication 1.6.1, Notes 1.6.1, Custom Fields 1.8.1 and Recurring Tasks 1.5.2."
     }
   ],
   "mobile": [
@@ -727,7 +919,7 @@
       "items": [
         {
           "title": "Your one thing, on the web",
-          "text": "The one thing you choose each morning also shows in the Weekly Planner on the web. Your workspace needs the Weekly Planner and Leantime 3.18 or later. Choose it at the top of Today.",
+          "text": "The one thing you choose each morning also shows in the Weekly Planner on the web. Your workspace needs the Weekly Planner and Leantime 3.17 or later. Choose it at the top of Today.",
           "link": "/using-leantime/mobile-app-how-to/#how-do-i-choose-my-one-thing-for-today"
         }
       ]

@@ -8,6 +8,8 @@ head:
 
 Leantime needs **PHP 8.2 or later** and a database (**MySQL 8.0+**, **MariaDB 10.6+** or **PostgreSQL**), or a machine that runs **Docker**. These requirements apply to Leantime 3.2 and later. PostgreSQL works from Leantime 3.7.
 
+**For the phone app**, your server also needs the paid Advanced Authentication plugin. See [Set up the mobile app](/installation/mobile-app-setup/).
+
 ## What do I need to run Leantime with Docker?
 
 - **Docker with Docker Compose.** The official image [`leantime/leantime`](https://hub.docker.com/r/leantime/leantime) already contains PHP, the web server and every PHP extension Leantime needs. It runs on amd64 and ARM (arm64 and 32-bit arm), so it works on Raspberry Pi, Apple Silicon and ARM cloud servers.
@@ -26,6 +28,28 @@ See [Docker based installation](/installation/docker/).
 | Operating system | Any Linux distribution that provides PHP 8.2+. Ubuntu 24.04 LTS ships PHP 8.3 and Debian 12 ships PHP 8.2. Ubuntu 22.04 ships PHP 8.1, which is too old. Install a newer PHP from a third-party repository. |
 
 See [Package based installation](/installation/package-installation/).
+
+## Which setups does Leantime test?
+
+Our automatic tests run on MySQL, and we also support MariaDB and PostgreSQL.
+
+| Setup | What to expect |
+|---|---|
+| MySQL 8.0 or later | Our automatic tests run on MySQL. This is the safest choice. |
+| MariaDB 10.6 or later | Supported. We test it less, so try updates on a copy first. |
+| PostgreSQL (Leantime 3.7 and later) | Supported. We test it less, so try updates on a copy first. Plugins need Leantime 3.19 or later. |
+| Anything else | It may work. Tell us what you find. |
+
+- **Before you update,** make a backup. See [Backup and restore](/installation/backup-restore/).
+- **Using plugins on PostgreSQL?** Check which version you need. See [Your database is PostgreSQL](/installation/plugin-installation/#your-database-is-postgresql).
+
+**Did something break?** [Open an issue on GitHub](https://github.com/Leantime/leantime/issues/new/choose) and send us:
+
+- **Your Leantime version.** It's in the help menu (the **?** at the top right), under **System**.
+- **Your database and its version,** like MySQL 8.4. Run `SELECT VERSION();` in the database to see it.
+- **Your PHP version.** Run `php -v` on the server.
+- **How you run Leantime:** with Docker or on your own server.
+- **The error log.** See [Where do I find the error?](/installation/common-issues/#where-do-i-find-the-error) Remove passwords and keys before you send it.
 
 ## Which PHP extensions does Leantime need?
 
@@ -74,9 +98,13 @@ LEAN_DB_PORT = '5432'
 # Optional
 LEAN_DB_SCHEMA = 'public'
 LEAN_DB_SSLMODE = 'prefer'
+LEAN_DB_DISABLE_PREPARES = false
 ```
 
-MySQL and MariaDB get the most testing. If something doesn't work on PostgreSQL, please [open an issue](https://github.com/Leantime/leantime/issues).
+- **`LEAN_DB_SCHEMA`** is the schema Leantime keeps its tables in. Create the schema before you install. To change it later, move the tables to the new schema first. Before Leantime 3.19, the installer put the tables in `public` whatever this said. The site then sent you back to the installer.
+- **`LEAN_DB_DISABLE_PREPARES = true`** is for a connection pooler such as PgBouncer. Without it, queries can fail with `prepared statement "pdo_stmt_..." does not exist`. Queries stay just as safe. MySQL ignores it. Leantime 3.19 and later.
+
+To see what to expect on PostgreSQL and what to send us when something breaks, see [Which setups does Leantime test?](#which-setups-does-leantime-test)
 
 ## Which folders must be writable?
 
