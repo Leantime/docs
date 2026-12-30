@@ -67,10 +67,10 @@ These services have no page of their own yet, so their methods are listed here.
 
 ## `leantime.rpc.Connector`
 
-This service has no page of its own yet, so its methods are listed here.
 
 | Available Services | Description |
 |---    |---          |
+| [ImportReview](/api/classes/leantime/domain/connector/services/importreview/) | Import rows from another tool: check them, then import them. New in Leantime 3.18.|
 | `Integrations` | The import connections Leantime keeps while someone imports data, for example from a CSV file: `get(id)`, `create(object)`, `patch(id, params)`, `getAvailableEntities()` (what you can import into, like to-dos or projects) and `getEntityFields(entity)` (the fields of one of those). Needs the Administrator or Owner role. `getAll`, `delete` and `updateTicket` don't do anything yet. The other methods are steps of Leantime's own import screens.|
 
 ## `leantime.rpc.CsvImport`
@@ -93,7 +93,7 @@ This service has no page of its own yet.
 
 | Available Services | Description |
 |---    |---          |
-| [Files](/api/classes/leantime/domain/files/services/files/) | Files on to-dos, projects and other items: list them and delete them. You can't upload or download a file's contents through a JSON-RPC call: uploading expects a file that was already sent to the server through a form.|
+| [Files](/api/classes/leantime/domain/files/services/files/) | Files on to-dos, projects and docs: list, attach and delete them. From Leantime 3.18 you can attach a file's contents or a link. The older `upload` method expects a file already sent through a form.|
 
 ## `leantime.rpc.Goalcanvas`
 
@@ -125,6 +125,7 @@ This service has no page of its own yet, so its methods are listed here.
 | [Messengers](/api/classes/leantime/domain/notifications/services/messengers/) | Sends project notifications to the chat webhooks a project has set up (Slack, Mattermost, Zulip, Discord, Telegram).|
 | [News](/api/classes/leantime/domain/notifications/services/news/) | The Leantime news feed.|
 | [Notifications](/api/classes/leantime/domain/notifications/services/notifications/) | Your notifications: your inbox and unread count, marking them read or unread, and adding or removing a phone for push notifications.|
+| [Reminders](/api/classes/leantime/domain/notifications/services/reminders/) | Your summaries, your reminder settings and to-do reminders. Before Leantime 3.18 it was `leantime.rpc.Reminders.Reminders`.|
 
 ## `leantime.rpc.Oauth`
 
@@ -155,13 +156,6 @@ This service has no page of its own yet, so its methods are listed here.
 | Available Services | Description |
 |---    |---          |
 | [Reactions](/api/classes/leantime/domain/reactions/services/reactions/) | Reactions on comments and other items: add, remove and list them.|
-
-## `leantime.rpc.Reminders`
-
-
-| Available Services | Description |
-|---    |---          |
-| [Reminders](/api/classes/leantime/domain/reminders/services/reminders/) | Your own reminders: your morning summary as data, your reminder settings, and the reminders on one to-do. Each method works only for the person calling, and the to-do methods check that you can see the to-do.|
 
 ## `leantime.rpc.Reports`
 
@@ -206,6 +200,7 @@ This service has no page of its own yet, so its methods are listed here.
 |---    |---          |
 | [OneThing](/api/classes/leantime/domain/tickets/services/onething/) | "Your one thing": the one to-do a person picks as the thing that matters most on a given day.|
 | [Planning](/api/classes/leantime/domain/tickets/services/planning/) | Plans a to-do for a day: the day someone chose to work on it, which they can move any time.|
+| [Standup](/api/classes/leantime/domain/tickets/services/standup/) | A project's standup for a period. New in Leantime 3.18.|
 | [Suggestions](/api/classes/leantime/domain/tickets/services/suggestions/) | Suggestions for what to work on, from your own open to-dos: "Tasks to consider" and "Quick wins".|
 | [TicketHistory](/api/classes/leantime/domain/tickets/services/tickethistory/) | The change history of a to-do: which fields changed, when, and who changed them.|
 | [Tickets](/api/classes/leantime/domain/tickets/services/tickets/) | To-dos, subtasks and milestones: create, read, change, move, close and delete them, list them with filters, and read the status, priority, effort and type labels.|

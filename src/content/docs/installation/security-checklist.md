@@ -115,9 +115,12 @@ The Docker `sample.env` sets `28800` and calls it seconds. Leantime reads minute
 LEAN_SESSION_EXPIRATION = 480
 ```
 
+From Leantime 3.19, Administrators can also set **Sign out when idle** in Company Settings. No server change is needed. It warns people a minute before. Whichever limit is shorter signs people out first. See [How do I sign people out when they're idle?](/using-leantime/company-settings/#how-do-i-sign-people-out-when-theyre-idle)
+
 ## How do I protect sign-ins?
 
 - **Turn on two-factor authentication** for every Administrator and Owner. Ask everyone else to do the same. Each person turns it on in their own account settings. Leantime can't make it mandatory. It has no backup codes (see [What about two-factor authentication?](/using-leantime/user-management/#what-about-two-factor-authentication)).
+- **Sign-ins through a provider** don't ask for Leantime's code: OIDC from Leantime 3.19.1, Google, Microsoft, SAML and the others from Advanced Authentication 1.6.1. Turn on the second step at the provider for those people. Password and LDAP sign-ins still ask for the code.
 - **Keep the sign-in limits on.** By default, Leantime allows 20 sign-in attempts per minute from one address, 5 password-reset requests per 10 minutes, and 5 two-factor codes per 5 minutes. The settings are the `LEAN_RATELIMIT_*` lines in `config/sample.env`. Raise them only if a whole office shares one address and people get locked out.
 - **With a sign-in provider (SSO),** keep the provider's checks on: `LEAN_OIDC_REQUIRE_VERIFIED_EMAIL` stays `true` and `LEAN_OIDC_SKIP_TLS_VERIFY` stays `false`. The same goes for `LEAN_EMAIL_SMTP_SSLNOVERIFY` for your mail server. If everyone signs in through the provider, `LEAN_DISABLE_LOGIN_FORM = true` hides the password form. Keep a way back in if the provider fails, for example by setting it to `false` again. See [Authentication](/installation/authentication-configuration/).
 
@@ -157,10 +160,10 @@ Nothing that's needed to run it. This is what Leantime itself sends out. Plugins
 - **The daily usage summary** goes to `telemetry.leantime.io`: counts and version information, no names or content. See [Telemetry](/installation/configuration/#telemetry) for what's in it.
 - **Leantime news:** Leantime loads its news from `leantime.io` to show it in the app.
 - **Marketplace plugins** talk to `marketplace.leantime.io`:
-  - When you install or update a plugin, Leantime sends the license key, your installation's ID (the same random ID the usage summary uses), your Leantime version, your number of active users (see [What counts as a user?](/installation/plugin-licenses/#what-counts-as-a-user-for-a-plugin-license)), and the PHP, OpenSSL and operating system versions of your server. After the install it reports whether it worked, with the error message if it didn't.
+  - When you install or update a plugin, Leantime sends the license key, your installation's ID (the same random ID the usage summary uses), your Leantime version, your number of active users (see [What counts as a user?](/installation/plugin-licenses/#what-does-up-to-3-users-mean)), and the PHP, OpenSSL and operating system versions of your server. After the install it reports whether it worked, with the error message if it didn't.
   - Once a day, and when you enable a plugin, Leantime checks its license. When you disable a plugin, Leantime tells the marketplace. Both send the license key, your installation's ID, your Leantime version, your number of active users and a fingerprint of the plugin file.
   - Once a day, and when you click **Check for updates**, Leantime asks for newer versions. It sends the names of your marketplace plugins and your Leantime version.
-  - When you open **Leantime Apps**, the list of plugins loads from the marketplace.
+  - When you open the **Plugins** page (**Leantime Apps** on 3.18 or older), the list of plugins loads from the marketplace.
 - **Project integrations**, only if someone connects a project to Slack, Discord, Mattermost, Telegram or Zulip: each update goes to that service with the project's name, what changed and who changed it, the to-do's title and status, and a link. Telegram messages also show the priority, the assigned person and the due date. See [Project integrations](/using-leantime/integrations/).
 - **Personal webhooks**, only if someone adds one under **My Profile → Webhooks**: their notifications go to the address they entered (see [Notifications](/using-leantime/notifications/)).
 - **Phone notifications**, only if you turn them on: notifications for the mobile app go through Leantime's relay at `accounts.leantime.io` (see [Set up the mobile app](/installation/mobile-app-setup/#how-do-i-turn-on-phone-notifications)).
@@ -176,6 +179,8 @@ LEAN_NEWS_ENABLED = false        # Leantime news in the app
 These two settings don't stop project integrations, personal webhooks or phone notifications. Those only send when someone sets them up, and you turn them off where they were set up.
 
 Installing and updating marketplace plugins needs a connection to `marketplace.leantime.io`. The daily license check doesn't: if Leantime can't reach the marketplace, it skips the check and the plugin stays on (see [When does Leantime check licenses?](/installation/plugin-licenses/#when-does-leantime-check-licenses)).
+
+Running Leantime only inside a VPN? See [Run Leantime on a VPN or private network](/installation/private-network/).
 
 ## Found a security issue?
 

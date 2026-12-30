@@ -35,4 +35,8 @@ Big goals, like a new job or a finished course, are far away. Smaller outcomes o
 - **Turn down notifications** you don't need in your profile (see [Notifications](/using-leantime/notifications/)).
 - **Some days you'll get through a lot, some days one thing.** Both count. Finished to-dos stay visible, so you can see what you did.
 
+## How do I track a job search?
+
+Make a Job search project. Each job you apply to is a to-do. Each stage is a status, like Applied, Interview and Offer. An AI assistant can watch careers pages and tailor your resume. It keeps the to-dos up to date too (see [Track your job applications with AI](/ai/job-application-tracker/)).
+
 Back to [How should I organize my work in Leantime?](/getting-started/organize-your-work/)

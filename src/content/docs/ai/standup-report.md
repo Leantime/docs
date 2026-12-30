@@ -7,7 +7,7 @@ head:
 plugin:
   name: "MCP Server"
   url: "https://marketplace.leantime.io/product/mcp-server/"
-checked: "3.17"
+checked: "3.18"
 alsoNeeds:
   - need: schedule
 glance:
@@ -16,12 +16,30 @@ glance:
   needs:
     - "An AI assistant connected to Leantime"
     - "For everyone's logged hours: the Company Manager role or higher"
+    - "For the short request: Leantime Cloud, or 3.18 with MCP Server 2.2.0"
   result: "A short standup per project, in your chat or posted as a project update every morning"
 ---
 
-Your AI assistant can write the standup for a project from what's in Leantime: what got done since yesterday, what's in progress, what's waiting for approval, what's blocked, and the time people logged. Ask for it when you need it. Or have Claude write it every morning and post it as a project update. Then the team reads it before the meeting, or instead of one.
+Your AI assistant can write the daily standup for a project from what's in Leantime. It lists what got done since yesterday and what's in progress. Then it adds what's waiting, what's blocked and the time people logged. Ask for it when you need it. Or have Claude write it every morning and post it as a project update. Then the team reads it before the meeting, or instead of one.
 
 ## Ask when you need it
+
+```
+Write the standup for the Website Redesign project since yesterday
+9:00. One line per to-do, with its number. Leave out empty sections.
+```
+
+On Leantime Cloud or Leantime 3.18 with MCP Server 2.2.0, that's all it takes. The assistant gets the whole standup from Leantime in one go:
+
+- what was moved to Done, and by whom
+- what's in progress, waiting or blocked
+- what's coming up or overdue
+- the milestones and project updates
+- the time logged
+
+Assistants that list ready-made requests also offer it as Leantime's **Project standup**. In Claude Code, type `/` to find it.
+
+On older versions, name each section:
 
 ```
 Write the standup for the Website Redesign project:
@@ -58,14 +76,14 @@ For your own standup across all your projects, ask "Give me my standup: what I f
 
 > A scheduled run that reads Leantime was tested in Claude. Posting the standup on a schedule wasn't. Read the first few standups it writes before you rely on it.
 
-1. **Add Leantime as a connector in Claude** (see [Add Leantime as a connector in Claude](/ai/recipes/#add-leantime-as-a-connector-in-claude)). A scheduled task runs in the cloud. It uses the connectors of your Claude account, not a Leantime connection you added in Claude Code on your computer.
+1. **Add Leantime as a connector in Claude** (see [Add Leantime as a connector in Claude](/ai/guides/#add-leantime-as-a-connector-in-claude)). A scheduled task runs in the cloud. It uses the connectors of your Claude account, not a Leantime connection you added in Claude Code on your computer.
 2. **In a Claude chat, ask for it on a schedule.** Start with when, like "Every working day at 9:00," the same time the instructions count from. Then give it instructions like these (see [Have your AI assistant check in on a schedule](/ai/assistant-on-a-schedule/)). If you work in Claude Code, you can create it at [claude.ai/code/routines](https://claude.ai/code/routines) or with `/schedule` instead.
 
 ```
 Every working day, write the standup for the Leantime project
 "Website Redesign", using what changed since the previous working day
 at 9:00:
-- Done: to-dos that are Done and changed since then.
+- Done: to-dos moved to Done since then.
 - In progress: to-dos In Progress, with who has them and the hours
   logged on them.
 - Waiting for approval: to-dos in Waiting for Approval.
@@ -88,7 +106,9 @@ Good to know:
 
 ## What does "done since yesterday" mean?
 
-The assistant finds to-dos that are **Done** now and were **changed** since the time you give. It filters on when a to-do last changed, not on when it was moved to Done. So:
+On Leantime Cloud or 3.18 with MCP Server 2.2.0, it means moved to Done since the time you give. That goes for the short request and for the scheduled one. Leantime reads that from each to-do's status history, with who closed it. A to-do finished last week and edited yesterday doesn't count again.
+
+On older versions, the assistant finds to-dos that are **Done** now and were **changed** since the time you give. It filters on when a to-do last changed, not on when it was moved to Done. So:
 
 - A to-do finished last week and edited yesterday, for example to add a tag, shows up as done again.
 - A to-do finished yesterday afternoon shows up, as long as nobody changed it back.
@@ -100,13 +120,15 @@ If a to-do appears that wasn't finished recently, ask the assistant to leave it 
 - **Keep blocked to-dos explained.** The report can only say why something is blocked if someone wrote it in a comment. A rule like "when you set a to-do to Blocked, add a comment" makes the report much more useful.
 - **Time needs logging, and the right role.** The hours come from the project's timesheets (see [Time tracking](/using-leantime/timesheets/)). Time nobody logged doesn't show. Seeing everyone's time needs the Company Manager role or higher. As an Editor, leave out "with the hours logged on them" and the Time line, or ask only for your own hours.
 - **Statuses differ per project.** If your project uses other names, like "Review" instead of "Waiting for Approval", use them in the request.
-- **Formatting:** ask for "paragraphs and bulleted lists" in a project update. Line breaks in plain text can run together into one paragraph in Leantime.
+- **Formatting:** from Leantime 3.18 a project update keeps its bullets, bold and line breaks. On older versions, ask for "paragraphs and bulleted lists". Line breaks in plain text can run together into one paragraph.
 
 ## Related
 
-- [How to use AI for the project work you already do](/ai/recipes/): more recipes
+- [Start and close your workday with your AI assistant](/ai/start-and-close-your-day/)
+- [AI guides for Leantime](/ai/guides/): more guides
 - [Turn your notes into to-dos](/ai/meeting-notes-to-todos/)
 - [Get a weekly project summary](/ai/weekly-summary/): the same idea, once a week, for the team, your manager or a client
 - [Set goals and check in on them every week](/ai/goals-check-in/)
+- [Keep your to-do list clear when AI agents work for you](/ai/keep-your-list-clear/)
 - [Use Leantime from your AI assistant: routines worth keeping](/ai/use-leantime-from-your-ai-assistant/#routines-worth-keeping)
 - [Projects: what's on the project overview](/using-leantime/managing-projects/#whats-on-the-project-overview)

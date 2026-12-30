@@ -3,7 +3,7 @@ title: "Retrospectives"
 description: "Run a retrospective in Leantime at the end of a sprint, milestone or project: what went well, what didn't, and what to change."
 ---
 
-A retrospective is a short look back with the team after a sprint, a milestone or an event. It asks what worked, what didn't and what to try next time. Leantime gives each project a Retrospective board to collect the answers and keep them for later.
+A retrospective (often called an agile retrospective) is a short look back with the team after a sprint, a milestone or an event. It asks what worked, what didn't and what to try next time. Leantime gives each project a Retrospective board to collect the answers and keep them for later.
 
 ![A Leantime retrospective board: two cards each under Continue, Stop and Start, with Add New in Start outlined](/_images/using-leantime/leantime-retrospective-board.webp)
 
@@ -30,12 +30,15 @@ A retrospective only helps if something changes. For each card under **Start**:
 - **Add to-dos** to that milestone for the work.
 - **Look back** at the last board at the start of your next retrospective: did it happen?
 
+An AI assistant can fill the board from your notes and add the to-dos for you. See [Turn retro notes into a board and to-dos](/ai/retro-from-notes/).
+
 ## Where else do I find retrospectives?
 
 Retrospectives is one of the [Blueprints](/using-leantime/blueprints/). From a board's **⋮** menu at the top right, you can **Edit** its title, **Export** or **Print** it, or **Delete** it.
 
 ## Related
 
+- [Turn retro notes into a board and to-dos](/ai/retro-from-notes/)
 - [Agile](/knowledge-base/agile/): reflecting and adjusting after each cycle
 - [Lean](/knowledge-base/whatislean/): continuous improvement
 - [Milestones](/using-leantime/roadmap-planning/)

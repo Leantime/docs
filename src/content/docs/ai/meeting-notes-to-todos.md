@@ -7,7 +7,7 @@ head:
 plugin:
   name: "MCP Server"
   url: "https://marketplace.leantime.io/product/mcp-server/"
-checked: "3.17"
+checked: "3.18"
 glance:
   minutes: 1
   level: "Beginner"
@@ -17,7 +17,7 @@ glance:
   result: "Assigned to-dos with due dates, priorities and a tag, and for a meeting, a project update with the decisions"
 ---
 
-Paste your notes into Claude or ChatGPT: a list of everything on your mind, the notes from a meeting, or the points from an email. Your assistant reaches Leantime through its MCP server. It turns each item into a to-do in your project, with the person, the due date and a priority. It shows you the list first, and creates the to-dos once you say yes.
+Paste your notes into Claude or ChatGPT: a list of everything on your mind, the notes from a meeting, or the points from an email. Your assistant reaches Leantime through its MCP server. It turns each action item into a to-do in your project, with the person, the due date and a priority. It shows you the list first, and creates the to-dos once you say yes.
 
 ## Connect your assistant
 
@@ -99,14 +99,16 @@ Use one tag per kind of meeting, like `launch-checkin` or `client-weekly`, rathe
 - **Name the project.** The assistant doesn't have to guess. It checks that the people are on that project's team.
 - **Use first names.** If two people share a name, or someone isn't on the team, the assistant asks. Add people to the team first. Leantime won't assign a to-do to someone who isn't on the project's team, unless they can see the project anyway (Administrators, Owners, or everyone the project's access setting lets in). The assistant can do that too (see [Add or remove people from a project's team](/ai/project-for-someone-else/#add-or-remove-people-from-a-projects-team)).
 - **Relative dates are fine.** "Fri" or "by next week" become dates. The assistant shows them in the list so you can check.
-- **Ask for paragraphs and a list in the update.** Line breaks in plain text can run together into one paragraph in Leantime. Asking for "paragraphs and a bulleted list" gives a readable update.
+- **Ask for paragraphs and a list in the update.** On Leantime Cloud or Leantime 3.18 with MCP Server 2.2.0, the update keeps the line breaks and bullet points. On older versions, they can run together into one paragraph. Asking for "paragraphs and a bulleted list" gives a readable update on any version.
 - **Set the status of the update.** Add "status green" (On Track), "yellow" (At Risk) or "red" (Off Track). The project's overview and its [report](/using-leantime/reports/) show the status of the latest update.
-- **Check the tags and priorities.** Leantime can't set them while it creates a to-do yet. The assistant sets them in a second step. If they're missing in the list, ask: "set the priority and the inbox tag on the to-dos you just created".
+- **Check the tags and priorities.** On Leantime Cloud or Leantime 3.18 with MCP Server 2.2.0, the assistant sets them when it creates each to-do. On older versions, it sets them in a second step. If they're missing in the list, ask: "set the priority and the inbox tag on the to-dos you just created".
 
 ## Related
 
-- [How to use AI for the project work you already do](/ai/recipes/): more recipes
+- [Turn retro notes into a board and to-dos](/ai/retro-from-notes/)
+- [AI guides for Leantime](/ai/guides/): more guides
 - [Turn a photo of your whiteboard or notebook into to-dos](/ai/photo-to-todos/)
+- [Turn a file attached to a to-do into to-dos](/ai/todos-from-attached-file/)
 - [Use Leantime from your AI assistant](/ai/use-leantime-from-your-ai-assistant/)
 - [Get a standup report every morning](/ai/standup-report/)
 - [To-dos](/using-leantime/task-management/)

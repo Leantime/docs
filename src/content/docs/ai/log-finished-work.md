@@ -7,7 +7,7 @@ head:
 plugin:
   name: "MCP Server"
   url: "https://marketplace.leantime.io/product/mcp-server/"
-checked: "3.17"
+checked: "3.18"
 alsoNeeds:
   - need: gmail
     for: "to log work from your inbox"
@@ -25,7 +25,7 @@ A lot of work is done before anyone writes it down. Someone asks for help, you f
 
 Tell your assistant what you finished. It adds each piece of work as a to-do that's already **Done**, logs the time on it and tags it. Do it at the end of the day, or right after a busy hour.
 
-You can also log time as you work. Start a timer on a to-do from the chat and stop it when you're done. Then ask how many hours you logged this week.
+You can also track time as you work. Start a timer on a to-do from the chat and stop it when you're done. Then ask how many hours you logged this week.
 
 ## Ask at the end of the day
 
@@ -95,7 +95,7 @@ Start my timer on the Leantime to-do "Set up the new printer in reception".
 Stop my timer.
 ```
 
-When you stop it, the time is logged on the to-do: 40 minutes shows as 0.67 hours. It's the same timer as **Start Work** in Leantime, so you can also stop it there. On your phone, open **You → Time** in the mobile app and tap **Punch Out**.
+When you stop it, the time is logged on the to-do: 40 minutes shows as 0.67 hours. It's the same timer as **Start timer** in Leantime, so you can also stop it there. On your phone, open **You → Time** in the mobile app and tap **Punch Out**.
 
 The timer logs time as **General, billable**. For work that isn't billable, change the type in your timesheet afterwards (see [Time tracking](/using-leantime/timesheets/)). Or skip the timer and log the time at the end of the day, as above.
 
@@ -132,15 +132,19 @@ Leave out the project name to count every project you logged time in. On your ph
 - **The timer always logs billable time.** A chat can't change that yet.
 - **The mobile app's Start Work is a separate timer.** It runs on your phone, and a chat can't see or stop it.
 - **Time goes to the Leantime user the assistant connects as.** If you connected with your own sign-in or personal token, that's you. With a shared API key, it goes to the API user, not your timesheet (see [Running an AI agent as a team member](/installation/leantime-mcp/#running-an-ai-agent-as-a-team-member)).
-- **It can't delete to-dos.** If it created one you don't want, delete it in Leantime.
+- **It made a to-do you don't want.** Ask it to archive the to-do, or to delete it. It asks you before it deletes, and it can't delete a to-do with logged time. (Leantime Cloud, or Leantime 3.18 with MCP Server 2.2.0 or later. On older versions, delete it in Leantime.)
 - **What you write goes to your AI provider.** Check that this is allowed for your team before you log customer work.
 
-More limits that apply to every recipe are on [How to use AI for the project work you already do](/ai/recipes/#what-are-the-limits).
+More limits that apply to every guide are on [AI guides for Leantime](/ai/guides/#what-are-the-limits).
 
 ## Related
 
-- [How to use AI for the project work you already do](/ai/recipes/): more recipes
+- [Start and close your workday with your AI assistant](/ai/start-and-close-your-day/)
+- [Save handwritten notes and a work log to your private Notes](/ai/notes-and-work-log/)
+- [AI guides for Leantime](/ai/guides/): more guides
 - [Turn your notes into to-dos](/ai/meeting-notes-to-todos/)
+- [Check your week's time before it's approved or billed](/ai/check-your-weeks-time/)
 - [Time tracking](/using-leantime/timesheets/)
+- [All the ways to start a timer](/using-leantime/start-a-timer/)
 - [Leantime mobile app: how to](/using-leantime/mobile-app-how-to/)
 - [Tags](/using-leantime/tags/)

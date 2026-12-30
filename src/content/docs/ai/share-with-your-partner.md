@@ -7,7 +7,7 @@ head:
 plugin:
   name: "MCP Server"
   url: "https://marketplace.leantime.io/product/mcp-server/"
-checked: "3.17"
+checked: "3.18"
 glance:
   minutes: 5
   level: "Beginner"
@@ -17,7 +17,7 @@ glance:
   result: "A shared project where you both see everything, and each of you is reminded about your own to-dos"
 ---
 
-Running a home together means a lot of small jobs that are easy to drop: the dentist, the car service, the school forms, the gutters. Keep them in one Leantime project you both see. Your AI assistant splits the jobs between you, and Leantime reminds each of you about your own.
+Running a home together means a lot of small jobs that are easy to drop: the dentist, the car service, the school forms, the gutters. Keep them in one shared to-do list for the two of you: a Leantime project you both see. Your AI assistant splits the jobs between you, and Leantime reminds each of you about your own.
 
 ## Set it up once
 
@@ -27,7 +27,7 @@ Running a home together means a lot of small jobs that are easy to drop: the den
    Create a Leantime project called "Home".
    ```
 
-2. **Invite your partner from the project's Team tab.** Open the project, then **Team**, and click **Create new user**. The project is already ticked in the form, so they join its team. They get an email to set their password. The assistant can't invite people yet. See [How do I add someone to a project?](/using-leantime/user-management/#how-do-i-add-someone-to-a-project)
+2. **Invite your partner.** The assistant explains what an invite means first. Then it asks you to confirm, and Sam gets an email to set a password. Ask it: "Invite sam@example.com to the Home project as an Editor." Inviting from chat needs Leantime Cloud or Leantime 3.18 with MCP Server 2.2.0. Or use **Create new user** on the project's **Team** tab (see [How do I add someone to a project?](/using-leantime/user-management/#how-do-i-add-someone-to-a-project)).
 
    Already in Leantime? Ask the assistant instead: "Add Sam to the Home project." Sam is told they were added.
 
@@ -46,7 +46,7 @@ Add these to Home:
 Show me the list first.
 ```
 
-Sam is told about each to-do the assistant gives them. You can also send a photo of the list on the fridge (see [Turn a photo of your whiteboard or notebook into to-dos](/ai/photo-to-todos/)).
+On Leantime Cloud or Leantime 3.18, Sam gets one notice for the to-dos the assistant gives them. On older versions, Sam gets one for each to-do. You can also send a photo of the list on the fridge (see [Turn a photo of your whiteboard or notebook into to-dos](/ai/photo-to-todos/)).
 
 ## Each of you is reminded
 
@@ -60,17 +60,18 @@ To keep an eye on one of your partner's to-dos too, ask: "Remind me about Sam's 
 - "What did Sam finish since Sunday?"
 - "Move the gutters to next weekend."
 
-Your partner can connect their own AI assistant the same way (see [Connect your assistant](/ai/recipes/#connect-your-assistant)). Then they can ask it the same questions.
+Your partner can connect their own AI assistant the same way (see [Connect your assistant](/ai/guides/#connect-your-assistant)). Then they can ask it the same questions.
 
 ## What can go wrong?
 
 - **Your partner can't be given a to-do:** they need to be on the project's team first. Ask the assistant to add them, then try again.
+- **Your partner can't be added to another project yet:** they need to accept the invite first. Until then, they're only on the projects named in the invite.
 - **An event you add is only on your calendar.** Each person's calendar shows their own events and their own to-dos. Need a date you both see, like a school play? Give each of you a to-do with that due date.
 - **Your partner can't change to-dos:** their role needs to be **Editor** or higher. See [Roles](/using-leantime/user-management/#roles).
 
 ## Related
 
-- [How to use AI for the project work you already do](/ai/recipes/): more recipes
+- [AI guides for Leantime](/ai/guides/): more guides
 - [Plan a party or a wedding](/ai/plan-a-party/)
 - [Keep track of bills and money dates](/ai/bills-and-money-dates/)
 - [Run a home project, on your own or with a contractor](/ai/home-project/)

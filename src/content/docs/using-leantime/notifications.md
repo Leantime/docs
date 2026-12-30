@@ -74,5 +74,5 @@ Administrators set these in **Company → Company Settings**:
 
 ## Why aren't Leantime notification emails arriving?
 
-- **I don't get any emails.** Check that **Receive email notifications** is on and the project isn't **Muted**. If nobody gets emails, an administrator needs to check the [email settings](/installation/email-configuration/).
+- **I don't get any emails.** Check that **Receive email notifications** is on and the project isn't **Muted**. If nobody gets emails, an administrator needs to check the [email settings](/installation/email-configuration/). If only you miss them, check your spam folder and your company's email filter (see [Not getting emails from Leantime](/using-leantime/missing-emails/)).
 - **Emails arrive late.** **Email frequency** sets the shortest wait between emails. The company setting can make it longer. Self-hosted Leantime also sends emails from its scheduled jobs. Those need a [cron job](/installation/scheduled-jobs-and-redis/#how-do-i-run-the-scheduled-jobs) or someone signed in.

@@ -45,11 +45,11 @@ Open the project, open **Data Room** in the left menu and click **Reports**. The
 
 Planned and logged hours only show numbers when the team plans and [tracks time](/using-leantime/timesheets/) on their to-dos.
 
-How a to-do counts as new, in progress or done comes from its status's **Report As** setting (see [How do I change the to-do statuses?](/using-leantime/managing-projects/#how-do-i-change-the-to-do-statuses)).
+How a to-do counts as new, in progress or done comes from its status's **Counts as** setting (see [How do I change the to-do statuses?](/using-leantime/managing-projects/#how-do-i-change-the-to-do-statuses)).
 
 ## How does Leantime calculate progress?
 
-Progress shows up in several places. They don't all count the same way, because each answers a slightly different question. In all of them, a to-do counts as done when its status's **Report As** setting is **Done**.
+Progress shows up in several places. They don't all count the same way, because each answers a slightly different question. In all of them, a to-do counts as done when its status's **Counts as** setting is **Done**.
 
 | Where you see it | What it answers | How it's counted |
 |---|---|---|
@@ -82,9 +82,11 @@ The reports above cover one project. A [program](/using-leantime/programs/) and 
 | **Resources & Coverage** | People and capacity from the programs' [Resources](/using-leantime/programs/#how-do-i-plan-peoples-time-with-resources) plans: how much of everyone's time is booked, a row per project (or per program, in a strategy), the work still to do against the time available, and gaps to discuss, like someone booked past their hours. **Show in** switches between hours and days. |
 | **Impact Journey** | Where things stood before the work, how far each outcome has come against its target, and the change you're working toward. |
 
+A strategy's report works as your impact report on screen. To turn it into a written impact report for donors, see [Build your impact report from the year's work](/ai/impact-report/).
+
 ![A strategy report's Overview: milestones completed, goals on track, hours logged, projects that need an update, and theory health](/_images/plugins/leantime-strategy-report-overview.webp)
 
-![A program report's Resources & Coverage tab: people at 71% of capacity, weekly hours per project, and a capacity gap](/_images/plugins/leantime-program-report-resources.webp)
+![A program report's Resources & Coverage tab: people at 87% of capacity, budget and partners, weekly hours per project, and one person booked over their hours](/_images/plugins/leantime-program-report-resources.webp)
 
 At the top right, the report says **On track**, **At risk** or **Off track**. It comes from the latest status update on the program or strategy. Without one, it comes from its goals. The line under it says which. Open the menu (⋮) to set it yourself under **Set verdict**, go back to the calculated one with **Revert to metrics**, or **Print** the report or save it as a PDF.
 
@@ -98,5 +100,5 @@ Click **Print** at the top of the Status Report. Your browser's print window ope
 
 - **I don't see Reports in the left menu.** Reports may be switched off for this project on the **Modules** tab of **Project Settings** (see [How do I switch features on or off for a project?](/using-leantime/managing-projects/#how-do-i-switch-features-on-or-off-for-a-project)).
 - **The top of the report says "No update".** Nobody has posted a project update yet. Post one on the Project Overview with **Update Status**.
-- **Done to-dos don't count as done.** Check the **Report As** setting of the status they're in.
+- **Done to-dos don't count as done.** Check the **Counts as** setting of the status they're in.
 - **Hours show 0.** No time was logged on this project's to-dos in the period you picked. Check the timesheets for those dates (see [Time tracking](/using-leantime/timesheets/)). If Time tracking is switched off for the project, nobody can log new time. Hours logged earlier still count.

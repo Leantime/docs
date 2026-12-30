@@ -7,6 +7,7 @@ import starlightLinksValidator from 'starlight-links-validator';
 import starlightLlmsTxt from 'starlight-llms-txt';
 import imageSize from './src/lib/image-size.mjs';
 import noTranslateCode from './src/lib/no-translate.mjs';
+import { AI_RECIPE_GROUPS, AI_RECIPES_PAGE, AI_RECIPES_LABEL as AI_RECIPES_PAGE_LABEL } from './src/lib/recipe-groups.mjs';
 
 const SITE = 'https://docs.leantime.io';
 
@@ -18,12 +19,13 @@ const DOCS_DIR = new URL('./src/content/docs/', import.meta.url);
 const pageExists = (slug) =>
 	['.md', '.mdx', '/index.md', '/index.mdx'].some((ext) => existsSync(new URL(slug + ext, DOCS_DIR)));
 const USE_LEANTIME_GROUPS = [
-	['Your day', ['my-work-dashboard', 'search', 'calendars', 'timesheets|Time tracking', 'notes', 'notifications', 'reminders', 'account-settings|Your account', 'keyboard-shortcuts', 'accessibility', 'mobile-app|On your phone', 'mobile-app-how-to|Everyday tasks in the app']],
-	['Plan and track', ['managing-projects', 'task-management|To-Dos', 'swimlanes|Kanban swimlanes', 'tags', 'custom-fields|Custom Fields', 'roadmap-planning|Milestones', 'sprints', 'goals']],
+	['Your day', ['my-work-dashboard', 'weekly-planner', 'search', 'calendars', 'timesheets|Time tracking', 'start-a-timer|Start a timer', 'notes', 'notifications', 'reminders']],
+	['Your account and phone', ['account-settings|Your account', 'missing-emails|Missing emails', 'mobile-app|On your phone', 'mobile-app-how-to|Everyday tasks in the app', 'keyboard-shortcuts', 'accessibility']],
+	['Plan and track', ['managing-projects', 'task-management|To-Dos', 'keep-leantime-fast', 'swimlanes|Kanban swimlanes', 'tags', 'custom-fields|Custom Fields', 'roadmap-planning|Milestones', 'sprints', 'goals']],
 	['Above your projects', ['programs', 'strategies']],
 	['Think', ['idea-management|Ideas', 'blueprints', 'whiteboards', 'retrospectives']],
 	['Write and share', ['comments|Comments and @mentions', 'docs', 'files', 'reports']],
-	['Your team and company', ['managing-clients', 'user-management', 'company-settings', 'integrations|Chat tool updates', 'import-csv', 'export-data|Export your data']],
+	['Your team and company', ['managing-clients', 'user-management', 'custom-roles', 'company-settings', 'integrations|Chat tool updates', 'import-csv', 'export-data|Export your data']],
 ];
 // using-leantime pages that sit in another menu group instead (the Leantime Cloud group).
 const PLACED_ELSEWHERE = ['delete-cloud-account', 'cloud-billing', 'cloud-security'];
@@ -47,11 +49,17 @@ const WORK_TYPES = [
 	'getting-started/product-and-game-development|Product and game development',
 	'getting-started/nonprofits|Non-profits and NGOs',
 	'getting-started/research|Research and academic work',
+	'getting-started/teaching|Teaching and courses',
 	'getting-started/your-own-work|Your own work',
 ];
+// Self-hosting next to the header's Sign up (Leantime Cloud): the download page on leantime.io.
+const DOWNLOAD_LABEL = 'Download Leantime';
 const START_HERE = [
 	'getting-started/get-started',
+	DOWNLOAD_LABEL,
 	'getting-started/features',
+	'getting-started/compare-open-source-and-cloud|Compare self-hosted and Cloud',
+	'getting-started/prices|What Leantime costs',
 	'getting-started/organize-your-work',
 	WORK_TYPES_LABEL,
 	'getting-started/switch-from-jira|Switch from Jira',
@@ -64,6 +72,7 @@ const menuEntries = (entries) =>
 		.map(([slug, menuLabel]) => (menuLabel ? { slug, label: menuLabel } : { slug }));
 const workTypeItems = menuEntries(WORK_TYPES);
 const startHereItems = START_HERE.flatMap((entry) => {
+	if (entry === DOWNLOAD_LABEL) return [{ label: DOWNLOAD_LABEL, link: 'https://leantime.io/download-leantime/' }];
 	if (entry !== WORK_TYPES_LABEL) return menuEntries([entry]);
 	return workTypeItems.length ? [{ label: WORK_TYPES_LABEL, items: workTypeItems }] : [];
 });
@@ -97,46 +106,50 @@ const useLeantimeGroups = USE_LEANTIME_GROUPS.map(([label, pages]) => ({
 })).filter((group) => group.items.length > 0);
 
 // AI, plugins and project management concepts, in reading order. Pages appear once their file exists.
-// The AI recipes sit in their own group inside AI with Leantime, at AI_RECIPES_LABEL's place.
-const AI_RECIPES_LABEL = 'What your AI assistant can do';
-const AI_RECIPES = [
-	'ai/recipes|All recipes',
-	'ai/assistant-on-a-schedule|On a schedule',
-	'ai/meeting-notes-to-todos|Notes to to-dos',
-	'ai/photo-to-todos|A photo of your list to to-dos',
-	'ai/plan-to-milestone|A plan to a milestone',
-	'ai/standup-report|A standup report every morning',
-	'ai/weekly-summary|A weekly project summary',
-	'ai/log-finished-work|Log your time',
-	'ai/coding-agent|To-dos for a coding agent',
-	'ai/agent-todo-lists|A to-do list for each agent',
-	'ai/agents-hand-off|Agents that hand off work',
-	'ai/emails-to-tasks|Emails to tasks',
-	'ai/project-for-someone-else|A project for a teammate',
-	'ai/goals-check-in|Goals and a weekly check-in',
-	'ai/invoice-from-timesheets|An invoice from timesheets',
-	'ai/plan-a-party|A party or a wedding',
-	'ai/bills-and-money-dates|Bills and money dates',
-	'ai/home-project|A home project',
-	'ai/share-with-your-partner|Home plans with your partner',
-	'ai/plans-in-your-phone-calendar|Plans in your phone calendar',
-];
+// AI with Leantime is its own top-level group. The AI guides sit in it at AI_GUIDES_SLOT's place, one level down:
+// AI guides (ai/guides), then one collapsed group per section of that page (src/lib/recipe-groups.mjs, which the
+// breadcrumbs in src/routeData.ts read too). Every page in ai/ must be in a group or in AI_PAGES.
+const AI_GUIDES_SLOT = 'AI guides and their groups';
 const AI_PAGES = [
 	'ai|Overview',
 	'ai/use-leantime-from-your-ai-assistant',
-	AI_RECIPES_LABEL,
+	'ai/agents|How Leantime works with AI agents',
+	'ai/use-ai-safely|Use AI assistants and agents safely',
+	AI_GUIDES_SLOT,
 	'ai/leantime-cloud-ai|L.E.O. in Leantime Cloud',
 	'installation/leantime-mcp|MCP server: connect your assistant',
 	'ai/working-with-ai',
 	'ai/glossary|Glossary',
 ];
-const aiRecipeItems = menuEntries(AI_RECIPES);
+const aiRecipeItems = [
+	...menuEntries([`${AI_RECIPES_PAGE}|${AI_RECIPES_PAGE_LABEL}`]),
+	...AI_RECIPE_GROUPS.map((group) => ({ label: group.label, collapsed: true, items: menuEntries(group.items) })).filter(
+		(group) => group.items.length > 0,
+	),
+];
+const placedAiPages = new Set([
+	AI_RECIPES_PAGE,
+	...AI_PAGES.filter((entry) => entry !== AI_GUIDES_SLOT).map((entry) => entry.split('|')[0]),
+	...AI_RECIPE_GROUPS.flatMap((group) => group.items.map((entry) => entry.split('|')[0])),
+]);
+const unplacedAiPages = readdirSync(new URL('ai/', DOCS_DIR))
+	.filter((file) => /\.mdx?$/.test(file) && !/^index\.mdx?$/.test(file))
+	.map((file) => `ai/${file.replace(/\.mdx?$/, '')}`)
+	.filter((page) => !placedAiPages.has(page));
+if (unplacedAiPages.length) {
+	throw new Error(`Add ${unplacedAiPages.join(', ')} to a group in src/lib/recipe-groups.mjs (or to AI_PAGES in astro.config.mjs).`);
+}
 const aiItems = AI_PAGES.flatMap((entry) => {
-	if (entry !== AI_RECIPES_LABEL) return menuEntries([entry]);
-	return aiRecipeItems.length ? [{ label: AI_RECIPES_LABEL, items: aiRecipeItems }] : [];
+	if (entry !== AI_GUIDES_SLOT) return menuEntries([entry]);
+	return aiRecipeItems;
 });
+// Plugins sit under Self-host Leantime: on Leantime Cloud they're already on, and how to use each one is under Use Leantime.
 const PLUGIN_PAGES = [
 	'installation/using-plugins|Overview',
+	'installation/buy-plugins|Buying plugins',
+	'installation/plugin-installation|Installing plugins',
+	'installation/plugin-licenses|Licenses and updates',
+	'plugins/whats-new|What\'s new in plugins',
 	'plugins/strategy-pro',
 	'plugins/programs',
 	'plugins/whiteboards',
@@ -145,7 +158,9 @@ const PLUGIN_PAGES = [
 	'plugins/notes',
 	'plugins/pomodoro',
 	'plugins/daily-intentions',
+	'plugins/weekly-planner',
 	'plugins/advanced-authentication',
+	'plugins/custom-roles',
 	'plugins/caldav|CalDAV Calendar Sync',
 ];
 const CONCEPT_PAGES = [
@@ -161,9 +176,10 @@ const CONCEPT_PAGES = [
 ];
 
 /**
- * Site-wide structured data: who publishes the docs, the product they describe and its source code.
+ * Site-wide structured data: who publishes the docs and the docs site itself.
  * The Organization @id matches the one on leantime.io, so search engines join the two sites.
- * Per-page data (TechArticle / APIReference, BreadcrumbList, FAQPage) is added in src/routeData.ts.
+ * The product and its source code (src/lib/software-schema.ts) are on the home page only, and
+ * per-page data (TechArticle / APIReference, BreadcrumbList, FAQPage) is added in src/routeData.ts.
  */
 const siteSchema = {
 	'@context': 'https://schema.org',
@@ -191,47 +207,6 @@ const siteSchema = {
 			inLanguage: 'en',
 			about: { '@id': 'https://leantime.io/#software' },
 			publisher: { '@id': 'https://leantime.io/#organization' },
-		},
-		{
-			'@type': 'SoftwareApplication',
-			'@id': 'https://leantime.io/#software',
-			name: 'Leantime',
-			description:
-				'Open source project management system for non-project managers. Combines strategy, planning and execution, and is designed for people with ADHD, dyslexia and autism. Self-hosted or cloud.',
-			applicationCategory: 'BusinessApplication',
-			applicationSubCategory: 'Project management software',
-			operatingSystem: 'Linux, Windows, macOS (Docker, or PHP 8.2+ with MySQL or MariaDB)',
-			softwareRequirements: 'PHP 8.2 or later and MySQL 8.0+ or MariaDB 10.6+, or Docker',
-			featureList: [
-				'Task management with kanban boards, lists and Gantt timelines',
-				'Milestones, sprints and roadmaps',
-				'Goals and strategy boards (Lean Canvas, SWOT, idea boards)',
-				'Timesheets and time tracking',
-				'Docs and wiki',
-				'Single sign-on with OpenID Connect and LDAP',
-				'JSON-RPC API and MCP server for AI assistants',
-				'Plugins and marketplace',
-			],
-			keywords: 'open source project management, self-hosted project management, kanban, agile, scrum, Jira alternative, Asana alternative, ClickUp alternative, neurodiversity-friendly',
-			url: 'https://leantime.io/',
-			downloadUrl: 'https://github.com/Leantime/leantime/releases',
-			installUrl: `${SITE}/installation/installation-types/`,
-			license: 'https://www.gnu.org/licenses/agpl-3.0.en.html',
-			isAccessibleForFree: true,
-			offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD', description: 'Free and open source to self-host' },
-			publisher: { '@id': 'https://leantime.io/#organization' },
-			sameAs: ['https://github.com/Leantime/leantime', 'https://hub.docker.com/r/leantime/leantime'],
-		},
-		{
-			'@type': 'SoftwareSourceCode',
-			'@id': 'https://github.com/Leantime/leantime#code',
-			name: 'Leantime',
-			codeRepository: 'https://github.com/Leantime/leantime',
-			programmingLanguage: ['PHP', 'JavaScript'],
-			runtimePlatform: 'PHP 8.2+',
-			license: 'https://www.gnu.org/licenses/agpl-3.0.en.html',
-			targetProduct: { '@id': 'https://leantime.io/#software' },
-			author: { '@id': 'https://leantime.io/#organization' },
 		},
 	],
 };
@@ -295,18 +270,32 @@ document.addEventListener('DOMContentLoaded',tables);window.addEventListener('re
 
 const crisp = `window.$crisp=[];window.CRISP_WEBSITE_ID="-K4sjRan9gm59MvONQG-";(function(){var d=document,s=d.createElement("script");s.src="https://client.crisp.chat/l.js";s.async=1;d.getElementsByTagName("head")[0].appendChild(s);})();`;
 
-// The page address and referrer go to Google Analytics with the search page's words (?q=) cleaned
-// the same way as src/lib/search-privacy.ts, so an email or token typed into search isn't sent.
+// Analytics get the page address with the search page's words (?q=) cleaned the same way as
+// src/lib/search-privacy.ts, so an email or token typed into search isn't sent. u(address) cleans one.
+const cleanAddress = `function c(t){return t.trim().replace(/\\S+@\\S+\\.\\S+/g,'[email]').replace(/\\S{30,}/g,function(w){return /^[A-Z_]+$/.test(w)?w:'[long text]';}).replace(/\\s+/g,' ').slice(0,100);}
+function u(v){try{var x=new URL(v);var q=x.searchParams.get('q');if(q===null)return v;x.searchParams.set('q',c(q));return x.toString();}catch(e){return v;}}`;
+
+// Google Analytics gets the cleaned page address and referrer.
 const gtag = `window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());
-(function(){function c(t){return t.trim().replace(/\\S+@\\S+\\.\\S+/g,'[email]').replace(/\\S{30,}/g,function(w){return /^[A-Z_]+$/.test(w)?w:'[long text]';}).replace(/\\s+/g,' ').slice(0,100);}
-function u(v){try{var x=new URL(v);var q=x.searchParams.get('q');if(q===null)return v;x.searchParams.set('q',c(q));return x.toString();}catch(e){return v;}}
+(function(){${cleanAddress}
 var o={page_location:u(location.href)};if(document.referrer)o.page_referrer=u(document.referrer);gtag('config','G-FKZP7LPS4X',o);})();`;
+
+// Ahrefs Web Analytics: cookieless visitor counts, same key as leantime.io. It reports the cleaned page
+// address (data-page-location). The referrer can't hold search words: the search page sends only
+// its origin (src/pages/search.astro). Not loaded on local previews, like PostHog.
+const ahrefs = `(function(){var h=location.hostname;if(h==='localhost'||h==='127.0.0.1'||h==='[::1]'||h==='::1'||h.endsWith('.localhost'))return;
+${cleanAddress}
+var s=document.createElement('script');s.async=true;s.src='https://analytics.ahrefs.com/analytics.js';
+s.setAttribute('data-key','KwMOgn/djxjyxKE5XtW8qg');s.setAttribute('data-page-location',u(location.href));
+document.head.appendChild(s);})();`;
 
 export default defineConfig({
 	site: SITE,
 	// Pages that moved after the first docsify-to-Starlight conversion. Old docsify hash links
 	// (/#/ai/keycloak-sso) reach these paths through legacyRedirect first.
 	redirects: {
+		// Leantime 3.18 moved the Reminders service into Notifications (leantime.rpc.Notifications.Reminders).
+		'/api/classes/leantime/domain/reminders/services/reminders': '/api/classes/leantime/domain/notifications/services/reminders/',
 		'/ai/keycloak-sso': '/installation/keycloak-sso/',
 		// Pages retired in docs#136. Old walkthroughs with Leantime 2.x screenshots: creating projects is on Projects,
 		// the research board is the Blueprints templates (Lean Canvas, Project Value Canvas, Insights), and
@@ -327,8 +316,22 @@ export default defineConfig({
 		'/installation/advanced': '/installation/other-methods/',
 		'/installation/plugin-configuration': '/plugins/advanced-authentication/',
 		'/installation/quick-installation': '/installation/package-installation/',
-		// Everyday workflows became the AI recipes; its two workflows have their own pages now.
-		'/ai/everyday-workflows': '/ai/recipes/',
+		// Everyday workflows became the AI guides page; its two workflows have their own pages now.
+		'/ai/everyday-workflows': '/ai/guides/',
+		'/ai/recipes': '/ai/guides/',
+		// Addresses people tried that never existed here (typed, or from other sites and search results).
+		'/docs/goals': '/using-leantime/goals/',
+		'/apps/calendar': '/using-leantime/calendars/',
+		'/features/notifications': '/using-leantime/notifications/',
+		'/configuration/language': '/installation/configuration/#site-name-language--timezone',
+		'/user-guide/locked-out': '/installation/common-issues/#signing-in',
+		'/using-leantime/my-work': '/using-leantime/my-work-dashboard/',
+		'/time-tracking': '/using-leantime/timesheets/',
+		'/installation/updating': '/installation/upgrade-guide/',
+		'/installation/docker-installation': '/installation/docker/',
+		'/installation/oidc': '/installation/authentication-configuration/#openid-connect-oidc',
+		'/usage/artificial-intelligence': '/ai/',
+		'/api/methods': '/api/',
 	},
 	integrations: [
 		// Starlight adds this itself unless it's listed here. It's listed to leave out the search page
@@ -380,6 +383,7 @@ export default defineConfig({
 				{ tag: 'script', attrs: { async: true, src: 'https://www.googletagmanager.com/gtag/js?id=G-FKZP7LPS4X' } },
 				{ tag: 'script', content: gtag },
 				{ tag: 'script', content: crisp },
+				{ tag: 'script', content: ahrefs },
 			],
 			// The menu is sorted by who it's for: everyone (Start here, Use Leantime), people who run
 			// their own Leantime (Self-host), Leantime Cloud customers, and developers (Build on).
@@ -394,9 +398,11 @@ export default defineConfig({
 					label: 'Use Leantime',
 					items: [
 						...useLeantimeGroups,
-						{ label: 'AI with Leantime', items: aiItems },
-						{ label: 'Plugins', items: menuEntries(PLUGIN_PAGES) },
 					],
+				},
+				{
+					label: 'AI with Leantime',
+					items: aiItems,
 				},
 				{
 					label: 'Project management concepts',
@@ -421,6 +427,7 @@ export default defineConfig({
 								{ label: 'Portainer', slug: 'installation/portainer' },
 								{ label: 'Unraid', slug: 'installation/unraid' },
 								{ label: 'TrueNAS, Raspberry Pi', slug: 'installation/other-methods' },
+								{ label: 'With Nextcloud', slug: 'installation/nextcloud' },
 								...menuEntries(['installation/one-click-installs|One-click installs']),
 							],
 						},
@@ -429,16 +436,15 @@ export default defineConfig({
 							items: [
 								{ label: 'Overview', slug: 'installation/configuration' },
 								{ label: 'Email', slug: 'installation/email-configuration' },
-								...menuEntries(['installation/buy-plugins|Buying plugins']),
-								{ label: 'Installing plugins', slug: 'installation/plugin-installation' },
-								{ label: 'Plugin licenses & updates', slug: 'installation/plugin-licenses' },
 								{ label: 'Authentication', slug: 'installation/authentication-configuration' },
 								{ label: 'Keycloak SSO', slug: 'installation/keycloak-sso' },
 								...menuEntries(['installation/reverse-proxy|Reverse proxy']), // appears once docs#102 is converted
 								...menuEntries(['installation/scheduled-jobs-and-redis|Scheduled jobs and Redis']),
 								{ label: 'Mobile app', slug: 'installation/mobile-app-setup' },
+								{ label: 'VPN or private network', slug: 'installation/private-network' },
 							],
 						},
+						{ label: 'Plugins', items: menuEntries(PLUGIN_PAGES) },
 						...menuEntries(['installation/security-checklist|Secure your server']),
 						{ label: 'Backup & Restore', slug: 'installation/backup-restore' },
 						{ label: 'Move to a new server', slug: 'installation/move-server' },
@@ -451,11 +457,11 @@ export default defineConfig({
 					label: 'Leantime Cloud',
 					items: [
 						// Cloud pages (account, billing, what's included, support hours) once they're written.
-						{ label: 'Try Leantime Cloud', link: 'https://leantime.io/pricing/' },
+						{ label: 'Try Leantime Cloud', link: 'https://accounts.leantime.io/accounts/register' },
 						...menuEntries(['using-leantime/cloud-billing|Billing and plans']),
 						...menuEntries(['using-leantime/cloud-security|Security and privacy']),
 						...menuEntries(['using-leantime/delete-cloud-account|Delete your account']),
-						{ label: 'Cloud help and support', link: 'https://support.leantime.io/' },
+						{ label: 'Contact support', link: 'mailto:support@leantime.io' },
 					],
 				},
 				{
@@ -495,17 +501,19 @@ export default defineConfig({
 						'- Roles, from least to most access: Read Only, Commenter, Editor, Manager, Administrator, Owner.',
 						'- Plugins (for example AdvancedAuth, MCP Server, Leantime Strategies, Custom Fields) come from the marketplace at marketplace.leantime.io when you self-host; most are paid and need a license key. Leantime Cloud includes them, except Advanced Authentication, which is self-hosted only. OpenID Connect and LDAP sign-in are also self-hosted only.',
 						'- The AI features inside Leantime are only on Leantime Cloud. Connecting your own AI assistant through the MCP Server works on Cloud and self-hosted.',
-						'- To use an AI assistant (Claude, ChatGPT or any assistant that supports MCP) for project work in Leantime, start at https://docs.leantime.io/ai/recipes/: what the assistant can do, requests to copy, and step-by-step recipes. Setup is at https://docs.leantime.io/installation/leantime-mcp/.',
+						'- To use an AI assistant (Claude, ChatGPT or any assistant that supports MCP) for project work in Leantime, start at https://docs.leantime.io/ai/guides/: what the assistant can do, requests to copy, and step-by-step guides. Setup is at https://docs.leantime.io/installation/leantime-mcp/.',
 						'- Every page is also available as Markdown: add `.md` to the page path, e.g. https://docs.leantime.io/installation/docker.md',
 						'- For bugs, use GitHub issues at https://github.com/Leantime/leantime/issues. Report security issues privately as described at https://docs.leantime.io/development/security/.',
 					].join('\n'),
 					customSets: [
-						{ label: 'Self-hosting', description: 'install, configure, upgrade, back up and troubleshoot self-hosted Leantime', paths: ['installation/**'] },
-						{ label: 'Using Leantime', description: 'user guides, AI and MCP, plugins and project management concepts', paths: ['using-leantime/**', 'getting-started/**', 'knowledge-base/**', 'ai/**', 'plugins/**', 'blueprints/**', 'installation/leantime-mcp', 'installation/using-plugins'] },
+						{ label: 'Self-hosting', description: 'install, configure, upgrade, back up and troubleshoot self-hosted Leantime, and buy and install plugins', paths: ['installation/**', 'plugins/**'] },
+						{ label: 'Using Leantime', description: 'user guides, AI and MCP, and project management concepts', paths: ['using-leantime/**', 'getting-started/**', 'knowledge-base/**', 'ai/**', 'blueprints/**', 'installation/leantime-mcp'] },
 						{ label: 'AI and recipes', description: 'use Claude, ChatGPT or another AI assistant with Leantime: the MCP server, what it can do, and step-by-step recipes', paths: ['ai/**', 'installation/leantime-mcp'] },
 						{ label: 'Developers', description: 'JSON-RPC API, CLI, plugin development and event hooks', paths: ['api', 'api/usage', 'development/**', 'technical/**', 'installation/development'] },
 					],
 					demote: ['api/classes/**', 'technical/hooks'],
+					// The "page not found" page isn't documentation.
+					exclude: ['404'],
 					optionalLinks: [
 						{ label: 'Leantime website', url: 'https://leantime.io/', description: 'product overview, pricing and Leantime Cloud' },
 						{ label: 'Source code', url: 'https://github.com/Leantime/leantime', description: 'the open source repository' },

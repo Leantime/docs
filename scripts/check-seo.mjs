@@ -20,7 +20,7 @@ import { readFileSync, readdirSync, statSync } from 'node:fs';
 import { join, relative } from 'node:path';
 
 const ROOT = 'src/content/docs';
-const SKIP = [/^api\/classes\//i, /^technical\/classes\//i];
+const SKIP = [/^api\/classes\//i, /^technical\/classes\//i, /^404\.mdx?$/i];
 const strict = process.argv.includes('--strict');
 
 function* files(dir) {

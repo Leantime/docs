@@ -11,8 +11,9 @@ import SiteFooter from './SiteFooter.astro';
 import PostHog from './PostHog.astro';
 import SearchAnalytics from './SearchAnalytics.astro';
 
-// The home page gets the full footer and no "Was this page helpful?".
-const showFeedback = Astro.url.pathname.replace(/\/$/, '') !== '';
+// The home page gets the full footer and no "Was this page helpful?". Neither does the 404 page.
+const path = Astro.url.pathname.replace(/\/$/, '').replace(/\.html$/, '');
+const showFeedback = path !== '' && path !== '/404';
 ---
 
 {

@@ -7,7 +7,7 @@ head:
 plugin:
   name: "MCP Server"
   url: "https://marketplace.leantime.io/product/mcp-server/"
-checked: "3.17"
+checked: "3.18"
 alsoNeeds:
   - need: recurring-tasks
     for: "for bills that repeat"
@@ -23,7 +23,7 @@ glance:
 
 Bills, renewals and tax dates are easy to forget because they come up once a month or once a year. Give your AI assistant the list. It makes a to-do for each one with its due date, and your morning summary reminds you before each one is due.
 
-This recipe keeps track of dates. It doesn't move money, and the assistant gives no financial advice.
+It works as a bill due date tracker: it keeps track of dates. It doesn't move money, and the assistant gives no financial advice.
 
 ## What to ask
 
@@ -57,7 +57,13 @@ We tested this: a bill due in 2 days showed up in the morning summary as soon as
 
 ## Bills that repeat
 
-The assistant can't make a to-do repeat yet. Set that up in Leantime:
+Ask the assistant to make a bill repeat:
+
+```
+Make the electricity bill repeat every month on the 9th.
+```
+
+It needs the Recurring Tasks plugin. It also needs Leantime Cloud or Leantime 3.18 with MCP Server 2.2.0. You can also set it up in Leantime:
 
 1. **Open the bill's to-do** and click **Recurring** (↻) next to **Due Date**.
 2. **Switch on Repeat Task.**
@@ -66,7 +72,7 @@ The assistant can't make a to-do repeat yet. Set that up in Leantime:
 
 ![A to-do's repeat settings: Repeat every 1 Month(s), Repeat on day 9, and Leantime's note that it creates a new task every month on day 9](/_images/ai/leantime-ai-bills-repeat-monthly.webp)
 
-Each month gets its own copy of the to-do. **The copy is created on the day it's due.** It reminds you that morning, not days before. See [When is the next one created?](/using-leantime/task-management/#when-is-the-next-one-created)
+When the assistant sets it up, the same to-do comes back each month. It goes back to **New** with the next due date. For a new copy each month instead, say "a new to-do each month". Set up in Leantime, each month gets its own copy. **Either way, the next one comes on the day it's due.** It reminds you that morning, not days before. See [When is the next one created?](/using-leantime/task-management/#when-is-the-next-one-created)
 
 **For a warning days ahead, add the bills as separate to-dos instead.** Ask the assistant: "Add the electricity bill for the next 12 months, due on the 9th. Remind me 3 days before each one." Then each one reminds you on time.
 
@@ -101,7 +107,7 @@ What you tell the assistant goes to your AI provider. Leave out account numbers,
 
 ## Related
 
-- [How to use AI for the project work you already do](/ai/recipes/): more recipes
+- [AI guides for Leantime](/ai/guides/): more guides
 - [Share home plans with your partner](/ai/share-with-your-partner/): split the bills between you
 - [See your plans in your phone's calendar](/ai/plans-in-your-phone-calendar/)
 - [Turn timesheets into an invoice](/ai/invoice-from-timesheets/): for money you're owed for work
