@@ -21,7 +21,7 @@ const pageExists = (slug) =>
 const USE_LEANTIME_GROUPS = [
 	['Your day', ['my-work-dashboard', 'weekly-planner', 'search', 'calendars', 'timesheets|Time tracking', 'start-a-timer|Start a timer', 'notes', 'notifications', 'reminders']],
 	['Your account and phone', ['account-settings|Your account', 'missing-emails|Missing emails', 'mobile-app|On your phone', 'mobile-app-how-to|Everyday tasks in the app', 'keyboard-shortcuts', 'accessibility']],
-	['Plan and track', ['managing-projects', 'task-management|To-Dos', 'swimlanes|Kanban swimlanes', 'tags', 'custom-fields|Custom Fields', 'roadmap-planning|Milestones', 'sprints', 'goals']],
+	['Plan and track', ['managing-projects', 'task-management|To-Dos', 'keep-leantime-fast', 'swimlanes|Kanban swimlanes', 'tags', 'custom-fields|Custom Fields', 'roadmap-planning|Milestones', 'sprints', 'goals']],
 	['Above your projects', ['programs', 'strategies']],
 	['Think', ['idea-management|Ideas', 'blueprints', 'whiteboards', 'retrospectives']],
 	['Write and share', ['comments|Comments and @mentions', 'docs', 'files', 'reports']],
@@ -319,6 +319,19 @@ export default defineConfig({
 		// Everyday workflows became the AI guides page; its two workflows have their own pages now.
 		'/ai/everyday-workflows': '/ai/guides/',
 		'/ai/recipes': '/ai/guides/',
+		// Addresses people tried that never existed here (typed, or from other sites and search results).
+		'/docs/goals': '/using-leantime/goals/',
+		'/apps/calendar': '/using-leantime/calendars/',
+		'/features/notifications': '/using-leantime/notifications/',
+		'/configuration/language': '/installation/configuration/#site-name-language--timezone',
+		'/user-guide/locked-out': '/installation/common-issues/#signing-in',
+		'/using-leantime/my-work': '/using-leantime/my-work-dashboard/',
+		'/time-tracking': '/using-leantime/timesheets/',
+		'/installation/updating': '/installation/upgrade-guide/',
+		'/installation/docker-installation': '/installation/docker/',
+		'/installation/oidc': '/installation/authentication-configuration/#openid-connect-oidc',
+		'/usage/artificial-intelligence': '/ai/',
+		'/api/methods': '/api/',
 	},
 	integrations: [
 		// Starlight adds this itself unless it's listed here. It's listed to leave out the search page

@@ -101,6 +101,7 @@ Leantime tracks the hours people log. The Programs plugin (Program Plans on the 
 
 ## Related
 
+- [Mark which grant pays for each to-do](/ai/grant-fields-on-todos/)
 - [Turn timesheets into an invoice](/ai/invoice-from-timesheets/)
 - [Log your time and the work you already did](/ai/log-finished-work/)
 - [Prepare a quarterly board report](/ai/board-report/)
