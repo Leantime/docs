@@ -35,7 +35,7 @@ Each card has **Assumptions**, **Data** and a **Conclusion**. It also has a stat
 
 ## How do I use it?
 
-- **Fill it in quickly.** A first canvas should take less than an hour. Leave a box empty rather than guess at length.
+- **Fill it in quickly.** A first canvas should take less than an hour. Leave a box empty rather than guess at length. Already have a doc or notes? Your AI assistant can make the first version (see [Turn your notes into a SWOT analysis or a canvas](/ai/notes-to-swot-or-canvas/)).
 - **Mark what you know and what you assume.** Most cards start as **Draft**. Test the riskiest assumptions first. Often these are the problem and the early adopters.
 - **Test, then update.** Link a milestone to the card you're testing, under **Linked Milestone** on the saved card. Each card links to one milestone. Change the card's status when you know more. Start a new board when the idea changes a lot to keep the history.
 

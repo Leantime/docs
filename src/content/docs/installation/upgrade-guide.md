@@ -5,7 +5,7 @@ head:
   - tag: title
     content: "Upgrade Leantime: new version and database update"
 edition: self-hosted
-checked: "3.18"
+checked: "3.19"
 glance:
   minutes: 15
   maxMinutes: 45
@@ -41,7 +41,7 @@ Make a backup and note your current version first:
 1. **Back up your database and files.** Follow [Backup and restore](/installation/backup-restore/). Some database changes can't be undone, so a backup is the only way back.
 2. **Find the version you run now.** In Leantime, open the help menu (the question mark icon at the top right). The version is under **System**, for example **Leantime V3.12.0**.
 3. **Read the notes for every version between yours and the new one.** Start with [What changed between versions?](#what-changed-between-versions) below, then the [release notes](https://github.com/Leantime/leantime/releases).
-4. **Check your plugins.** Leantime skips a plugin that says it doesn't support the new version. The plugin shows **Not compatible** in **My Apps** until you update it. Update Leantime first, then update the plugins. Two kinds of plugin aren't checked, so check them yourself before you upgrade:
+4. **Check your plugins.** Leantime skips a plugin that says it doesn't support the new version. The plugin shows **Not compatible** on the **Manage** tab of the **Plugins** page (**My Apps** on 3.18 or older) until you update it. Update Leantime first, then update the plugins. Two kinds of plugin aren't checked, so check them yourself before you upgrade:
    - plugins you turn on with `LEAN_PLUGINS` in your configuration
    - plugins that don't say which versions they support. Leantime assumes they work with every 3.x version.
 5. **Pick a quiet time.** After an upgrade, people usually have to sign in again.
@@ -74,7 +74,7 @@ These steps are for the [Docker Compose setup](/installation/docker/). Your data
 
 1. Go to the folder with your `docker-compose.yml` and `.env` files.
 2. Choose the version. The image is `leantime/leantime:${LEAN_VERSION:-latest}`:
-   - To get a specific version, set it in `.env`, for example `LEAN_VERSION=3.18.0`.
+   - To get a specific version, set it in `.env`, for example `LEAN_VERSION=3.19.1`.
    - Without `LEAN_VERSION`, Docker uses `latest`.
 3. Download the new image and replace the container:
 
@@ -116,7 +116,7 @@ The updater:
 
 1. Checks GitHub for the latest version. It always installs the latest release. You can't choose a version.
 2. Lists your enabled plugins that don't support the new version, and asks if you want to continue.
-3. Backs up the database with `mysqldump` to the folder in `LEAN_DB_BACKUP_PATH` (`backupdb/` in the sample configuration).
+3. Backs up the database with `db:backup` to the folder in `LEAN_DB_BACKUP_PATH` (`backupdb/` in the sample configuration). From Leantime 3.19, it stops if the backup fails. Nothing is updated.
 4. Downloads the release, turns your plugins off and copies the new files over the old ones.
 5. Clears the caches and signs everyone out.
 6. Turns your plugins back on. A plugin that doesn't support the new version stays off until you update it.
@@ -127,7 +127,7 @@ The updater doesn't update the database. When it's done, open Leantime and selec
 sudo -u www-data php bin/leantime db:migrate
 ```
 
-The updater needs the PHP `zip` extension. If its backup fails, the updater continues without one. The backup can also fail without a message (see [What if the backup before an update failed?](/installation/backup-restore/#backup-before-update-failed)). Make your own backup first and check that it isn't empty.
+The updater needs the PHP `zip` extension. From Leantime 3.19, a failed backup stops the update with "The update stopped, because the database backup failed. Nothing was updated." Fix the reason it shows, then run `system:update` again. Or make a backup yourself and run `php bin/leantime system:update --skipDbBackup`. On 3.18 and older, the updater carried on without a backup (see [What if the backup before an update failed?](/installation/backup-restore/#backup-before-update-failed)). Make your own backup first either way.
 
 ## How do I upgrade by hand?
 
@@ -137,7 +137,7 @@ Use these steps if you can't use Docker or the updater, for example on shared ho
 2. Unzip it into a new, empty folder. The zip has no folder of its own, so name one:
 
    ```bash
-   unzip Leantime-v3.18.0.zip -d /var/www/leantime-new
+   unzip Leantime-v3.19.1.zip -d /var/www/leantime-new
    ```
 
 3. Stop changes to your data while you copy it. Stop the web server, and pause the [cron job](/installation/configuration/#cron-jobs) that runs Leantime's scheduled jobs. Otherwise a file someone uploads now stays behind in the old folder. You can't stop the web server on shared hosting. There, upgrade when nobody is using Leantime.
@@ -179,6 +179,14 @@ If you set a version number for Docker, or install by hand, Leantime doesn't upd
 
 The notes below are the changes that affect an upgrade. Changes for plugin developers are in the [release notes](https://github.com/Leantime/leantime/releases).
 
+### 3.19
+
+- **Make a backup first and plan a quiet moment (3.19.0).** The database update copies some large tables once on MySQL and MariaDB, so it needs free disk space. If the backup before the update fails, the update stops. Fix the reason it shows, or make your own backup and update with `--skipDbBackup`.
+- **Email addresses with accents (3.19.1, MySQL and MariaDB).** é and e are now different letters in an email address, as on PostgreSQL. To find addresses with accents first, run `SELECT id, username FROM zp_user WHERE username <> CONVERT(username USING ascii);`. No rows means no address saved in Leantime has an accent. People with an accent in their address type it when they sign in. With a sign-in provider, check its addresses either way: it may send an accent that Leantime's saved address doesn't have. If it doesn't, the sign-in fails with a message. An administrator then changes the address under **Users**.
+- **Sign-in providers and two-factor codes (3.19.1).** Sign-ins through a provider no longer ask for Leantime's two-factor code. OIDC changes when you update Leantime. Google, Microsoft, SAML and the others change with Advanced Authentication 1.6.1. If your provider doesn't ask for a second step, turn that on there before you update.
+- **The weekly summary comes with the morning summary (3.19.0).** On its day, both arrive as one message at the morning summary's time. The weekly summary's own time only counts when the morning summary is off (see [Reminders](/using-leantime/reminders/#do-i-get-two-messages-that-day)).
+- **Plugins:** with 3.19.0, update MCP Server 2.3.0, Custom Fields 1.8.0, Notes 1.6.0, Programs 1.8.0, Strategy Pro 1.8.0 and Whiteboards 1.7.0. With 3.19.1, update Strategy Pro 1.8.1, Programs 1.8.1, Weekly Planner 1.0.3, Advanced Authentication 1.6.1, Notes 1.6.1, Custom Fields 1.8.1 and Recurring Tasks 1.5.2.
+
 ### 3.18
 
 - **The database changes.** Open Leantime and click **Update Now!**, or run `php bin/leantime db:migrate`. The command line updater doesn't run this update. Until it's done, AI assistants connected through MCP and the mobile app can't reach Leantime.
@@ -213,7 +221,7 @@ The notes below are the changes that affect an upgrade. Changes for plugin devel
 
 ### 3.14
 
-- **Custom Fields** versions before 1.6.0 don't load. Update Custom Fields in **My Apps**.
+- **Custom Fields** versions before 1.6.0 don't load. Update Custom Fields in **My Apps** (from 3.19: the **Manage** tab of the **Plugins** page).
 - No database changes.
 
 ### 3.13
@@ -274,7 +282,7 @@ The notes below are the changes that affect an upgrade. Changes for plugin devel
 
 **The Update Database page shows "There was a problem updating your database".** See [What if a database update step fails?](#database-update-failed)
 
-**A plugin shows Not compatible.** Update it in **My Apps**. Leantime skipped it, so it doesn't stop the rest of Leantime.
+**A plugin shows Not compatible.** Update it on the **Manage** tab of the **Plugins** page (**My Apps** on 3.18 or older). Leantime skipped it, so it doesn't stop the rest of Leantime.
 
 **Pages show an error 500.** Check the log, then clear the caches:
 

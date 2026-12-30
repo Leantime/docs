@@ -16,7 +16,7 @@ Advanced Authentication lets your team sign in to a self-hosted Leantime with th
 
 ## What does it add?
 
-- **The Leantime Mobile app.** On a self-hosted server, the app for [iPhone](https://apps.apple.com/app/leantime-mobile/id6773767264) and [Android](https://play.google.com/store/apps/details?id=io.leantime.mobile) can't sign in without this plugin. That goes for passwords and for sign-in providers. With it, your team signs in on their phones and two-factor authentication works there too. You can also turn on phone notifications (see [Set up the mobile app on a self-hosted server](/installation/mobile-app-setup/)).
+- **The Leantime Mobile app.** On a self-hosted server, the app for [iPhone](https://apps.apple.com/app/leantime-mobile/id6773767264) and [Android](https://play.google.com/store/apps/details?id=io.leantime.mobile) can't sign in without this plugin. That goes for passwords and for sign-in providers. With it, your team signs in on their phones. Leantime's two-factor codes work there too for password sign-ins. You can also turn on phone notifications (see [Set up the mobile app on a self-hosted server](/installation/mobile-app-setup/)).
 - **Sign-in buttons for the accounts people already have:** Google, Microsoft, GitHub, GitLab, Gitea, Okta, Keycloak, Authentik, Auth0, PropelAuth and eduID.
 - **SAML 2.0 single sign-on**, for identity providers that use SAML. In the browser only for now: SAML isn't available in the mobile app yet.
 
@@ -30,12 +30,12 @@ No. You don't need to install it there: Leantime Cloud has its own sign-in. Adva
 
 - **Leantime version:** 3.10.2 or later, for Advanced Authentication 1.3.1 and later. The mobile app's provider buttons need Leantime 3.10.2 or later and Advanced Authentication 1.4.0 or later. To check your Leantime version, click the **?** (help) icon at the top right. The version is under **System**.
 - **Get a license:** on the Leantime Marketplace it's called [Advanced Authentication](https://marketplace.leantime.io/product/advanced-auth/). The license is sized by the number of users in your Leantime (see [What counts as a user?](/installation/plugin-licenses/#what-does-up-to-3-users-mean)).
-- **Install it** from **Company → Leantime Apps** with the license key (see [Installing from the Marketplace](/installation/plugin-installation/#installing-from-the-marketplace)), or upload it by hand (see [Manual plugin installation](/installation/plugin-installation/#manual-plugin-installation)).
+- **Install it** from **Company → Plugins** (**Leantime Apps** on 3.18 or older) with the license key (see [Installing from the Marketplace](/installation/plugin-installation/#installing-from-the-marketplace)), or upload it by hand (see [Manual plugin installation](/installation/plugin-installation/#manual-plugin-installation)).
 - **Set up your sign-in providers** in `config/.env`, as described below. The plugin has no scheduled jobs.
 
 ## How do I keep it up to date?
 
-Leantime checks the marketplace for plugin updates every day and tells administrators. To have minor updates installed for you, turn on **Update plugins automatically** in **My Apps** (see [How do plugin updates work?](/installation/plugin-licenses/#how-do-plugin-updates-work)). With Leantime 3.16 or later, use Advanced Authentication 1.5.0 or later. With it, signing in with a provider also works when an AI assistant connects to Leantime. Before you update Leantime itself, check that your Advanced Authentication version supports the new release (see [What happens to plugins when I update Leantime?](/installation/plugin-licenses/#what-happens-to-plugins-when-i-update-leantime)).
+Leantime checks the marketplace for plugin updates every day and tells administrators. To have minor updates installed for you, turn on **Update plugins automatically** under **Plugin settings** on the **Plugins** page, or in **My Apps** on 3.18 or older (see [How do plugin updates work?](/installation/plugin-licenses/#how-do-plugin-updates-work)). With Leantime 3.16 or later, use Advanced Authentication 1.5.0 or later. With it, signing in with a provider also works when an AI assistant connects to Leantime. Before you update Leantime itself, check that your Advanced Authentication version supports the new release (see [What happens to plugins when I update Leantime?](/installation/plugin-licenses/#what-happens-to-plugins-when-i-update-leantime)).
 
 ## Who can use it?
 
@@ -82,7 +82,7 @@ In AdvancedAuth 1.4.1 and earlier, switching a provider off only hides its butto
 
 4. Open the login page in a private window. A button for the provider appears below the login form.
 
-   ![The login page with Google and Microsoft buttons under Or login with](/_images/plugins/leantime-advanced-auth-login-buttons.webp)
+   ![The login page with Google and Microsoft buttons below the sign-in form](/_images/plugins/leantime-advanced-auth-login-buttons.webp)
 
 ## How users are matched
 
@@ -103,7 +103,11 @@ Leantime refuses a login when the provider reports the email as unverified. If y
 
 If a user's email changes at the provider, Leantime no longer recognizes them: they get a new account (or are refused). Update their email in Leantime first.
 
-Leantime's own two-factor authentication still applies after a provider login.
+## Do people still need Leantime's two-factor code?
+
+Not when they sign in through a provider. From Advanced Authentication 1.6.1 on Leantime 3.19.1, a sign-in through Google, Microsoft, SAML or another provider doesn't ask for Leantime's own two-factor code. The provider handles that step, so turn on its second step there. Sign-ins with a password or LDAP still ask for the code.
+
+Older versions of the plugin ask for the code after the provider sign-in. Leantime's built-in OpenID Connect (OIDC) sign-in changes with Leantime 3.19.1 alone.
 
 ## Authentication Settings
 
@@ -125,7 +129,7 @@ If `LEAN_APP_URL` isn't set, the website and the command line use separate setti
 
 ## Mobile app sign-in
 
-With AdvancedAuth 1.4.0 or later on Leantime 3.10.2 or later, the Leantime mobile app shows a button for each enabled provider on its login screen. You don't need to configure anything else: the app uses the same callback URL as the browser. Leantime's two-factor authentication applies in the app too. SAML 2.0 isn't available in the mobile app yet. Everything else the server needs for the app is in [Set up the mobile app on a self-hosted server](/installation/mobile-app-setup/).
+With AdvancedAuth 1.4.0 or later on Leantime 3.10.2 or later, the Leantime mobile app shows a button for each enabled provider on its login screen. You don't need to configure anything else: the app uses the same callback URL as the browser. The app doesn't ask for Leantime's two-factor code after a provider sign-in either (1.6.1 and later). SAML 2.0 isn't available in the mobile app yet. Everything else the server needs for the app is in [Set up the mobile app on a self-hosted server](/installation/mobile-app-setup/).
 
 ## Supported providers
 

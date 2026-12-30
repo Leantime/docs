@@ -16,7 +16,7 @@ This page is for people who use the [Leantime mobile app](/using-leantime/mobile
 
 ## What works on my Leantime version?
 
-Leantime 3.18 has everything. With 3.17, almost everything works. With 3.10.2 to 3.16, the everyday parts work. The app leaves out or changes the parts in the tables below.
+Leantime 3.18 and later have every feature. The best choice is 3.19.1 or later, because dates and phone notifications work better there (see [what each version adds](#which-leantime-update-adds-the-most)). With 3.17, almost everything works. With 3.10.2 to 3.16, the everyday parts work. The app leaves out or changes the parts in the tables below.
 
 - **Find your version** in the app under **You → Settings → About**. Below 3.17 it also says "Some features need Leantime 3.17 or newer. Your Leantime admin can update it."
 - **Your server needs the Advanced Authentication plugin** before the app can sign in. See [Which plugin versions do I need?](#which-plugin-versions-do-i-need)
@@ -32,7 +32,7 @@ Email and password work on every version from 3.10.2, also with a two-factor cod
 | **Sign in with SSO** (your own OpenID Connect provider) | 3.10.2 | Advanced Authentication | Sign in with email and password. | App 1.1.0 |
 | **Sign in with SSO** when Leantime runs in a folder, like `example.com/leantime` | 3.15.1 | Advanced Authentication | The button opens a page that doesn't exist. Sign in with email and password. | App 1.1.0 |
 | Google, Microsoft, GitHub and similar buttons, also in a folder | 3.10.2 | Advanced Authentication 1.4.0 or newer | With an older plugin there are no buttons. Sign in with email and password. | App 1.1.0 |
-| SSO when your account also uses a two-factor code | 3.13.0 | As in the rows above | Sign in with email, password and your code. The Google, Microsoft and similar buttons say: "This account uses a sign-in code. Sign in with your email and password instead, or ask your admin to update Leantime." | App 1.1.0 |
+| SSO when your account also uses a two-factor code. From 3.19.1 with Advanced Authentication 1.6.1, the app doesn't ask for Leantime's code after a company login. | 3.13.0 | As in the rows above | Sign in with email, password and your code. The Google, Microsoft and similar buttons say: "This account uses a sign-in code. Sign in with your email and password instead, or ask your admin to update Leantime." | App 1.1.0 |
 | Deactivating a person signs them out of the app | 3.15.1 | – | The person stays signed in. From 3.15.1 they see "Session Expired": "Your session has expired. Please sign in again." | App 1.1.0 |
 
 ## Which planning features need a newer Leantime?
@@ -113,11 +113,16 @@ The app needs Advanced Authentication on every self-hosted server. Notes and the
 
 | Plugin | Version | Works with Leantime |
 |---|---|---|
-| [Advanced Authentication](/plugins/advanced-authentication/) | 1.6.0 | 3.18 and up |
-| | 1.5.0 | 3.10.2 to 3.17. Leantime offers this version by itself on these Leantime versions. |
-| [Notes](/plugins/notes/) | 1.5.0 and newer | 3.13 and up |
+| [Advanced Authentication](/plugins/advanced-authentication/) | 1.6.1 | 3.19.1 and up |
+| | 1.6.0 | 3.18 and 3.19.0 |
+| | 1.5.0 | 3.10.2 to 3.17 |
+| [Notes](/plugins/notes/) | 1.6.0 and newer | 3.19 and up |
+| | 1.5.0 | 3.13 to 3.18 |
 | | 1.4.5 | 3.10.2 to 3.12 |
-| [Weekly Planner](/plugins/weekly-planner/) | 1.0.0 and newer | 3.17 and up |
+| [Weekly Planner](/plugins/weekly-planner/) | 1.0.2 and newer | 3.19 and up |
+| | 1.0.0 | 3.17 and 3.18 |
+
+When you add or update a plugin, Leantime asks for a version that fits your Leantime.
 
 ## Which Leantime update adds the most?
 
@@ -128,6 +133,8 @@ Update to the newest Leantime you can (see [Upgrade Leantime](/installation/upgr
 - **3.16:** phone notifications only for what involves you.
 - **3.17:** planning without changing due dates, the morning summary, **Remind me** and **See everything coming up**.
 - **3.18:** the weekly summary, and **Done Today** counts only your own work.
+- **3.19:** phone notifications also work on servers first installed with 3.9 to 3.12.
+- **3.19.1:** a date you pick in the app is always saved on that day, in every time zone. The app doesn't ask for Leantime's two-factor code after a company login (with Advanced Authentication 1.6.1).
 
 This page is based on the app's code and each Leantime release. Not every older version was tried on a real server.
 
