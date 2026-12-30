@@ -32,7 +32,7 @@ When your workspace can start a trial, the Billing page shows **You're eligible 
 
 Add a card during the trial and you get two more weeks free: a full month in total. When the free month ends, your card is charged and your plan renews.
 
-During the trial you can use L.E.O. (Leantime's AI), the API and the plugins Strategy Pro, Programs, Notes, Whiteboards, Pomodoro and Custom Fields. There's no limit on projects or to-dos, during the trial or after.
+During the trial you can use L.E.O. (Leantime's AI), the API and every plugin except Advanced Authentication: Strategy Pro, Programs, Notes, Whiteboards, Pomodoro, Custom Fields, Recurring Tasks, the Weekly Planner, Custom Roles and the MCP Server. They stay on with a paid plan. There's no limit on projects or to-dos, during the trial or after.
 
 Without a card, choose a plan to keep going after the trial (see [How do I choose or change my plan?](#how-do-i-choose-or-change-my-plan)). If the trial ends without one, see [What happens to an inactive workspace?](#what-happens-to-an-inactive-workspace)
 
@@ -40,7 +40,7 @@ Without a card, choose a plan to keep going after the trial (see [How do I choos
 
 1. On the Billing page, click **Pick a Plan**. If you already have a plan, the button says **Change Plan**.
 2. **How big is your team?** Choose the number of users.
-3. **Choose your plan,** and **Monthly** or **Yearly**. Yearly billing costs less.
+3. **Choose your plan,** and **Monthly** or **Yearly**. Yearly billing costs less. To see what Cloud costs for your team size, see [What Leantime costs for your team](/getting-started/prices/).
 4. Check the **Change Summary**. It shows your current plan next to the new one. Then confirm. You enter or confirm your card on a secure Stripe page.
 
 You pay for each user. To add more people than your plan has, raise the number of users with **Change Plan** first.
