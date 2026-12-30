@@ -92,7 +92,7 @@ Set up the team first, then let the import do the rest. It takes a few minutes, 
 
 1. **Add the team.** Invite everyone who has issues assigned in Jira (see [How do I add someone to Leantime?](/using-leantime/user-management/#how-do-i-add-someone-to-leantime)). The import finds people by email, or by full name. Jira exports display names, so each person's first and last name in Leantime must match their Jira name. Two people with the same name aren't matched. The import flags them.
 2. **Create the project** with the same name as in Jira. Add the team to it. Or let the import create the project for you. It offers to when a Jira project isn't in Leantime yet.
-3. **Check the statuses.** Every project starts with New, Blocked, In Progress, Waiting for Approval and Done. Rename or add statuses if your team needs them, but keep the list short.
+3. **Check the statuses.** Every project starts with New, Blocked, In Progress, Waiting for Approval and Done. Rename or add statuses if your team needs them, but keep the list short. From Leantime 3.19, the import can also add a status your project doesn't have yet. It asks you first.
 4. **Leave epics and sprints to the import.** It can turn epics into milestones and create the sprints your issues were in. Jira's export has no sprint dates, so each new sprint takes its dates from its issues. Check them after the import.
 
 ## How do I bring my Jira issues over?
@@ -118,11 +118,11 @@ Most of an issue comes over. These parts don't, or need a step from you:
 | **Comments and attachments** | Set the Comment columns to **Keep in the description** when you match the columns. Their text lands at the end of the description, as Jira wrote it in the export. Attachment columns only hold links into Jira, so upload files that are still needed to the to-do's **Files**. |
 | **The reporter and creator** | Each to-do shows the person who imported it under **Created by**. A new to-do keeps Jira's created date. An update keeps the to-do's own. |
 | **Issue links** | Use the **Blocked** status, or milestone dependencies, for work that waits on other work. |
-| **Fix versions** | Create a milestone for each release and move its to-dos in. |
+| **Fix versions** | A to-do has one milestone. If your epics became milestones, use a tag for the release, like `release-2.4`, so each to-do stays in its epic. If they didn't, create a milestone for each release and move its to-dos in. |
 | **Watchers** | Add the people who need to follow a to-do as **Collaborators**. |
 | **Work logs and time spent** | Time logged in Jira stays there. Log new time in Leantime. |
 | **Updated and resolved dates, and rank** | These stay in Jira. Leantime sets its own as people work. |
-| **Other custom fields** | For fields like Team, choose **Keep in the description**. To keep them as fields, set them up with the [Custom Fields](/using-leantime/custom-fields/) plugin first. |
+| **Other custom fields** | For fields like Team, choose **Keep in the description**. To keep them as fields, use the [Custom Fields](/using-leantime/custom-fields/#can-i-import-custom-field-values) plugin. Then you can match the column to a field, or make a new field from it. |
 
 ## Tips for switching
 
