@@ -76,7 +76,7 @@ The assistant creates the focus area and a goal for each outcome, with its start
 
 ## Build the Logic Model board
 
-Open the strategy's **Logic Model** in Leantime once, so the board exists. Then ask:
+With Strategy Pro 1.8.0 or later, the assistant makes the board itself when it's missing. On older versions, open the strategy's **Logic Model** in Leantime once first. That makes the board. Then ask:
 
 ```
 Fill the Logic Model board of "Riverside Reading" from the table:

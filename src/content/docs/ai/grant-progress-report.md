@@ -52,6 +52,25 @@ If your funder has a form, paste its questions in and ask the assistant to answe
 
 ![A program's report in Leantime for the quarter: 2 of 4 milestones completed, 2 of 3 goals on track, 26 hours logged, a goal at risk and what the team is saying](/_images/ai/leantime-ai-program-report.webp)
 
+## Check the budget before you report
+
+With the Programs plugin, the assistant can also check the grant's budget lines. Update what's spent on each line first. Leantime doesn't take spending from your accounting. Then ask:
+
+```
+Check the budget of the program "Community Food Access grant 2027".
+Which lines are 90% spent or more, and which are behind? We're halfway
+through the grant year. Classes start in March. Write it as three
+sentences for the report.
+```
+
+The assistant reads each line, what's budgeted and what's spent. It writes something like:
+
+> We have spent $28,500 of $40,000 (71%). The pantry coordinator salary is 93% spent with six months to go. Class supplies are 15% spent because the classes start in March.
+
+The assistant only writes what Leantime and your prompt tell it. Decisions, like moving funds between lines, are yours to add.
+
+A line is **at-risk** once 90% or more of it is spent. That's the same as on the program's **Budget** tab. See [How do I track the program's budget?](/using-leantime/programs/#how-do-i-track-the-programs-budget)
+
 ## Post it on the program
 
 When the draft is right, say "Post it, status green." The report shows under the program's status updates. Next quarter's report starts from it. The program's **Report** also shows it under **What the team is saying**.
