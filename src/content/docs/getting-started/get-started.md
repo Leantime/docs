@@ -20,7 +20,7 @@ If you added a card, your plan starts when the free month ends, and your card is
 
 Leantime Cloud has no free plan. It starts with a free two-week trial. Add a card and you get a full month free, then your paid plan starts on its own. Without a card, you choose a plan when the trial ends. Plans don't limit projects or to-dos (see [Billing on Leantime Cloud](/using-leantime/cloud-billing/)).
 
-The open source edition is free: you can host it yourself at no cost, for as many people as you like. Paid plugins and support are optional.
+The open source edition is free: you can host it yourself at no cost, for as many people as you like. Paid plugins and support are optional. See [what's free and what each plugin adds](/getting-started/compare-open-source-and-cloud/), or read the overview of [open source project management with Leantime](https://leantime.io/all-about-open-source-project-management/).
 
 ## How do I install Leantime on my own server?
 
@@ -33,6 +33,20 @@ The open source edition is free: you can host it yourself at no cost, for as man
 The open source edition is free under the AGPLv3 license. You can move a self-hosted Leantime to Cloud later.
 
 Would you rather not install it yourself? Leantime can install it for you, or install and maintain it (see [Can someone install Leantime for me?](/installation/installation-types/#can-someone-install-leantime-for-me)).
+
+## What happens when I first sign in?
+
+From Leantime 3.19, you pick how Leantime looks and reads before you start. There are five short screens with one question each. A small preview of My Work shows each choice:
+
+1. **Account:** your name, your role and a password.
+2. **Light or dark.**
+3. **How much on screen:** **Full colour**, or **Calm** with fewer colors and shadows.
+4. **Text:** **Standard**, **Easier to read** or **Handwritten**.
+5. **Background:** the color behind your work.
+
+Click **Continue** after each one. **Skip to My Work** finishes right away and keeps the defaults for the rest. Only you see these choices. Change them any time under **Theme** in your account settings. Your work hours are on the **Settings** tab there (see [How do I set my work hours?](/using-leantime/account-settings/#how-do-i-set-my-work-hours)). People you invite see the same screens when they accept.
+
+Leantime also makes an empty project called **My Project**, so you can put your own work in it right away. Rename it, add your first to-dos or make more projects. Before Leantime 3.19, it came with sample work: a milestone, to-dos and a goal.
 
 ## What should I do first in Leantime?
 
