@@ -35,7 +35,7 @@ Open the project, open **Data Room** in the left menu and click **Reports**. The
 
 ## What's in Delivery Metrics?
 
-![Delivery Metrics: planned, remaining and logged hours, open to-dos, and the Cumulative Flow chart with its switch outlined](/_images/using-leantime/leantime-reports-cumulative-flow.webp)
+![Delivery Metrics: planned, remaining and logged hours, open to-dos, the Sprint Burndown, and the Cumulative Flow chart with its switch outlined](/_images/using-leantime/leantime-reports-cumulative-flow.webp)
 
 - **Summary:** planned hours, hours left, logged hours and open to-dos.
 - **Cumulative Flow:** how many to-dos were new, in progress and done on each day. Switch between **Number of To-Dos**, **Effort** and **Hours** above the chart. A band that keeps growing while **Done** stays flat means work is piling up. See [how to read a cumulative flow diagram](/knowledge-base/cumulative-flow-diagram/#how-do-i-read-a-cumulative-flow-diagram).

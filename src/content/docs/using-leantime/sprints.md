@@ -29,7 +29,7 @@ Click the name next to **To-Dos** at the top of the page. The menu has:
 - **Backlog:** the to-dos that aren't in any sprint.
 - **Each sprint,** with its dates.
 
-![The To-Dos sprint menu (outlined): Create Sprint, All To-Dos, Backlog, and the current sprint with its dates](/_images/using-leantime/leantime-sprint-menu.webp)
+![The To-Dos sprint menu (outlined): Create Sprint, All To-Dos, Backlog, and two sprints with their dates](/_images/using-leantime/leantime-sprint-menu.webp)
 
 Your choice applies to the Kanban, Table and List views. Leantime keeps it while you move around. The number of to-dos in the view shows at the top right.
 
