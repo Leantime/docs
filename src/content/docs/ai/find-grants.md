@@ -1,6 +1,6 @@
 ---
 title: "Find grants and track every deadline with AI"
-description: "Your AI assistant looks for grants that fit you. Leantime keeps each one with its deadline, the steps to apply and a reminder. You decide where to apply."
+description: "Your AI assistant finds grants, adds them to Leantime with the deadline, plans the steps and keeps the board up to date. You decide where to apply."
 head:
   - tag: title
     content: "Grant tracker and calendar: find grants with AI in Leantime"
@@ -24,9 +24,14 @@ glance:
   result: "Every grant you found on one board, with its deadline, the funder's page and the steps to apply"
 ---
 
-Finding a grant is only half of the work. You also check if you can apply, collect letters, write the budget and send it in on time. Your AI assistant can look for grants and set up the steps. Leantime keeps them all in one place. You decide where to apply.
+Your AI assistant can run most of the grant process for you in Leantime. It searches the web, adds each grant, sets the due date and plans the steps. You talk to it in a chat, and your grant board stays up to date.
 
-You don't need AI for the tracking. The board, the deadlines and the reminders work on their own.
+| The assistant does | You do |
+|---|---|
+| Searches for grants and adds them to Leantime | Say what you need money for |
+| Reads the funder's page and sets the due date | Decide which grants to apply for |
+| Plans the steps, letters and budget with dates | Check the due date and rules before you start |
+| Moves each grant along and tells you what's next | Write the application and send it |
 
 ![A Grants board in Leantime with the columns Found, Checking, Writing, Submitted, Awarded and Not this time, and one card for each grant](/_images/using-leantime/leantime-grant-tracker-board.webp)
 
@@ -55,18 +60,18 @@ Leave out names and details of clients and donors. What the assistant reads goes
 
 ## How do I find grants with AI?
 
-Ask an assistant that can search the web. Name the places where your funders post:
+Ask an assistant that can search the web. It adds what it finds to Leantime:
 
 ```
 Read the "About us" doc in my Grants project. Then search the web
 for open grants that fit. Look at Grants.gov and at foundations in
 Ohio. Skip any grant that's already in the project.
 
-Add a to-do in Found for each one, named "Funder: grant name". Add
-the amount, who can apply, why it fits and a link to the funder's
-own page. Set the due date only if the funder's own page shows it.
-If it doesn't, write "due date not confirmed". Don't fill in any
-form or contact anyone.
+Open the funder's own page for each grant. Check who can apply and
+the due date there. Then add a to-do in Found, named "Funder: grant
+name", with the amount, who can apply, why it fits and the link.
+Set the due date from the funder's page. If it isn't there, write
+"due date not confirmed". Don't fill in any form or contact anyone.
 ```
 
 Change the places to fit you:
@@ -79,41 +84,36 @@ Change the places to fit you:
 
 **No assistant finds every grant.** Keep the newsletters and people you already hear from. Add those grants to the same board.
 
-## How do I check that a grant is right for us?
+## How do I choose which grants to apply for?
 
-Open the funder's own page before you spend time on it. Check two things yourself:
+Ask the assistant to compare them, then tell it what you decided:
 
-- **Who can apply.** A grant can fit your work and still not be open to you.
-- **The due date,** with the hour and the time zone.
+```
+Which grants in Found fit us best? Compare the amount, the due date
+and what they ask for.
+```
 
-AI search can get the due date wrong. When we tested this in December 2026, the search results showed three different deadlines for one US food program. The funder's own page had no 2027 deadline yet.
+```
+Move Maple Street Foundation to Writing. The European Commission
+grant needs three organizations in three countries, so move it to
+Not this time and add the reason as a comment.
+```
+
+The reason helps next year, when the same grant comes back.
+
+**Before you start writing, open the funder's page yourself.** Check who can apply and the due date, with the hour and the time zone. Web search can get dates wrong. When we tested this in December 2026, the search results showed three different deadlines for one US food program. The funder's own page had no 2027 deadline yet.
+
+Is the date different? Tell the assistant, and it changes it in Leantime:
+
+```
+The Lakeshore Health Fund grant is due February 24, 2027 at 5 pm
+Eastern. Change the due date and add a comment that I checked it.
+```
 
 Two rules that surprise people:
 
 - **Small businesses in the US:** the Small Business Administration [doesn't give grants to start or grow a business](https://www.sba.gov/funding-programs/grants). Some research grants are open to small businesses.
 - **Horizon Europe:** most projects need at least three organizations from three different countries. The call says what applies.
-
-Then tell the assistant what you decided:
-
-```
-The European Commission grant needs three organizations in three
-countries. Move it to Not this time and add the reason as a comment.
-Move Maple Street Foundation to Writing.
-```
-
-The reason helps next year, when the same grant comes back.
-
-### How do I set the due date in Leantime?
-
-Tell the assistant the date you saw on the funder's page:
-
-```
-I checked the Lakeshore Health Fund grant. It's due February 24,
-2027 at 5 pm Eastern. Set that as the due date and add a comment
-that I checked it on the funder's page.
-```
-
-Or open the to-do in Leantime and change the due date yourself. The reminders and your calendar use this date, so set it before you plan the steps.
 
 ## How do I plan the steps before a grant deadline?
 
@@ -134,6 +134,46 @@ Remind me more often about the grant itself.
 
 A grant with **more** reminders shows in your morning summary for the three days before it's due (see [Reminders and the morning summary](/using-leantime/reminders/)).
 
+## How do I keep the grants up to date?
+
+Tell the assistant what happened. It changes the to-dos for you:
+
+```
+We sent in the Maple Street Foundation application today. Move it to
+Submitted, set its steps to Done and note that they answer by May 14.
+Add a step with the status New: ask for news on May 17.
+```
+
+Ask where things stand any time:
+
+```
+Where do our grants stand? List each one with its stage, its due
+date and the next step.
+```
+
+If your assistant can also read your email, it can pick up answers from funders:
+
+```
+Check my email for answers about the grants in my Grants project. For
+each one, tell me what it says and which stage it belongs in. After
+my OK, move the grant and add a comment. Don't reply to anything.
+```
+
+## Can this run on its own every week?
+
+Yes, if your assistant can work on a schedule. Ask once (see [Have your AI assistant check in on a schedule](/ai/assistant-on-a-schedule/)):
+
+```
+Every Monday at 8:00, search for new open grants that fit the
+"About us" doc in my Grants project. Skip any grant that's already
+in the project, also the ones in Not this time. Check the due date
+on the funder's own page and add new ones to Found. Then list what's
+due in the next 30 days and which steps are late. Don't fill in any
+form or contact anyone. If nothing is new, tell me in one line.
+```
+
+On Monday, the new grants are on your board and the list is in your chat.
+
 ## Can AI write the grant application?
 
 It depends on the funder. Read their rules before you use AI for any of the text. Three examples, checked in December 2026:
@@ -146,22 +186,9 @@ It depends on the funder. Read their rules before you use AI for any of the text
 
 This guide uses AI to find grants and plan the work. The words in your application stay yours.
 
-## How do I check for new grants every week?
-
-Put the search on a schedule (see [Have your AI assistant check in on a schedule](/ai/assistant-on-a-schedule/)):
-
-```
-Every Monday at 8:00, search for new open grants that fit the
-"About us" doc in my Grants project. Skip any grant that's already
-in the project, also the ones in Not this time. Add new ones to
-Found with the funder's own page. Then list what's due in the next
-30 days. Don't fill in any form or contact anyone. If nothing is
-new, tell me in one line.
-```
-
 ## What do I do when we get the grant?
 
-Move it to **Awarded**. Then [set up the new grant](/ai/set-up-a-new-grant/) with its projects, budget and people. From then on, [track every grant across your programs](/ai/grant-tracking/).
+Move it to **Awarded**. Then ask the assistant to [set up the new grant](/ai/set-up-a-new-grant/) with its projects, budget and people. From then on, [track every grant across your programs](/ai/grant-tracking/).
 
 ## What can go wrong?
 
@@ -172,6 +199,10 @@ Move it to **Awarded**. Then [set up the new grant](/ai/set-up-a-new-grant/) wit
 - **A page tells the assistant what to do.** Web pages can hide instructions. Keep "don't fill in any form or contact anyone" in your request, and keep approvals on.
 
 ## Questions people ask
+
+### Can I track grants in Leantime without AI?
+
+Yes. The board, the due dates and the reminders work without an assistant. You add and move the grants yourself.
 
 ### What is a grant tracker?
 
