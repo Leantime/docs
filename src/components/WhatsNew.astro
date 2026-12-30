@@ -44,6 +44,13 @@ const asked = items.filter((i) => i.requested);
 const steps = [...(data.steps as Step[])].sort((a, b) => cmp(a.since, b.since));
 // Each plugin's newest release; every release is on the Plugin updates page.
 const plugins = pluginHistory().map((p) => ({ name: p.name, link: p.link, ...p.releases[0] }));
+// The newest release, patch included (3.19.1), from the release dates. "latest" is its minor
+// version (3.19), the last option in the version picker.
+const latestRelease = Object.keys(data.released).reduce((a, b) => {
+	const x = a.split('.').map(Number), y = b.split('.').map(Number);
+	for (let i = 0; i < 3; i++) if (x[i] !== y[i]) return x[i] > y[i] ? a : b;
+	return a;
+});
 const mobile = ((data as { mobile?: MobileEntry[] }).mobile ?? []).slice().sort((a, b) => b.released.localeCompare(a.released) || (b.update ?? 0) - (a.update ?? 0));
 // As the app's own What's new sheet names it: "Version 1.1.0 update 4".
 const appVersion = (m: MobileEntry) => `App ${m.version}${m.update ? ` update ${m.update}` : ''}`;
@@ -59,7 +66,7 @@ const esc = (s: string) => s.replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&l
 const fmt = (s: string) => esc(s).replace(/`([^`]+)`/g, '<code>$1</code>');
 ---
 
-<div class="lt-wn not-content" data-latest={data.latest} data-oldest={data.oldest}>
+<div class="lt-wn not-content" data-latest={data.latest} data-latest-release={latestRelease} data-oldest={data.oldest}>
 	<div class="lt-wn-pick" hidden>
 		<label for="lt-wn-version">My Leantime version is:</label>
 		<select id="lt-wn-version">
@@ -159,7 +166,7 @@ const fmt = (s: string) => esc(s).replace(/`([^`]+)`/g, '<code>$1</code>');
 	<p class="lt-wn-meta-text lt-wn-more">Every detail is in the <a href="https://github.com/Leantime/leantime/releases">release notes on GitHub</a>. To hear about each new release, follow the <a href="/whats-new/rss.xml">RSS feed</a> in a feed reader, Slack or Discord.</p>
 
 	<section class="lt-wn-upgrade" aria-labelledby="lt-wn-upgrade-title" data-upgrade>
-		<h2 class="lt-wn-section-title" id="lt-wn-upgrade-title" data-upgrade-title>Getting to Leantime {data.latest}</h2>
+		<h2 class="lt-wn-section-title" id="lt-wn-upgrade-title" data-upgrade-title>Getting to Leantime {latestRelease}</h2>
 		<p>One upgrade takes you straight there. You don't need the versions in between.<span data-old-version hidden> On Leantime 2.x? Read <a href="/installation/upgrade-guide/#from-2x-to-3x">From 2.x to 3.x</a> first.</span></p>
 		<ol class="lt-wn-easy">
 			<li><strong>Back up</strong> your database and files (see <a href="/installation/backup-restore/">Backup and restore</a>).</li>
@@ -184,7 +191,7 @@ const fmt = (s: string) => esc(s).replace(/`([^`]+)`/g, '<code>$1</code>');
 				</ol>
 			</div>
 		</details>
-		<p class="lt-wn-upgrade-links"><a href="https://github.com/Leantime/leantime/releases/latest">Download Leantime {data.latest}</a> <span aria-hidden="true">·</span> <a href="/installation/upgrade-guide/">Full upgrade guide</a></p>
+		<p class="lt-wn-upgrade-links"><a href="https://github.com/Leantime/leantime/releases/latest">Download Leantime {latestRelease}</a> <span aria-hidden="true">·</span> <a href="/installation/upgrade-guide/">Full upgrade guide</a></p>
 		<p class="lt-wn-meta-text">Need a hand? Ask the <a href="https://discord.gg/4zMzJtAq9z">Leantime community on Discord</a>, or see the <a href="https://marketplace.leantime.io/product-category/services/">Leantime team's paid services</a>. On Leantime Cloud you're always on the latest version.</p>
 	</section>
 </div>
@@ -192,7 +199,8 @@ const fmt = (s: string) => esc(s).replace(/`([^`]+)`/g, '<code>$1</code>');
 <script>
 	const root = document.querySelector<HTMLElement>('.lt-wn');
 	if (root) {
-		const latest = root.dataset.latest!;
+		const latestMinor = root.dataset.latest!;
+		const latest = root.dataset.latestRelease!;
 		const oldest = root.dataset.oldest!;
 		const $ = <T extends Element = HTMLElement>(s: string) => root.querySelector<T>(s)!;
 		const $$ = <T extends Element = HTMLElement>(s: string) => [...root.querySelectorAll<T>(s)];
@@ -348,7 +356,7 @@ const fmt = (s: string) => esc(s).replace(/`([^`]+)`/g, '<code>$1</code>');
 		if (from) {
 			const m = minor(from);
 			const options = [...select.options].map((o) => o.value).filter(Boolean);
-			select.value = options.includes(m) ? m : cmp(m, options[0]) < 0 ? options[0] : cmp(m, latest) > 0 ? latest : '';
+			select.value = options.includes(m) ? m : cmp(m, options[0]) < 0 ? options[0] : cmp(m, latestMinor) > 0 ? latestMinor : '';
 		}
 		show(from);
 		openFromHash();
