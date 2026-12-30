@@ -18,7 +18,7 @@ glance:
 
 Leantime supports multiple authentication methods to integrate with your organization's identity infrastructure. This guide covers OpenID Connect (OIDC) and LDAP configuration.
 
-To compare providers, find a tested setup guide, or look up an error message, see [Single sign-on for Leantime: choose a provider](/installation/sign-in-providers/).
+To compare providers or look up an error message, see [Single sign-on for Leantime: choose a provider](/installation/sign-in-providers/).
 
 ## Authentication Methods Overview
 

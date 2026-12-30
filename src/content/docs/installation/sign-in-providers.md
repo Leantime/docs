@@ -25,7 +25,7 @@ Each guide was tested with a real sign-in. Most providers need one or two settin
 | Keycloak | [Keycloak SSO](/installation/keycloak-sso/) | Mark users' emails as verified | Keycloak 26.8 |
 | Authentik | [Authentik SSO](/installation/authentik-sso/) | A custom email mapping that sends verified emails | Authentik 2026.11 |
 | Nextcloud | [Sign in with Nextcloud](/installation/nextcloud-sso/) | Two settings in the OIDC Identity Provider app | Nextcloud 35 |
-| Pocket ID | [Pocket ID SSO](/installation/pocket-id-sso/) | HTTPS on both sides, choose who may sign in, let only admins set email addresses, then treat them as verified | Pocket ID 3.3 |
+| Pocket ID | [Pocket ID SSO](/installation/pocket-id-sso/) | HTTPS on both sides. Choose who may sign in. Let only admins set email addresses, then treat them as verified. | Pocket ID 3.3 |
 | Kanidm | [Kanidm SSO](/installation/kanidm-sso/) | Switch the client to RS256 | Kanidm 1.12 |
 | Authelia | [Authelia SSO](/installation/authelia-sso/) | `client_secret_post` and a claims policy | Authelia 4.39 |
 | lldap, OpenLDAP | [LDAP sign-in](/installation/ldap-sso/) | OpenLDAP only: memberOf overlay and an access rule, for roles from groups | lldap 0.6, OpenLDAP 2.6 |
