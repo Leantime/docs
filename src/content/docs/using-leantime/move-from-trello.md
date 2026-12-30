@@ -20,12 +20,12 @@ glance:
 
 There are two ways to move a Trello board into Leantime:
 
-| Way | Works for | Best for |
-|---|---|---|
-| [Export the board and import it](#move-a-board-with-the-import) | Any Trello board | Most boards. You see a preview before anything is saved. |
-| [Let an AI assistant copy it](#let-an-ai-assistant-copy-your-boards) | Any Trello board | Many boards at once, or comments you want as comments |
+| Way | Best for |
+|---|---|
+| [Export the board and import it](#move-a-board-with-the-import) | Most boards. You see a preview before anything is saved. |
+| [Let an AI assistant copy it](#let-an-ai-assistant-copy-your-boards) | Many boards at once, or comments you want as comments |
 
-Both ways bring one board into one Leantime project. Start with your smallest board and check it. Then move the rest.
+Both ways work for any Trello board. They bring one board into one Leantime project. Start with your smallest board and check it. Then move the rest.
 
 ## How does a Trello board look in Leantime?
 
@@ -50,7 +50,7 @@ Most of a board moves. These parts stay in Trello:
 
 - **Automations and Power-Ups.** Trello's automations (Butler rules) and Power-Ups don't move to any other tool. Write down the ones you use. For cards that come back on a schedule, use [repeating to-dos](/using-leantime/task-management/#how-do-i-make-a-to-do-repeat) in Leantime.
 - **Attachments.** Files on Trello cards don't come across. Download the ones you need first.
-- **Comments, unless you ask for them.** The import can keep their text in the to-do's description (see step 3 [below](#move-a-board-with-the-import)). An AI assistant can copy them as comments.
+- **Comments, unless you ask for them.** The import can keep their text in the to-do's description (see step 3 [below](#move-a-board-with-the-import)). An AI assistant can copy comments as comments. Trello's export holds only the board's 1,000 most recent actions, and each comment is one of them. So on a busy or older board, the oldest comments can be missing.
 
 ## Before you start
 
@@ -63,7 +63,7 @@ Most of a board moves. These parts stay in Trello:
 2. **Open the import in Leantime.** In the company menu, open **Administration → Integrations**. Under **CSV & Excel Import**, click **Import CSV or Excel** and drop the file on the page. Leantime shows **Trello board** and the number of rows. Click **Next: match columns**.
 
    ![The File step for a Trello board: 14 rows, notes about 2 archived cards and 1 link card, To-Dos picked, and the first rows with a list, cards and checklist items](/_images/using-leantime/leantime-import-trello-file.webp)
-3. **Match the columns.** Click **Match the columns for me**. Leantime says **Matched as an export from Trello** and fills in the columns. Want to keep the comments? Set **Comments** to **Keep in the description**. Then click **Next: check rows**.
+3. **Match the columns.** Click **Match the columns for me**. Leantime says **Matched as an export from Trello** and fills in the columns. Want to keep the comments? Set **Comments** to **Keep in the description**. This keeps the comments in the file, which [may not be all of them](#what-doesnt-move-from-trello). Then click **Next: check rows**.
 4. **Say what the lists are.** Leantime asks **What are this board's lists?** Choose **Steps the work moves through** for lists like To Do and Doing. Choose **Groups of work** for lists like a phase or a topic. If every list has a name Leantime knows, it doesn't ask.
 
    ![Question 1: What are this board's lists?, with Steps the work moves through and Groups of work](/_images/using-leantime/leantime-import-trello-lists.webp)

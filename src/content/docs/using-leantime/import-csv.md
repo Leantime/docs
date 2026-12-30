@@ -83,7 +83,7 @@ Leantime shows what it found. That's the format, the sheet, the number of rows a
 
 ![An Excel file with Change open: the Sheet and Headings are on row controls, with row 3 taken as the headings](/_images/using-leantime/leantime-import-excel-sheet.webp)
 
-- **Files:** CSV, an Excel Workbook (`.xlsx`) or a Trello board (`.json`), up to 500,000 cells. A CSV can be separated by commas, semicolons, tabs or pipes. A Trello board's JSON export works too, up to 20 MB.
+- **Files:** CSV, an Excel Workbook (`.xlsx`) or a Trello board (`.json`, up to 20 MB), up to 500,000 cells. A CSV can be separated by commas, semicolons, tabs or pipes.
 - **Older Excel files** (`.xls`) aren't accepted. In Excel, save the file as an **Excel Workbook (.xlsx)** or as **CSV UTF-8** first.
 - **Your file is deleted** from Leantime after 24 hours.
 
@@ -284,6 +284,8 @@ When every list has a name Leantime knows, the lists become statuses without a q
 **Archived cards** come in as archived to-dos. They stay off the board, and you can bring them back like any archived to-do. The **File** step says how many there are.
 
 **Want to keep the comments?** On the **Match** step, set **Comments** to **Keep in the description**. Their text goes at the end of the to-do's description. You can do the same for **Other members** and **Checklist** (the checklist's name).
+
+**Older comments can be missing.** Trello's export holds only the board's 1,000 most recent actions, and each comment is one of them (see Trello's [Export data from Trello](https://support.atlassian.com/trello/docs/exporting-data-from-trello/)).
 
 **Not imported:** attachments. Download the ones you need from Trello.
 
