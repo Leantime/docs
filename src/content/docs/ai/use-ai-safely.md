@@ -79,6 +79,29 @@ Everything the assistant reads becomes part of your conversation with your AI pr
 
 - **Check that this is allowed for your team,** for example in client work or with health data.
 - **With several assistants, there are several providers.** Each one sees what its assistant reads.
+- **Don't want a provider at all?** Run the AI yourself.
+
+## What if you run the AI yourself?
+
+Then there is no AI provider. Apps like [LM Studio](/installation/leantime-mcp/#lm-studio) and [Open WebUI](/installation/leantime-mcp/#open-webui) can use a model on your own computer or server. Your Leantime doesn't have to be open to the internet for this.
+
+**What stays with you:** your questions, the answers and everything the assistant reads in Leantime. We tested both apps with no internet connection, and they kept working.
+
+**What can still leave:** some of these apps also offer models that run in the cloud, web search and other connections. Data you use with those goes to that service. Check that the model you picked runs on your computer.
+
+Running it yourself keeps your data private. It doesn't make the assistant more careful:
+
+- **Check if it asks before it changes something.** LM Studio does from the start. Open WebUI doesn't until you set it up (see [Does Open WebUI ask before it changes something?](/installation/leantime-mcp/#does-open-webui-ask-before-it-changes-something)).
+- **Check the dates.** Small models can get the year wrong. In our test, "January 9" was saved two years too early. Say the year: "due January 9, 2027".
+
+### Why should everyone connect as themselves?
+
+Because the assistant can do what the connected account can. When each person signs in with their own account, they see only their own projects. New to-dos and comments show the right name.
+
+**With one shared token, everyone works as the person who made it.** We tried this with two people, Anna and Ben. With Anna's token, Ben could read Anna's to-dos. The to-do that Ben added was saved under Anna's name.
+
+- **In Open WebUI,** choose **OAuth 2.1** when you add Leantime, so each person signs in.
+- **In LM Studio,** each person adds their own token on their own computer.
 
 ## Scheduled runs need clear limits
 
@@ -117,6 +140,10 @@ Yes, with the same care as any app that acts for you. Turn on approvals in your 
 ### What are the main MCP security risks?
 
 Three come up most. Hidden instructions in what the assistant reads. Servers you don't trust that steer your assistant. Tokens that leak. Each section above says how to guard against them.
+
+### Is a local AI safer than Claude or ChatGPT?
+
+It's more private, because your data doesn't go to an AI provider. It isn't safer in other ways. It can still change the wrong to-do or follow a hidden instruction. Keep approvals on for both.
 
 ### Can an AI agent see all my projects?
 
