@@ -72,7 +72,7 @@ It needs the facts a funder asks for. Write them in the **About us** doc:
 - **Where you work:** the city, the region and the country.
 - **Your yearly budget.** Some funders only take small or large groups.
 - **What you need money for,** and how much.
-- **What to skip,** like loans, very small grants or grants that ask you to add a lot of your own money.
+- **What to skip:** loans, very small grants or grants that ask for a lot of your own money.
 
 Leave out names and details of clients and donors. What the assistant reads goes to your AI provider (see [Know what goes to your AI provider](/ai/use-ai-safely/#know-what-goes-to-your-ai-provider)).
 
@@ -244,7 +244,7 @@ form or contact anyone. If nothing is new, tell me in one line.
 
 On Monday, the new grants are on your board and the list is in your chat.
 
-**The first run may stop and ask you.** Adding a to-do needs your OK. In Claude, you can choose **Allow for all scheduled runs** for that one tool, and later runs won't wait for you. Keep asking for anything that deletes or sends.
+**The first run may stop and ask you.** Adding a to-do needs your OK. In Claude, you can choose **Allow for all scheduled runs** for that one tool. Later runs won't wait for you. Keep asking for anything that deletes or sends.
 
 ## Can AI write the grant application?
 
