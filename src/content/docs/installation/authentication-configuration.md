@@ -18,6 +18,8 @@ glance:
 
 Leantime supports multiple authentication methods to integrate with your organization's identity infrastructure. This guide covers OpenID Connect (OIDC) and LDAP configuration.
 
+To compare providers or look up an error message, see [Single sign-on for Leantime: choose a provider](/installation/sign-in-providers/).
+
 ## Authentication Methods Overview
 
 | Method | Best For | Requirements |
@@ -103,12 +105,15 @@ For every step, see [Set up Authentik single sign-on](/installation/authentik-ss
 #### Authelia
 
 Set `LEAN_OIDC_PROVIDER_URL` to Authelia's address. In the client in `configuration.yml`, set `token_endpoint_auth_method: 'client_secret_post'` and a claims policy that puts `email` in the ID token, or the login fails. For the full client block, see [Set up Authelia single sign-on](/installation/authelia-sso/).
+
 #### Kanidm
 
 Set `LEAN_OIDC_PROVIDER_URL` to `https://idm.example.com/oauth2/openid/<client name>`. Kanidm signs with ES256 by default, which Leantime rejects: run `kanidm system oauth2 warning-enable-legacy-crypto <client name>` to switch the client to RS256. Kanidm sends no first or last name, so set `LEAN_OIDC_FIELD_FIRSTNAME=name`. For every step, see [Set up Kanidm single sign-on](/installation/kanidm-sso/).
+
 #### Pocket ID
 
 Set `LEAN_OIDC_PROVIDER_URL` to Pocket ID's address (the client's **Issuer**). Pocket ID and Leantime both need `https://` addresses. A new client lets no one sign in until you choose who can on its **Access** tab. For every step, see [Set up Pocket ID single sign-on](/installation/pocket-id-sso/).
+
 #### Nextcloud
 
 Nextcloud can be the provider with its **OIDC Identity Provider** app. Set `LEAN_OIDC_PROVIDER_URL` to Nextcloud's address. In the app's settings, choose **Always include scope claims**, or the login fails. Addresses must also count as verified: choose **Set to always verified** only when administrators set everyone's address, and **Use Nextcloud account information** otherwise. For every step, see [Sign in to Leantime with Nextcloud](/installation/nextcloud-sso/).
