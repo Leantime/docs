@@ -16,7 +16,7 @@ glance:
     - "Authentik's admin interface"
     - "Leantime's `.env` file, or the Leantime container's environment"
     - "Leantime's login page, in a private browser window"
-  result: "An **OIDC Login** button on Leantime's login page that signs people in with Authentik. People who sign in for the first time get a Leantime account automatically, if you allow it."
+  result: "A **Sign in with OIDC** button on Leantime's login page that signs people in with Authentik. People who sign in for the first time get a Leantime account automatically, if you allow it."
 ---
 
 Your team can sign in to Leantime with their Authentik accounts. Leantime's built-in OpenID Connect (OIDC) support does it, so the web app needs no plugin.
@@ -37,7 +37,7 @@ Three addresses matter. Write yours down before you start:
 | Leantime's callback address | `https://projects.example.com/oidc/callback` | **Redirect URIs/Origins** in Authentik |
 | The application's issuer in Authentik | `https://auth.example.com/application/o/leantime/` | `LEAN_OIDC_PROVIDER_URL` in Leantime |
 
-When someone clicks **OIDC Login**, Leantime sends them to Authentik. They sign in there. Authentik sends them back to the callback address. Leantime then logs them in by their email address.
+When someone clicks **Sign in with OIDC**, Leantime sends them to Authentik. They sign in there. Authentik sends them back to the callback address. Leantime then logs them in by their email address.
 
 ## Step 1: Create the application in Authentik
 
@@ -102,7 +102,7 @@ Then apply the settings. With Docker Compose, run `docker compose up -d`. With `
 
 ## Step 4: Test it
 
-1. Open Leantime's login page in a private browser window. Below the login form you'll see **OIDC Login**.
+1. Open Leantime's login page in a private browser window. Below the login form you'll see **Sign in with OIDC** (**OIDC Login** before Leantime 3.19).
 2. Click it and sign in with an Authentik user who has an email address.
 3. Authentik asks once: "You're about to sign into Leantime." Click **Continue**. You land on the Leantime dashboard.
 4. As an administrator, open **Company → User Management** in Leantime. The new person is there with the default role. Change their role or add them to projects as usual.
@@ -125,7 +125,7 @@ The callback address in **Redirect URIs/Origins** doesn't match Leantime's. Chec
 
 The provider has no **Signing Key**, an elliptic-curve (EC) one, or an **Encryption Key**. Choose an RSA signing key, like **authentik Self-signed Certificate**, and leave **Encryption Key** empty.
 
-### Why doesn't the OIDC Login button appear?
+### Why doesn't the Sign in with OIDC button appear?
 
 `LEAN_OIDC_ENABLE` isn't `true`, or the container wasn't recreated after you changed `.env`.
 
