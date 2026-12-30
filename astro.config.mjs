@@ -440,6 +440,7 @@ export default defineConfig({
 								{ label: 'Email', slug: 'installation/email-configuration' },
 								{ label: 'Authentication', slug: 'installation/authentication-configuration' },
 								{ label: 'Keycloak SSO', slug: 'installation/keycloak-sso' },
+								{ label: 'Pocket ID SSO', slug: 'installation/pocket-id-sso' },
 								{ label: 'Nextcloud SSO', slug: 'installation/nextcloud-sso' },
 								{ label: 'Authentik SSO', slug: 'installation/authentik-sso' },
 								...menuEntries(['installation/reverse-proxy|Reverse proxy']), // appears once docs#102 is converted

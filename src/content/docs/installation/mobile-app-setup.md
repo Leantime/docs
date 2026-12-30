@@ -55,7 +55,7 @@ Once Advanced Authentication is enabled, people tap **Your own server** in the a
 
 They can sign in with their Leantime email and password, or with a company login:
 
-- **Sign in with SSO** shows when your server uses Leantime's built-in OpenID Connect login (see [Authentication](/installation/authentication-configuration/)), for example with Keycloak, Okta, Microsoft Entra ID or Authentik.
+- **Sign in with SSO** shows when your server uses Leantime's built-in OpenID Connect login (see [Authentication](/installation/authentication-configuration/)). It works with providers like Keycloak, Okta, Microsoft Entra ID, Authentik and [Pocket ID](/installation/pocket-id-sso/).
 - **A button per provider** shows for each provider you've set up in Advanced Authentication 1.4.0 or later, such as Google, Microsoft or GitHub.
 
 There's nothing extra to register with your login provider: the app uses the same callback address as the browser. From Leantime 3.19.1 with Advanced Authentication 1.6.1, the app doesn't ask for Leantime's two-factor code after the company login. Turn on a second step at your login provider instead. Older versions ask for the code. This needs Leantime 3.13.0 and app version 1.1.0 or later. SAML 2.0 logins don't work in the app yet.
