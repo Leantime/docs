@@ -135,7 +135,7 @@ Yes, MariaDB 10.6 or later. See [System requirements](/installation/system-requi
 
 #### Does Leantime work with PostgreSQL?
 
-Yes, since Leantime 3.7. Set `LEAN_DB_DEFAULT_CONNECTION = 'pgsql'` before you install. See [System requirements](/installation/system-requirements/).
+Yes, since Leantime 3.7. Set `LEAN_DB_DEFAULT_CONNECTION = 'pgsql'` before you install. See [Using PostgreSQL](/installation/system-requirements/#using-postgresql) and [Which setups does Leantime test?](/installation/system-requirements/#which-setups-does-leantime-test)
 
 #### Can Leantime run on Windows or IIS?
 
