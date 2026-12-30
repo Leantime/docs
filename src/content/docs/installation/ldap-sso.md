@@ -67,7 +67,7 @@ LEAN_LDAP_DEFAULT_ROLE_KEY = 20
 - `LEAN_LDAP_KEYS` maps first and last name. Without it, Leantime puts the whole display name in **First name** and leaves **Last name** empty. Write it on one line, in single quotes.
 - `LEAN_LDAP_GROUP_ASSIGNMENT` gives members of a group a higher role. The group name is matched as text inside their `memberOf` values. Roles: 30 Manager, 40 Administrator, 50 Owner.
 - `LEAN_LDAP_DEFAULT_ROLE_KEY` is the role for everyone else: 20 Editor.
-- For LDAPS, use `LEAN_LDAP_URI = 'ldaps://ldap.example.com:636'` instead of host and port (see [LDAPS](/installation/authentication-configuration/#basic-configuration)).
+- **Is the directory on another server? Use LDAPS.** With host and port, passwords travel to the directory unencrypted. That's only fine on the same machine or on a private network you trust. For LDAPS, set `LEAN_LDAP_URI = 'ldaps://ldap.example.com:636'` instead of host and port (see [LDAPS](/installation/authentication-configuration/#basic-configuration)).
 
 Then apply the settings. With Docker Compose, run `docker compose up -d`. With `docker run`, start a new container with the settings, as for an [update](/installation/docker/#how-do-i-update-leantime-in-docker). A restart alone keeps the old settings. On a server, reload PHP-FPM or your web server.
 
@@ -102,12 +102,12 @@ lldap needs nothing here. A plain OpenLDAP doesn't send `memberOf`, so roles fro
    dn: olcDatabase={1}mdb,cn=config
    changetype: modify
    add: olcAccess
-   olcAccess: {3}to attrs=memberOf by self read by users read by * break
+   olcAccess: {3}to attrs=memberOf by self read by * break
    ```
 
    The number in `{3}` is the rule's position. Pick the position just before your last rule.
 
-To check, search as the person, not as the administrator:
+To check, search as the person, not as the administrator. Run this on the directory server, or use your `ldaps://` address, so the password isn't sent unencrypted:
 
 ```bash
 ldapsearch -x -H ldap://ldap.example.org -D "uid=sam,ou=people,dc=example,dc=org" -W -b "ou=people,dc=example,dc=org" "(uid=sam)" memberOf
