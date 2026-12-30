@@ -16,7 +16,7 @@ glance:
     - "Pocket ID's **Administration** pages"
     - "Leantime's `.env` file, or the Leantime container's environment"
     - "Leantime's login page, in a private browser window"
-  result: "An **OIDC Login** button on Leantime's login page that signs people in with Pocket ID and their passkeys."
+  result: "A **Sign in with OIDC** button on Leantime's login page that signs people in with Pocket ID and their passkeys."
 ---
 
 Pocket ID is a small, self-hosted sign-in service. People sign in with passkeys instead of passwords. A passkey is Face ID, Touch ID or a security key. Leantime's built-in OpenID Connect (OIDC) support connects to it, so the web app needs no plugin.
@@ -37,7 +37,7 @@ Three addresses matter. Write yours down before you start:
 | Leantime's callback address | `https://projects.example.com/oidc/callback` | **Callback URLs** in Pocket ID |
 | Pocket ID's address (the issuer) | `https://id.example.com` | `LEAN_OIDC_PROVIDER_URL` in Leantime |
 
-When someone clicks **OIDC Login**, Leantime sends them to Pocket ID. They sign in there with their passkey. Pocket ID sends them back to the callback address. Leantime then logs them in by their email address.
+When someone clicks **Sign in with OIDC**, Leantime sends them to Pocket ID. They sign in there with their passkey. Pocket ID sends them back to the callback address. Leantime then logs them in by their email address.
 
 **Both need HTTPS.** Pocket ID only runs on `https://` or on `localhost`. Browsers block passkeys on other `http://` addresses. It also refuses a callback address on `http://`. Put Leantime behind a [reverse proxy](/installation/reverse-proxy/) with a certificate first.
 
@@ -99,7 +99,7 @@ Then apply the settings. With Docker Compose, run `docker compose up -d`. With `
 
 ## Step 5: Test it
 
-1. Open Leantime's login page in a private browser window. Below the login form you'll see **OIDC Login**.
+1. Open Leantime's login page in a private browser window. Below the login form you'll see **Sign in with OIDC** (**OIDC Login** before Leantime 3.19).
 2. Click it and sign in to Pocket ID with a passkey.
 3. Pocket ID asks once: "Allow access. Leantime wants to use your account." Click **Continue to Leantime**. You land on the Leantime dashboard.
 4. As an administrator, open **Company → User Management** in Leantime. The new person is there with their first and last name and the default role. Change their role or add them to projects as usual.
@@ -120,7 +120,7 @@ Pocket ID itself runs on an `http://` address. Open it over HTTPS and set its `A
 ### Why does Leantime say "The received provider … does not match the local setting …"?
 `LEAN_OIDC_PROVIDER_URL` isn't exactly the issuer. Copy **Issuer** from the client's **Connection details** in Pocket ID.
 
-### Why doesn't the OIDC Login button appear?
+### Why doesn't the Sign in with OIDC button appear?
 
 `LEAN_OIDC_ENABLE` isn't `true`, or the container wasn't recreated after you changed `.env`.
 
