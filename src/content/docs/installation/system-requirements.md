@@ -37,11 +37,11 @@ Our automatic tests run on MySQL, and we also support MariaDB and PostgreSQL.
 |---|---|
 | MySQL 8.0 or later | Our automatic tests run on MySQL. This is the safest choice. |
 | MariaDB 10.6 or later | Supported. We test it less, so try updates on a copy first. |
-| PostgreSQL (Leantime 3.7 and later) | Supported. We test it less, so try updates on a copy first. Some plugins need MySQL or MariaDB. |
+| PostgreSQL (Leantime 3.7 and later) | Supported. We test it less, so try updates on a copy first. Plugins need Leantime 3.19 or later. |
 | Anything else | It may work. Tell us what you find. |
 
 - **Before you update,** make a backup. See [Backup and restore](/installation/backup-restore/).
-- **Before you buy a plugin for PostgreSQL,** check that it works there. See [Your database is PostgreSQL](/installation/plugin-installation/#your-database-is-postgresql).
+- **Using plugins on PostgreSQL?** Check which version you need. See [Your database is PostgreSQL](/installation/plugin-installation/#your-database-is-postgresql).
 
 **Did something break?** [Open an issue on GitHub](https://github.com/Leantime/leantime/issues/new/choose) and send us:
 
