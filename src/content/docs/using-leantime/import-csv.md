@@ -4,7 +4,7 @@ description: "Move to-dos and projects into Leantime from Jira, Trello, Asana, C
 head:
   - tag: title
     content: "Import into Leantime from Jira, Trello, Asana, ClickUp or CSV"
-checked: "3.19.1"
+checked: "3.19"
 glance:
   minutes: 10
   maxMinutes: 30

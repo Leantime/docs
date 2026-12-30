@@ -4,7 +4,7 @@ description: "Move your Trello boards into Leantime: export a board and import i
 head:
   - tag: title
     content: "Move from Trello to Leantime: boards, cards and checklists"
-checked: "3.19.1"
+checked: "3.19"
 glance:
   minutes: 15
   maxMinutes: 45
@@ -22,8 +22,8 @@ There are two ways to move a Trello board into Leantime:
 
 | Way | Best for |
 |---|---|
-| [Export the board and import it](#move-a-board-with-the-import) | Most boards. You see a preview before anything is saved. |
-| [Let an AI assistant copy it](#let-an-ai-assistant-copy-your-boards) | Many boards at once, or comments you want as comments |
+| [Export the board and import it](#how-do-i-import-a-trello-board-into-leantime) | Most boards. You see a preview before anything is saved. |
+| [Let an AI assistant copy it](#can-an-ai-assistant-copy-my-trello-boards) | Many boards at once, or comments you want as comments |
 
 Both ways work for any Trello board. They bring one board into one Leantime project. Start with your smallest board and check it. Then move the rest.
 
@@ -50,14 +50,14 @@ Most of a board moves. These parts stay in Trello:
 
 - **Automations and Power-Ups.** Trello's automations (Butler rules) and Power-Ups don't move to any other tool. Write down the ones you use. For cards that come back on a schedule, use [repeating to-dos](/using-leantime/task-management/#how-do-i-make-a-to-do-repeat) in Leantime.
 - **Attachments.** Files on Trello cards don't come across. Download the ones you need first.
-- **Comments, unless you ask for them.** The import can keep their text in the to-do's description (see step 3 [below](#move-a-board-with-the-import)). An AI assistant can copy comments as comments. Trello's export holds only the board's 1,000 most recent actions, and each comment is one of them. So on a busy or older board, the oldest comments can be missing.
+- **Comments, unless you ask for them.** The import can keep their text in the to-do's description (see step 3 [below](#how-do-i-import-a-trello-board-into-leantime)). An AI assistant can copy comments as comments. Trello's export holds only the board's 1,000 most recent actions, and each comment is one of them. So on a busy or older board, the oldest comments can be missing.
 
 ## Before you start
 
 - **Add your team to Leantime first.** To-dos are assigned by email address or full name. So people need an account first (see [How do I add someone to Leantime?](/using-leantime/user-management/#how-do-i-add-someone-to-leantime)).
 - **You don't need to create the project.** The import offers to create one with the board's name. Its team is you and the people the cards are assigned to.
 
-## Move a board with the import
+## How do I import a Trello board into Leantime?
 
 1. **Export the board in Trello.** Open the board menu. Then choose **Print, Export, and Share** → **Export as JSON**. Every Trello plan has it (see [Trello's guide to exporting data](https://support.atlassian.com/trello/docs/exporting-data-from-trello/)).
 2. **Open the import in Leantime.** In the company menu, open **Administration → Integrations**. Under **CSV & Excel Import**, click **Import CSV or Excel** and drop the file on the page. Leantime shows **Trello board** and the number of rows. Click **Next: match columns**.
@@ -81,9 +81,9 @@ Each step and option is in [From Trello](/using-leantime/import-csv/#from-trello
 The JSON import needs Leantime 3.19 or Leantime Cloud. Leantime 3.18 imports only Trello's CSV export, which isn't on every Trello plan. Create the project first. Then match **Members** to **Assigned To** and **List Name** to **Status** yourself. Checklists don't come along.
 :::
 
-## Let an AI assistant copy your boards
+## Can an AI assistant copy my Trello boards?
 
-Trello has an official MCP server, and so does Leantime. Connect both to an AI assistant such as Claude or ChatGPT. It reads a Trello board and creates the same cards in Leantime. This works for any Trello board.
+Yes. Trello has an official MCP server, and so does Leantime. Connect both to an AI assistant such as Claude or ChatGPT. It reads a Trello board and creates the same cards in Leantime. This works for any Trello board.
 
 **You need:**
 
@@ -104,7 +104,7 @@ Trello has an official MCP server, and so does Leantime. Connect both to an AI a
 - **Comments are optional.** Ask the assistant to add a card's comments as comments on the to-do, if you need the history.
 - **Everything at once.** Ask for a project per board: "Do the same for my other boards in the Marketing workspace."
 
-## After the move
+## What should I do after the move?
 
 - **Run both for a week.** Keep the Trello board open, but work only in Leantime. Close the Trello board when nobody needs it.
 - **Invite the rest of the team** to the new project (see [How do I add people to a project?](/using-leantime/managing-projects/#how-do-i-add-people-to-a-project)).
