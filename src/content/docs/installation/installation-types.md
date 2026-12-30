@@ -8,6 +8,8 @@ head:
 
 Choose how to install Leantime on your own server (self-hosted). Check the [system requirements](/installation/system-requirements/) first. If you'd rather not run a server, [Leantime Cloud](https://leantime.io/pricing/) runs Leantime for you. Still deciding? See [what's free and what each plugin adds](/getting-started/compare-open-source-and-cloud/), or read the overview of [open source project management with Leantime](https://leantime.io/all-about-open-source-project-management/).
 
+**New to self-hosting?** It means running an app on a computer you control. Start with [What is self-hosting?](https://leantime.io/what-is-self-hosting/) It explains the words you'll meet, what you need and how an AI assistant can help you set it up.
+
 **Want to use the phone app?** On your own server it needs the paid [Advanced Authentication](/plugins/advanced-authentication/) plugin. With Leantime Cloud, the app works without it. To try the app first, open it and choose **Explore the demo**.
 
 - [Package based installation](/installation/package-installation/)

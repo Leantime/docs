@@ -87,7 +87,7 @@ Then there is no AI provider. Apps like [LM Studio](/installation/leantime-mcp/#
 
 **What stays away from AI providers:** your questions, the answers and everything the assistant reads in Leantime.
 
-**Is your Leantime on your own server too?** Then all of it stays with you. We tested both apps this way with no internet connection, and they kept working. With Leantime Cloud, your to-dos are still stored in Leantime Cloud.
+**Is your Leantime on your own server too?** Then all of it stays with you. We tested both apps this way with no internet connection, and they kept working. With Leantime Cloud, your to-dos are still stored in Leantime Cloud. New to running your own server? Read [What is self-hosting?](https://leantime.io/what-is-self-hosting/)
 
 **What can still leave:** some of these apps also offer models that run in the cloud, web search and other connections. Data you use with those goes to that service. Check that the model you picked runs on your computer.
 
