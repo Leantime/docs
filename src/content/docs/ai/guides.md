@@ -150,10 +150,11 @@ For the reports and plans boards and funders ask for. Most of these use strategi
 
 ## AI for grant writing and reporting
 
-For grant writing and grant reporting. They work for nonprofits, universities and research labs. These guides take on the slow parts. For the application: the logic model, the evaluation plan and the budget. Once you're funded: progress reports, tracking and effort reporting.
+For grant writing and grant reporting. They work for nonprofits, universities and research labs. These guides take on the slow parts. Before you apply: finding grants that fit and their deadlines. For the application: the logic model, the evaluation plan and the budget. Once you're funded: progress reports, tracking and effort reporting.
 
 | You want | Guide | Also needs |
 | --- | --- | --- |
+| Open grants that fit you on one board, with the deadline, the funder's page and the steps to apply | [Find grants and track every deadline with AI](/ai/find-grants/) <span class="lt-pills"><span class="lt-pill lt-pill-time">About 20 min</span></span> | <span class="lt-pill">Schedule</span> |
 | A logic model drafted from your grant proposal, its outcomes set up as goals with targets | [Fill in a logic model from your grant proposal](/ai/logic-model-from-grant-proposal/) <span class="lt-pills"><span class="lt-pill lt-pill-time">About 15 min</span></span> | <span class="lt-pill">Strategy Pro</span> <span class="lt-pill">Programs</span> |
 | An evaluation plan: each outcome's indicator, data source, timing and owner, plus rows that test your assumptions | [Draft an evaluation plan from your logic model](/ai/evaluation-plan/) <span class="lt-pills"><span class="lt-pill lt-pill-time">About 10 min</span></span> | <span class="lt-pill">Strategy Pro</span> |
 | Your specific aims as goals with a number, milestones for each year and the first to-dos | [Turn your specific aims into milestones](/ai/specific-aims-to-milestones/) <span class="lt-pills"><span class="lt-pill lt-pill-time">About 10 min</span></span> | — |
