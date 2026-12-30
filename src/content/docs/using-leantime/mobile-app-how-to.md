@@ -17,7 +17,7 @@ The app has five tabs at the bottom: **Today**, **Tasks**, **Now**, **Notes** an
 
 Open **Today**. At the top, a bar runs from a sun to a moon across your day, split into **morning** (until noon), **afternoon** (until 6 pm) and **evening**. The white dot is now. The bar's color follows the sun: yellow in the morning, orange in the afternoon, pink at sunset and violet at night. It's there for time blindness: one glance tells you how much of the day has passed, without reading a clock. If you've set an evening plan-tomorrow reminder, a small amber tick marks it.
 
-![The Leantime mobile app's Today tab: today's must-do with Resume, the schedule, Quick Wins and what's due today](/_images/using-leantime/leantime-mobile-app-today-must-do.webp)
+![The Leantime mobile app's Today tab: today's must-do with Start, the task you last worked on with Resume, the schedule, Quick Wins and what's due today](/_images/using-leantime/leantime-mobile-app-today-must-do.webp)
 
 Below it, Today shows:
 
@@ -28,11 +28,13 @@ Then, in this order unless you change it:
 
 - **Schedule:** today's calendar events.
 - **Quick Wins:** up to three small tasks (size XS or smaller) due in the next seven days, overdue ones included. Tap the shuffle button for others.
-- **Due Today** and **Tomorrow**.
+- **Today:** to-dos due today or planned for today. A to-do you planned says **Planned**, or shows its time if it has one.
+- **Tomorrow:** how many to-dos are due or planned for tomorrow, like **2 due or planned for tomorrow**. **Plan more for tomorrow** is below it (see [How do I plan tomorrow?](#how-do-i-plan-tomorrow)).
 - **Tasks to Consider:** up to three tasks with no due date that are Critical or High priority, or were added in the last seven days.
 - **Overdue**, folded until you tap it.
+- **Done Today**, at the end: the tasks you finished today.
 
-On the Quick Wins, Due Today and Tasks to Consider cards, swipe left and tap **Start** to start working on a task, or swipe right and tap **Done** to finish it.
+On the Quick Wins, Today and Tasks to Consider cards, swipe left and tap **Start** to start working on a task, or swipe right and tap **Done** to finish it.
 
 To change the order or hide sections, tap the gear at the top right (**Customize Today**). Changes save as you make them. **Reset to default** brings back the original layout.
 
@@ -40,15 +42,19 @@ To change the order or hide sections, tap the gear at the top right (**Customize
 
 Tap **Choose today's must-do** on Today. The app asks **What's your one thing today?**: the must-do that moves your work forward.
 
-![What's your one thing today? Three to-dos due today, and buttons to choose another, add a task or see what's coming up](/_images/using-leantime/leantime-mobile-app-one-thing.webp)
+![What's your one thing today? Three to-dos due today with one picked, then Choose from all tasks, Add a new task and See everything coming up](/_images/using-leantime/leantime-mobile-app-one-thing.webp)
 
 1. Pick one of the suggestions. The app offers up to three, from what's due today, what you were working on, what's coming up and what's been waiting. If yesterday's one thing is still open, it comes first.
 2. Or, under **Something else?**, use **Choose from all tasks** or **Add a new task**. With Leantime 3.17 or later, **See everything coming up** shows the days ahead first.
 3. Tap **That's today**. (The button reads **Choose your one thing** until you've picked. It reads **Still the plan** if you open the screen again and keep the same task.)
 
-Your choice becomes due today and sits at the top of Today as **Today's must-do**. Tap **Start** on the card to start working on it (later it says **Resume**, or **Continue** while the timer runs). Tap the card to open the task. To change your one thing, tap **★ Today's must-do** at the top of the card.
+Your choice is planned for today and sits at the top of Today as **Today's must-do**. Its due date stays the same. (With Leantime 3.16 or older, your choice becomes due today instead.) Tap **Start** on the card to start working on it (later it says **Resume**, or **Continue** while the timer runs). Tap the card to open the task. To change your one thing, tap **★ Today's must-do** at the top of the card.
 
-If your phone doesn't allow Leantime notifications yet, the app asks **Want a nudge each morning?** It asks the first time you confirm. The nudge opens this screen at the start of your work day. With Leantime 3.17 or later, it only comes when something is coming up. Tap **Turn on**, or **Not now**. If you've already said no to notifications on your iPhone, the button is **Open Settings** instead. Allow them there.
+Your one thing and your morning review use the timezone in your Leantime profile, not your phone's clock. That timezone also decides which to-dos count as due today. If you travel, change it in Leantime under **My Profile → Settings → Timezone** (see [Account settings](/using-leantime/account-settings/)). Until you've set one, the app uses your phone's.
+
+With Leantime 3.18 or later and the [Weekly Planner](/using-leantime/weekly-planner/), your one thing also shows on the web. It's first in today's column of the Weekly Planner, marked **⭐ Your one thing** (see [How does it work with my one thing from the phone?](/using-leantime/weekly-planner/#how-does-it-work-with-my-one-thing-from-the-phone)). A new phone, or the app after a reinstall, picks it back up.
+
+If your phone doesn't allow Leantime notifications yet, the app asks **Want a nudge each morning?** It asks the first time you confirm. The nudge opens this screen at the start of your work day (see [How do I set my work hours?](/using-leantime/account-settings/#how-do-i-set-my-work-hours)). With Leantime 3.17 or later, it only comes when something is coming up. Tap **Turn on**, or **Not now**. If you've already said no to notifications on your iPhone, the button is **Open Settings** instead. Allow them there.
 
 ## How do I add a task?
 
@@ -63,25 +69,72 @@ If your phone doesn't allow Leantime notifications yet, the app asks **Want a nu
 
 Tap the task to open it.
 
-![A to-do in the app: priority and effort, the Done button, and its due date, milestone, assignee and collaborators](/_images/using-leantime/leantime-mobile-app-todo-details.webp)
+![A to-do in the app: priority and effort, the Done button, then Due Date, Planned, Assignee and Milestone as rows, and + People and + Tags as buttons](/_images/using-leantime/leantime-mobile-app-todo-details.webp)
 
 - **Finish it:** tap **Done**. Tap it again to reopen the task.
 - **Change the status:** tap the status, for example **In Progress**, and pick another one from your project's statuses.
-- **Change the details:** tap the priority or effort at the top, or **Due Date**, **Milestone**, **Assignee** or **Collaborators**. **Edit** changes the description. Subtasks are below. Tap one to tick it off.
-- **Comment:** scroll down to **Comments**, write your comment and tap send. Tap **React** under a comment to react to it.
+- **Change the details:** tap the priority or effort at the top, or a row under **Details**, like **Due Date**, **Planned** or **Assignee**. **Edit** changes the description. Subtasks are below. Tap one to tick it off.
+- **Add a detail:** a milestone, people or tags that aren't set yet are small buttons at the end of **Details**: **+ Milestone**, **+ People** and **+ Tags**. Tap one to add it. Once it's set, it's a row like the others.
+- **People and tags:** **People** are the to-do's collaborators. Pick or remove people or tags, then tap **Done** at the top right.
+- **Comment:** scroll down to **Comments**, write your comment and tap send.
+- **React to a comment:** tap **React** under it and pick an emoji. Reactions show as the emoji and a count, like 👍 2. Tap a reaction to give the same one, or **+** to pick another. You have one reaction per comment. Tap yours again to take it back. People on the project see reactions in the app and on the web (see [How do I react to a comment?](/using-leantime/comments/#how-do-i-react-to-a-comment)).
 - **Files:** attached files are listed under the comments. Tap one to open it in your browser. Add files in the browser.
 
 The task saves each change right away. If a change can't be saved, the app puts the old value back and tells you.
+
+## How do I plan a to-do for a day?
+
+A to-do can have two dates. The **due date** is when it has to be done. The **plan** is the day you'll work on it. Planning never changes the due date.
+
+![A to-do in the app: due tomorrow, Dec 15, and planned for Today](/_images/using-leantime/leantime-mobile-app-planned-row.webp)
+
+1. Open the to-do. **Planned** is under **Due Date**.
+2. Tap **Planned** and pick **Today**, **Tomorrow** or **Pick a day**. **No day** takes the plan away.
+
+![The Planned choices: Today, Tomorrow, Pick a day and No day](/_images/using-leantime/leantime-mobile-app-plan-choices.webp)
+
+The to-do then shows on **Today** on that day, marked **Planned** (unless it's also due that day).
+
+![Today in the app: a card marked Planned, then 2 due or planned for tomorrow and Plan more for tomorrow](/_images/using-leantime/leantime-mobile-app-today-planned.webp)
+
+- **It's the same plan as on the web.** With the [Weekly Planner](/using-leantime/weekly-planner/), a to-do you plan on the phone shows on that day in the Weekly Planner. A to-do you plan there shows here.
+- **This week on the web shows as No day.** The app only knows days. A to-do under **Any time** in the Weekly Planner says **No day** in the app.
+- **A to-do with a set time** shows it, like **Wed, Dec 16 · 10:00–11:00 AM**. Change the time on the web.
+- **It needs Leantime 3.17 or later** on your server. On older servers, **Planned** says the server needs a newer version.
 
 ## How do I find my tasks?
 
 **Tasks** lists your open tasks from every project, grouped into Overdue, Today and later. Tasks you only collaborate on are in their own **Collaborating** group. The chips at the top narrow the list: **All**, **Quick Wins**, **Today**, **Tomorrow**, **This Week**, **Overdue** and **Done**.
 
-At the top right, the magnifier searches your tasks. The arrows change the order.
+At the top right, the magnifier searches your tasks. The filter icon narrows the list by priority, tag or project. The arrows change the order.
 
 To finish a task without opening it, swipe it right and tap **Done**. Tap **Undo** within about five seconds if you didn't mean to.
 
-To see a project's tasks, including other people's, open **You → Your Projects** and tap the project. Group its tasks **By status** or **By person**. Tap the active one again to reverse the order. Tap the star next to a project to keep it at the top of Your Projects.
+## How do I see how a project is going?
+
+Open **You → Your Projects**. Each project shows:
+
+- **Its status,** like **On track**, **At risk** or **No status**.
+- **Project progress:** how much of it is done, like "51% complete".
+- **Its team,** as avatars.
+
+Tap the star next to a project to keep it at the top. Starred projects come first, then the projects you worked on most recently.
+
+![Your Projects: three projects, each with its status, its progress as a percentage and its team](/_images/using-leantime/leantime-mobile-app-your-projects-progress.webp)
+
+Tap a project to open it. At the top are its progress, **About this project** and **Docs**. Below them are all its open tasks, yours and other people's. Group the tasks **By status** or **By person**. Tap the active one again to reverse the order.
+
+![A project in the app: On track and 68% complete, About this project, Docs, and its open tasks grouped by status](/_images/using-leantime/leantime-mobile-app-project-tasks.webp)
+
+## How do I see what I did this week?
+
+Open **You → Progress** and swipe to **This week**. It shows one card for each project you worked in this week, with:
+
+- the tasks you finished
+- the tasks in progress
+- the project's next milestone
+
+**Present** shows where you stand right now. **This month** lists what you finished, under each project. Progress is only in the app and is just for you.
 
 ## How do I track my time?
 
@@ -93,11 +146,13 @@ There are three ways. They all end up in your Leantime timesheet.
 
 **Use the Now tab.** **Now** has three modes at the top:
 
-- **Timer** counts down a set time: 15, 25, 45 or 60 minutes. With **−** and **+**, you can set anything from 5 to 120 minutes in steps of 5. When it ends, the time is logged to the task you picked. To finish early, tap **Stop & log**. Tap **Discard** to log nothing.
+- **Timer** counts down a set time: 15, 25, 45 or 60 minutes. With **−** and **+**, you can set anything from 5 to 120 minutes in steps of 5. When it ends, the time is logged to the task you picked. An alert says **Timer done** with its length and its task. For example: "Your 25 minutes on Write the newsletter are up." It stays in your notifications until you clear it. To finish early, tap **Stop & log**. Tap **Discard** to log nothing.
 - **Track** counts up for as long as you work. Less than a minute isn't logged. A session of 8 hours or more asks first, in case you forgot to stop: **Log it**, **Fix the hours** or **Discard**.
 - **Breathe** guides four rounds of box breathing: in, hold, out and hold, four seconds each. Use it for a pause between tasks.
 
 Pick the task under the timer. With no task, the time is logged as general time.
+
+**On Android,** a running timer also shows in your notifications. Pause or resume it there, or tap **Stop & log** to open the app and finish it.
 
 No connection? Logged time is kept on your phone and sent when Leantime can be reached again.
 
@@ -124,9 +179,9 @@ Reminders arrive in your **morning summary**: what's coming up, once a day by pu
 
 ## How do I plan tomorrow?
 
-On Today, tap the question in the **Tomorrow** section, like **What will you work on tomorrow?** (or **Plan more for tomorrow** when tomorrow already has tasks). The app suggests a few tasks. Tick the ones you want to work on tomorrow, or tap **New task for tomorrow**. **Show all … tasks** and the magnifier find others. Tap **Add … to tomorrow** at the bottom. The tasks you picked move to tomorrow's date.
+On Today, tap the question in the **Tomorrow** section, like **What will you work on tomorrow?** (or **Plan more for tomorrow** when tomorrow already has tasks). The app suggests a few tasks. Tick the ones you want to work on tomorrow, or tap **New task for tomorrow**. **Show all … tasks** and the magnifier find others. Tap **Add … to tomorrow** at the bottom. The tasks you picked are planned for tomorrow. Their due dates stay the same. To-dos with a set time aren't offered. (With Leantime 3.16 or older, the tasks move to tomorrow's date instead.)
 
-![Plan Tomorrow: a short list of suggested to-dos to move to tomorrow](/_images/using-leantime/leantime-mobile-app-plan-tomorrow.webp)
+![Plan Tomorrow: a short list of suggested to-dos to plan for tomorrow](/_images/using-leantime/leantime-mobile-app-plan-tomorrow.webp)
 
 ## How do I take a note?
 
@@ -140,9 +195,13 @@ On a self-hosted server, Notes needs the [Notes](https://marketplace.leantime.io
 
 ## How do I read a project's docs?
 
-Open **You → Your Projects** and tap a project. **Docs**, under the project's description, shows how many pages it has. Tap it for the list of page titles. A page that sits under another one is indented. Once a project has 10 or more pages, **Find a doc** at the top searches the titles. Pull down to refresh.
+Open **You → Your Projects** and tap a project. **Docs**, under the project's description, shows how many pages it has. Tap it for the list of page titles. The pages are grouped by space, with the number of pages in each (see [How do I organize docs?](/using-leantime/docs/#how-do-i-organize-docs)). A page that sits under another one is indented. Once a project has 10 or more pages, **Find a doc** at the top searches the titles. Pull down to refresh.
 
-Tap a page to read it. Under the title, you see when it last changed and who changed it, like "Updated 2 days ago by Ben". Links open in your phone's browser. Pictures saved in Leantime show as **Picture** links. Tap one to open it in the browser. You need to be signed in to Leantime there. Pictures from other websites show in the page.
+![A project's Docs in the app: pages grouped under the spaces Launch Handbook and Meeting Notes, with one page indented under another](/_images/using-leantime/leantime-mobile-app-project-docs.webp)
+
+Tap a page to read it. Under the title, you see when it last changed. When Leantime recorded who changed it, you see that too, like "Updated 2 days ago by Ben". Otherwise you see who created the page. Links open in your phone's browser. Pictures saved in Leantime show as **Picture** links. Tap one to open it in the browser. You need to be signed in to Leantime there. Pictures from other websites show in the page.
+
+![A doc page in the app: the title, Created by Mike Johnson and Updated 1 day ago, a numbered list and a quote](/_images/using-leantime/leantime-mobile-app-doc-page.webp)
 
 The app is for reading. To add or change a doc, or to see its tags, milestone, activity and comments, use Leantime in the browser (see [Docs](/using-leantime/docs/)).
 

@@ -45,10 +45,14 @@ RUN if [ ! -d .git ]; then \
 
 RUN npm run build
 
+# nginx redirects for old and mixed-case API reference addresses, from the pages just built.
+RUN node scripts/api-class-redirects.mjs dist > api-class-redirects.conf
+
 # --- Serve ---
 FROM nginx:1.28-alpine
 
 COPY nginx.conf /etc/nginx/conf.d/default.conf
+COPY --from=build /site/api-class-redirects.conf /etc/nginx/api-class-redirects.conf
 COPY --from=build /site/dist /usr/share/nginx/html
 
 EXPOSE 80

@@ -17,24 +17,19 @@ Most project tools manage tasks. Leantime also keeps in view why the work matter
 - **The why stays next to the work.** Goals and milestones (and, with plugins, strategies and programs) connect to the to-dos that move them forward. You see what your work is for and how far it has come.
 - **Built for how people actually work.** Leantime is designed with cognitive accessibility in mind, including for people with ADHD.
 - **Project management without the jargon.** Proven practices like Kanban, Scrum and Lean are built in as simple steps. You don't need training to use them.
+- **A shared plan for you and your AI agents.** Agents take work from it and report back into it. See [How Leantime works with your AI agents](/ai/agents/). AI is optional. Leantime works fully without it.
 
 To set this up for your team, see [How should I organize my work?](/getting-started/organize-your-work/)
 
 ## Which edition is right for me?
 
-| Detail | Open source | Open source + plugins | Leantime Cloud |
-|---|---|---|---|
-| **What it is** | Leantime on your own server, free under the AGPLv3 license | The same, plus the plugins you choose | Leantime hosted by us |
-| **You pay** | Nothing | Once per plugin license, sized by number of users. Includes one year of updates. | A monthly or yearly subscription per user |
-| **Who runs it** | You | You | Leantime |
-| **Features** | All core features below | Core features plus the plugins you buy | Everything, including AI features |
-| **Support** | Community ([Discord](https://discord.gg/4zMzJtAq9z), [GitHub](https://github.com/Leantime/leantime/issues)) | Community, with [priority support plans](https://marketplace.leantime.io/) available | Yes |
+There are three ways to run Leantime: the free open source version on your own server, the open source version with plugins, and Leantime Cloud, hosted by us. [Compare Leantime: self-hosted, with plugins, or Cloud](/getting-started/compare-open-source-and-cloud/) shows what each includes, what it costs and how to try the plugins in a Cloud trial.
 
-Not sure yet? Install the open source edition with [Docker](/installation/docker/) in about 10 minutes, or start a [Cloud trial](https://leantime.io/pricing/). You can move a self-hosted instance to Cloud later.
+Not sure yet? Install the open source edition with [Docker](/installation/docker/) in about 10 minutes, or start a [Cloud trial](https://accounts.leantime.io/accounts/register). You can move a self-hosted instance to Cloud later.
 
 ## Feature overview
 
-"Core" means it's included in the free open source edition. "Plugin" means you add it from the marketplace on a self-hosted instance.
+"Core" means it's included in the free open source edition. "Plugin" means you add it from the marketplace on a self-hosted instance. For prices and a side-by-side view of every edition, see [Compare Leantime: self-hosted, with plugins, or Cloud](/getting-started/compare-open-source-and-cloud/).
 
 Trying Leantime Cloud? The marketplace plugins are switched on there, so a Cloud workspace shows more than the open source edition has on its own. The exception is Advanced Authentication, which is for self-hosted servers. The **Open source** column below tells you which features are core and which come from a plugin.
 
@@ -46,7 +41,8 @@ Trying Leantime Cloud? The marketplace plugins are switched on there, so a Cloud
 | Milestones on a timeline (Gantt), with dependencies between milestones | Core | Yes |
 | Sprints and backlog | Core | Yes |
 | Goals and goal tracking | Core | Yes |
-| Ideas board, Retrospectives, and Blueprints (Lean Canvas, SWOT and more) | Core | Yes |
+| [Weekly hours and employment type](/using-leantime/user-management/#how-do-i-set-how-many-hours-someone-works) on each person, for planning their time | Core | Yes |
+| Ideas board, Retrospectives, and Blueprints (Lean Canvas, SWOT, [Logic Model](/blueprints/logic-model/) and more) | Core | Yes |
 | Docs (project wiki) | Core | Yes |
 | Reports (project status, burndown, cumulative flow) | Core | Yes |
 | My Work dashboard and My Calendar | Core | Yes |
@@ -56,8 +52,8 @@ Trying Leantime Cloud? The marketplace plugins are switched on there, so a Cloud
 | [Notes](https://marketplace.leantime.io/product/leantime-notes/): private notes on your dashboard | Plugin | Yes |
 | [Pomodoro Timer](https://marketplace.leantime.io/product/leantime-pomodoro/): focus sessions with breaks | Plugin | Yes |
 | [Daily Intentions](/plugins/daily-intentions/): plan when you'll start a to-do and what the first step is | No, Leantime Cloud only | Yes |
-| [Programs](/plugins/programs/): coordinate several projects as one program | Plugin | Yes |
-| [Strategy Pro](/plugins/strategy-pro/): connect projects to long-term strategy | Plugin | Yes |
+| [Programs](/plugins/programs/): coordinate several projects as one program, and plan its people's hours, budget and partners | Plugin | Yes |
+| [Strategy Pro](/plugins/strategy-pro/): connect projects to long-term strategy, with a Logic Model built from your work and a report for funders | Plugin | Yes |
 
 ### Time and calendars
 
@@ -119,7 +115,7 @@ The app is the personal side of your workspace:
 | Docker image for amd64 and ARM | Core | Managed for you |
 | S3-compatible file storage and Redis | Core | Managed for you |
 | 44 languages, light and dark mode, color schemes, Atkinson Hyperlegible font | Core | Yes |
-| Company logo and colors (white labeling) | Core | Yes |
+| Your logo and colors | Core | Yes |
 
 ## Can Leantime…?
 
@@ -155,7 +151,11 @@ Yes, in Amazon S3 or any S3-compatible storage such as DigitalOcean Spaces or Mi
 
 #### Can I move from self-hosted Leantime to Leantime Cloud?
 
-Yes. We can migrate your data for a small fee. Ask through the chat on [leantime.io](https://leantime.io/).
+Yes. Send us your database, and we move it into Leantime Cloud for you. There's a small fee. Write to support@leantime.io to ask about it (see [Export your data](/using-leantime/export-data/#can-i-move-from-my-own-server-to-leantime-cloud)).
+
+#### Can I move from Leantime Cloud to my own server?
+
+Yes. Write to support@leantime.io. We export your workspace's data so you can bring it into your own Leantime. There's a small fee (see [Export your data](/using-leantime/export-data/#can-i-move-from-leantime-cloud-to-my-own-server)).
 
 ### Planning and to-dos
 
@@ -206,6 +206,18 @@ Yes, with the [Whiteboards](https://marketplace.leantime.io/product/leantime-whi
 #### Can I manage several projects together?
 
 Yes. **My Work** shows your to-dos across all projects. To run several projects as one program, use the [Programs](/plugins/programs/) plugin. It puts their to-dos on one board and their milestones on one timeline.
+
+#### Can Leantime plan people's time across projects?
+
+Yes. Give each person their **Weekly hours** on their profile in **User Management** (see [How do I set how many hours someone works?](/using-leantime/user-management/#how-do-i-set-how-many-hours-someone-works)). With the [Programs](/plugins/programs/) plugin, a program's **Resources** page books those hours on each project and flags anyone booked past them. See [How do I plan people's time with Resources?](/using-leantime/programs/#how-do-i-plan-peoples-time-with-resources)
+
+#### Can Leantime track a grant or program budget?
+
+Yes, with the [Programs](/plugins/programs/) plugin. The **Budget** tab on a program's **Resources** page has a line for each cost, with what's budgeted and what's spent. Lines that are almost used up are flagged. You enter the amounts yourself. Leantime isn't accounting software. See [How do I track the program's budget?](/using-leantime/programs/#how-do-i-track-the-programs-budget)
+
+#### Can Leantime make a logic model?
+
+Yes. Every project has a [Logic Model](/blueprints/logic-model/) board for inputs, activities, outputs, outcomes and impact. With the [Strategy Pro](/plugins/strategy-pro/) plugin, a strategy's Logic Model is built from your programs, milestones and goals. It can also turn into new work.
 
 #### Can I search across all my projects?
 
@@ -263,7 +275,7 @@ Yes, through a CSV file. Export your data from the other tool as CSV. Then in Le
 
 #### Can I export my data?
 
-Yes. To-do lists and timesheets export to CSV. Blueprint boards export to XML. Reports print to PDF from your browser. For a full copy of a self-hosted instance, [back up](/installation/backup-restore/) both the database and the uploaded files (`userfiles/` and `public/userfiles/`).
+Yes. To-do lists and timesheets export to CSV. Blueprint boards export to XML. Reports print to PDF from your browser (see [Export your data](/using-leantime/export-data/)). For a full copy of a self-hosted instance, [back up](/installation/backup-restore/) both the database and the uploaded files (`userfiles/` and `public/userfiles/`).
 
 #### Does Leantime have an activity log?
 
@@ -274,6 +286,10 @@ Each to-do has a **History** tab. Docs show who changed what. There's no company
 #### Can I use Leantime with Claude, ChatGPT, Cursor or VS Code?
 
 Yes, with the [MCP Server](https://marketplace.leantime.io/product/mcp-server/) plugin. It's included on Leantime Cloud. Your AI assistant can then find, create and update to-dos, log time and more, with your permissions. See [MCP server](/installation/leantime-mcp/).
+
+#### Do I have to use AI?
+
+No. Leantime works fully without AI, and the open source edition has no AI built in. Connecting an assistant is your choice.
 
 #### Does Leantime have built-in AI?
 
@@ -290,7 +306,7 @@ Yes. Leantime Mobile is available for [iPhone](https://apps.apple.com/app/leanti
 
 It's the personal side of your workspace. **Today** shows what's worth your attention. **Plan tomorrow** sets a short list for the next day. **Now** is a focus timer that logs your time. **Tasks** and **Notes** keep your to-dos and thoughts with your projects. You also get your calendar, timesheet, progress and notifications.
 
-To look around before you connect, tap **Explore the demo** on the app's first screen. It opens a sample workspace. You don't need an account or a server. In the EU, the iPhone app is in the [TestFlight beta](https://testflight.apple.com/join/nHF3AGwx) until it reaches the App Store there. See [Leantime on your phone](/using-leantime/mobile-app/) for setup, sign-in and troubleshooting.
+To look around before you connect, tap **Explore the demo** on the app's first screen. It opens a sample workspace. You don't need an account or a server. In the EU with an iPhone? The App Store version is coming soon. For now, get the app through TestFlight, Apple's app for early versions: install TestFlight from the App Store, then open the [TestFlight beta](https://testflight.apple.com/join/nHF3AGwx) link on your iPhone. See [Leantime on your phone](/using-leantime/mobile-app/) for setup, sign-in and troubleshooting.
 
 ### Accessibility
 

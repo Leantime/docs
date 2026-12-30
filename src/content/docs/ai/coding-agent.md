@@ -3,11 +3,11 @@ title: "Hand to-dos to a coding agent"
 description: "Tag Leantime to-dos for a coding agent like Claude Code: it plans, does the work, links the pull request and hands each to-do back for your review."
 head:
   - tag: title
-    content: "Hand Leantime to-dos to Claude Code or another coding agent"
+    content: "Hand Leantime to-dos to an AI coding agent"
 plugin:
   name: "MCP Server"
   url: "https://marketplace.leantime.io/product/mcp-server/"
-checked: "3.17"
+checked: "3.18"
 alsoNeeds:
   - need: coding-agent
 glance:
@@ -19,7 +19,7 @@ glance:
   result: "To-dos worked on by the agent, with its plan, result and pull request link in the comments, waiting for your review"
 ---
 
-A coding agent like Claude Code can work through to-dos in Leantime. You tag the to-dos you want it to do with `agent`. The agent finds them and comments with its plan. It does the work, then comments with the result and a link to the pull request. It moves the to-do to **Waiting for Approval** for you to review. The to-do stays assigned to the person who's responsible for it. The tags show where each one is.
+A coding agent like Claude Code can work through to-dos in Leantime. You tag the to-dos you want it to do with `agent`. The agent finds them and comments with its plan. It does the work, then comments with the result and a link to the pull request. It moves the to-do to **Waiting for Approval** for you to review. The to-do stays assigned to the person who's responsible for it. The tags show where each one is. That's the whole coding agent workflow: you tag, it works, you review.
 
 Running several agents, or one that isn't a coding agent, like Claude or ChatGPT in the chat or on a schedule? See [Give each AI agent its own to-do list](/ai/agent-todo-lists/).
 
@@ -54,9 +54,8 @@ Put the rules where the agent reads them every time. For Claude Code, that's the
 
 You pick up work from the Leantime project "Website Redesign".
 
-1. Find the open to-dos whose tags include exactly "agent" (not
-   "agent-done" or "agent-question"). Check each to-do's tags before
-   you start. Work on one at a time, oldest first.
+1. Find the open to-dos tagged exactly "agent" (not "agent-done" or
+   "agent-question"). Work on one at a time, oldest first.
 2. Read the to-do's description and all its comments before you start.
 3. Set it to "In Progress", and add a comment with your plan.
 4. Do the work on a new branch, and open a pull request.
@@ -67,18 +66,16 @@ You pick up work from the Leantime project "Website Redesign".
 7. If something is unclear, add a comment with your question, replace
    "agent" with "agent-question", and go on to the next to-do.
 
-Never set a to-do to "Done", and don't change who it's assigned to.
-Start every comment with "Claude:". Write comments in HTML, with
-paragraphs and lists.
+Don't change who a to-do is assigned to.
+Start every comment with "Claude:".
 ```
 
 Why some of these rules matter:
 
-- **"Exactly agent."** Leantime's search also matches parts of words. A search for `agent` finds to-dos tagged `agent-done` or `agent-question` too, and any to-do that mentions an agent. Checking the tags keeps the agent from picking up finished or blocked work again.
+- **"Exactly agent."** So the agent skips to-dos it already finished (`agent-done`) or has a question on (`agent-question`). On Leantime Cloud or Leantime 3.18 with MCP Server 2.2.0, tags already match whole, so `agent` never finds `agent-done`. The rule still helps on older versions.
 - **"Start every comment with Claude:"** The agent signs in as you, so its comments show your name. The prefix tells the team which comments the agent wrote.
-- **"Keep the to-do's other tags."** When the agent changes tags, it sends the whole list. Without this rule, it can drop tags like `accessibility` that someone else added.
-- **"Write comments in HTML."** Line breaks in plain text can run together into one paragraph in Leantime.
-- **"Never set Done."** Done is your call, after you've reviewed the work.
+- **"Keep the to-do's other tags."** So tags someone else added, like `accessibility`, stay on the to-do. On Leantime Cloud or Leantime 3.18 with MCP Server 2.2.0, the agent swaps one tag and leaves the others as they are.
+- **"Waiting for Approval."** You review the pull request before the to-do counts as done. Rather let the agent close its own to-dos? Change "Waiting for Approval" to "Done" in the rules.
 
 ## Step 3: Start the agent
 
@@ -117,6 +114,7 @@ Open the project's to-dos and look at **Waiting for Approval**, or ask your assi
 
 ## Related
 
-- [Things your AI assistant can do in Leantime](/ai/recipes/): more recipes
+- [AI guides for Leantime](/ai/guides/): more guides
 - [To-dos](/using-leantime/task-management/)
+- [Keep your to-do list clear when AI agents work for you](/ai/keep-your-list-clear/)
 - [MCP server: connect your own assistant](/installation/leantime-mcp/)

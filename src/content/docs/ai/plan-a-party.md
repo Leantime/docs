@@ -3,11 +3,11 @@ title: "Plan a party or a wedding"
 description: "Have Claude or ChatGPT plan a birthday, holiday party or wedding in Leantime: milestones, to-dos counted back from the date, and the party on your calendar."
 head:
   - tag: title
-    content: "Plan a party or wedding in Leantime with your AI assistant"
+    content: "Plan a party or wedding with AI in Leantime"
 plugin:
   name: "MCP Server"
   url: "https://marketplace.leantime.io/product/mcp-server/"
-checked: "3.17"
+checked: "3.18"
 glance:
   minutes: 5
   level: "Beginner"
@@ -18,7 +18,7 @@ glance:
   result: "A project for the party, with milestones, to-dos counted back from the date, reminders and the party on your calendar"
 ---
 
-A birthday, a holiday party or a wedding is a project with a fixed date. Tell your AI assistant the date and what needs doing. It sets up the whole plan in Leantime and counts the dates back from the day.
+A birthday, a holiday party or a wedding is a project with a fixed date. Tell your AI assistant the date and what needs doing. It sets up the whole plan in Leantime: a party planning checklist, with the dates counted back from the day.
 
 ## What to ask
 
@@ -84,25 +84,30 @@ Two places in Leantime work well for the look and feel of the party:
   Put this recipe in its description: [paste the recipe]
   ```
 
-The assistant can't add ideas, whiteboards, Docs pages or pictures yet. Do those in Leantime, or use an assistant that works in your browser (see [When the assistant has no tool for it](/ai/recipes/#when-the-assistant-has-no-tool-for-it)).
+On Leantime Cloud or 3.18 with MCP Server 2.2.0, the assistant can also do these:
+
+- **A guest list** in a Docs page: "Make a Docs page 'Guest list' with Maria and Tom."
+- **Ideas** on an idea board: "Add these three venue ideas to the Party project."
+- **A floor plan** on a whiteboard (Whiteboards plugin): "Make a whiteboard with a note for each table."
+- **A photo or a quote** on a to-do: send it and ask "Attach this to the cake to-do."
 
 ## Tips
 
 - **Give the date and the time.** The assistant counts the due dates back from the day.
 - **Say how much notice you need.** "Invitations 6 weeks before" works better than letting the assistant guess.
 - **Ask what's left:** "What's still open for the party, and what's due this week?"
-- **Change the plan in plain words:** "The party moves to Sunday. Move every due date by one day." Then move the party event in Leantime (see below).
+- **Change the plan in plain words:** "The party moves to Sunday. Move the party and every due date by one day." Before Leantime 3.18, move the party event in Leantime yourself (see below).
 
 ## What can go wrong?
 
 - **The party event is only on your calendar.** Each person's calendar shows their own events and their own to-dos. Your partner sees the to-dos they're given, not the party event.
-- **The party turned into an all-day event:** in the current version, changing an event through the assistant does that. Change the party's time in Leantime itself.
-- **The assistant made to-dos you don't want:** it can't delete them. Delete them in Leantime.
-- **The assistant asks for a client:** Leantime puts every project under a client. Pick any one. To have a "Personal" client, ask an administrator to create it under **Company → All Clients** (see [Clients](/using-leantime/managing-clients/)).
+- **The party turned into an all-day event:** before Leantime 3.18, changing an event through the assistant does that. Change the party's time in Leantime itself.
+- **The assistant made to-dos you don't want:** ask it to archive or delete them. It asks you before it deletes, and it can't delete a to-do with logged time. That needs Leantime Cloud, or Leantime 3.18 with MCP Server 2.2.0 or later. On older versions, delete them in Leantime.
+- **The assistant asks for a client:** say "none". The project then goes under the default client from **Company Settings**. With no default client set, it has no client. Before Leantime 3.18, every project needs a client. Pick any one. To have a "Personal" client, ask an administrator to create it under **Company → All Clients** (see [Clients](/using-leantime/managing-clients/)).
 
 ## Related
 
-- [Things your AI assistant can do in Leantime](/ai/recipes/): more recipes
+- [AI guides for Leantime](/ai/guides/): more guides
 - [See your plans in your phone's calendar](/ai/plans-in-your-phone-calendar/)
 - [Run a home project, on your own or with a contractor](/ai/home-project/)
 - [Milestones and the Timeline](/using-leantime/roadmap-planning/)

@@ -479,4 +479,40 @@ Get combined activity feed for an article (audit events + comments).
 
 
 ---
+### `leantime.rpc.Wiki.Wiki.appendToArticle`
 
+Adds content to the end of a doc.
+
+```json
+{
+    "method": "leantime.rpc.Wiki.Wiki.appendToArticle",
+    "jsonrpc": "2.0",
+    "id": 1,
+    "params": {
+        "articleId": int,
+        "content": string,
+    }
+}
+```
+
+**Parameters:**
+
+| Parameter | Type | Description |
+|-----------|------|-------------|
+| `articleId` | **int** | The doc. |
+| `content` | **string** | HTML to add at the end. |
+
+
+**Returns:**
+False when the doc can't be found or seen, or the content is empty.
+```json
+{
+    "jsonrpc": "2.0",
+    "id": 1,
+    "result": bool
+}
+```
+
+
+
+---

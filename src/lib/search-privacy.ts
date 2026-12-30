@@ -1,8 +1,8 @@
 /**
  * Search words can hold things people shouldn't have typed: an email address, a token, a pasted
  * log line. Before search words leave the browser for analytics, in an event or in an address,
- * they go through cleanSearch. The Google Analytics snippet in astro.config.mjs repeats the same
- * rules inline, because it runs before any module loads; keep the two in step.
+ * they go through cleanSearch. The analytics snippets in astro.config.mjs (Google Analytics, Ahrefs)
+ * repeat the same rules inline (cleanAddress), because they run before any module loads; keep them in step.
  */
 
 /**

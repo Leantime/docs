@@ -33,7 +33,7 @@ You choose this under **Who can access this project?** when you create the proje
 |---|---|
 | **Only the users I choose under 'Team'** | Only the people you add on the **Team** tab |
 | **Everyone assigned to this client** | Everyone who belongs to the project's client, plus the team |
-| **Everyone in this organization** | Everyone with an account in your Leantime |
+| **Everyone in this workspace** | Everyone with an account in your Leantime |
 
 Administrators and Owners can always see every project.
 
@@ -69,14 +69,14 @@ Some plugins add their own switches to this list.
 
 ## How do I change the to-do statuses?
 
-Every project has its own list of statuses. They're the columns you see on the to-do board.
+Every project has its own list of statuses. They're the columns you see on the to-do board. Before Leantime 3.19, the tab is **To-Do Status Settings**, and **Counts as** is **Report As**.
 
-1. **Open Project Settings** and go to the **To-Do Status Settings** tab.
-2. **Change a status:** its **Label**, its **Color**, its order (**Sort Position**), and whether it appears as a column (**Show on Kanban Board**).
-3. **Set Report As** for each status: **New**, **In Progress**, **Done** or **Don't Include in Reports**. This decides how to-dos in that status count in progress bars and reports.
+1. **Open Project Settings** and go to the **Statuses** tab.
+2. **Change a status:** its **Label**, its **Color**, its **Order**, and whether it appears as a column (**Show as a board column**).
+3. **Set Counts as** for each status: **New**, **In Progress**, **Done** or **Not counted**. This decides how to-dos in that status count in progress bars and reports.
 4. **To add a status,** click **Add Status** at the bottom. Then click **Save**.
 
-![The To-Do Status Settings tab, with the first status's Report As setting outlined](/_images/using-leantime/leantime-project-todo-statuses.webp)
+![The to-do status settings in Project Settings, with the first status's reporting setting outlined](/_images/using-leantime/leantime-project-todo-statuses.webp)
 
 The **Archived** status can't be renamed or removed.
 
@@ -147,7 +147,11 @@ Make one project that you only copy, never work in, like "Template: new client o
 **Close it**, unless you're sure you'll never need it again.
 
 - **To close a project,** open **Project Settings**, set **Project Status** to **Closed** on the **Project Details** tab, and click **Save**. The project leaves the Projects menu and the Project Hub. Everything in it stays. To open it again, find it under **Company → All Projects** and set its **Project Status** back to **Active**.
-- **To delete a project,** open **Project Settings**, click **Delete** at the top right, and confirm with **Yes, delete!**. Leantime deletes the project and all its to-dos. You can't undo it. [Back up your database](/installation/backup-restore/) first if you might need anything from it.
+- **To delete a project,** open **Project Settings**, click **Delete** at the top right, and confirm with **Delete**. Leantime deletes the project and all its to-dos. You can't undo it. [Back up your database](/installation/backup-restore/) first if you might need anything from it.
+
+### Can I archive a project?
+
+Yes. Closing a project is how you archive it in Leantime. It leaves your menus, and everything in it stays. To archive single to-dos instead, see [How do I archive a to-do?](/using-leantime/task-management/#how-do-i-archive-a-to-do)
 
 ## What if something goes wrong?
 

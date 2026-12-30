@@ -7,11 +7,12 @@ head:
 plugin:
   name: "MCP Server"
   url: "https://marketplace.leantime.io/product/mcp-server/"
+checked: "3.18"
 ---
 
-If you already work with an AI assistant like Claude or ChatGPT, Leantime can be part of that conversation. Connect it once. Then you can tell the assistant what happened in your own words. It creates the to-dos, assigns them, moves them along or sets up a new project, right there in the chat. You don't have to switch over to Leantime just to keep it up to date.
+If you already work with an AI assistant like Claude or ChatGPT, Leantime can be part of that conversation. Connect it once. Then you can tell the assistant what happened in your own words. It creates the to-dos, assigns them, moves them along or sets up a new project, right there in the chat. You don't have to switch over to Leantime just to keep it up to date. It's project management with Claude or ChatGPT, from the chat.
 
-You still use Leantime to see where things stand and to decide what's next.
+Leantime still holds your priorities and progress. Your assistant reads and updates them for you. Your morning summary tells you what's due, and the phone app lets you review your day. Open Leantime when you want the whole picture, like the board or the timeline.
 
 ## Which assistants can I connect?
 
@@ -71,7 +72,7 @@ Everything else is mine. Put them all in the Volunteers trained milestone.
 
 The assistant creates the to-dos, assigns them and sets the dates in one go. Then it lists what it made.
 
-With a mail connector, the assistant can read the emails itself, or check your inbox every morning. See [Turn emails into tasks](/ai/emails-to-tasks/). For the complete recipe, with tags and a project update, see [Turn your notes into to-dos](/ai/meeting-notes-to-todos/). Notes on paper or a whiteboard work too: send a photo (see [Turn a photo of your whiteboard or notebook into to-dos](/ai/photo-to-todos/)).
+With a mail connector, the assistant can read the emails itself, or check your inbox every morning. See [Turn emails into tasks](/ai/emails-to-tasks/). For the full guide with tags and a project update, see [Turn your notes into to-dos](/ai/meeting-notes-to-todos/). Notes on paper or a whiteboard work too: send a photo (see [Turn a photo of your whiteboard or notebook into to-dos](/ai/photo-to-todos/)).
 
 Add people to the project's team before you assign them to-dos. Leantime won't assign a to-do to someone who isn't on the team (unless they can see the project anyway, like an Administrator). The assistant tells you so. It can add people to the team too (see [Add or remove people from a project's team](/ai/project-for-someone-else/#add-or-remove-people-from-a-projects-team)). This works on Leantime Cloud. On your own server, it needs Leantime 3.16.0 or later with MCP Server plugin 2.1.0 or later. On older versions, do it on the project's **Team** tab (see [Projects](/using-leantime/managing-projects/)), then ask again.
 
@@ -126,7 +127,7 @@ Compare my calendar and the to-dos I finished this week with the time I logged.
 Which to-dos have no time? Then log what I tell you, as Development.
 ```
 
-Once the time is in, see [Turn timesheets into an invoice](/ai/invoice-from-timesheets/).
+To check the whole week, see [Check your week's time before it's approved or billed](/ai/check-your-weeks-time/). Once the time is right, see [Turn timesheets into an invoice](/ai/invoice-from-timesheets/).
 
 **Write a client or team update**
 
@@ -136,7 +137,7 @@ yellow or red), what was finished this week, what's in progress,
 upcoming milestones and risks. Show it to me, then post it as a project update.
 ```
 
-For the complete recipe, posted every Friday, see [Get a weekly project summary](/ai/weekly-summary/).
+For the full guide that posts it every Friday, see [Get a weekly project summary](/ai/weekly-summary/).
 
 ## How do I get good results?
 
@@ -149,7 +150,7 @@ For the complete recipe, posted every Friday, see [Get a weekly project summary]
 ## What if it gets something wrong?
 
 - **It changed the wrong to-do.** Tell it, in the same conversation: "That was the wrong one, set it back the way it was." It can change the status, person and dates back.
-- **It created to-dos you don't want.** The assistant can't delete to-dos. Delete them in Leantime, or ask it to move them to a status like **Archived**.
+- **It created to-dos you don't want.** Ask it to archive them, or to delete them. It asks you before it deletes, and it can't delete a to-do with logged time. (Leantime Cloud, or Leantime 3.18 with MCP Server 2.2.0 or later. On older versions, delete it in Leantime.)
 - **It can't find something.** It only sees the projects you can see. Check that you're on the project's team.
 
 The assistant works with your account and your permissions. Everything it does shows your name, the same as if you'd done it yourself. To have an assistant work under its own name, see [Running an AI agent as a team member](/installation/leantime-mcp/#running-an-ai-agent-as-a-team-member).
@@ -157,6 +158,6 @@ The assistant works with your account and your permissions. Everything it does s
 ## Related
 
 - [MCP server: connect your own assistant](/installation/leantime-mcp/): setup, and the full list of what the assistant can do
-- [Things your AI assistant can do in Leantime](/ai/recipes/): complete recipes, like meeting notes to to-dos and a daily standup report
+- [AI guides for Leantime](/ai/guides/): step-by-step guides, like meeting notes to to-dos and a daily standup report
 - [AI in Leantime Cloud (L.E.O.)](/ai/leantime-cloud-ai/)
 - [AI with Leantime](/ai/)

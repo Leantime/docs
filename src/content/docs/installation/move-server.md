@@ -135,7 +135,7 @@ Moving from a package install to Docker works the same way: import `leantime.sql
 - Log in with your usual account.
 - Open a to-do with an attachment and open the file.
 - Check that your logo shows in the header.
-- Open **My Apps** and check your plugins are installed and enabled.
+- Open **Company → Plugins → Manage** (**Company → Leantime Apps → My Apps** on 3.18 or older) and check your plugins are installed and on.
 - Check that emails still arrive, for example with a password reset or a comment notification.
 
 When all of that works, you can shut down the old server. Keep `leantime.sql` and the archives as a backup.
@@ -148,7 +148,7 @@ When all of that works, you can shut down the old server. Keep `leantime.sql` an
 
 ## Can I move to Leantime Cloud instead?
 
-Yes. We can migrate a self-hosted instance to [Leantime Cloud](https://leantime.io/pricing/) for a small fee. Ask through the chat on [leantime.io](https://leantime.io/).
+Yes. Send us your Leantime database, and we move it into [Leantime Cloud](https://leantime.io/pricing/) for you. There's a small fee. Write to [support@leantime.io](mailto:support@leantime.io) to ask about it (see [Export your data](/using-leantime/export-data/#can-i-move-from-my-own-server-to-leantime-cloud)).
 
 ## Related
 

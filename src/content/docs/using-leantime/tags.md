@@ -33,7 +33,7 @@ The ones already used on to-dos, ideas and docs in the same project. Each projec
 
 ## Where do I see tags?
 
-- **Kanban board:** a tag icon with a number at the bottom of the card. Click it to see the tags. To hide them, click **Cards** and switch off **Tags**.
+- **Kanban board:** a tag icon with a number at the bottom of the card. Click it to see the tags. To hide them, open **Board settings** (the gear at the top right) and switch off **Tags**. Before Leantime 3.18, it's the **Cards** menu.
 - **Table view:** a **Tags** column. Click its header to sort by it.
 - **Ideas board:** a tag icon with a number on the idea's card.
 - **Docs:** under the doc's title.

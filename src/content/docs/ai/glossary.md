@@ -36,7 +36,7 @@ The words that come up when you install and run Leantime, in plain language. Kno
 
 **Docker.** Software that runs applications in **containers**: sealed boxes that hold an app with everything it needs.
 
-**Image.** The template a container starts from. Leantime's official image is `leantime/leantime`. A **tag** picks the version, like `leantime/leantime:3.14.0` or `:latest`.
+**Image.** The template a container starts from. Leantime's official image is `leantime/leantime`. A **tag** picks the version, like `leantime/leantime:3.17.0` or `:latest`.
 
 **Container.** A running copy of an image. You can delete and recreate it without losing data, as long as the data is in volumes.
 

@@ -1,6 +1,8 @@
 import { getCollection } from 'astro:content';
 import { defineRouteMiddleware } from '@astrojs/starlight/route-data';
 import { SITE, cardImage, pageImage } from './lib/preview-image';
+import { AI_RECIPES_LABEL, AI_RECIPES_PAGE, recipeGroupOf } from './lib/recipe-groups.mjs';
+import { softwareSchema } from './lib/software-schema';
 
 /** Section names for breadcrumbs and articleSection, keyed by the first URL segment. They match the menu's group names. */
 const SECTIONS: Record<string, string> = {
@@ -76,9 +78,30 @@ function faqEntries(body: string): Array<{ question: string; answer: string }> {
 	return entries.length >= 3 ? entries : [];
 }
 
+type HeadTag = { tag: string; attrs?: Record<string, string | boolean | undefined>; content?: string };
+
+/**
+ * Open Graph tags as link previews (LinkedIn, Slack) expect them. Starlight marks every page
+ * an article, writes the locale as "en" and uses the short title.
+ * - The home page is a website, not an article.
+ * - og:locale takes a language and region.
+ * - A page with its own search title (head: title in the frontmatter) shares that title too.
+ */
+function fixShareTags(head: HeadTag[], pageHead: HeadTag[] | undefined, isHome: boolean): void {
+	const meta = (property: string) => head.find((tag) => tag.tag === 'meta' && tag.attrs?.property === property);
+	const searchTitle = pageHead?.find((tag) => tag.tag === 'title')?.content;
+	const ogType = meta('og:type');
+	if (isHome && ogType?.attrs) ogType.attrs.content = 'website';
+	const ogLocale = meta('og:locale');
+	if (ogLocale?.attrs) ogLocale.attrs.content = 'en_US';
+	const ogTitle = meta('og:title');
+	if (searchTitle && ogTitle?.attrs) ogTitle.attrs.content = searchTitle;
+}
+
 /**
  * Per-page structured data and the Markdown alternate link.
- * Site-wide Organization / WebSite / SoftwareApplication / SoftwareSourceCode data lives in astro.config.mjs.
+ * Site-wide Organization / WebSite data lives in astro.config.mjs. The product and its source code
+ * (src/lib/software-schema.ts) are added on the home page only.
  */
 /**
  * Menu groups start collapsed so the menu fits on one screen; Starlight opens whichever group holds
@@ -107,7 +130,18 @@ export const onRequest = defineRouteMiddleware(async (context) => {
 
 	collapseMenu(route.sidebar as unknown as SidebarEntry[], isHome);
 
+	fixShareTags(route.head, entry.data.head, isHome);
+
 	if (isHome) {
+		route.head.push({
+			tag: 'script',
+			attrs: { type: 'application/ld+json' },
+			content: JSON.stringify({ '@context': 'https://schema.org', '@graph': softwareSchema }),
+		});
+	}
+
+	// The 404 page gets nothing below either: no Markdown copy, card or breadcrumbs exist for it.
+	if (isHome || id === '404') {
 		return;
 	}
 
@@ -125,11 +159,26 @@ export const onRequest = defineRouteMiddleware(async (context) => {
 			breadcrumbs.push({ name: path === segments[0] && section ? section : segment, item: `${SITE}/${path}/` });
 		}
 	});
+	// AI recipes: a short trail that names the recipe's group, Docs > AI for grant writing > this page.
+	// Search results cut long trails off, and "AI with Leantime > AI guides" said AI twice.
+	// The group links to its overview page, or to its section of ai/guides. A group's overview page sits
+	// under AI guides instead. Groups live in src/lib/recipe-groups.mjs.
+	const group = recipeGroupOf(id);
+	if (group && pages.has(AI_RECIPES_PAGE)) {
+		breadcrumbs.splice(1);
+		if (group.overview === id) {
+			breadcrumbs.push({ name: AI_RECIPES_LABEL, item: `${SITE}/${AI_RECIPES_PAGE}/` });
+		} else {
+			const groupUrl = group.overview && pages.has(group.overview) ? `${SITE}/${group.overview}/` : `${SITE}/${AI_RECIPES_PAGE}/#${group.anchor}`;
+			breadcrumbs.push({ name: group.label, item: groupUrl });
+		}
+	}
 	breadcrumbs.push({ name: title, item: url });
 
 	const isApiReference = id === 'api' || id.startsWith('api/classes/');
 	const article: Record<string, unknown> = {
-		'@type': isApiReference ? 'APIReference' : 'TechArticle',
+		// Article as well: TechArticle and APIReference are kinds of Article, but some tools only look for the word.
+		'@type': [isApiReference ? 'APIReference' : 'TechArticle', 'Article'],
 		'@id': `${url}#article`,
 		headline: title,
 		url,

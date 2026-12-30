@@ -1,6 +1,6 @@
 ---
 title: "Programs"
-description: "Group related projects into a program in Leantime: one view of their to-dos and milestones, shared goals and sprints, and Resources to plan people's time."
+description: "Group related projects into a program in Leantime: one board and timeline for their work, shared goals and sprints, and people's hours, budget and partners."
 head:
   - tag: title
     content: "Programs in Leantime: manage several related projects together"
@@ -9,11 +9,11 @@ plugin:
   url: "https://marketplace.leantime.io/product/leantime-program-plans/"
 ---
 
-A program groups projects that work toward the same result, like "Community Pantries" with a project for each new pantry. A program gives the group a place of its own: every project's to-dos on one board, every milestone on one timeline, and shared goals and sprints.
+A program groups projects that work toward the same result, like "Community Pantries" with a project for each new pantry. For program management, a program gives the group a place of its own: every project's to-dos on one board, every milestone on one timeline, and shared goals and sprints.
 
 Use it when you run several related projects and keep switching between them to see where things stand.
 
-Some screens say "Plan" where they mean a program, like **Plan Settings**. Plan and program are the same thing.
+On Leantime 3.19.0 or older, some screens say "Plan" where they mean a program, like **Plan Settings**. Plan and program are the same thing.
 
 ![A program's Projects page in Leantime: two pantry projects in the New column, with Add Project outlined](/_images/plugins/leantime-program-projects.webp)
 
@@ -46,12 +46,12 @@ A project belongs to one program at a time. A program can itself sit under a [st
 
 - **Dashboard:** a card for each project, with its progress, status and team.
 - **Projects:** the projects as a board, with a column for each project status.
-- **Tasks:** every to-do from every project in the program, as **Kanban**, **Table** or **List**. The Kanban columns group to-dos by stage (New, In Progress and Done), so projects with their own statuses still line up. Each card shows its project and its own status.
+- **Tasks:** every to-do from every project in the program, as **Board**, **Table** or **List**. The Board columns group to-dos by stage (New, In Progress and Done), so projects with their own statuses still line up. Each card shows its project and its own status.
 - **Timeline:** every project and its milestones on one chart. Change the scale with **Timeframe**: day, week or month.
 
-![A program's to-dos on one Kanban board, from both of its projects, with Tasks outlined in the menu](/_images/plugins/leantime-program-kanban-board.webp)
+![A program's to-dos on one board, from both of its projects, with Tasks outlined in the menu](/_images/plugins/leantime-program-kanban-board.webp)
 
-![A program's Gantt timeline: both projects and their milestones from October to May](/_images/plugins/leantime-program-gantt-timeline.webp)
+![A program's Gantt timeline: both projects and their milestones from December to June](/_images/plugins/leantime-program-gantt-timeline.webp)
 
 ## Can projects in a program share sprints?
 
@@ -63,20 +63,22 @@ A program has its own **Goals**, like a project does (see [Goals](/using-leantim
 
 ## How do I plan people's time with Resources?
 
-**Resources** (in beta) shows whether the program has the people for its work: how many hours each person has, how many they're booked for on each project, and how much time they've logged this week. It also keeps the program's budget lines and outside partners it depends on.
+**Resources** (in beta) shows whether the program has what its work needs: how many hours each person has, how many they're booked for on each project, and how much time they've logged this week. It also tracks the program's [budget](#how-do-i-track-the-programs-budget) and the [outside partners](#how-do-i-keep-track-of-partners-the-program-relies-on) it relies on.
 
-![A program's Resources page: 80 of 112 hours a week allocated (outlined), hours logged this week, and planned against logged per project](/_images/plugins/leantime-program-resource-capacity.webp)
+![A program's Resources page: 94 of 108 hours a week allocated (outlined), hours logged this week, and planned against logged per project](/_images/plugins/leantime-program-resource-capacity.webp)
 
-1. **Click Resources** in the program menu. The first time, Leantime adds everyone on the program's projects for you. To add someone else, use **Add Person** on the **People** tab.
+1. **Click Resources** in the program menu. The first time, Leantime adds everyone on the program's projects for you. It also adds a budget line for each project that has a budget. To add someone else, use **Add Person** on the **People** tab.
 2. **Book their hours:** on the **People** tab, click the bar next to a person, enter the hours a week they'll spend on each project, and click **Done**.
 3. **Read the totals** on the **Overview** tab:
    - **Allocated:** the hours booked, out of everyone's weekly hours added together.
    - **Actual (this wk):** the time logged this week on the program's to-dos.
    - **Projects:** planned against logged hours for each project.
 
+A new grant? An AI assistant connected to Leantime can set up the program's people, budget and partners from your award letter. See [Set up a new grant after the award](/ai/set-up-a-new-grant/).
+
 ### Where do each person's hours come from?
 
-- **From their user:** the **Weekly hours** an administrator sets under **Company → User Management** (see [User Management](/using-leantime/user-management/)). Resources shows the number as plain text. To change it, change it on their user.
+- **From their user:** the **Weekly hours** an administrator sets on their profile under **Company → User Management** (see [How do I set how many hours someone works?](/using-leantime/user-management/#how-do-i-set-how-many-hours-someone-works)). Set them once there, and every program's Resources uses them. Resources shows the number as plain text. To change it, change it on their user.
 - **Typed on the People tab:** for people without weekly hours on their user, or who aren't Leantime users. New people start at 40.
 
 The **Employment type** on their user shows as a badge next to the hours: **FTE**, **PT**, **Contract** or **Volunteer**.
@@ -87,11 +89,45 @@ Yes. A person's hours are added up across all the projects in the program. If an
 
 When the total goes past their weekly hours, the People tab shows how far over they are, like "4h over capacity".
 
+![A program's People tab: four people with the hours booked on each project and logged this week, and Priya Nair 4h over capacity](/_images/plugins/leantime-program-resource-people.webp)
+
 Only hours booked on Resources count. Time estimates on to-dos don't count. Neither do projects that aren't in a program.
+
+### How do I track the program's budget?
+
+The **Budget** tab keeps the program's money in one place: a line for each grant item or cost, what's budgeted and what's been spent so far.
+
+![A program's Budget tab: $19K spent of $34K, a line per project, and Food purchasing at 95% marked at-risk](/_images/plugins/leantime-program-resource-budget.webp)
+
+1. **Click Budget** on the program's **Resources** page.
+2. **Click Add Budget Line** and type a name, like "Food purchasing" or "Shelving and fridges".
+3. **Choose the project** the money is for. Leave it **unassigned** for costs the whole program shares.
+4. **Enter the budgeted amount and the amount spent.** Click a number to change it. It saves when you leave the field.
+
+The top of the tab adds it up: spent out of budgeted, the percentage, and how many lines are at risk. A line is **at-risk** once 90% or more of it is spent. The colored bar shows how the money splits across the projects.
+
+A project's **Budget Cost** in its **Project Settings** becomes a budget line the first time you open Resources. When a project's people or budget aren't in the plan yet, a wand button with a number shows at the top right of the page. Click it to add them. When there's nothing new, it says **Up to date**.
+
+Budget amounts are plain numbers. There's no currency setting, and Leantime doesn't convert anything. Type amounts in your own currency. The Budget tab shows them with a $ sign.
+
+Leantime doesn't take spending from time logged or from anywhere else: you update **spent** yourself, for example from your accounting each month.
+
+### How do I keep track of partners the program relies on?
+
+The **Dependencies** tab lists the outside partners, places and suppliers the program can't run without, and whether each one has said yes.
+
+![A program's Dependencies tab: a food bank and a community center locked in, and a city fund still tentative](/_images/plugins/leantime-program-resource-dependencies.webp)
+
+1. **Click Dependencies** on the program's **Resources** page, then **Add dependency**.
+2. **Enter the Partner name** and a **Type**, like funding, venue or food supply.
+3. **Tick Locked in** if the partner has committed. Leave it unticked while it's still being agreed.
+4. **Click Save dependency.** The dialog stays open, so you can add the next one. Close it when you're done.
+
+Each partner shows **Locked in** or **Tentative**. Click the badge to switch it. To change or remove a partner, use the menu (⋮) on its row. The top of the tab counts how many are confirmed and how many are tentative, so a funder that hasn't said yes yet stays in view.
 
 ## What's in the program Report?
 
-**Report** sums up a period across all the program's projects: milestones, goals and hours, what needs attention, people and capacity from the **Resources** plan, and the program's Logic Model. See [What's in a program or strategy report?](/using-leantime/reports/#whats-in-a-program-or-strategy-report)
+**Report** sums up a period across all the program's projects: milestones, goals and hours, what needs attention, people and capacity from the **Resources** plan, and the program's [Logic Model](/blueprints/logic-model/). See [What's in a program or strategy report?](/using-leantime/reports/#whats-in-a-program-or-strategy-report)
 
 ## Related
 

@@ -269,11 +269,11 @@ Not directly. Each project has one set of to-do statuses. However, you can use m
 ### How do I track time on a to-do?
 
 Three ways:
-1. **Timer:** open the to-do's ⋮ menu and click **Start Work**. The timer shows at the top of the page while it runs.
+1. **Timer:** open the to-do's ⋮ menu and click **Start timer**. The timer shows at the top of the page while it runs.
 2. **On the to-do:** open its **Time Tracking** tab and enter the hours.
 3. **A week at a time:** click **My Work**, then **Timesheets**.
 
-See [Time tracking](/using-leantime/timesheets/).
+See [Time tracking](/using-leantime/timesheets/). For every way to start the timer, see [All the ways to start a timer](/using-leantime/start-a-timer/).
 
 ### Why doesn't my timesheet show all projects?
 
@@ -298,7 +298,7 @@ Each person can subscribe to their Leantime calendar from Google Calendar, Outlo
 ### What appears on the calendar?
 
 - To-dos with due dates
-- To-dos you've planned to work on: their **Work Start** and **Work End**, as an all-day "Planned:" item or a "Planned Edit:" block
+- To-dos you've planned to work on: their **Planned date** and **Planned until**, as an all-day "Planned:" item or a "Planned time:" block
 - Milestones with dates
 - Calendar events created in Leantime
 
@@ -308,7 +308,7 @@ The iCal export is one-way: Leantime → your calendar app (see [Calendars](/usi
 
 ### Can I schedule to-dos on my calendar?
 
-Yes. Open the to-do. Under **Schedule**, set **Work Start** and **Work End**. A date alone plans the day. A time blocks out the hours (time-boxing). This is when you plan to work on it, separate from the due date. See [What do planned and time-boxed mean?](/using-leantime/task-management/#what-do-planned-and-time-boxed-mean)
+Yes. Open the to-do. Under **Schedule**, set **Planned date** and **Planned until**. A date alone plans the day. A time blocks out the hours (time-boxing). This is when you plan to work on it, separate from the due date. See [What do planned and time-boxed mean?](/using-leantime/task-management/#what-do-planned-and-time-boxed-mean)
 
 ---
 
@@ -320,8 +320,9 @@ Plugins are located in `/var/www/html/app/Plugins/` (or the corresponding Docker
 
 ### How do I install a plugin?
 
-- **From the marketplace:** go to **Company → Leantime Apps**, open the plugin, enter its license key and click **Install**. Then open **My Apps** and click **Enable**.
-- **By hand:** put the plugin folder in `app/Plugins/`. Then go to **Company → Leantime Apps → My Apps**. Click **Activate** next to it under **Downloaded Plugins**, and then **Enable**.
+- **From the marketplace:** go to **Company → Plugins** and open the **Manage** tab. Paste the plugin's license key next to it and click **Install**. Then click **Turn on**. On 3.18 or older, install it under **Company → Leantime Apps**, then click **Enable** in **My Apps**.
+- **By hand:** put the plugin folder in `app/Plugins/`. Then go to **Company → Plugins → Manage**. Click **Install** next to it, and then **Turn on**.
+- **On Leantime 3.18 or older,** the page is **Company → Leantime Apps** (see [On Leantime 3.18 or older](/installation/plugin-installation/#on-leantime-318-or-older)).
 
 See [Plugin Installation](/installation/plugin-installation/), which also covers Docker.
 

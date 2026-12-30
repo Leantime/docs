@@ -11,6 +11,7 @@ const PAGE_TITLE_ID = '_top';
 import { SECTION_NAMES, sectionOf } from '../lib/sections';
 import { EDITION_LABELS, MARKETPLACE_URL, availabilityOf } from '../lib/availability';
 import { needLines } from '../lib/recipe-needs';
+import { isRecipe, mcpServerUrl } from '../lib/recipes';
 
 const { entry, id } = Astro.locals.starlightRoute;
 const { title, glance, section: sectionOverride } = entry.data;
@@ -22,6 +23,8 @@ const needItems: string[][] = [
 const availability = id ? availabilityOf(id, entry.data) : undefined;
 const hasLabels = availability && (availability.showFeature || availability.edition || availability.checked);
 const section = sectionOf(id, sectionOverride);
+// On a recipe, the plugin label's link is tagged like the "Set it up" link (src/lib/recipes.ts).
+const pluginHref = id && isRecipe(id, entry.data) ? mcpServerUrl(id) : (availability?.plugin?.url ?? MARKETPLACE_URL);
 /** Front matter text with `code`, **bold** and [links](/path/) written as Markdown. */
 const inline = (text: string) =>
 	text
@@ -53,7 +56,7 @@ const levelRank = { Beginner: 1, 'Some experience': 2, Advanced: 3 };
 			)}
 			{availability.plugin && (
 				<li class="lt-label" data-kind="plugin" title={availability.edition === 'self-hosted' ? 'A marketplace plugin for self-hosted Leantime.' : 'Included in Leantime Cloud. A marketplace plugin when you self-host.'}>
-					<a href={availability.plugin.url ?? MARKETPLACE_URL}>Plugin: {availability.plugin.name}</a>
+					<a href={pluginHref}>Plugin: {availability.plugin.name}</a>
 				</li>
 			)}
 			{availability.edition && (

@@ -19,9 +19,11 @@ Everyone who works in Leantime has a user account with a role. The role decides 
 5. **Optional:** choose a **Client**, and tick the projects they should join under **Project Assignment**.
 6. **Click Invite User.**
 
-Leantime emails them an invitation. They set their own password when they accept it. Until then, their status is **Invited**. To send the invitation again, or to copy the link and send it yourself, open their profile and use **Resend Invite** or **Copy Invitation Link**.
+Leantime emails them an invitation. They set their own password when they accept it. Until then, their status is **Invited**. To send the invitation again, or to copy the link and send it yourself, open their profile and use **Resend Invite** or **Copy Invitation Link**. If the invitation never arrives, see [Not getting emails from Leantime](/using-leantime/missing-emails/).
 
 User Management needs the Administrator role or higher. A Company Manager can invite people from a project's **Team** tab instead (see below).
+
+You can also ask an AI assistant connected to Leantime to invite someone and give them their first to-dos. See [Welcome a new teammate with your AI assistant](/ai/welcome-a-new-teammate/).
 
 ## How do I add someone to a project?
 
@@ -42,7 +44,7 @@ In the project's **Project Details**, **Who can access this project?** decides w
 
 - **Only the users I choose under 'Team'** (the default): only the team members.
 - **Everyone assigned to this client:** the team members, plus everyone whose user account has the project's client.
-- **Everyone in this organization:** everyone with a Leantime account.
+- **Everyone in this workspace:** everyone with a Leantime account.
 
 Administrators and Owners can open every project, whatever this is set to.
 
@@ -58,6 +60,8 @@ Each person has one role for all of Leantime. Every role can do everything the r
 | **Company Manager** | Also create, change and delete projects, manage project teams, invite people to their projects, see and manage everyone's timesheets, and edit or delete anyone's comments |
 | **Administrator** | Also see every project, manage all users and clients, install plugins, and change company settings |
 | **Owner** | Everything |
+
+The built-in roles can't be changed. Need a role that can do more or less? Use [custom roles](/using-leantime/custom-roles/).
 
 ### Can someone have a different role on one project?
 
@@ -101,6 +105,8 @@ The **Two-Factor Authentication** column shows who has it on. Each person turns 
 
 ## Related
 
+- [Welcome a new teammate with your AI assistant](/ai/welcome-a-new-teammate/)
 - [Clients](/using-leantime/managing-clients/)
 - [Projects](/using-leantime/managing-projects/)
 - [Authentication](/installation/authentication-configuration/): signing in with OIDC or LDAP
+- [Set up AI assistants safely for your team](/ai/set-up-ai-for-your-team/)

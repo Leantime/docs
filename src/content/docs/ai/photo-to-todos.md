@@ -3,11 +3,11 @@ title: "Turn a photo of your whiteboard or notebook into to-dos"
 description: "Send a photo of your whiteboard, notebook or sticky notes to an AI assistant connected to Leantime and get to-dos with due dates, priorities and reminders."
 head:
   - tag: title
-    content: "Turn a whiteboard or notebook photo into Leantime to-dos"
+    content: "Turn a whiteboard photo into tasks with AI in Leantime"
 plugin:
   name: "MCP Server"
   url: "https://marketplace.leantime.io/product/mcp-server/"
-checked: "3.17"
+checked: "3.18"
 alsoNeeds:
   - need: photos
 glance:
@@ -19,7 +19,7 @@ glance:
   result: "A to-do for each item on the board or page, with its due date, priority and a reminder"
 ---
 
-If you plan on a whiteboard, in a notebook or on sticky notes, you don't have to type it all again. Take a photo and send it to your AI assistant. It reads the handwriting, checks with you what it couldn't read, and creates the to-dos in Leantime, with due dates, priorities and reminders.
+If you plan on a whiteboard, in a notebook or on sticky notes, you don't have to type it all again. Take a photo and send it to your AI assistant. It reads the handwriting, turns it into text, checks with you what it couldn't read, and creates the to-dos in Leantime, with due dates, priorities and reminders.
 
 ## What to ask
 
@@ -93,7 +93,7 @@ In one test it also gave a neutral title to a line the writer probably wouldn't 
 - **Add a word of context for shorthand.** The assistant can read "CDIO" but can't know what it stands for. "CDIO is the client workshop" makes a to-do you'll understand next week.
 - **Name the project**, or the assistant has to ask. Your own errands can go in your personal project.
 - **One board or page per photo** keeps the list short enough to check.
-- **Check the tags and priorities.** Leantime can't set them while it creates a to-do yet. The assistant sets them in a second step. If they're missing in the list, ask it to add them.
+- **Check the tags and priorities.** On Leantime Cloud or Leantime 3.18 with MCP Server 2.2.0, the assistant sets them when it creates each to-do. On older versions, it sets them in a second step. If they're missing in the list, ask it to add them.
 
 ## What can go wrong?
 
@@ -103,6 +103,8 @@ In one test it also gave a neutral title to a line the writer probably wouldn't 
 
 ## Related
 
-- [Things your AI assistant can do in Leantime](/ai/recipes/): more recipes
+- [Save handwritten notes and a work log to your private Notes](/ai/notes-and-work-log/)
+- [Draw a flowchart by describing it](/ai/flowchart-from-description/)
+- [AI guides for Leantime](/ai/guides/): more guides
 - [Turn your notes into to-dos](/ai/meeting-notes-to-todos/)
 - [To-dos](/using-leantime/task-management/)

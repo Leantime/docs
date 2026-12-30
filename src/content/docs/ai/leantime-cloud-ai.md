@@ -35,7 +35,7 @@ L.E.O. is told to check with you before it changes anything, but it doesn't alwa
 
 On your [My Work dashboard](/using-leantime/my-work-dashboard/):
 
-1. **Click the magic wand** at the top of the **My ToDos** widget, next to the group button.
+1. **Click the magic wand** at the top of the **My To-Dos** widget, next to the group button.
 2. **Switch on Let L.E.O. prioritize tasks.**
 3. **Pick a Prioritization Mode:**
    - **Reprioritize:** sorts all your to-dos.

@@ -1,0 +1,348 @@
+/* What's new pages: Leantime versions (WhatsNew.astro) and plugin updates (PluginUpdates.astro).
+   One stylesheet for both, so the two pages look and behave the same. Every class starts with lt-wn. */
+/* Type roles (COMPONENTS.md, mapped to the docs' 16px base): eyebrow 12/600 upper; stat 24/600;
+   section title 18/700; item name 600; meta text 14 muted; labels 12/600 at one 20px height. */
+.lt-wn {
+	margin-block-start: 1rem;
+}
+.lt-wn p {
+	margin: 0;
+}
+/* The docs' own rules for headings and "More detail" boxes (custom.css) don't apply here:
+   these selectors are one class stronger. */
+.lt-wn a {
+	color: var(--sl-color-text-accent);
+}
+.lt-wn h2.lt-wn-eyebrow,
+.lt-wn h3.lt-wn-eyebrow,
+.lt-wn h2.lt-wn-acc-title {
+	margin: 0;
+	padding: 0;
+	border: 0;
+}
+.lt-wn h2.lt-wn-eyebrow,
+.lt-wn h3.lt-wn-eyebrow {
+	font-size: var(--lt-label-size);
+	line-height: 1.5;
+}
+.lt-wn h2.lt-wn-acc-title {
+	font-size: 1.125rem;
+	line-height: 1.4;
+}
+.lt-wn-eyebrow {
+	margin: 0;
+	font-size: var(--lt-label-size);
+	font-weight: 600;
+	letter-spacing: var(--lt-label-tracking);
+	text-transform: uppercase;
+	color: var(--sl-color-gray-2);
+}
+.lt-wn-meta-text {
+	font-size: var(--sl-text-sm);
+	color: var(--sl-color-gray-2);
+}
+.lt-wn-block {
+	display: block;
+}
+
+/* Version picker */
+.lt-wn-pick {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 0.5rem;
+	margin-block-end: 1rem;
+}
+.lt-wn-pick > * {
+	margin: 0 !important;
+}
+.lt-wn-pick label {
+	font-weight: 600;
+	line-height: 1.5;
+}
+.lt-wn-pick select {
+	width: 16rem; /* field width md */
+	max-width: 100%;
+	padding: 0.3rem 0.6rem;
+	font: inherit;
+	font-weight: 600;
+	color: var(--sl-color-white);
+	background: var(--sl-color-black);
+	border: 1px solid var(--sl-color-gray-4);
+	border-radius: var(--lt-radius-small);
+}
+/* Plugin updates has two pickers (plugin, my version): narrower, so both fit on one line. */
+.lt-pu .lt-wn-pick select {
+	width: 11rem;
+}
+.lt-wn-pick select:focus-visible,
+.lt-wn-info:focus-visible,
+.lt-wn summary:focus-visible {
+	outline: 2px solid var(--sl-color-text-accent);
+	outline-offset: 2px;
+}
+.lt-wn-info {
+	display: inline-flex;
+	padding: 0.25rem;
+	color: var(--sl-color-gray-2);
+	background: none;
+	border: 0;
+	border-radius: 999px;
+	cursor: pointer;
+}
+.lt-wn-info:hover,
+.lt-wn-info[aria-expanded='true'] {
+	color: var(--sl-color-text-accent);
+}
+.lt-wn-where {
+	flex-basis: 100%;
+	font-size: var(--sl-text-sm);
+	color: var(--sl-color-gray-2);
+}
+
+/* The result line, and the upgrade note: a card with the section tint (like "At a glance"). */
+.lt-wn-result {
+	margin-block: 0.5rem 1rem;
+	font-size: var(--sl-text-h4);
+	font-weight: 700;
+	color: var(--sl-color-white);
+}
+.lt-wn-sec {
+	margin-block-end: 2rem;
+}
+.lt-wn-sec .lt-wn-section-title,
+.lt-wn-upgrade .lt-wn-section-title {
+	margin-block-end: 0.25rem;
+}
+.lt-wn-lead {
+	margin-block-end: 0.5rem !important;
+	color: var(--sl-color-gray-2);
+}
+.lt-wn-easy {
+	margin: 0;
+	padding-inline-start: 1.25rem;
+}
+.lt-wn-easy li {
+	margin-block: 0.35rem;
+}
+.lt-wn-easy code {
+	white-space: nowrap;
+}
+/* How to get there: after what's new, so the page answers "what's new?" first. */
+.lt-wn-upgrade {
+	display: grid;
+	gap: 0.5rem;
+	margin-block: 2rem;
+	padding: 1.25rem;
+	border: 1px solid color-mix(in srgb, var(--lt-fill) 35%, var(--sl-color-gray-5));
+	border-radius: var(--lt-radius);
+	background: color-mix(in srgb, var(--lt-fill) 8%, var(--sl-color-bg));
+}
+.lt-wn h2.lt-wn-upgrade-title {
+	margin: 0;
+	padding: 0;
+	border: 0;
+	font-size: var(--sl-text-base);
+	font-weight: 700;
+	line-height: 1.5;
+	color: var(--sl-color-white);
+}
+.lt-wn-upgrade-links a {
+	font-weight: 600;
+}
+.lt-wn details.lt-wn-steps {
+	margin: 0;
+	padding: 0;
+	border: 0;
+	background: none;
+}
+.lt-wn .lt-wn-steps > summary {
+	width: fit-content;
+	font-weight: 600;
+	color: var(--sl-color-text-accent);
+	cursor: pointer;
+}
+.lt-wn .lt-wn-steps .lt-wn-acc-body {
+	padding-block: 0.25rem 0;
+}
+/* Fixes first, then the biggest new features: each with a small heading. */
+.lt-wn-subsec {
+	margin-block-start: 1.25rem;
+}
+.lt-wn-subsec .lt-wn-list {
+	margin-block-start: 0.25rem;
+}
+.lt-wn-how {
+	margin-block-start: 1rem !important;
+}
+
+/* Lists of changes */
+.lt-wn-list {
+	margin: 0;
+	padding-inline-start: 1.25rem;
+}
+.lt-wn .lt-wn-item {
+	margin-block: 0.5rem;
+}
+.lt-wn .lt-wn-name {
+	font-weight: 600;
+	color: var(--sl-color-white);
+}
+.lt-wn .lt-wn-name a {
+	color: var(--sl-color-text-accent);
+	text-decoration: none;
+}
+.lt-wn .lt-wn-name a:hover,
+.lt-wn .lt-wn-name a:focus-visible {
+	text-decoration: underline;
+}
+
+/* Labels: the docs' 20px labels. Read-only labels are a soft tint; a label that's a link is solid. */
+.lt-wn .lt-wn-labels {
+	display: inline-flex;
+	flex-wrap: wrap;
+	gap: 0.25rem;
+	margin-inline-start: 0.35rem;
+	vertical-align: 0.1em;
+}
+.lt-wn .lt-wn-label {
+	display: inline-flex;
+	align-items: center;
+	min-height: var(--lt-badge-height);
+	padding: 0 0.5rem;
+	font-size: var(--lt-label-size);
+	font-weight: 600;
+	letter-spacing: var(--lt-label-tracking);
+	line-height: 1;
+	white-space: nowrap;
+	text-decoration: none;
+	border-radius: 999px;
+	color: var(--sl-color-gray-2);
+	background: color-mix(in srgb, var(--sl-color-gray-5) 45%, transparent);
+}
+.lt-wn .lt-wn-label[data-tone='mobile'],
+.lt-wn .lt-wn-label[data-tone='plugin'] {
+	color: var(--lt-section-ai);
+	background: color-mix(in srgb, var(--lt-fill-ai) 16%, transparent);
+}
+.lt-wn .lt-wn-label[data-tone='warning'] {
+	color: var(--lt-yellow-text);
+	background: color-mix(in srgb, var(--lt-yellow) 18%, transparent);
+}
+.lt-wn .lt-wn-label[data-tone='danger'] {
+	color: var(--lt-red-text);
+	background: color-mix(in srgb, var(--lt-red) 16%, transparent);
+}
+.lt-wn-steplist .lt-wn-labels {
+	display: flex;
+	margin: 0 0 0.25rem;
+}
+
+/* Accordions (<details>): the steps, each category, plugin updates. */
+.lt-wn details.lt-wn-acc {
+	margin: 0;
+	padding: 0;
+	border: 0;
+	border-bottom: 1px solid var(--sl-color-gray-6);
+	border-radius: 0;
+	background: none;
+	scroll-margin-block-start: 5rem;
+}
+.lt-wn .lt-wn-acc > summary {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: baseline;
+	gap: 0.25rem 0.75rem;
+	padding: 0.75rem 0;
+	list-style: none;
+	cursor: pointer;
+}
+.lt-wn .lt-wn-acc > summary::-webkit-details-marker {
+	display: none;
+}
+.lt-wn .lt-wn-acc > summary::after {
+	content: '';
+	width: 0.5rem;
+	height: 0.5rem;
+	margin-inline-start: auto;
+	align-self: center;
+	border-right: 2px solid var(--sl-color-gray-3);
+	border-bottom: 2px solid var(--sl-color-gray-3);
+	transform: rotate(-45deg);
+	transition: transform 0.15s;
+}
+.lt-wn .lt-wn-acc[open] > summary::after {
+	transform: rotate(45deg);
+}
+@media (prefers-reduced-motion: reduce) {
+	.lt-wn .lt-wn-acc > summary::after {
+		transition: none;
+	}
+}
+.lt-wn-acc-title {
+	margin: 0;
+	font-size: 1.125rem;
+	font-weight: 700;
+	line-height: 1.4;
+	color: var(--sl-color-white);
+}
+.lt-wn-acc-body {
+	padding-block-end: 1rem;
+}
+.lt-wn-acc-body > .lt-wn-meta-text {
+	margin-block-end: 0.5rem;
+}
+.lt-wn-steplist {
+	margin: 0;
+	padding-inline-start: 1.25rem;
+}
+.lt-wn-steplist li {
+	margin-block: 0.75rem;
+}
+.lt-wn-count {
+	font-size: var(--sl-text-sm);
+	font-weight: 400;
+	color: var(--sl-color-gray-3);
+}
+
+/* "All improvements" and "For your admin": section titles; "Open all" on the same line. */
+.lt-wn-allhead {
+	display: flex;
+	align-items: baseline;
+	justify-content: space-between;
+	gap: 1rem;
+	margin-block: 2.5rem 0;
+	padding-block-end: 0.5rem;
+	border-bottom: 1px solid var(--sl-color-gray-5);
+	scroll-margin-block-start: 5rem;
+}
+.lt-wn h2.lt-wn-section-title {
+	margin: 0;
+	padding: 0;
+	border: 0;
+	font-size: var(--sl-text-h4);
+	font-weight: 700;
+	line-height: 1.3;
+	color: var(--sl-color-white);
+}
+.lt-wn h2.lt-wn-admin-title {
+	margin-block: 2.5rem 0;
+	padding-block-end: 0.5rem;
+	border-bottom: 1px solid var(--sl-color-gray-5);
+}
+.lt-wn-all {
+	padding: 0;
+	font: inherit;
+	font-size: var(--sl-text-sm);
+	color: var(--sl-color-text-accent);
+	background: none;
+	border: 0;
+	text-decoration: underline;
+	cursor: pointer;
+}
+.lt-wn-more {
+	margin-block-start: 1.5rem;
+}
+.lt-wn [hidden] {
+	display: none !important;
+}
