@@ -100,6 +100,9 @@ For every step, see [Set up Authentik single sign-on](/installation/authentik-ss
 
 **Authentik 2025.10 and later:** The default `email` scope mapping reports every email as unverified (`email_verified: false`). Leantime then refuses the login. Replace it on the provider with a custom mapping that returns `email_verified` (see Authentik's [verify email address](https://docs.goauthentik.io/add-secure-apps/providers/oauth2/verify-email-address/) guide), or set `LEAN_OIDC_REQUIRE_VERIFIED_EMAIL=false` if every Authentik address is trusted.
 
+#### Kanidm
+
+Set `LEAN_OIDC_PROVIDER_URL` to `https://idm.example.com/oauth2/openid/<client name>`. Kanidm signs with ES256 by default, which Leantime rejects: run `kanidm system oauth2 warning-enable-legacy-crypto <client name>` to switch the client to RS256. Kanidm sends no first or last name, so set `LEAN_OIDC_FIELD_FIRSTNAME=name`. For every step, see [Set up Kanidm single sign-on](/installation/kanidm-sso/).
 #### Pocket ID
 
 Set `LEAN_OIDC_PROVIDER_URL` to Pocket ID's address (the client's **Issuer**). Pocket ID and Leantime both need `https://` addresses. A new client lets no one sign in until you choose who can on its **Access** tab. For every step, see [Set up Pocket ID single sign-on](/installation/pocket-id-sso/).
