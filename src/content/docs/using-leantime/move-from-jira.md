@@ -53,7 +53,7 @@ Most Jira ideas have the same or a similar name in Leantime. These four tables c
 | Comments and @mentions | **Discussion** | On every to-do, with @mentions and reactions (see [Comments](/using-leantime/comments/)). |
 | Attachments | **Files** | A tab on every to-do, and a library per project (see [Files](/using-leantime/files/)). |
 | Work log | **Time tracking** | Log time on a to-do, or run a timer (see [Time tracking](/using-leantime/timesheets/)). |
-| Custom fields | The [Custom Fields](/using-leantime/custom-fields/) plugin | Several common Jira custom fields have their own place in Leantime: story points (**Effort**), start date (**Work Start**), sprint (**Sprint**) and epic link (**Milestone**, when epics become milestones). |
+| Custom fields | The [Custom Fields](/using-leantime/custom-fields/) plugin | Several common Jira custom fields have their own place in Leantime: story points (**Effort**), start date (**Planned date**, called **Work Start** before Leantime 3.19), sprint (**Sprint**) and epic link (**Milestone**, when epics become milestones). |
 
 ### Planning
 
@@ -71,7 +71,7 @@ Most Jira ideas have the same or a similar name in Leantime. These four tables c
 | In Jira | In Leantime | Good to know |
 | --- | --- | --- |
 | Board (Scrum or Kanban) | The **Kanban** view of **To-Dos** | A column per status. Drag a card to change its status. |
-| Workflow | **To-Do Status Settings** | Rename, add, reorder or hide statuses per project. Choose how each one counts in reports (see [How do I change the statuses?](/using-leantime/task-management/#how-do-i-change-the-statuses)). |
+| Workflow | **Statuses** in the project's settings | Called **To-Do Status Settings** before Leantime 3.19. Rename, add, reorder or hide statuses per project. Choose how each one counts in reports (see [How do I change the statuses?](/using-leantime/task-management/#how-do-i-change-the-statuses)). |
 | Swimlanes | **Group By** | Rows by person, milestone, priority, sprint, due date and more (see [Kanban swimlanes](/using-leantime/swimlanes/)). |
 | Issue navigator | The **Table** view | Sort and hide columns, and **Export** to a CSV file. |
 | JQL and saved filters | **Filter**, and search | Filter by person, milestone, type, priority and status. The search box at the top finds anything in any project. There's no query language. |
