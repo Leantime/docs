@@ -58,7 +58,7 @@ Many teams use both. The [Scrum Guide](https://scrumguides.org/scrum-guide.html)
 
 - **Cumulative Flow:** **Delivery Metrics** in [Reports](/using-leantime/reports/#whats-in-delivery-metrics) shows a Cumulative Flow chart with three bands: new, in progress and done. Switch between **Number of To-Dos**, **Effort** and **Hours** above the chart.
 - **To see how work flows, use Number of To-Dos.** **Hours** shows something else: the hours left and the hours logged. It has no in-progress band.
-- **Your stages:** a status's **Report As** setting decides its band. See [How do I change the to-do statuses?](/using-leantime/managing-projects/#how-do-i-change-the-to-do-statuses). Check it when you add a status, or the bands will be off.
+- **Your stages:** a status's **Counts as** setting decides its band (**Report As** before Leantime 3.19). See [How do I change the to-do statuses?](/using-leantime/managing-projects/#how-do-i-change-the-to-do-statuses). Check it when you add a status, or the bands will be off.
 - **One point a day:** Leantime takes a snapshot of each project once a day. The chart grows by one day at a time.
 - **Next to it:** with [sprints](/using-leantime/sprints/) in use, the Sprint Burndown sits on the same page.
 
