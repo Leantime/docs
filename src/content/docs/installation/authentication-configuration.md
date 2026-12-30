@@ -96,9 +96,24 @@ LEAN_OIDC_CLIENT_ID=your-client-id
 LEAN_OIDC_CLIENT_SECRET=your-client-secret
 ```
 
-**Authentik setup:** In the OAuth2/OpenID provider, select an RSA certificate as the **Signing Key** and leave the **Encryption Key** empty. Without a signing key, Authentik signs with HS256. Leantime rejects HS256. With an encryption key, tokens are encrypted. Login then fails with errors like "Undefined array key kid" or "JWT could not be decoded".
+For every step, see [Set up Authentik single sign-on](/installation/authentik-sso/).
+
+**Authentik setup:** In the OAuth2/OpenID provider, keep an RSA certificate as the **Signing Key** (new providers get **authentik Self-signed Certificate**, which is RSA) and leave the **Encryption Key** empty. Leantime only accepts RS256, so an EC signing key fails too. Without a signing key, Authentik signs with HS256. Leantime rejects HS256. With an encryption key, tokens are encrypted. Login then fails with errors like "Undefined array key kid" or "JWT could not be decoded".
 
 **Authentik 2025.10 and later:** The default `email` scope mapping reports every email as unverified (`email_verified: false`). Leantime then refuses the login. Replace it on the provider with a custom mapping that returns `email_verified` (see Authentik's [verify email address](https://docs.goauthentik.io/add-secure-apps/providers/oauth2/verify-email-address/) guide), or set `LEAN_OIDC_REQUIRE_VERIFIED_EMAIL=false` if every Authentik address is trusted.
+
+#### Authelia
+
+Set `LEAN_OIDC_PROVIDER_URL` to Authelia's address. In the client in `configuration.yml`, set `token_endpoint_auth_method: 'client_secret_post'` and a claims policy that puts `email` in the ID token, or the login fails. For the full client block, see [Set up Authelia single sign-on](/installation/authelia-sso/).
+#### Kanidm
+
+Set `LEAN_OIDC_PROVIDER_URL` to `https://idm.example.com/oauth2/openid/<client name>`. Kanidm signs with ES256 by default, which Leantime rejects: run `kanidm system oauth2 warning-enable-legacy-crypto <client name>` to switch the client to RS256. Kanidm sends no first or last name, so set `LEAN_OIDC_FIELD_FIRSTNAME=name`. For every step, see [Set up Kanidm single sign-on](/installation/kanidm-sso/).
+#### Pocket ID
+
+Set `LEAN_OIDC_PROVIDER_URL` to Pocket ID's address (the client's **Issuer**). Pocket ID and Leantime both need `https://` addresses. A new client lets no one sign in until you choose who can on its **Access** tab. For every step, see [Set up Pocket ID single sign-on](/installation/pocket-id-sso/).
+#### Nextcloud
+
+Nextcloud can be the provider with its **OIDC Identity Provider** app. Set `LEAN_OIDC_PROVIDER_URL` to Nextcloud's address. In the app's settings, choose **Always include scope claims**, or the login fails. Addresses must also count as verified: choose **Set to always verified** only when administrators set everyone's address, and **Use Nextcloud account information** otherwise. For every step, see [Sign in to Leantime with Nextcloud](/installation/nextcloud-sso/).
 
 #### Google / Google Workspace
 
@@ -225,6 +240,8 @@ UPDATE zp_user SET role = '50' WHERE username = 'owner@example.com';
 ## LDAP Configuration
 
 **Since: v2.1.9**
+
+For lldap or OpenLDAP step by step, including the changes OpenLDAP needs for roles from groups, see [Set up LDAP sign-in with lldap or OpenLDAP](/installation/ldap-sso/).
 
 Leantime supports LDAP integration with OpenLDAP and Active Directory for centralized user authentication. The PHP `ldap` extension must be installed.
 

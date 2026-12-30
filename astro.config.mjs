@@ -25,7 +25,7 @@ const USE_LEANTIME_GROUPS = [
 	['Above your projects', ['programs', 'strategies']],
 	['Think', ['idea-management|Ideas', 'blueprints', 'whiteboards', 'retrospectives']],
 	['Write and share', ['comments|Comments and @mentions', 'docs', 'files', 'reports']],
-	['Your team and company', ['managing-clients', 'user-management', 'custom-roles', 'company-settings', 'integrations|Chat tool updates', 'import-csv', 'export-data|Export your data']],
+	['Your team and company', ['managing-clients', 'user-management', 'custom-roles', 'company-settings', 'integrations|Chat tool updates', 'import-csv', 'move-from-jira', 'export-data|Export your data']],
 ];
 // using-leantime pages that sit in another menu group instead (the Leantime Cloud group).
 const PLACED_ELSEWHERE = ['delete-cloud-account', 'cloud-billing', 'cloud-security'];
@@ -169,6 +169,8 @@ const CONCEPT_PAGES = [
 	'knowledge-base/agile|Agile',
 	'knowledge-base/scrum',
 	'knowledge-base/kanban',
+	'knowledge-base/burndown-chart|Burndown charts',
+	'knowledge-base/cumulative-flow-diagram|Cumulative flow diagrams',
 	'knowledge-base/phasesofproject',
 	'knowledge-base/idea-development',
 	'knowledge-base/logic-model|Logic models',
@@ -439,9 +441,16 @@ export default defineConfig({
 								{ label: 'Authentication', slug: 'installation/authentication-configuration' },
 								{ label: 'Single sign-on providers', slug: 'installation/sign-in-providers' },
 								{ label: 'Keycloak SSO', slug: 'installation/keycloak-sso' },
+								{ label: 'LDAP (lldap, OpenLDAP)', slug: 'installation/ldap-sso' },
+								{ label: 'Authelia SSO', slug: 'installation/authelia-sso' },
+								{ label: 'Kanidm SSO', slug: 'installation/kanidm-sso' },
+								{ label: 'Pocket ID SSO', slug: 'installation/pocket-id-sso' },
+								{ label: 'Nextcloud SSO', slug: 'installation/nextcloud-sso' },
+								{ label: 'Authentik SSO', slug: 'installation/authentik-sso' },
 								...menuEntries(['installation/reverse-proxy|Reverse proxy']), // appears once docs#102 is converted
 								...menuEntries(['installation/scheduled-jobs-and-redis|Scheduled jobs and Redis']),
 								{ label: 'Mobile app', slug: 'installation/mobile-app-setup' },
+								{ label: 'Mobile app by version', slug: 'installation/mobile-app-versions' },
 								{ label: 'VPN or private network', slug: 'installation/private-network' },
 							],
 						},
