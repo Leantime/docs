@@ -127,7 +127,7 @@ Compare my calendar and the to-dos I finished this week with the time I logged.
 Which to-dos have no time? Then log what I tell you, as Development.
 ```
 
-Once the time is in, see [Turn timesheets into an invoice](/ai/invoice-from-timesheets/).
+To check the whole week, see [Check your week's time before it's approved or billed](/ai/check-your-weeks-time/). Once the time is right, see [Turn timesheets into an invoice](/ai/invoice-from-timesheets/).
 
 **Write a client or team update**
 

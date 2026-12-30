@@ -80,7 +80,7 @@ When you restore, use the same `LEAN_SESSION_PASSWORD`. Otherwise everyone's cal
 
 ## How do I install plugins?
 
-Install them from **My Apps** in Leantime as usual. The template maps the plugins folder to `appdata`, so plugins stay after updates (see [Install and configure plugins](/installation/plugin-installation/)).
+Install them on the **Plugins** page in Leantime as usual. The template maps the plugins folder to `appdata`, so plugins stay after updates (see [Install and configure plugins](/installation/plugin-installation/)).
 
 ## Can I use Docker Compose instead?
 
