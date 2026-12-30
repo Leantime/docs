@@ -440,6 +440,7 @@ export default defineConfig({
 								{ label: 'Email', slug: 'installation/email-configuration' },
 								{ label: 'Authentication', slug: 'installation/authentication-configuration' },
 								{ label: 'Keycloak SSO', slug: 'installation/keycloak-sso' },
+								{ label: 'LDAP (lldap, OpenLDAP)', slug: 'installation/ldap-sso' },
 								{ label: 'Authelia SSO', slug: 'installation/authelia-sso' },
 								{ label: 'Kanidm SSO', slug: 'installation/kanidm-sso' },
 								{ label: 'Pocket ID SSO', slug: 'installation/pocket-id-sso' },
