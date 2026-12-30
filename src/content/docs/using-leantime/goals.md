@@ -67,6 +67,8 @@ On a goal, a milestone's progress counts each of its to-dos by effort. Reports a
 
 Because they measure different things. A milestone's progress is the work: how many of its to-dos are done. The goal's number is the result: orders, sign-ups, people reached. Seeing both side by side tells you whether finished work is actually moving the result. If milestones are done and the number hasn't moved, that's worth talking about.
 
+For a worked example with one goal, three milestones and a weekly check-in, read [Lean Project Management Software: Optimizing the Work Not the Headcount](https://leantime.io/lean-project-management-software/) on the Leantime blog.
+
 ## Where do I see all my goals at once?
 
 The **Goal Dashboard** (click **Goals** in the left menu) shows every goal in the project, the overall progress, and how many goals are **On Track**, **At Risk** or **Miss**.
