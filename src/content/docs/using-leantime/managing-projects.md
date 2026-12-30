@@ -111,7 +111,7 @@ The Project Overview is each project's start page. You get there by picking the 
 
 ![A Project Overview: background, latest to-dos, project updates, progress and milestones](/_images/using-leantime/leantime-project-overview.webp)
 
-- **Project Checklist** (before Leantime 3.19): suggested steps to set up the project well.
+- **Project Checklist:** suggested steps to set up the project well. From Leantime 3.19, it doesn't show by default.
 - **Background:** the description from the project's settings.
 - **Latest To-Dos**, with **Create To-Do** to add one.
 - **Project Updates:** short status notes for the team. Click **Update Status** to post one. An AI assistant can post them too, like [a standup report every morning](/ai/standup-report/).
