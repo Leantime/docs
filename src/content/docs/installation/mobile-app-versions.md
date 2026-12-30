@@ -86,7 +86,7 @@ These parts of the app work the same on every version from 3.10.2:
 
 - **Sign-in:** email and password, with or without a two-factor code, also when Leantime runs in a folder.
 - **Today:** the main to-do at the top, Quick Wins and the other lists.
-- **Tasks:** lists, search and filters, details, due dates, status, priority, effort, milestones, people, tags, comments and comment reactions. Files open in your browser.
+- **Tasks:** lists, search and filters. On each to-do: dates, status, priority, effort, milestone, people and tags. Comments and reactions too. Files open in your browser.
 - **Projects:** **Your Projects**, stars, progress, the team, every open to-do and assigning people.
 - **Docs:** reading pages, and who changed a page last. Pages made from a template need 3.15.2 (see above).
 - **Calendar:** your events, to-dos and connected calendars. **Manage** opens Connect Calendar on the web.
