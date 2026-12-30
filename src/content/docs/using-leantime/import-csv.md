@@ -101,7 +101,7 @@ The guide next to the columns says what each field accepts:
 | **Dates** | Your date format from **My Profile**, or like 2026-12-01. |
 | **Hours** | Numbers like 1.5 or 1,5. |
 
-![The Match step after Match the columns for me: Matched as a Jira export, Project for these to-dos, each column with its first value and Leantime field, and What Leantime needs on the right](/_images/using-leantime/leantime-import-match.webp)
+![The Match step after Match the columns for me: Matched as an export from Jira, Project for these to-dos, each column with its first value and Leantime field, and What Leantime needs on the right](/_images/using-leantime/leantime-import-match.webp)
 
 Click **Next: check rows**.
 
@@ -135,7 +135,7 @@ A project can't be skipped. Choose one, or create it.
 When nothing is left to fix or answer, you see **Ready to import** and the number of rows. Leantime lists what it set up from your file. Open a line to see a preview made from your own rows. For example:
 
 - how a to-do will look, including its sub-tasks;
-- how each value maps, like "In Review → In progress";
+- how each value maps, like "In Review → In Progress";
 - epics becoming milestones;
 - the sprints that will be created, with their dates;
 - a new project with its team: you and the people its to-dos are assigned to. Only they can see it. Administrators and owners see every project.
@@ -202,12 +202,14 @@ Leantime knows how Jira names its columns and values. It translates them for you
 | Original and Remaining Estimate | **Planned Hours** and **Hours Left** |
 | Labels and Components | **Tags** |
 | Sprint | **Sprint** |
-| Start date | **Work Start** |
+| Start date | **Planned date** (**Work Start** before Leantime 3.19) |
 | Due date | **Due Date** |
 
 High, Medium and Low priorities stay as they are. So they aren't in the list of translated values.
 
-![Values from your file are matched: Improvement to Story, In Review to In progress, Backlog to New, Highest to Critical, Minor to Low](/_images/using-leantime/leantime-import-ready-values.webp) Epics, stories and sub-tasks are put back together from Jira's Parent and Epic Link columns. Sub-tasks land under their parent's **Sub-tasks**.
+![Values from your file are matched: Improvement to Story, In Review to In Progress, Backlog to New, Highest to Critical, Minor to Low](/_images/using-leantime/leantime-import-ready-values.webp)
+
+Epics, stories and sub-tasks are put back together from Jira's Parent and Epic Link columns. Sub-tasks land under their parent's **Sub-tasks**.
 
 A to-do has one sprint in Leantime. A Jira issue that was in several sprints goes into its last one.
 
@@ -215,9 +217,9 @@ A to-do has one sprint in Leantime. A Jira issue that was in several sprints goe
 
 Reporter, Creator, Updated, Resolved, Time Spent, Comment, Watchers, Attachment, Fix versions, Rank and Parent summary. They're marked **Leantime can't import this yet**. Set them to **Keep in the description** to keep their text with each to-do.
 
-Next to Parent, Parent id and Epic Link, the page says **Used to put epics, stories and sub-tasks together on the next step**. Issue key and Issue id are **Kept for links and re-imports**.
+Next to Parent, Parent id and Epic Link, the page says **Used on the next step to put each row under its parent**. Issue key and Issue id are **Kept for links and re-imports**.
 
-![Jira columns on the Match step: Parent used to put epics, stories and sub-tasks together, Comment marked Leantime can't import this yet, and estimates and story points matched to Planned Hours and Effort](/_images/using-leantime/leantime-import-match-jira-columns.webp)
+![Jira columns on the Match step: Parent used on the next step to put each row under its parent, Comment marked Leantime can't import this yet, and estimates and story points matched to Planned Hours and Effort](/_images/using-leantime/leantime-import-match-jira-columns.webp)
 
 ## Why didn't everything import?
 
@@ -237,12 +239,14 @@ To-dos, projects, people, ideas, goals and milestones. These are the fields for 
 
 | Import | Required | Other fields you can fill |
 |---|---|---|
-| To-Dos | Title | Description, Type, Assigned To, Priority, Status, Due Date, Work Start, Work End, Effort, Planned Hours, Hours Left, Sprint, Tags, Milestone, Project, Created On |
+| To-Dos | Title | Description, Type, Assigned To, Priority, Status, Due Date, Planned date, Planned until, Effort, Planned Hours, Hours Left, Sprint, Tags, Milestone, Project, Created On |
 | Projects | Project Name, ClientId (the Id of a client, or `0` for none) | Details, Start Date, End Date, Hour Budget, Dollar Budget, Assigned Users (email addresses), Permission Settings (`all`, `clients` or `restricted`) |
 | Users | Email, First Name, Role (`readonly`, `commenter`, `editor`, `manager`, `admin` or `owner`), Send Invite | Last Name, ClientId, Job Title, Job Level, Department, Phone |
 | Ideas | Title, Description, CanvasId (the Id of an idea board) | Author, Status, MilestoneId |
 | Goals | Title, CanvasId (the Id of a goal board), Start Value, Current Value, End Value | Metric, Metric Type, Status, Start Date, End Date, Assigned To |
-| Milestones | Title, Work Start and Work End (the milestone's dates) | Description, Assigned To, Status, Project |
+| Milestones | Title, Planned Start Date and Planned End Date | Description, Assigned To, Status, Project |
+
+Before Leantime 3.19, the planned dates are called **Work Start** and **Work End**.
 
 An email that's already in Leantime updates that person instead of adding them again.
 
