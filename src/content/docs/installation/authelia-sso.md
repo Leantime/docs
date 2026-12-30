@@ -16,7 +16,7 @@ glance:
     - "Authelia's `configuration.yml`"
     - "A terminal, to hash the client secret and restart Authelia"
     - "Leantime's `.env` file, or the Leantime container's environment"
-  result: "An **OIDC Login** button on Leantime's login page that signs people in with Authelia."
+  result: "A **Sign in with OIDC** button on Leantime's login page that signs people in with Authelia."
 ---
 
 Your team can sign in to Leantime with their Authelia accounts. Leantime's built-in OpenID Connect (OIDC) support does it, so the web app needs no plugin. You add Leantime as a client in Authelia's `configuration.yml`.
@@ -40,7 +40,7 @@ Three addresses matter. Write yours down before you start:
 | Leantime's callback address | `https://projects.example.com/oidc/callback` | `redirect_uris` in Authelia |
 | Authelia's address (the issuer) | `https://auth.example.com` | `LEAN_OIDC_PROVIDER_URL` in Leantime |
 
-When someone clicks **OIDC Login**, Leantime sends them to Authelia. They sign in there. Authelia sends them back to the callback address. Leantime then logs them in by their email address.
+When someone clicks **Sign in with OIDC**, Leantime sends them to Authelia. They sign in there. Authelia sends them back to the callback address. Leantime then logs them in by their email address.
 
 This guide assumes Authelia's OpenID Connect provider already runs: `identity_providers.oidc` has an `hmac_secret` and an RSA key under `jwks`. Leantime only accepts RS256 signatures, so the key must be RSA. See Authelia's [OpenID Connect provider](https://www.authelia.com/configuration/identity-providers/openid-connect/provider/) documentation if you haven't set it up.
 
@@ -72,7 +72,7 @@ identity_providers:
         client_name: 'Leantime'
         client_secret: '$pbkdf2-sha512$...'   # the hash from step 1
         public: false
-        authorization_policy: 'one_factor'
+        authorization_policy: 'two_factor'
         claims_policy: 'leantime'
         require_pkce: true
         pkce_challenge_method: 'S256'
@@ -88,7 +88,7 @@ What the important lines do:
 
 - `token_endpoint_auth_method: 'client_secret_post'` matches how Leantime sends the secret. Without it, the sign-in fails with `invalid_client`.
 - `claims_policy: 'leantime'` puts the email and name in the ID token. Without it, the sign-in fails with "Unable to read email to log you in".
-- `authorization_policy` is `one_factor` or `two_factor`, as for your other apps.
+- `authorization_policy: 'two_factor'` makes Authelia ask for a second step, like a code from a phone. From version 3.19.1, Leantime doesn't ask for its own two-factor code after this sign-in. Use `one_factor` only if a password alone is enough for your team.
 - `require_pkce` is safe to keep on. Leantime sends PKCE.
 
 Restart Authelia to load the change, for example with `docker compose restart authelia`. If the file has a mistake, Authelia's log says what's wrong.
@@ -116,7 +116,7 @@ Then apply the settings. With Docker Compose, run `docker compose up -d`. With `
 
 ## Step 4: Test it
 
-1. Open Leantime's login page in a private browser window. Below the login form you'll see **OIDC Login**.
+1. Open Leantime's login page in a private browser window. Below the login form you'll see **Sign in with OIDC** (**OIDC Login** before Leantime 3.19).
 2. Click it and sign in to Authelia.
 3. Authelia shows a **Consent Request** for Leantime, with openid, profile and email. Click **Accept**. You land on the Leantime dashboard.
 4. As an administrator, open **Company → User Management** in Leantime. The new person is there with their first and last name and the default role. Change their role or add them to projects as usual.
@@ -132,7 +132,7 @@ The client has no claims policy that puts the email in the ID token. Add `claims
 ### Why does Leantime say "The received provider … does not match the local setting …"?
 `LEAN_OIDC_PROVIDER_URL` isn't exactly Authelia's address. Copy `issuer` from `https://auth.example.com/.well-known/openid-configuration`.
 
-### Why doesn't the OIDC Login button appear?
+### Why doesn't the Sign in with OIDC button appear?
 
 `LEAN_OIDC_ENABLE` isn't `true`, or the container wasn't recreated after you changed `.env`.
 
