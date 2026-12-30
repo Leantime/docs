@@ -118,7 +118,7 @@ Most of an issue comes over. These parts don't, or need a step from you:
 | **Comments and attachments** | Set the Comment columns to **Keep in the description** when you match the columns. Their text lands at the end of the description, as Jira wrote it in the export. Attachment columns only hold links into Jira, so upload files that are still needed to the to-do's **Files**. |
 | **The reporter and creator** | Each to-do shows the person who imported it under **Created by**. A new to-do keeps Jira's created date. An update keeps the to-do's own. |
 | **Issue links** | Use the **Blocked** status, or milestone dependencies, for work that waits on other work. |
-| **Fix versions** | A to-do has one milestone. If your epics became milestones, use a tag for the release, like `release-2.4`, so each to-do stays in its epic. If they didn't, create a milestone for each release and move its to-dos in. |
+| **Fix versions** | A to-do has one milestone. Did your epics become milestones? Then use a tag for the release, like `release-2.4`. Each to-do stays in its epic. If not, create a milestone for each release and move its to-dos in. |
 | **Watchers** | Add the people who need to follow a to-do as **Collaborators**. |
 | **Work logs and time spent** | Time logged in Jira stays there. Log new time in Leantime. |
 | **Updated and resolved dates, and rank** | These stay in Jira. Leantime sets its own as people work. |
