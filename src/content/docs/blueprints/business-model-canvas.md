@@ -52,5 +52,6 @@ It splits customers into segments, jobs-to-be-done, relationships and delivery. 
 
 ## Related
 
+- [Turn your notes into a SWOT analysis or a canvas](/ai/notes-to-swot-or-canvas/): start from what you already wrote
 - [Blueprints](/using-leantime/blueprints/)
 - [Lean Canvas](/blueprints/lean-canvas/)
