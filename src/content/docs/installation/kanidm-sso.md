@@ -15,7 +15,7 @@ glance:
     - "A terminal with the `kanidm` tool"
     - "Leantime's `.env` file, or the Leantime container's environment"
     - "Leantime's login page, in a private browser window"
-  result: "An **OIDC Login** button on Leantime's login page that signs people in with Kanidm."
+  result: "A **Sign in with OIDC** button on Leantime's login page that signs people in with Kanidm."
 ---
 
 Your team can sign in to Leantime with their Kanidm accounts. Leantime's built-in OpenID Connect (OIDC) support does it, so the web app needs no plugin. You set up the Kanidm side with the `kanidm` command-line tool.
@@ -36,7 +36,7 @@ Three addresses matter. Write yours down before you start:
 | Leantime's callback address | `https://projects.example.com/oidc/callback` | The client's redirect URL in Kanidm |
 | The client's issuer in Kanidm | `https://idm.example.com/oauth2/openid/leantime` | `LEAN_OIDC_PROVIDER_URL` in Leantime |
 
-When someone clicks **OIDC Login**, Leantime sends them to Kanidm. They sign in there. Kanidm sends them back to the callback address. Leantime then logs them in by their email address.
+When someone clicks **Sign in with OIDC**, Leantime sends them to Kanidm. They sign in there. Kanidm sends them back to the callback address. Leantime then logs them in by their email address.
 
 ## Step 1: Create a group and the client
 
@@ -112,7 +112,7 @@ Then apply the settings. With Docker Compose, run `docker compose up -d`. With `
 
 ## Step 4: Test it
 
-1. Open Leantime's login page in a private browser window. Below the login form you'll see **OIDC Login**.
+1. Open Leantime's login page in a private browser window. Below the login form you'll see **Sign in with OIDC** (**OIDC Login** before Leantime 3.19).
 2. Click it and sign in to Kanidm as a member of `leantime_users`.
 3. Kanidm asks once: "Consent to Proceed to Leantime". Click **Proceed**. You land on the Leantime dashboard.
 4. As an administrator, open **Company → User Management** in Leantime. The new person is there with the default role. Change their role or add them to projects as usual.
@@ -129,7 +129,7 @@ The client still signs with ES256. Run the command in step 2, then sign in again
 
 Set `LEAN_OIDC_FIELD_FIRSTNAME = 'name'` (step 3). Fix accounts that already exist in [User Management](/using-leantime/user-management/#how-do-i-change-someones-role-or-details).
 
-### Why doesn't the OIDC Login button appear?
+### Why doesn't the Sign in with OIDC button appear?
 
 `LEAN_OIDC_ENABLE` isn't `true`, or the container wasn't recreated after you changed `.env`.
 
