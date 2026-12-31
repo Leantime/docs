@@ -64,7 +64,7 @@ You don't need a neat list. "This morning I fixed Dana's printer, about 20 minut
 
 - **The to-dos,** in the project's **Done** column, with their tags. Choose **Table** to see them in a list.
 - **The time,** in your timesheet for today (see [Time tracking](/using-leantime/timesheets/)).
-- **In summaries:** a [standup report](/ai/standup-report/) or [weekly summary](/ai/weekly-summary/) counts this work like any other finished to-do.
+- **In summaries:** a [standup report](/ai/standup-report/) or [weekly summary](/ai/weekly-summary/) goes by the day a to-do was set to Done. A to-do that's added straight as Done has no such day, so they can miss it. To count it for today, ask: "Add each one first, then set it to Done as a second step."
 
 ![The IT Help to-dos in the Table view: three Done to-dos and one In Progress, each with a tag and its logged hours](/_images/ai/leantime-ai-log-time-todos.webp)
 
@@ -140,6 +140,7 @@ More limits that apply to every guide are on [AI guides for Leantime](/ai/guides
 ## Related
 
 - [Start and close your workday with your AI assistant](/ai/start-and-close-your-day/)
+- [Make the plan after you start](/ai/plan-after-you-start/): turn a few weeks of finished work into milestones
 - [Save handwritten notes and a work log to your private Notes](/ai/notes-and-work-log/)
 - [AI guides for Leantime](/ai/guides/): more guides
 - [Turn your notes into to-dos](/ai/meeting-notes-to-todos/)
