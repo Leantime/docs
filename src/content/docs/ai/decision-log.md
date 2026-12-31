@@ -59,7 +59,9 @@ The assistant reads the project's decisions, newest first. That includes the one
 
 ### Can I see all decisions without AI?
 
-Yes, with [Search](/using-leantime/search/). Type "Picked" in the search box, press **Enter** and choose your project under **Filter**. Every logged decision has a line that starts with "Picked:", so they all show under **Comments**. You don't have to open each to-do.
+Yes, with [Search](/using-leantime/search/). Type "Picked" in the search box, press **Enter** and choose your project under **Filter**. Every logged decision has a line that starts with "Picked:", so you find them under **Comments**. You don't have to open each to-do.
+
+The page shows 20 at a time. Click **Load more** for the rest. Other comments with the word "picked" show up too.
 
 Searching for "Decision" finds the comments people wrote themselves, if they start with that word. It doesn't find the marked ones.
 
