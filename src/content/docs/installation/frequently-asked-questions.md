@@ -340,6 +340,8 @@ LEAN_SECONDARY_COLOR='#81B1A8'
 LEAN_LOGO_PATH='/dist/images/logo.svg'
 ```
 
+The colors are examples. Put in your own, or leave out both color lines to keep Leantime's colors.
+
 Each person can then choose them as **Company Colors** under **My Profile → Theme** (see [How do I change how Leantime looks?](/using-leantime/account-settings/#how-do-i-change-how-leantime-looks)).
 
 ---

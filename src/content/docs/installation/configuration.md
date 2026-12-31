@@ -122,6 +122,8 @@ LEAN_PRIMARY_COLOR='#1b75bb'                  # Primary brand color
 LEAN_SECONDARY_COLOR='#81B1A8'                # Secondary accent color
 ```
 
+These colors are examples. Put in your own brand colors, or leave out both color lines to keep Leantime's colors.
+
 **Note:** Each person chooses light or dark mode, the font and a color scheme under **My Profile → Theme**. Your primary and secondary colors appear there as **Company Colors** (see [How do I change how Leantime looks?](/using-leantime/account-settings/#how-do-i-change-how-leantime-looks)).
 
 ---
