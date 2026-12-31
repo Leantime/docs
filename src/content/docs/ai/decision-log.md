@@ -61,7 +61,7 @@ The assistant reads the project's decisions, newest first. That includes the one
 
 Yes, with [Search](/using-leantime/search/). Type "Picked" in the search box, press **Enter** and choose your project under **Filter**. Every logged decision has a line that starts with "Picked:", so they all show under **Comments**. You don't have to open each to-do.
 
-Searching for "Decision" finds the comments people wrote themselves, if they start with that word. It doesn't find the marked ones. Is your Leantime in another language? Then search for the word your decisions show in place of "Picked".
+Searching for "Decision" finds the comments people wrote themselves, if they start with that word. It doesn't find the marked ones.
 
 ## How do I find what we decided weeks ago?
 
