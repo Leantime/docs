@@ -38,11 +38,11 @@ the names, or leave things loose. Then ask what's next, up to three
 to-dos. Show me one list, and save nothing until I say yes.
 ```
 
-This is what it made from 13 finished to-dos in a project with no milestones:
+This is what it made from 13 finished to-dos and two new ones, in a project with no milestones:
 
 ![The project's timeline: We have tutors who show up and A place to read at 100% done, and Families know us at 66.67%, reaching into January](/_images/ai/leantime-ai-finished-work-milestones.webp)
 
-Two milestones are already finished. The third one, **Families know us**, is still going, and it reaches into January. That's the plan. It was there all along.
+Two milestones are already finished. The third one, **Families know us**, is still going. The two next to-dos take it into January. The direction was there all along.
 
 ## Step 1: What happened?
 
@@ -61,7 +61,7 @@ The assistant lists what you finished, with the days, and asks what's missing:
 
 Small things count. A call or a favor is often the piece that explains the rest.
 
-**Want to stop here?** Say "Save the missing ones and stop." You have a record of the work, and that's useful on its own.
+**Want to stop here?** Say "Save the missing ones and stop." You have a record of the work, and that's useful on its own. See [which day the added ones get](#which-day-does-finished-work-get).
 
 ## Step 2: Where was it heading?
 
@@ -132,7 +132,8 @@ The table doesn't show the day a to-do was finished, so use your calendar to rem
 
 ## What if something goes wrong?
 
-- **The list is too short.** It only has what's in Leantime. Tell the assistant what's missing. Or [log the work you already did](/ai/log-finished-work/) first.
+- **Work is missing that never was a to-do.** Tell the assistant about it. Or [log the work you already did](/ai/log-finished-work/) first.
+- **A to-do is missing that's already Done.** To-dos that were added straight as Done can be left out. Ask "List every to-do in this project that's marked Done."
 - **The days look wrong.** Some assistants use the day a to-do was last changed. Ask "Which day was each one set to Done?"
 - **It shows other people's work.** Add "only to-dos assigned to me" to the request.
 - **It asks everything at once.** Say "One step at a time. Start with what's missing."
