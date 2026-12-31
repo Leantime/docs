@@ -26,7 +26,9 @@ Planning is hard because you draw a map of things that haven't happened yet. Wri
 
 Your AI assistant can lay out the finished work with you. You decide what it means. There are three steps: what happened, where it was heading and what's next. Any step can be the last one.
 
-## What do I ask?
+<span id="what-do-i-ask"></span>
+
+## How do I turn finished work into milestones with AI?
 
 Copy this and change the project name to yours:
 
