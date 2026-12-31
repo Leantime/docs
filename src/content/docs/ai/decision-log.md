@@ -45,7 +45,7 @@ Not as a marked decision. Only an assistant can add the **Decision** mark, so a 
 
 You can still write it down where people will look:
 
-- **On the to-do:** write a comment that starts with "Decision:". Say what you picked, why and who decided. You can find it again with [Search](/using-leantime/search/).
+- **On the to-do:** write a comment that starts with "Decision:". Say what you picked, why and who decided. You can find it again by searching for "Decision".
 - **In a doc:** for a longer decision, use the **Decision Record** template (see [Docs](/using-leantime/docs/)).
 
 ## Read decisions back before new work
@@ -56,6 +56,12 @@ Tell me anything that changes what we're about to do.
 ```
 
 The assistant reads the project's decisions, newest first. That includes the ones on its to-dos and milestones. You can also ask "Why did we choose Harbor Print Shop?" and it finds the decision. On older versions, it searches the project's comments for "Decision:".
+
+### Can I see all decisions without AI?
+
+Yes, with [Search](/using-leantime/search/). Type "Picked" in the search box, press **Enter** and choose your project under **Filter**. Every logged decision has a line that starts with "Picked:", so they all show under **Comments**. You don't have to open each to-do.
+
+Searching for "Decision" finds the comments people wrote themselves, if they start with that word. It doesn't find the marked ones. Is your Leantime in another language? Then search for the word your decisions show in place of "Picked".
 
 ## How do I find what we decided weeks ago?
 
