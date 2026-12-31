@@ -196,6 +196,15 @@ Your Apache or IIS configuration only allows GET and POST. Leantime uses all HTT
 </LimitExcept>
 ```
 
+On IIS, allow the methods for PHP:
+
+1. In IIS Manager, select the Leantime site and open **Handler Mappings**.
+2. Open the PHP entry that the site uses and click **Request Restrictions…**.
+3. On the **Verbs** tab, choose **One of the following verbs** and enter `GET,HEAD,POST,PUT,PATCH,DELETE,OPTIONS`.
+4. Click **OK** in both windows. If IIS asks to create a FastCGI application, click **Yes**.
+
+If the path to `php-cgi.exe` has a space in it, put it in double quotes in the **Executable** field. You may need to do these steps again after you update PHP.
+
 ### "Cross-site request blocked."
 
 Leantime refused a form submission because it seemed to come from another site. This happens when the address in the browser doesn't match `LEAN_APP_URL`, for example `http://` versus `https://`, a different port, or a proxy that changes the host name. Fix `LEAN_APP_URL` (and the proxy's `Host` header).
