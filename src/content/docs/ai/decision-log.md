@@ -39,6 +39,12 @@ On Leantime Cloud or Leantime 3.18 with MCP Server 2.2.0, the assistant records 
 
 On older versions, ask for a comment that starts with "Decision:". Tag the to-do "decision" to find it later.
 
+### Can I log a decision without AI?
+
+Yes. Write a comment on the to-do and start it with "Decision:". Say what you picked, what else you looked at, why and who decided.
+
+Your comment won't get the **Decision** mark, because only an assistant adds it. It isn't in the decision log either. You still find it on the to-do and in [Search](/using-leantime/search/). For a longer decision, start a doc from the **Decision Record** template (see [Docs](/using-leantime/docs/)).
+
 ## Read decisions back before new work
 
 ```
@@ -100,7 +106,11 @@ Launch" to match, with the date of each decision. If something is
 still open, write that in the doc too. Leave the rest as it is.
 ```
 
-Then read the doc once. If the doc is right, log a new decision that says so.
+The doc now matches the decisions and shows what's still open:
+
+![The Spring menu plan doc in Leantime after the correction: Harbor Print Shop, recycled matte paper, a date for each decision and the number of copies still open](/_images/ai/leantime-ai-decision-log-corrected-doc.webp)
+
+Read it once to check. Is the doc the one that's right? Then log a new decision that says so.
 
 ## What if someone else made the decision?
 
