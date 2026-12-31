@@ -41,9 +41,12 @@ On older versions, ask for a comment that starts with "Decision:". Tag the to-do
 
 ### Can I log a decision without AI?
 
-Yes. Write a comment on the to-do and start it with "Decision:". Say what you picked, what else you looked at, why and who decided.
+Not as a marked decision. Only an assistant can add the **Decision** mark, so a comment you write yourself isn't in the decision log.
 
-Your comment won't get the **Decision** mark, because only an assistant adds it. It isn't in the decision log either. You still find it on the to-do and in [Search](/using-leantime/search/). For a longer decision, start a doc from the **Decision Record** template (see [Docs](/using-leantime/docs/)).
+You can still write it down where people will look:
+
+- **On the to-do:** write a comment that starts with "Decision:". Say what you picked, why and who decided. You can find it again with [Search](/using-leantime/search/).
+- **In a doc:** for a longer decision, use the **Decision Record** template (see [Docs](/using-leantime/docs/)).
 
 ## Read decisions back before new work
 
