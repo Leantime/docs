@@ -22,6 +22,7 @@ export const AI_RECIPE_GROUPS = [
 			'ai/notes-and-work-log|Notes and a work log',
 			'ai/todos-from-attached-file|An attached file to to-dos',
 			'ai/plan-to-milestone|A plan to a milestone',
+			'ai/plan-after-you-start|Make the plan after you start',
 			'ai/plan-a-feature|Plan a new feature',
 			'ai/run-a-sprint|Plan a sprint',
 			'ai/retro-from-notes|Retro notes to a board',

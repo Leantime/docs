@@ -133,6 +133,7 @@ No. Both requests wait for you. Start-work changes nothing until you choose a to
 ## Related
 
 - [Log your time and the work you already did](/ai/log-finished-work/)
+- [Make the plan after you start](/ai/plan-after-you-start/): turn a few weeks of finished work into milestones
 - [Get a standup report every morning](/ai/standup-report/)
 - [Keep your to-do list clear when AI agents work for you](/ai/keep-your-list-clear/): the clear-out request, for the end of a week or milestone
 - [Plan your week with your AI assistant](/ai/set-up-my-week/)
