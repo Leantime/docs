@@ -150,10 +150,11 @@ For the reports and plans boards and funders ask for. Most of these use strategi
 
 ## AI for grant writing and reporting
 
-For grant writing and grant reporting. They work for nonprofits, universities and research labs. These guides take on the slow parts. For the application: the logic model, the evaluation plan and the budget. Once you're funded: progress reports, tracking and effort reporting.
+For grant writing and grant reporting. They work for nonprofits, universities and research labs. These guides take on the slow parts. Before you apply: finding grants that fit and their deadlines. For the application: the logic model, the evaluation plan and the budget. Once you're funded: progress reports, tracking and effort reporting.
 
 | You want | Guide | Also needs |
 | --- | --- | --- |
+| Open grants that fit you on one board, with the deadline, the funder's page and the steps to apply | [Find grants and track every deadline with AI](/ai/find-grants/) <span class="lt-pills"><span class="lt-pill lt-pill-time">About 30 min</span></span> | <span class="lt-pill">Schedule</span> <span class="lt-pill">Whiteboards</span> |
 | A logic model drafted from your grant proposal, its outcomes set up as goals with targets | [Fill in a logic model from your grant proposal](/ai/logic-model-from-grant-proposal/) <span class="lt-pills"><span class="lt-pill lt-pill-time">About 15 min</span></span> | <span class="lt-pill">Strategy Pro</span> <span class="lt-pill">Programs</span> |
 | An evaluation plan: each outcome's indicator, data source, timing and owner, plus rows that test your assumptions | [Draft an evaluation plan from your logic model](/ai/evaluation-plan/) <span class="lt-pills"><span class="lt-pill lt-pill-time">About 10 min</span></span> | <span class="lt-pill">Strategy Pro</span> |
 | Your specific aims as goals with a number, milestones for each year and the first to-dos | [Turn your specific aims into milestones](/ai/specific-aims-to-milestones/) <span class="lt-pills"><span class="lt-pill lt-pill-time">About 10 min</span></span> | — |
@@ -270,23 +271,25 @@ Apps you connected by signing in are listed under **My Profile → Personal Acce
 
 ## Which assistant can do what?
 
-Most guides work with any assistant that can connect to Leantime. Some need more: photos, a schedule, files, or working in your browser. We tested Claude with Leantime. The others are from their own help pages and aren't tested with Leantime yet.
+Most guides work with any assistant that can connect to Leantime. Some need more: photos, a schedule, files, or working in your browser. We tested Claude with Leantime. In ChatGPT, we tested connecting, reading projects and adding a to-do. Gemini and Microsoft 365 Copilot are from their own help pages and aren't tested with Leantime yet.
 
 | | Claude | ChatGPT | Gemini | Microsoft 365 Copilot |
 | --- | --- | --- | --- | --- |
-| **Connect Leantime** | Yes | Yes | Yes | Yes, your admin connects it |
+| **Connect Leantime** | Yes, tested | Yes, tested | Yes, only in the US for now | Yes, your admin connects it |
+| **Search the web** | Yes | Yes | Yes | Yes |
+| **Read your email** | Gmail, Outlook | Gmail, Outlook | Gmail | Outlook |
 | **Photos** | Yes | Yes | Yes | Yes |
 | **Schedule, using Leantime** | Yes, tested | Not confirmed | Not confirmed | Not confirmed |
 | **Works in your browser** | Yes | Yes | Yes | Yes, in Edge |
 | **Files** (PDF, spreadsheet) | Yes | Documents and spreadsheets | Yes | Word, Excel, PowerPoint |
 
 - **Not every plan has every feature.** Each assistant's own pages say what your plan includes: [Claude](https://support.claude.com/en/articles/11175166-getting-started-with-custom-connectors-using-remote-mcp), [ChatGPT](https://help.openai.com/en/articles/12584461), [Gemini](https://support.google.com/gemini/answer/17209137), [Microsoft 365 Copilot](https://learn.microsoft.com/en-us/microsoft-365/copilot/connectors/set-up-custom-federated-connectors).
-- **Not confirmed** means the assistant can run on a schedule, but its help pages don't say a scheduled run can use a connector like Leantime.
+- **Not confirmed** means the assistant can run on a schedule and may use some apps in it. Its help pages don't name Leantime or other apps you add yourself.
 - **Coding agents** can connect Leantime too: Claude Code, Codex, Cursor, VS Code and others (see [MCP server: connect your own assistant](/installation/leantime-mcp/#step-3-connect-your-ai-assistant)).
 
 ## When the assistant has no tool for it
 
-A few things in Leantime still have no assistant tool, like deleting a project or drawing on a whiteboard. Some tools also need a newer Leantime.
+A few things in Leantime still have no assistant tool, like deleting a project. Some tools also need a newer Leantime.
 
 You can do these in Leantime yourself. Or use an assistant that works in your web browser, clicking and typing in Leantime the way you would:
 

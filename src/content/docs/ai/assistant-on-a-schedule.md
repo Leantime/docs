@@ -64,7 +64,7 @@ Then everyone gets it the way they get any Leantime news: in the bell, by email 
 
 ## Other assistants
 
-Other assistants can run on a schedule too. We haven't tested them with Leantime yet. Check two things in their help pages: that they can run on a schedule, and that the scheduled run can use a connector you added, like Leantime.
+Other assistants can run on a schedule too. We haven't tested their schedules with Leantime yet. Check two things in their help pages: that they can run on a schedule, and that the scheduled run can use a connector you added, like Leantime.
 
 - **ChatGPT:** [Scheduled tasks in ChatGPT](https://help.openai.com/en/articles/10291617-scheduled-tasks-in-chatgpt).
 - **Gemini:** [Schedule actions in Gemini Apps](https://support.google.com/gemini/answer/16316416).
