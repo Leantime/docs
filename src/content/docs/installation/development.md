@@ -70,6 +70,16 @@ make acceptance-test    # browser tests
 
 Both use the development containers. They restart `leantime-dev` in test mode: with `.dev/test.env` as its configuration, the `leantime_test` database, and also on port 8002. To go back to development, run `make run-dev` again.
 
+To run one group of browser tests, start the test mode with `make acceptance-test` once. Then name the group, like `api`, `ticket`, `timesheet`, `calendar` or `login`.
+
+```bash
+docker compose --file .dev/docker-compose.yaml --file .dev/docker-compose.tests.yaml exec leantime-dev php vendor/bin/codecept run -g api --steps
+```
+
+### Windows
+
+Run the commands in Git Bash. If you installed PHP from a zip file, copy `php.ini-development` to `php.ini` in the PHP folder. Then turn on the [PHP extensions Leantime needs](/installation/system-requirements/#which-php-extensions-does-leantime-need): remove the `;` in front of each one, like `;extension=gd`.
+
 ## Development on your own machine
 
 You need PHP 8.2 or later with the extensions in [System Requirements](/installation/system-requirements/), MySQL 8.0+ or MariaDB 10.6+, a web server, `composer` and `npm`.
