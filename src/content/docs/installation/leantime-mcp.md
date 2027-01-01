@@ -93,6 +93,7 @@ And an AI assistant that can connect to a remote MCP server. Claude, ChatGPT and
 | Windsurf | Token | Built in |
 | OpenAI Codex CLI | Token | Built in |
 | CoChat | Token | Has its own Leantime integration |
+| [Automatio](#automatio) | Token | Runs in your browser |
 | [LM Studio](#lm-studio) | Token | Runs the AI on your own computer |
 | [Open WebUI](#open-webui) | Sign in | Runs on your own computer or server. Works with a local AI, like one in Ollama |
 
@@ -339,6 +340,20 @@ CoChat has its own Leantime integration, so you don't have to add a custom serve
 4. Click **Connect**.
 
 **Adding it as a custom server instead?** Under **Integrations → Custom**, click **Add Server**. Enter `https://your-leantime-url/mcp` as the **Server URL**. Set **Authentication** to **API Key** and paste the same personal access token.
+
+### Automatio
+
+[Automatio](https://automatio.ai) is an AI agent for automation, coding and research that runs in your browser. It connects to Leantime with your token.
+
+> Tested on January 1, 2027 with Leantime Cloud and MCP Server 2.3.0. Adding to-dos, marking one as done, adding a comment, logging time and asking what is due all worked.
+
+1. In Automatio, open **Integrations → MCP** and click **Add by URL**.
+2. Name it "Leantime" and enter `https://your-leantime-url/mcp` as the **URL**.
+3. Under **Sign-in**, choose **API key or token**. Signing in with the provider doesn't work here: Leantime Cloud refuses Automatio's return address.
+4. Paste a [personal access token](#personal-access-token-recommended) under **API key**. Leave **Where the key goes** on **Authorization: Bearer**.
+5. Click **Save and continue**. You should see **Credential saved** and the number of Leantime tools.
+
+To use it, start a chat and ask something like "What is due this month in my Leantime project?"
 
 ### LM Studio
 
