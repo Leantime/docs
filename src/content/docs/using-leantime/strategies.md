@@ -78,7 +78,7 @@ A project can only link to the goals of the strategy it belongs to, directly or 
 
 A program goes under a strategy the same way. Open its **Program Settings** and choose the strategy under **Part of a Strategy**. Its projects then sit under both. The Strategy Overview shows the programs and projects directly under the strategy in **Programs & Projects**, each with its progress.
 
-On Leantime 3.19.0 or older, some of these names say "Plan" where they mean a program, like **Part of Plan or Strategy**.
+With Programs or Strategy Pro 1.8.0 or older, some of these names say "Plan" where they mean a program, like **Part of Plan or Strategy**.
 
 ## What are the Logic Model, Planning Boards and Report?
 

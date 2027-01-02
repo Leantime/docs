@@ -13,7 +13,7 @@ A program groups projects that work toward the same result, like "Community Pant
 
 Use it when you run several related projects and keep switching between them to see where things stand.
 
-On Leantime 3.19.0 or older, some screens say "Plan" where they mean a program, like **Plan Settings**. Plan and program are the same thing.
+With Programs 1.8.0 or older, some screens say "Plan" where they mean a program, like **Plan Settings**. Plan and program are the same thing.
 
 ![A program's Projects page in Leantime: two pantry projects in the New column, with Add Project outlined](/_images/plugins/leantime-program-projects.webp)
 
