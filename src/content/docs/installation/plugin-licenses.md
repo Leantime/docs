@@ -202,5 +202,5 @@ Leantime keeps its list of enabled plugins in a file cache. After the database c
 ## Where can I get help with a plugin?
 
 - **Plugin support:** paid plugins include email support through [marketplace.leantime.io](https://marketplace.leantime.io/contact/).
-- **Community:** [Discord](https://discord.gg/4zMzJtAq9z) and [GitHub Discussions](https://github.com/Leantime/leantime/discussions).
+- **Questions:** ask in the [Leantime community on Discord](https://discord.gg/4zMzJtAq9z).
 - **Errors:** include the plugin's name and version, your Leantime version and the error from `storage/logs/`.

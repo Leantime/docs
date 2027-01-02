@@ -464,9 +464,11 @@ Yes. The MCP Server plugin lets AI assistants like Claude and ChatGPT work in yo
 
 ### Where can I get community support?
 
-- **GitHub Discussions:** [github.com/Leantime/leantime/discussions](https://github.com/Leantime/leantime/discussions)
-- **Discord:** Community chat (link on leantime.io)
-- **Community Forum:** [community.leantime.io](https://community.leantime.io)
+Ask in the [Leantime community on Discord](https://discord.gg/4zMzJtAq9z). It's the place for questions and help with installing Leantime.
+
+- **Found a bug?** [Report it on GitHub](https://github.com/Leantime/leantime/issues/new/choose) with the bug form.
+- **Missing a feature?** [Suggest it on GitHub](https://github.com/Leantime/leantime/issues/new/choose) with the feature form.
+- **Need help with a paid plugin?** It comes with email support (see [Where can I get help with a plugin?](/installation/plugin-licenses/#where-can-i-get-help-with-a-plugin)).
 
 ### How do I report a bug?
 
