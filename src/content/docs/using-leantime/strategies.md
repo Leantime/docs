@@ -68,11 +68,17 @@ A project can only link to the goals of the strategy it belongs to, directly or 
 
 ## How do I connect a project or program to my strategy?
 
+**Starting a new one?** On the **Strategy Overview**, click **New program** or **New project** next to **Programs & Projects**. The form opens with this strategy already chosen.
+
+**Already have the project?** Connect it in its settings:
+
 1. **Open the project** and click **Project Settings** at the bottom of the menu.
-2. **Under Part of Plan or Strategy, choose the strategy.** ("Plan" here means a program.)
+2. **Under Part of a Program or Strategy, choose the strategy.**
 3. **Click Save.**
 
-A program goes under a strategy the same way, in its **Plan Settings**. Its projects then sit under both. The Strategy Overview shows the programs and projects directly under the strategy in **Plans & Projects**, each with its progress.
+A program goes under a strategy the same way. Open its **Program Settings** and choose the strategy under **Part of a Strategy**. Its projects then sit under both. The Strategy Overview shows the programs and projects directly under the strategy in **Programs & Projects**, each with its progress.
+
+With Programs or Strategy Pro 1.8.0 or older, some of these names say "Plan" where they mean a program, like **Part of Plan or Strategy**.
 
 ## What are the Logic Model, Planning Boards and Report?
 

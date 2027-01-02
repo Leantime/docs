@@ -52,7 +52,7 @@ Working towards a target and seeing progress on it keeps you going. When a big g
 
 With the Strategy Pro and Programs plugins, the why goes one level higher. Each project sits in a program, and each program serves a strategy. The Projects menu shows each project under its program and strategy. A program's dashboard shows its projects. A strategy's overview shows the programs and projects that serve it. Even a small to-do connects to the mission it's part of.
 
-To put an existing project under a program or strategy, open its **Project Settings** and choose one under **Part of Plan or Strategy**. The app still says "Plan" there for programs.
+To put an existing project under a program or strategy, open its **Project Settings** and choose one under **Part of a Program or Strategy**. With Programs or Strategy Pro 1.8.0 or older, the app says "Plan" there for programs.
 
 When you write a strategy, start with two questions: what are you trying to accomplish, and how will the world look different when you do? A new strategy comes with four focus areas to hang its goals on: Customer, Financial, Internal Processes, and Learning & Growth. Rename them or add your own.
 

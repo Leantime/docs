@@ -114,8 +114,8 @@ You don't have to open the planner. In the **My To-Dos** widget (**My ToDos** be
 - **Today** or **Tomorrow**
 - **Pick a day:** choose a date
 - **This week:** add it to the week without a day
-- **Clear the plan:** remove its **Planned date**
-- **Take out of this week:** remove it from your week
+- **Clear the plan:** remove its **Planned date**. A to-do with a set time has **Clear date and time** instead
+- **Take out of this week:** remove it from your week. A to-do with a set time this week stays on its day, so it doesn't have this option
 
 A planned to-do shows its day on its card. For example: **Mon, Dec 14**. Click it to change the plan.
 
@@ -123,7 +123,15 @@ A planned to-do shows its day on its card. For example: **Mon, Dec 14**. Click i
 
 ## What about to-dos with a set time?
 
-A to-do with a time on **Planned date** is time-boxed. It shows on its day with a clock and the time, like **10:00 AM**. The planner doesn't move it, so you can't drag it to another day. To change it, open the to-do and change the time under **Schedule**.
+A to-do with a time on **Planned date** is time-boxed. It shows on its day with a clock and the time, like **10:00 AM**. You can move it, and you can take the time off:
+
+- **To move it to another day,** drag it there, or open its **⋮** menu and choose a day. It keeps its time.
+- **To remove the day and the time,** open its **⋮** menu and choose **Clear date and time**. It then waits under **Any time**. The due date stays as it is.
+- **To change the time,** open the to-do and change it under **Schedule**.
+
+You can't drag it to **Any time**. It goes back to its day, so you don't lose the time by accident.
+
+**Clear date and time** came with Weekly Planner 1.0.3. On an older version, clear the date and time in the to-do.
 
 ## How does it work with my one thing from the phone?
 
@@ -168,10 +176,9 @@ A day that isn't one of your days still shows when something is planned on it. I
 
 ### Why can't I drag a to-do onto a day?
 
-Either the to-do has a set time, or you can't edit to-dos in its project.
+You probably can't edit to-dos in its project. Planning a day needs edit rights. People with the Read Only or Commenter role can still add to-dos to **Any time** and order them.
 
-- **It has a set time.** Change the time in the to-do instead.
-- **You can't edit to-dos in its project.** Planning a day needs edit rights. People with the Read Only or Commenter role can still add to-dos to **Any time** and order them.
+A to-do with a set time does move from day to day, but not to **Any time** (see [What about to-dos with a set time?](#what-about-to-dos-with-a-set-time)).
 
 ### Can I plan further ahead than next week?
 

@@ -13,7 +13,7 @@ The Programs plugin adds program management to Leantime. A program is a group of
 
 On your own server? [Get Program Plans in the Leantime Marketplace](https://marketplace.leantime.io/product/leantime-program-plans/).
 
-On the Leantime Marketplace it's called **Program Plans**. On Leantime 3.19.0 or older, some screens say "Plan" where they mean a program, like **Plan Settings**.
+On the Leantime Marketplace it's called **Program Plans**. With Programs 1.8.0 or older, some screens say "Plan" where they mean a program, like **Plan Settings**.
 
 ![A program's Projects page in Leantime: two pantry projects in the New column, with Add Project outlined](/_images/plugins/leantime-program-projects.webp)
 
@@ -44,7 +44,7 @@ Leantime checks the marketplace for plugin updates every day and tells administr
 
 ## Who can use it?
 
-Creating a program needs the Editor role or higher. Its **Plan Settings** need the Company Manager role or higher. Who can see a program is set in its settings, like a project.
+Creating a program needs the Editor role or higher. Its **Program Settings** need the Company Manager role or higher. Who can see a program is set in its settings, like a project.
 
 ## What if something goes wrong?
 
