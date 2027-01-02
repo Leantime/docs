@@ -12,7 +12,7 @@ This page covers Leantime itself: the open source edition and Leantime Cloud. Le
 
 ## How do I report a security issue in Leantime?
 
-1. **Open [GitHub's private advisory form](https://github.com/Leantime/leantime/security/advisories/new)** for the Leantime repository. Only the maintainers can see what you send. Don't post security issues in public GitHub issues, Discord or the community forum.
+1. **Open [GitHub's private advisory form](https://github.com/Leantime/leantime/security/advisories/new)** for the Leantime repository. Only the maintainers can see what you send. Don't post security issues in public GitHub issues or on Discord.
 2. **Test on the latest release.** Check [the releases page](https://github.com/Leantime/leantime/releases) for the current version. Issues that only affect older versions are fixed by updating.
 3. **Describe the steps** to reproduce it, with a working proof of concept: the requests, the role of the account you used, and what you saw.
 4. **Answer the four questions** in [How do I rate how serious it is?](#how-do-i-rate-how-serious-it-is) and give the level you think fits.

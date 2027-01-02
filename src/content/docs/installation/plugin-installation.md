@@ -585,7 +585,6 @@ See [Troubleshooting](/plugins/advanced-authentication/#troubleshooting) on the 
 
 ## Getting Help
 
-- **Community Forum:** [community.leantime.io](https://community.leantime.io)
-- **Discord:** [Leantime Discord](https://discord.gg/4zMzJtAq9z)
+- **Questions:** ask in the [Leantime community on Discord](https://discord.gg/4zMzJtAq9z)
 - **Plugin Support:** Paid plugins include support via [marketplace.leantime.io](https://marketplace.leantime.io)
 - **Bug Reports:** [GitHub Issues](https://github.com/Leantime/leantime/issues)

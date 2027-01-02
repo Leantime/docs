@@ -57,4 +57,4 @@ Some plugins add their own items to the menu, like **Whiteboards** in a project.
 ## Getting help
 
 - **Something not working?** See [Plugin licenses, updates and problems](/installation/plugin-licenses/).
-- **Questions:** ask in the [Leantime Discord](https://discord.gg/4zMzJtAq9z) or the [community forum](https://community.leantime.io).
+- **Questions:** ask in the [Leantime Discord](https://discord.gg/4zMzJtAq9z).
