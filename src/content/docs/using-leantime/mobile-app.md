@@ -23,6 +23,8 @@ The app is for phones. There's no tablet layout yet. It's free. On Leantime Clou
 
 **Just looking?** Tap **Explore the demo** on the first screen. It opens a sample workspace with a pretend team. You don't need an account, and nothing you do is saved.
 
+**Does your first screen look different from the picture?** Close the app and open it again. A new install gets the latest screens the second time you open it.
+
 ## Can I use Leantime in my phone's browser?
 
 Yes. Open your Leantime address in your phone's browser and sign in, as on a computer. The pages fit a phone screen. The menu is hidden behind the **☰** button at the top left. Tap it to open the menu, and tap outside the menu to close it.
