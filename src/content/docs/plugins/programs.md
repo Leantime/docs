@@ -44,7 +44,7 @@ Leantime checks the marketplace for plugin updates every day and tells administr
 
 ## Who can use it?
 
-Creating a program needs the Editor role or higher. Its **Plan Settings** need the Company Manager role or higher. Who can see a program is set in its settings, like a project.
+Creating a program needs the Editor role or higher. Its **Program Settings** need the Company Manager role or higher. Who can see a program is set in its settings, like a project.
 
 ## What if something goes wrong?
 

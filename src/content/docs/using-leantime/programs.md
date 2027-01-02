@@ -29,18 +29,18 @@ Programs come with the [Programs](/plugins/programs/) plugin. It's already on in
 6. **Choose who can see it** under **Who can access this program?**: only the people you choose under **Team**, everyone assigned to the client, or everyone in your organization.
 7. **Click Save.**
 
-Creating a program needs the Editor role or higher. Changing its **Plan Settings** needs the Company Manager role or higher.
+Creating a program needs the Editor role or higher. Changing its **Program Settings** needs the Company Manager role or higher.
 
-A program has its own menu: **Dashboard**, **Projects**, **Tasks**, **Timeline**, **Resources** (in beta), **Ideas**, **Goals**, **Docs**, **Files**, **Retrospectives**, **Blueprints**, **Report** and, at the bottom, **Plan Settings**.
+A program has its own menu: **Dashboard**, **Projects**, **Tasks**, **Timeline**, **Resources** (in beta), **Ideas**, **Goals**, **Docs**, **Files**, **Retrospectives**, **Blueprints**, **Report** and, at the bottom, **Program Settings**.
 
 ## How do I add projects to a program?
 
 - **A new project:** open **Projects** in the program's menu and click **Add Project**. The new project starts out in the program.
-- **A project you already have:** open the project and click **Project Settings**. Choose the program under **Part of Plan or Strategy**, then click **Save**. If you don't use Strategy Pro, the field is just **Part of Plan**.
+- **A project you already have:** open the project and click **Project Settings**. Choose the program under **Part of a Program or Strategy**, then click **Save**. If you don't use Strategy Pro, the field is just **Part of a Program**.
 
 ![Project Settings with Part of Plan or Strategy outlined and set to the Community Pantries program](/_images/plugins/leantime-program-project-settings.webp)
 
-A project belongs to one program at a time. A program can itself sit under a [strategy](/using-leantime/strategies/). Choose the strategy under **Part of Plan or Strategy** in **Plan Settings**.
+A project belongs to one program at a time. A program can itself sit under a [strategy](/using-leantime/strategies/). Choose the strategy under **Part of a Strategy** in **Program Settings**.
 
 ## How do I see all of the program's work?
 
